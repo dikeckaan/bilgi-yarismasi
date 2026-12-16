@@ -39,7 +39,7 @@
   --bar:polygon(26px 0, calc(100% - 26px) 0, 100% 50%, calc(100% - 26px) 100%, 26px 100%, 0 50%);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
 html,body{margin:0;padding:0}
 body{
   font-family:var(--sans);color:var(--tx);min-height:100vh;line-height:1.5;
@@ -336,8 +336,8 @@ body.playing .tabbar{display:none!important}
 #toast.show{transform:translateX(-50%) translateY(0)}
 
 /* ---------- çeşitli ---------- */
-.emoji-pick{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin-top:12px}
-.emoji-pick button{font-size:22px;background:rgba(10,37,80,.6);border:1px solid var(--line);border-radius:11px;padding:9px;cursor:pointer;transition:.14s}
+.emoji-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:7px;margin-top:12px;min-width:0}
+.emoji-pick button{font-size:22px;line-height:1;aspect-ratio:1;min-width:0;padding:0;display:grid;place-items:center;background:rgba(10,37,80,.6);border:1px solid var(--line);border-radius:11px;cursor:pointer;transition:.14s}
 .emoji-pick button:hover{transform:scale(1.08)}
 .emoji-pick button.sel{border-color:var(--gold);background:var(--panel-3);box-shadow:0 0 0 3px rgba(245,200,75,.22)}
 .timer-flash #ring-num,.timer-flash .num{animation:flash .6s ease infinite}
