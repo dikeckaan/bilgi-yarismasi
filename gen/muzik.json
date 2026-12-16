@@ -1,0 +1,704 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Bir oktavda kaç temel nota vardır?",
+  "secenekler": [
+   "7",
+   "8",
+   "12",
+   "5"
+  ],
+  "dogru": 0,
+  "aciklama": "Temel notalar do, re, mi, fa, sol, la, si olmak üzere yedi tanedir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi telli bir çalgıdır?",
+  "secenekler": [
+   "Flüt",
+   "Gitar",
+   "Davul",
+   "Trompet"
+  ],
+  "dogru": 1,
+  "aciklama": "Gitar, tellerle ses üreten bir çalgıdır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dede Efendi' Türk müziğinin hangi dalında ünlüdür?",
+  "secenekler": [
+   "Caz",
+   "Opera",
+   "Türk Sanat Müziği",
+   "Rock"
+  ],
+  "dogru": 2,
+  "aciklama": "Hammamizade İsmail Dede Efendi, klasik Türk sanat müziğinin büyük bestecisidir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Piyano hangi çalgı ailesine daha yakındır?",
+  "secenekler": [
+   "Yaylı",
+   "Perküsyon davul",
+   "Üflemeli",
+   "Tuşlu/Vurmalı telli"
+  ],
+  "dogru": 3,
+  "aciklama": "Piyano, tuşlara basılınca tellere vuran çekiçlerle ses üretir.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Beatles' grubu hangi ülkeden çıkmıştır?",
+  "secenekler": [
+   "İngiltere",
+   "Avustralya",
+   "Kanada",
+   "ABD"
+  ],
+  "dogru": 0,
+  "aciklama": "Efsanevi grup The Beatles, İngiltere'nin Liverpool kentinden çıkmıştır.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Barış Manço hangi müzik türünün öncülerindendir?",
+  "secenekler": [
+   "Caz",
+   "Anadolu rock",
+   "Arabesk",
+   "Opera"
+  ],
+  "dogru": 1,
+  "aciklama": "Barış Manço, Anadolu rock akımının önemli isimlerindendir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bağlama' (saz) hangi müzik türüyle özdeşleşmiştir?",
+  "secenekler": [
+   "Caz",
+   "Elektronik",
+   "Türk Halk Müziği",
+   "Klasik Batı müziği"
+  ],
+  "dogru": 2,
+  "aciklama": "Bağlama, Türk Halk Müziği'nin baş çalgısıdır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi üflemeli bir çalgıdır?",
+  "secenekler": [
+   "Piyano",
+   "Gitar",
+   "Keman",
+   "Flüt"
+  ],
+  "dogru": 3,
+  "aciklama": "Flüt, nefesle çalınan üflemeli bir çalgıdır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Pop kralı' olarak anılan sanatçı kimdir?",
+  "secenekler": [
+   "Michael Jackson",
+   "Freddie Mercury",
+   "Prince",
+   "Elvis Presley"
+  ],
+  "dogru": 0,
+  "aciklama": "Michael Jackson, 'Pop'un Kralı' olarak bilinir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Davul hangi tür çalgılar grubuna girer?",
+  "secenekler": [
+   "Yaylı",
+   "Vurmalı (perküsyon)",
+   "Üflemeli",
+   "Telli"
+  ],
+  "dogru": 1,
+  "aciklama": "Davul, vurularak çalınan bir perküsyon çalgısıdır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de 'Sanat Güneşi' lakabıyla anılan sanatçı kimdir?",
+  "secenekler": [
+   "Cem Karaca",
+   "Müslüm Gürses",
+   "Zeki Müren",
+   "Barış Manço"
+  ],
+  "dogru": 2,
+  "aciklama": "Zeki Müren, 'Sanat Güneşi' olarak tanınır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Queen' grubunun solisti kimdir?",
+  "secenekler": [
+   "Mick Jagger",
+   "David Bowie",
+   "John Lennon",
+   "Freddie Mercury"
+  ],
+  "dogru": 3,
+  "aciklama": "Queen'in efsanevi solisti Freddie Mercury'dir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir şarkının tekrar eden ve en akılda kalan bölümüne ne denir?",
+  "secenekler": [
+   "Nakarat",
+   "Nota",
+   "Akor",
+   "Ritim"
+  ],
+  "dogru": 0,
+  "aciklama": "Şarkının tekrar eden bölümüne nakarat (koro) denir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Keman hangi çalgı ailesine aittir?",
+  "secenekler": [
+   "Üflemeli",
+   "Yaylı",
+   "Vurmalı",
+   "Tuşlu"
+  ],
+  "dogru": 1,
+  "aciklama": "Keman, yay ile çalınan yaylı bir çalgıdır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'ABBA' grubu hangi ülkeden çıkmıştır?",
+  "secenekler": [
+   "Hollanda",
+   "Norveç",
+   "İsveç",
+   "Almanya"
+  ],
+  "dogru": 2,
+  "aciklama": "ABBA, İsveç kökenli ünlü bir pop grubudur.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tarkan'ın dünyaca ünlü olan şarkısı hangisidir?",
+  "secenekler": [
+   "Simarik Blues",
+   "Gece",
+   "Dağ",
+   "Şımarık (Kuss Kuss)"
+  ],
+  "dogru": 3,
+  "aciklama": "'Şımarık' (Kiss Kiss), Tarkan'ı dünya çapında tanıttı.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Orkestrayı yöneten kişiye ne denir?",
+  "secenekler": [
+   "Şef (orkestra şefi)",
+   "Besteci",
+   "Söz yazarı",
+   "Solist"
+  ],
+  "dogru": 0,
+  "aciklama": "Orkestrayı yöneten kişiye orkestra şefi denir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Rock and roll kralı' olarak anılan sanatçı kimdir?",
+  "secenekler": [
+   "Buddy Holly",
+   "Elvis Presley",
+   "Chuck Berry",
+   "Little Richard"
+  ],
+  "dogru": 1,
+  "aciklama": "Elvis Presley, 'Rock and Roll'un Kralı' olarak bilinir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi bir müzik türüdür?",
+  "secenekler": [
+   "Rölyef",
+   "Natürmort",
+   "Caz",
+   "Fresk"
+  ],
+  "dogru": 2,
+  "aciklama": "Caz bir müzik türüdür; diğerleri görsel sanat terimleridir.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çok sesli bir müzik topluluğu olan 'koro' neyle müzik yapar?",
+  "secenekler": [
+   "Sadece gitarla",
+   "Sadece davulla",
+   "Bilgisayarla",
+   "İnsan sesleriyle"
+  ],
+  "dogru": 3,
+  "aciklama": "Koro, birlikte şarkı söyleyen insan seslerinden oluşur.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bohemian Rhapsody' hangi grubun şarkısıdır?",
+  "secenekler": [
+   "Queen",
+   "Led Zeppelin",
+   "Pink Floyd",
+   "The Beatles"
+  ],
+  "dogru": 0,
+  "aciklama": "Bu ikonik şarkı Queen'e aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ney' çalgısı hangi müzik geleneğiyle özdeşleşmiştir?",
+  "secenekler": [
+   "Blues",
+   "Klasik Türk/Tasavvuf müziği",
+   "Flamenko",
+   "Caz"
+  ],
+  "dogru": 1,
+  "aciklama": "Ney, özellikle tasavvuf ve klasik Türk müziğinde kullanılır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Nothing Else Matters' şarkısı hangi metal grubuna aittir?",
+  "secenekler": [
+   "Megadeth",
+   "Slayer",
+   "Metallica",
+   "Iron Maiden"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu ünlü balad Metallica'ya aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk Halk Müziği'nde doğaçlama, serbest ritimli uzun hava türüne ne denir?",
+  "secenekler": [
+   "Kırık hava",
+   "Marş",
+   "Türkü",
+   "Bozlak"
+  ],
+  "dogru": 3,
+  "aciklama": "Bozlak, serbest ritimli bir uzun hava türüdür.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ludwig van Beethoven hangi alanda ünlüdür?",
+  "secenekler": [
+   "Klasik müzik bestecisi",
+   "Caz piyanisti",
+   "Rock gitaristi",
+   "Opera şarkıcısı"
+  ],
+  "dogru": 0,
+  "aciklama": "Beethoven, klasik müzik tarihinin en büyük bestecilerindendir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Smells Like Teen Spirit' şarkısıyla ünlenen grup hangisidir?",
+  "secenekler": [
+   "Green Day",
+   "Nirvana",
+   "Pearl Jam",
+   "Soundgarden"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu grunge klasiği Nirvana'ya aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Arabesk' müziğin önde gelen isimlerinden 'İmparator' lakaplı sanatçı kimdir?",
+  "secenekler": [
+   "Ferdi Tayfur",
+   "Orhan Gencebay",
+   "İbrahim Tatlıses",
+   "Müslüm Gürses"
+  ],
+  "dogru": 2,
+  "aciklama": "İbrahim Tatlıses, 'İmparator' lakabıyla tanınır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dört telli, yay ile çalınan ve kemandan daha büyük/kalın sesli çalgı hangisidir?",
+  "secenekler": [
+   "Mandolin",
+   "Ukulele",
+   "Arp",
+   "Viyolonsel (çello)"
+  ],
+  "dogru": 3,
+  "aciklama": "Viyolonsel (çello), kemandan büyük, kalın sesli bir yaylı çalgıdır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Imagine' şarkısı hangi sanatçıya aittir?",
+  "secenekler": [
+   "John Lennon",
+   "George Harrison",
+   "Bob Dylan",
+   "Paul McCartney"
+  ],
+  "dogru": 0,
+  "aciklama": "Barış temalı 'Imagine', John Lennon'ın solo şarkısıdır.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sezen Aksu Türk pop müziğinde hangi lakapla anılır?",
+  "secenekler": [
+   "Diva",
+   "Minik Serçe",
+   "Küçük Emrah",
+   "Sultan"
+  ],
+  "dogru": 1,
+  "aciklama": "Sezen Aksu, 'Minik Serçe' lakabıyla tanınır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir müzik eserindeki hız/tempo İtalyanca terimlerle belirtilir. 'Allegro' ne anlama gelir?",
+  "secenekler": [
+   "Duraklama",
+   "Yavaş",
+   "Hızlı/neşeli",
+   "Sessiz"
+  ],
+  "dogru": 2,
+  "aciklama": "Allegro, hızlı ve neşeli bir tempoyu ifade eder.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hotel California' şarkısı hangi gruba aittir?",
+  "secenekler": [
+   "Fleetwood Mac",
+   "The Doors",
+   "Dire Straits",
+   "Eagles"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu klasik rock şarkısı Eagles'a aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Cem Karaca ve Erkin Koray hangi müzik akımının öncülerindendir?",
+  "secenekler": [
+   "Anadolu rock",
+   "Türk Sanat Müziği",
+   "Caz",
+   "Opera"
+  ],
+  "dogru": 0,
+  "aciklama": "İkisi de Anadolu rock akımının öncülerindendir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Wolfgang Amadeus Mozart hangi ülkede doğmuştur?",
+  "secenekler": [
+   "Almanya",
+   "Avusturya",
+   "İtalya",
+   "Fransa"
+  ],
+  "dogru": 1,
+  "aciklama": "Mozart, Avusturya'nın Salzburg kentinde doğmuştur.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Billie Jean' ve 'Thriller' şarkıları hangi sanatçıya aittir?",
+  "secenekler": [
+   "Stevie Wonder",
+   "Prince",
+   "Michael Jackson",
+   "Lionel Richie"
+  ],
+  "dogru": 2,
+  "aciklama": "Her iki şarkı da Michael Jackson'a aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Notaların yazıldığı beş çizgi ve dört aralıktan oluşan sisteme ne denir?",
+  "secenekler": [
+   "Anahtar",
+   "Akor",
+   "Gam",
+   "Porte (dizek)"
+  ],
+  "dogru": 3,
+  "aciklama": "Notalar porte (dizek) üzerine yazılır.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Darbuka' hangi tür bir çalgıdır?",
+  "secenekler": [
+   "Vurmalı (perküsyon)",
+   "Üflemeli",
+   "Telli",
+   "Yaylı"
+  ],
+  "dogru": 0,
+  "aciklama": "Darbuka, elle vurularak çalınan bir perküsyon çalgısıdır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Stairway to Heaven' şarkısı hangi gruba aittir?",
+  "secenekler": [
+   "Deep Purple",
+   "Led Zeppelin",
+   "Black Sabbath",
+   "The Who"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu efsanevi rock parçası Led Zeppelin'e aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir müzikte sesin yüksekliğini (güçlü-zayıf) ifade eden terimlere ne denir?",
+  "secenekler": [
+   "Armoni",
+   "Tını",
+   "Nüans (dinamik)",
+   "Melodi"
+  ],
+  "dogru": 2,
+  "aciklama": "Sesin güçlü-zayıf derecesine nüans (dinamik) denir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Blues ve caz müziğinin kökenleri ağırlıklı olarak hangi topluluğa dayanır?",
+  "secenekler": [
+   "İskandinavlar",
+   "Keltler",
+   "Slavlar",
+   "Afrikalı Amerikalılar"
+  ],
+  "dogru": 3,
+  "aciklama": "Blues ve caz, Afrikalı Amerikalıların müzik geleneğinden doğmuştur.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Like a Rolling Stone' şarkısının sahibi ve 2016 Nobel Edebiyat Ödülü'nü alan müzisyen kimdir?",
+  "secenekler": [
+   "Bob Dylan",
+   "Neil Young",
+   "Leonard Cohen",
+   "Bruce Springsteen"
+  ],
+  "dogru": 0,
+  "aciklama": "Bob Dylan 2016'da Nobel Edebiyat Ödülü'nü kazandı.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Opera eserlerinde tek bir solistin söylediği, duygu yüklü büyük bölüme ne denir?",
+  "secenekler": [
+   "Uvertür",
+   "Arya",
+   "Düet",
+   "Koro"
+  ],
+  "dogru": 1,
+  "aciklama": "Operada solistin söylediği bölüme arya denir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Müslüm Gürses hangi müzik türüyle özdeşleşmiştir?",
+  "secenekler": [
+   "Caz",
+   "Elektronik",
+   "Arabesk",
+   "Opera"
+  ],
+  "dogru": 2,
+  "aciklama": "Müslüm Gürses, arabesk müziğin en sevilen isimlerindendir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elektronik müzikte ses üreten tuşlu cihaza ne denir?",
+  "secenekler": [
+   "Metronom",
+   "Diyapazon",
+   "Amfi",
+   "Synthesizer (synth)"
+  ],
+  "dogru": 3,
+  "aciklama": "Elektronik sesler üreten tuşlu cihaza synthesizer denir.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Johann Sebastian Bach ağırlıklı olarak hangi dönemin bestecisidir?",
+  "secenekler": [
+   "Barok",
+   "Romantik",
+   "Klasik",
+   "Çağdaş"
+  ],
+  "dogru": 0,
+  "aciklama": "Bach, Barok dönemin en büyük bestecilerindendir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Vals' türünün babası sayılan ve 'Mavi Tuna' ile ünlü besteci kimdir?",
+  "secenekler": [
+   "Franz Liszt",
+   "Johann Strauss II",
+   "Franz Schubert",
+   "Frédéric Chopin"
+  ],
+  "dogru": 1,
+  "aciklama": "'Vals Kralı' Johann Strauss II, 'Mavi Tuna' valsinin bestecisidir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Standart bir senfoni orkestrasında akordun yapıldığı referans nota genellikle hangisidir?",
+  "secenekler": [
+   "Sol (G)",
+   "Mi (E)",
+   "La (A)",
+   "Do (C)"
+  ],
+  "dogru": 2,
+  "aciklama": "Orkestralar genellikle 'La' (A) notasına göre akort yapar.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk müziğinde bir eserin ait olduğu, belirli ses dizisi ve seyir kurallarını ifade eden kavrama ne denir?",
+  "secenekler": [
+   "Usul",
+   "Taksim",
+   "Peşrev",
+   "Makam"
+  ],
+  "dogru": 3,
+  "aciklama": "Türk müziğinde ses dizisi ve seyir yapısına makam denir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Dokuzuncu Senfoni'sindeki 'Neşeye Övgü' bölümüyle ünlü besteci kimdir?",
+  "secenekler": [
+   "Beethoven",
+   "Mozart",
+   "Brahms",
+   "Haydn"
+  ],
+  "dogru": 0,
+  "aciklama": "Beethoven'ın 9. Senfonisi'ndeki 'Neşeye Övgü' çok ünlüdür.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk müziğinde ritim kalıplarına ne ad verilir?",
+  "secenekler": [
+   "Nota",
+   "Usul",
+   "Makam",
+   "Perde"
+  ],
+  "dogru": 1,
+  "aciklama": "Türk müziğinde ritim kalıplarına usul denir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Caz müziğinde doğaçlama solo çalmaya İngilizce ne denir?",
+  "secenekler": [
+   "Modulation",
+   "Transcription",
+   "Improvisation",
+   "Syncopation"
+  ],
+  "dogru": 2,
+  "aciklama": "Doğaçlama çalmaya 'improvisation' denir ve cazın temelidir.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Piyano sonatları ve 'Nocturne'leriyle ünlü, ağırlıklı piyano eserleri bestelemiş Polonyalı besteci kimdir?",
+  "secenekler": [
+   "Franz Liszt",
+   "Robert Schumann",
+   "Sergei Rachmaninoff",
+   "Frédéric Chopin"
+  ],
+  "dogru": 3,
+  "aciklama": "Frédéric Chopin, piyano için bestelediği eserlerle tanınır.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İki notanın frekans oranı 2:1 olduğunda aralarındaki müzikal aralık nedir?",
+  "secenekler": [
+   "Oktav",
+   "Beşli",
+   "Üçlü",
+   "Yarım ses"
+  ],
+  "dogru": 0,
+  "aciklama": "Frekansı iki katı olan nota, bir oktav tizdedir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Köroğlu' ve 'Kerem' gibi havalar Türk Halk Müziği'nde hangi çalgının ustaları olan hangi sanatçı tipiyle anılır?",
+  "secenekler": [
+   "Meddah",
+   "Âşık (ozan)",
+   "Hafız",
+   "Müezzin"
+  ],
+  "dogru": 1,
+  "aciklama": "Saz çalıp türkü söyleyen halk sanatçılarına âşık (ozan) denir.",
+  "konu": "Türk müziği"
+ }
+]

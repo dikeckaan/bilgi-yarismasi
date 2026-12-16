@@ -1,0 +1,652 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "'www' kısaltması neyin baş harfleridir?",
+    "secenekler": [
+      "World Wide Web",
+      "Wide World Website",
+      "Web World Wide",
+      "World Web Wide"
+    ],
+    "dogru": 0,
+    "aciklama": "WWW, World Wide Web (Dünya Çapında Ağ) anlamına gelir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir bilgisayarın 'beyni' olarak adlandırılan parça hangisidir?",
+    "secenekler": [
+      "Ekran",
+      "İşlemci (CPU)",
+      "Klavye",
+      "Fare"
+    ],
+    "dogru": 1,
+    "aciklama": "İşlemci (CPU), bilgisayarın hesaplamalarını yürüten ana parçadır.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "iPhone'u üreten şirket hangisidir?",
+    "secenekler": [
+      "Samsung",
+      "Google",
+      "Apple",
+      "Nokia"
+    ],
+    "dogru": 2,
+    "aciklama": "iPhone, Apple şirketi tarafından üretilir.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Fotoğraflar için yaygın olarak kullanılan dosya biçimi hangisidir?",
+    "secenekler": [
+      "DOCX",
+      "MP3",
+      "EXE",
+      "JPG"
+    ],
+    "dogru": 3,
+    "aciklama": "JPG (JPEG), yaygın bir fotoğraf dosya biçimidir.",
+    "konu": "dosya biçimleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'USB' kısaltmasındaki ilk harf neyi temsil eder?",
+    "secenekler": [
+      "Universal",
+      "United",
+      "Ultra",
+      "Unique"
+    ],
+    "dogru": 0,
+    "aciklama": "USB, Universal Serial Bus anlamına gelir.",
+    "konu": "kısaltmalar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Windows işletim sistemini geliştiren şirket hangisidir?",
+    "secenekler": [
+      "Apple",
+      "Microsoft",
+      "IBM",
+      "Oracle"
+    ],
+    "dogru": 1,
+    "aciklama": "Windows, Microsoft tarafından geliştirilen bir işletim sistemidir.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Aşağıdakilerden hangisi bir internet tarayıcısıdır?",
+    "secenekler": [
+      "Excel",
+      "Photoshop",
+      "Chrome",
+      "Spotify"
+    ],
+    "dogru": 2,
+    "aciklama": "Google Chrome, popüler bir internet tarayıcısıdır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Fotoğraf ve kısa video paylaşımıyla ünlü sosyal medya uygulaması hangisidir?",
+    "secenekler": [
+      "Zoom",
+      "Dropbox",
+      "Slack",
+      "Instagram"
+    ],
+    "dogru": 3,
+    "aciklama": "Instagram, fotoğraf ve video paylaşımı için kullanılan bir uygulamadır.",
+    "konu": "sosyal medya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Klavyedeki en uzun tuş hangisidir?",
+    "secenekler": [
+      "Boşluk (Space)",
+      "Enter",
+      "Shift",
+      "Tab"
+    ],
+    "dogru": 0,
+    "aciklama": "Boşluk (Space) tuşu klavyedeki en uzun tuştur.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Android işletim sistemi hangi şirkete aittir?",
+    "secenekler": [
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Huawei"
+    ],
+    "dogru": 1,
+    "aciklama": "Android, Google tarafından geliştirilen bir mobil işletim sistemidir.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Aşağıdakilerden hangisi bir video paylaşım platformudur?",
+    "secenekler": [
+      "Word",
+      "Paint",
+      "YouTube",
+      "Calculator"
+    ],
+    "dogru": 2,
+    "aciklama": "YouTube, video paylaşımı için kullanılan en büyük platformlardan biridir.",
+    "konu": "sosyal medya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "E-posta adreslerinde bulunan özel işaret hangisidir?",
+    "secenekler": [
+      "#",
+      "&",
+      "%",
+      "@"
+    ],
+    "dogru": 3,
+    "aciklama": "E-posta adreslerinde '@' (et) işareti kullanılır.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir belgeyi yazdırmak için kullanılan cihaz hangisidir?",
+    "secenekler": [
+      "Yazıcı",
+      "Tarayıcı",
+      "Hoparlör",
+      "Mikrofon"
+    ],
+    "dogru": 0,
+    "aciklama": "Yazıcı (printer), belgeleri kâğıda basar.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Aşağıdakilerden hangisi bir ses/müzik dosyası biçimidir?",
+    "secenekler": [
+      "PDF",
+      "MP3",
+      "PNG",
+      "ZIP"
+    ],
+    "dogru": 1,
+    "aciklama": "MP3, yaygın bir ses dosyası biçimidir.",
+    "konu": "dosya biçimleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bilgisayarda bir dosyayı kalıcı olarak saklamaya ne denir?",
+    "secenekler": [
+      "Silmek",
+      "Yazdırmak",
+      "Kaydetmek",
+      "Kapatmak"
+    ],
+    "dogru": 2,
+    "aciklama": "Kaydetmek (save), dosyayı depolamaya yazar.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Facebook'un kurucusu olarak bilinen kişi kimdir?",
+    "secenekler": [
+      "Elon Musk",
+      "Bill Gates",
+      "Jeff Bezos",
+      "Mark Zuckerberg"
+    ],
+    "dogru": 3,
+    "aciklama": "Mark Zuckerberg, Facebook'un kurucusudur.",
+    "konu": "kurucular"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Arama motoru deyince ilk akla gelen şirket hangisidir?",
+    "secenekler": [
+      "Google",
+      "Adobe",
+      "Intel",
+      "Dell"
+    ],
+    "dogru": 0,
+    "aciklama": "Google, dünyanın en çok kullanılan arama motorudur.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kısa mesajlaşma için yaygın kullanılan, yeşil simgeli uygulama hangisidir?",
+    "secenekler": [
+      "Excel",
+      "WhatsApp",
+      "Chrome",
+      "Zoom"
+    ],
+    "dogru": 1,
+    "aciklama": "WhatsApp, popüler bir anlık mesajlaşma uygulamasıdır.",
+    "konu": "sosyal medya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bilgisayar ekranındaki oku hareket ettiren aygıt hangisidir?",
+    "secenekler": [
+      "Hoparlör",
+      "Yazıcı",
+      "Fare (Mouse)",
+      "Modem"
+    ],
+    "dogru": 2,
+    "aciklama": "Fare, ekrandaki imleci kontrol eder.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Wi-Fi' genel olarak neyi sağlar?",
+    "secenekler": [
+      "Pil şarjı",
+      "Ekran parlaklığı",
+      "Yazı yazma",
+      "Kablosuz internet"
+    ],
+    "dogru": 3,
+    "aciklama": "Wi-Fi, cihazların kablosuz olarak internete bağlanmasını sağlar.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'HTTP' kısaltmasındaki son 'P' harfi neyi temsil eder?",
+    "secenekler": [
+      "Protocol",
+      "Page",
+      "Program",
+      "Process"
+    ],
+    "dogru": 0,
+    "aciklama": "HTTP, HyperText Transfer Protocol anlamına gelir.",
+    "konu": "kısaltmalar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bilgisayarda geçici çalışma belleğine ne denir?",
+    "secenekler": [
+      "CPU",
+      "RAM",
+      "GPU",
+      "SSD"
+    ],
+    "dogru": 1,
+    "aciklama": "RAM (Rastgele Erişimli Bellek), geçici çalışma belleğidir.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Microsoft'un kurucularından biri olarak bilinen kişi kimdir?",
+    "secenekler": [
+      "Steve Jobs",
+      "Larry Page",
+      "Bill Gates",
+      "Jack Dorsey"
+    ],
+    "dogru": 2,
+    "aciklama": "Bill Gates, Paul Allen ile Microsoft'u kurmuştur.",
+    "konu": "kurucular"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Apple şirketinin kurucularından biri kimdir?",
+    "secenekler": [
+      "Mark Zuckerberg",
+      "Sundar Pichai",
+      "Jeff Bezos",
+      "Steve Jobs"
+    ],
+    "dogru": 3,
+    "aciklama": "Steve Jobs, Apple'ın kurucularından biridir.",
+    "konu": "kurucular"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Aşağıdakilerden hangisi bir programlama dilidir?",
+    "secenekler": [
+      "Python",
+      "Safari",
+      "Firefox",
+      "Outlook"
+    ],
+    "dogru": 0,
+    "aciklama": "Python, popüler bir programlama dilidir.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Sıkıştırılmış dosyalar için yaygın kullanılan biçim hangisidir?",
+    "secenekler": [
+      "TXT",
+      "ZIP",
+      "JPG",
+      "MP4"
+    ],
+    "dogru": 1,
+    "aciklama": "ZIP, birden fazla dosyayı sıkıştırarak saklamak için kullanılır.",
+    "konu": "dosya biçimleri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Elektronik postanın İngilizce karşılığı olan terim nedir?",
+    "secenekler": [
+      "E-file",
+      "E-net",
+      "E-mail",
+      "E-page"
+    ],
+    "dogru": 2,
+    "aciklama": "Elektronik posta İngilizcede e-mail olarak adlandırılır.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Verileri uzaktaki sunucularda saklama ve erişme teknolojisine ne denir?",
+    "secenekler": [
+      "Virüs",
+      "Firewall",
+      "Cache",
+      "Bulut (Cloud)"
+    ],
+    "dogru": 3,
+    "aciklama": "Bulut bilişim, verilerin uzaktaki sunucularda tutulmasını sağlar.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Aşağıdakilerden hangisi mobil uygulama mağazasıdır?",
+    "secenekler": [
+      "App Store",
+      "Photoshop",
+      "Notepad",
+      "WinRAR"
+    ],
+    "dogru": 0,
+    "aciklama": "App Store, Apple cihazları için uygulama mağazasıdır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Web sayfalarının içeriğini oluşturmak için kullanılan temel işaretleme dili hangisidir?",
+    "secenekler": [
+      "MP3",
+      "HTML",
+      "PDF",
+      "USB"
+    ],
+    "dogru": 1,
+    "aciklama": "HTML, web sayfalarının yapısını tanımlayan işaretleme dilidir.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir bilgisayara zarar vermek için yazılan kötü amaçlı yazılımlara genel olarak ne denir?",
+    "secenekler": [
+      "Piksel",
+      "Çözünürlük",
+      "Virüs",
+      "Kablo"
+    ],
+    "dogru": 2,
+    "aciklama": "Virüs, zararlı yazılımların genel bir türüdür.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Profesyonel iş ağı kurmaya odaklı sosyal medya platformu hangisidir?",
+    "secenekler": [
+      "Snapchat",
+      "TikTok",
+      "Pinterest",
+      "LinkedIn"
+    ],
+    "dogru": 3,
+    "aciklama": "LinkedIn, iş ve kariyer odaklı bir sosyal ağdır.",
+    "konu": "sosyal medya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünyaca ünlü 'Mario' karakteri hangi şirketin oyunlarında yer alır?",
+    "secenekler": [
+      "Nintendo",
+      "Sony",
+      "Sega",
+      "Atari"
+    ],
+    "dogru": 0,
+    "aciklama": "Mario, Nintendo'nun ikonik karakteridir.",
+    "konu": "video oyunları"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dosyaları başka cihaza kablosuz aktarmak için kullanılan kısa menzilli teknoloji hangisidir?",
+    "secenekler": [
+      "HTML",
+      "Bluetooth",
+      "RAM",
+      "JPEG"
+    ],
+    "dogru": 1,
+    "aciklama": "Bluetooth, cihazlar arası kısa menzilli kablosuz veri aktarımı sağlar.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir web sitesinin adresini yazdığımız satıra ne denir?",
+    "secenekler": [
+      "Sekme",
+      "Dosya",
+      "Adres çubuğu (URL)",
+      "Klasör"
+    ],
+    "dogru": 2,
+    "aciklama": "URL, web sitelerinin adresini belirten metindir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Aşağıdakilerden hangisi bir video dosyası biçimidir?",
+    "secenekler": [
+      "XLSX",
+      "PNG",
+      "WAV",
+      "MP4"
+    ],
+    "dogru": 3,
+    "aciklama": "MP4, yaygın bir video dosyası biçimidir.",
+    "konu": "dosya biçimleri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'CPU' kısaltması neyin karşılığıdır?",
+    "secenekler": [
+      "Central Processing Unit",
+      "Computer Power Unit",
+      "Central Program Utility",
+      "Control Processing Unit"
+    ],
+    "dogru": 0,
+    "aciklama": "CPU, Central Processing Unit (Merkezi İşlem Birimi) anlamına gelir.",
+    "konu": "kısaltmalar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Minecraft hangi tür bir oyundur?",
+    "secenekler": [
+      "Yarış simülasyonu",
+      "Küplerle dünya inşa etme",
+      "Dans oyunu",
+      "Satranç"
+    ],
+    "dogru": 1,
+    "aciklama": "Minecraft, bloklarla dünya inşa edilen bir sanal kutu (sandbox) oyunudur.",
+    "konu": "video oyunları"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Metin belgeleri için yaygın kullanılan, taşınabilir belge biçiminin kısaltması nedir?",
+    "secenekler": [
+      "GIF",
+      "CSV",
+      "PDF",
+      "BMP"
+    ],
+    "dogru": 2,
+    "aciklama": "PDF, Portable Document Format (Taşınabilir Belge Biçimi) anlamına gelir.",
+    "konu": "dosya biçimleri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Çevrim içi görüntülü toplantılarda sık kullanılan uygulamalardan biri hangisidir?",
+    "secenekler": [
+      "WinZip",
+      "Paint",
+      "Notepad",
+      "Zoom"
+    ],
+    "dogru": 3,
+    "aciklama": "Zoom, görüntülü toplantılar için kullanılan popüler bir uygulamadır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'RAM' kısaltması neyin karşılığıdır?",
+    "secenekler": [
+      "Random Access Memory",
+      "Read Access Memory",
+      "Rapid Active Memory",
+      "Real Access Module"
+    ],
+    "dogru": 0,
+    "aciklama": "RAM, Random Access Memory (Rastgele Erişimli Bellek) anlamına gelir.",
+    "konu": "kısaltmalar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İlk yaygın grafik arayüzlü işletim sistemi fikrini popülerleştiren şirketlerden biri hangisidir?",
+    "secenekler": [
+      "Spotify",
+      "Apple",
+      "Netflix",
+      "Twitter"
+    ],
+    "dogru": 1,
+    "aciklama": "Apple, Macintosh ile grafik arayüzlü işletim sistemini geniş kitlelere ulaştırmıştır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Google'ı kuran ikiliden biri kimdir?",
+    "secenekler": [
+      "Steve Wozniak",
+      "Jack Ma",
+      "Larry Page",
+      "Michael Dell"
+    ],
+    "dogru": 2,
+    "aciklama": "Larry Page ve Sergey Brin, Google'ı kurmuştur.",
+    "konu": "kurucular"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir internet alan adındaki '.com' uzantısı genellikle neyi ifade eder?",
+    "secenekler": [
+      "Eğitim",
+      "Devlet",
+      "Askeri",
+      "Ticari (commercial)"
+    ],
+    "dogru": 3,
+    "aciklama": "'.com' uzantısı başlangıçta ticari (commercial) siteler için kullanılmıştır.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Veri depolama birimlerinden hangisi bir bayttan daha büyüktür?",
+    "secenekler": [
+      "Kilobayt",
+      "Bit",
+      "Nibble",
+      "Hiçbiri"
+    ],
+    "dogru": 0,
+    "aciklama": "Kilobayt (yaklaşık 1000 bayt), bir bayttan büyük bir birimdir.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Linux işletim sisteminin çekirdeğini başlatan kişi kimdir?",
+    "secenekler": [
+      "Tim Berners-Lee",
+      "Linus Torvalds",
+      "Alan Turing",
+      "Dennis Ritchie"
+    ],
+    "dogru": 1,
+    "aciklama": "Linus Torvalds, Linux çekirdeğini geliştirmeye başlamıştır.",
+    "konu": "kurucular"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "World Wide Web'i (web) icat etmesiyle tanınan kişi kimdir?",
+    "secenekler": [
+      "Bill Gates",
+      "Steve Jobs",
+      "Tim Berners-Lee",
+      "Mark Zuckerberg"
+    ],
+    "dogru": 2,
+    "aciklama": "Tim Berners-Lee, 1989'da World Wide Web'i icat etmiştir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir bilgisayarda kalıcı ve hızlı veri depolama için kullanılan, hareketli parçası olmayan disk türü hangisidir?",
+    "secenekler": [
+      "CD",
+      "Disket",
+      "Kaset",
+      "SSD"
+    ],
+    "dogru": 3,
+    "aciklama": "SSD (Katı Hal Sürücüsü), hareketli parçası olmayan hızlı bir depolama birimidir.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Aşağıdakilerden hangisi açık kaynaklı bir web tarayıcısıdır?",
+    "secenekler": [
+      "Firefox",
+      "Microsoft Word",
+      "Adobe Reader",
+      "WinRAR"
+    ],
+    "dogru": 0,
+    "aciklama": "Mozilla Firefox, açık kaynaklı bir web tarayıcısıdır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'GPU' kısaltması hangi birimi ifade eder?",
+    "secenekler": [
+      "Genel İşlem Birimi",
+      "Grafik İşlem Birimi",
+      "Güç İşlem Birimi",
+      "Grup İşlem Birimi"
+    ],
+    "dogru": 1,
+    "aciklama": "GPU, Graphics Processing Unit (Grafik İşlem Birimi) anlamına gelir.",
+    "konu": "kısaltmalar"
+  }
+]

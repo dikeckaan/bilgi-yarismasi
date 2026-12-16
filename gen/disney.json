@@ -1,0 +1,691 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "'Aslan Kral' filminde Simba'nın babasının adı nedir?",
+  "secenekler": [
+   "Mufasa",
+   "Scar",
+   "Rafiki",
+   "Zazu"
+  ],
+  "dogru": 0,
+  "aciklama": "Simba'nın babası ve kral olan karakter Mufasa'dır.",
+  "konu": "Aslan Kral"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Karlar Ülkesi' (Frozen) filminde Elsa'nın kız kardeşinin adı nedir?",
+  "secenekler": [
+   "Aurora",
+   "Anna",
+   "Ariel",
+   "Belle"
+  ],
+  "dogru": 1,
+  "aciklama": "Elsa'nın küçük kız kardeşi Anna'dır.",
+  "konu": "Karlar Ülkesi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Oyuncak Hikâyesi' (Toy Story) filmindeki kovboy oyuncağın adı nedir?",
+  "secenekler": [
+   "Jessie",
+   "Buzz",
+   "Woody",
+   "Rex"
+  ],
+  "dogru": 2,
+  "aciklama": "Serinin baş kahramanı kovboy oyuncak Woody'dir.",
+  "konu": "Oyuncak Hikâyesi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Disney'in en ünlü faresi hangisidir?",
+  "secenekler": [
+   "Stuart Little",
+   "Remy",
+   "Jerry",
+   "Mickey Mouse"
+  ],
+  "dogru": 3,
+  "aciklama": "Mickey Mouse, Disney'in simgesi olan karakterdir.",
+  "konu": "Karakterler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Küçük Deniz Kızı' (The Little Mermaid) filminin baş karakteri kimdir?",
+  "secenekler": [
+   "Ariel",
+   "Jasmine",
+   "Pocahontas",
+   "Mulan"
+  ],
+  "dogru": 0,
+  "aciklama": "Deniz kızı prenses Ariel, filmin baş karakteridir.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aladdin' filminde lambadan çıkan karakter kimdir?",
+  "secenekler": [
+   "Jafar",
+   "Cin (Genie)",
+   "Iago",
+   "Abu"
+  ],
+  "dogru": 1,
+  "aciklama": "Lambadan çıkıp dilek yerine getiren karakter Cin'dir.",
+  "konu": "Aladdin"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Oyuncak Hikâyesi'ndeki uzay devriyesi oyuncağın adı nedir?",
+  "secenekler": [
+   "Slinky",
+   "Woody",
+   "Buzz Lightyear",
+   "Hamm"
+  ],
+  "dogru": 2,
+  "aciklama": "Uzay devriyesi oyuncağı Buzz Lightyear'dır.",
+  "konu": "Oyuncak Hikâyesi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Nemo'yu Ararken' (Finding Nemo) filminde Nemo hangi hayvandır?",
+  "secenekler": [
+   "Ahtapot",
+   "Deniz kaplumbağası",
+   "Köpekbalığı",
+   "Palyaço balığı"
+  ],
+  "dogru": 3,
+  "aciklama": "Nemo bir palyaço balığıdır (clownfish).",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Pamuk Prenses' filminde kaç cüce vardır?",
+  "secenekler": [
+   "7",
+   "8",
+   "5",
+   "6"
+  ],
+  "dogru": 0,
+  "aciklama": "Filmde Pamuk Prenses yedi cüce ile yaşar.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mickey Mouse'un kız arkadaşı kimdir?",
+  "secenekler": [
+   "Daisy",
+   "Minnie",
+   "Clarabelle",
+   "Pluto"
+  ],
+  "dogru": 1,
+  "aciklama": "Mickey'nin sevgilisi Minnie Mouse'tur.",
+  "konu": "Karakterler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Karlar Ülkesi'nde konuşan kardan adamın adı nedir?",
+  "secenekler": [
+   "Kristoff",
+   "Marshmallow",
+   "Olaf",
+   "Sven"
+  ],
+  "dogru": 2,
+  "aciklama": "Sarılmayı seven neşeli kardan adam Olaf'tır.",
+  "konu": "Karlar Ülkesi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Cars' (Arabalar) filminin kırmızı yarış arabası kahramanının adı nedir?",
+  "secenekler": [
+   "Sally",
+   "Doc",
+   "Mater",
+   "Şimşek McQueen"
+  ],
+  "dogru": 3,
+  "aciklama": "Baş karakter yarış arabası Şimşek McQueen'dir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dumbo' hangi özelliğiyle ünlü bir fildir?",
+  "secenekler": [
+   "Kocaman kulaklarıyla uçar",
+   "Konuşabilir",
+   "Görünmez olur",
+   "Çok hızlı koşar"
+  ],
+  "dogru": 0,
+  "aciklama": "Dumbo, büyük kulaklarını kanat gibi kullanarak uçar.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'101 Dalmaçyalı'da hangi hayvan türü başroldedir?",
+  "secenekler": [
+   "Kedi",
+   "Köpek",
+   "Tavşan",
+   "Kuş"
+  ],
+  "dogru": 1,
+  "aciklama": "Film, benekli Dalmaçyalı köpekleri konu alır.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Pinokyo' yalan söylediğinde vücudunun hangi kısmı uzar?",
+  "secenekler": [
+   "Saçları",
+   "Kulakları",
+   "Burnu",
+   "Kolları"
+  ],
+  "dogru": 2,
+  "aciklama": "Pinokyo yalan söylediğinde burnu uzar.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Güzel ve Çirkin' (Beauty and the Beast) filminde prensesin adı nedir?",
+  "secenekler": [
+   "Aurora",
+   "Cinderella",
+   "Tiana",
+   "Belle"
+  ],
+  "dogru": 3,
+  "aciklama": "Kitap okumayı seven kahraman Belle'dir.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pixar stüdyosunun logosunda zıplayan nesne nedir?",
+  "secenekler": [
+   "Masa lambası",
+   "Kalem",
+   "Yıldız",
+   "Top"
+  ],
+  "dogru": 0,
+  "aciklama": "Pixar logosundaki ikonik karakter zıplayan masa lambası Luxo Jr.'dır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sindirella' (Cinderella) saat kaçta balodan ayrılmak zorundadır?",
+  "secenekler": [
+   "Öğlen 12'de",
+   "Gece yarısı 12'de",
+   "Akşam 9'da",
+   "Sabah 6'da"
+  ],
+  "dogru": 1,
+  "aciklama": "Büyü gece yarısı 12'de bozulduğu için Sindirella o saatte ayrılmalıdır.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Winnie the Pooh' hangi yiyeceğe bayılır?",
+  "secenekler": [
+   "Kek",
+   "Çikolata",
+   "Bal",
+   "Dondurma"
+  ],
+  "dogru": 2,
+  "aciklama": "Sevimli ayı Winnie the Pooh bala bayılır.",
+  "konu": "Karakterler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Moana' filminde Moana denizle ilgili bir yolculuğa çıkan hangi tür kahramandır?",
+  "secenekler": [
+   "Bir deniz kızı",
+   "Bir korsan",
+   "Bir balıkçı",
+   "Bir ada şefinin kızı"
+  ],
+  "dogru": 3,
+  "aciklama": "Moana, Pasifik'teki bir adanın şefinin cesur kızıdır.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aslan Kral'daki 'Hakuna Matata' sözü ne anlama gelir?",
+  "secenekler": [
+   "Sorun yok / Dert etme",
+   "Hoşça kal",
+   "Çok teşekkürler",
+   "Merhaba dostum"
+  ],
+  "dogru": 0,
+  "aciklama": "Svahili dilinde 'sorun yok, dert etme' anlamına gelir.",
+  "konu": "Aslan Kral"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Karlar Ülkesi'nin ünlü şarkısı hangisidir?",
+  "secenekler": [
+   "Under the Sea",
+   "Let It Go",
+   "A Whole New World",
+   "Circle of Life"
+  ],
+  "dogru": 1,
+  "aciklama": "Elsa'nın söylediği 'Let It Go' Oscar kazanmıştır.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Oyuncak Hikâyesi'ni üreten stüdyo hangisidir?",
+  "secenekler": [
+   "Blue Sky",
+   "DreamWorks",
+   "Pixar",
+   "Illumination"
+  ],
+  "dogru": 2,
+  "aciklama": "Oyuncak Hikâyesi, Pixar'ın ilk uzun metrajlı animasyonudur.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aladdin'deki 'A Whole New World' şarkısı hangi sahnede söylenir?",
+  "secenekler": [
+   "Sarayda savaşırken",
+   "Mağarada",
+   "Pazar yerinde",
+   "Sihirli halı uçuşunda"
+  ],
+  "dogru": 3,
+  "aciklama": "Şarkı, Aladdin ve Jasmine'in sihirli halıyla uçtuğu sahnede söylenir.",
+  "konu": "Aladdin"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ratatouille' filminin kahramanı fare Remy'nin hayali nedir?",
+  "secenekler": [
+   "Aşçı olmak",
+   "Ünlü olmak",
+   "Hazine bulmak",
+   "Dünya turu yapmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Remy, Paris'te usta bir aşçı olmanın hayalini kurar.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Mulan' hangi ülkenin efsanesine dayanan bir Disney filmidir?",
+  "secenekler": [
+   "Japonya",
+   "Çin",
+   "Kore",
+   "Vietnam"
+  ],
+  "dogru": 1,
+  "aciklama": "Mulan, Çin'in kadın savaşçı efsanesinden esinlenmiştir.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Up' (Yukarı Bak) filminde ev neyle havalanır?",
+  "secenekler": [
+   "Rüzgârla",
+   "Motorla",
+   "Binlerce balonla",
+   "Jet kanatlarıyla"
+  ],
+  "dogru": 2,
+  "aciklama": "Carl'ın evi, bağladığı binlerce renkli balonla havalanır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aslan Kral'daki kötü karakter Scar kimin kardeşidir?",
+  "secenekler": [
+   "Rafiki'nin",
+   "Zazu'nun",
+   "Simba'nın",
+   "Mufasa'nın"
+  ],
+  "dogru": 3,
+  "aciklama": "Scar, Mufasa'nın kıskanç kardeşidir.",
+  "konu": "Aslan Kral"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Canavarlar Şirketi' (Monsters, Inc.) filminde canavarlar neyi toplar?",
+  "secenekler": [
+   "Çocukların çığlıklarını",
+   "Altınları",
+   "Rüyaları",
+   "Oyuncakları"
+  ],
+  "dogru": 0,
+  "aciklama": "Canavarlar, enerji üretmek için çocukların çığlıklarını toplar.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Küçük Deniz Kızı'ndaki kötü deniz cadısının adı nedir?",
+  "secenekler": [
+   "Maleficent",
+   "Ursula",
+   "Cruella",
+   "Yzma"
+  ],
+  "dogru": 1,
+  "aciklama": "Ariel'i kandıran deniz cadısı Ursula'dır.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Incredibles' (İnanılmaz Aile) filmindeki aile neye sahiptir?",
+  "secenekler": [
+   "Uzay gemisine",
+   "Zaman makinesine",
+   "Süper güçlere",
+   "Sihirli değneğe"
+  ],
+  "dogru": 2,
+  "aciklama": "Film, süper güçlere sahip bir kahraman ailesini anlatır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Uyuyan Güzel'deki (Sleeping Beauty) kötü peri kimdir?",
+  "secenekler": [
+   "Kraliçe Grimhilde",
+   "Cruella de Vil",
+   "Ursula",
+   "Maleficent"
+  ],
+  "dogru": 3,
+  "aciklama": "Prensese lanet eden kötü peri Maleficent'tir.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Tarzan' filminin ünlü şarkılarını hangi sanatçı seslendirmiştir?",
+  "secenekler": [
+   "Phil Collins",
+   "Sting",
+   "Billy Joel",
+   "Elton John"
+  ],
+  "dogru": 0,
+  "aciklama": "Tarzan'ın müziklerini Phil Collins yapmış ve seslendirmiştir.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aslan Kral'ın açılış şarkısı hangisidir?",
+  "secenekler": [
+   "I Just Can't Wait to Be King",
+   "Circle of Life",
+   "Hakuna Matata",
+   "Can You Feel the Love Tonight"
+  ],
+  "dogru": 1,
+  "aciklama": "Film, 'Circle of Life' şarkısıyla açılır.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Walt Disney'in yarattığı ilk sesli Mickey Mouse çizgi filmi hangisidir?",
+  "secenekler": [
+   "Plane Crazy",
+   "The Band Concert",
+   "Steamboat Willie",
+   "Fantasia"
+  ],
+  "dogru": 2,
+  "aciklama": "1928 yapımı 'Steamboat Willie' ilk sesli Mickey filmidir.",
+  "konu": "Disney tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Oyuncak Hikâyesi'nde Woody'nin sahibi olan çocuğun adı nedir?",
+  "secenekler": [
+   "Bonnie",
+   "Al",
+   "Sid",
+   "Andy"
+  ],
+  "dogru": 3,
+  "aciklama": "Woody ve diğer oyuncakların sahibi Andy'dir.",
+  "konu": "Oyuncak Hikâyesi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bambi' hangi hayvanın hikâyesini anlatır?",
+  "secenekler": [
+   "Geyik yavrusu",
+   "Kurt",
+   "Tilki",
+   "Tavşan"
+  ],
+  "dogru": 0,
+  "aciklama": "Bambi, ormanda büyüyen bir geyik yavrusudur.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Prenses ve Kurbağa' filminin kahramanı Tiana'nın hayali nedir?",
+  "secenekler": [
+   "Dünyayı gezmek",
+   "Kendi restoranını açmak",
+   "Prenses olmak",
+   "Şarkıcı olmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Tiana, kendi restoranını açma hayaliyle çok çalışır.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Alaaddin'deki kötü vezirin adı nedir?",
+  "secenekler": [
+   "Hades",
+   "Gaston",
+   "Jafar",
+   "Scar"
+  ],
+  "dogru": 2,
+  "aciklama": "Lambanın gücünü isteyen kötü vezir Jafar'dır.",
+  "konu": "Aladdin"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'WALL-E' filminin kahramanı ne tür bir karakterdir?",
+  "secenekler": [
+   "Bir astronot",
+   "Bir dinozor",
+   "Bir uzaylı",
+   "Bir çöp toplama robotu"
+  ],
+  "dogru": 3,
+  "aciklama": "WALL-E, Dünya'yı temizlemek için bırakılmış küçük bir robottur.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Herkül' (Hercules) Disney filminde kötü karakter hangi tanrıdır?",
+  "secenekler": [
+   "Hades",
+   "Poseidon",
+   "Apollo",
+   "Zeus"
+  ],
+  "dogru": 0,
+  "aciklama": "Yeraltı dünyasının tanrısı Hades, filmin kötü karakteridir.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Inside Out' (Ters Yüz) filmi neyin içinde geçen duyguları anlatır?",
+  "secenekler": [
+   "Bir evin",
+   "Bir kızın zihninin",
+   "Bir okulun",
+   "Bir şehrin"
+  ],
+  "dogru": 1,
+  "aciklama": "Film, Riley adlı kızın zihnindeki duyguları kişileştirir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Disney'in ilk uzun metrajlı animasyon filmi hangisidir?",
+  "secenekler": [
+   "Dumbo",
+   "Pinokyo",
+   "Pamuk Prenses ve Yedi Cüceler",
+   "Fantasia"
+  ],
+  "dogru": 2,
+  "aciklama": "1937 yapımı 'Pamuk Prenses ve Yedi Cüceler' ilk uzun animasyondur.",
+  "konu": "Disney tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Karlar Ülkesi'nde Anna ve Elsa'ya yardım eden ren geyiğinin adı nedir?",
+  "secenekler": [
+   "Olaf",
+   "Maximus",
+   "Pascal",
+   "Sven"
+  ],
+  "dogru": 3,
+  "aciklama": "Kristoff'un ren geyiği arkadaşının adı Sven'dir.",
+  "konu": "Karlar Ülkesi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Pixar'ın kısa filmlerinde sıkça gizlenen ve 'Oyuncak Hikâyesi'nde de görülen gizli kod hangisidir?",
+  "secenekler": [
+   "A113",
+   "B227",
+   "C305",
+   "D419"
+  ],
+  "dogru": 0,
+  "aciklama": "A113, Pixar filmlerine saklanan ünlü bir gizli göndermedir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Walt Disney ilk Oscar'ını hangi karakterle ilişkili çalışmasıyla aldı sayılır; toplamda kaç Oscar kazanarak rekor kırmıştır?",
+  "secenekler": [
+   "12",
+   "22",
+   "30",
+   "40"
+  ],
+  "dogru": 1,
+  "aciklama": "Walt Disney, 22 Oscar ile en çok ödül kazanan kişi olarak bilinir.",
+  "konu": "Disney tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Fantasia' (1940) filminde Mickey Mouse hangi bölümde başroldedir?",
+  "secenekler": [
+   "Bahar Ayini",
+   "Pastoral Senfoni",
+   "Sihirbazın Çırağı",
+   "Fındıkkıran"
+  ],
+  "dogru": 2,
+  "aciklama": "Mickey, 'Sihirbazın Çırağı' bölümünde yer alır.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Aslan Kral'ın orijinal müziklerini yapan ve Oscar kazanan besteci kimdir?",
+  "secenekler": [
+   "Danny Elfman",
+   "Randy Newman",
+   "Alan Menken",
+   "Hans Zimmer"
+  ],
+  "dogru": 3,
+  "aciklama": "Hans Zimmer, Aslan Kral müzikleriyle Oscar kazanmıştır.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Küçük Deniz Kızı' ve 'Güzel ve Çirkin' gibi filmlerin şarkılarını besteleyen ünlü isim kimdir?",
+  "secenekler": [
+   "Alan Menken",
+   "Elton John",
+   "Phil Collins",
+   "Lin-Manuel Miranda"
+  ],
+  "dogru": 0,
+  "aciklama": "Alan Menken, birçok klasik Disney şarkısının bestecisidir.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Disney, Pixar'ı yaklaşık hangi yılda satın almıştır?",
+  "secenekler": [
+   "1998",
+   "2006",
+   "2001",
+   "2012"
+  ],
+  "dogru": 1,
+  "aciklama": "Disney, Pixar'ı 2006 yılında satın almıştır.",
+  "konu": "Disney tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Moana' ve 'Hamilton' gibi yapımların şarkılarıyla tanınan besteci-söz yazarı kimdir?",
+  "secenekler": [
+   "Kristen Anderson-Lopez",
+   "Randy Newman",
+   "Lin-Manuel Miranda",
+   "Alan Menken"
+  ],
+  "dogru": 2,
+  "aciklama": "Moana'nın şarkılarına Lin-Manuel Miranda katkı sağlamıştır.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Pamuk Prenses'teki kötü kraliçe Pamuk Prenses'i hangi yiyecekle zehirler?",
+  "secenekler": [
+   "Üzüm",
+   "Kek",
+   "Çikolata",
+   "Elma"
+  ],
+  "dogru": 3,
+  "aciklama": "Kötü kraliçe, zehirli bir elmayla Pamuk Prenses'i uyutur.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Coco' filmi hangi ülkenin 'Ölüler Günü' geleneğini konu alır?",
+  "secenekler": [
+   "Meksika",
+   "İspanya",
+   "Brezilya",
+   "Peru"
+  ],
+  "dogru": 0,
+  "aciklama": "Coco, Meksika'nın Día de los Muertos geleneğini işler.",
+  "konu": "Pixar"
+ }
+]

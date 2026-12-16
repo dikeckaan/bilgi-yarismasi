@@ -1,0 +1,756 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Türkiye Cumhuriyeti hangi yıl ilan edildi?",
+    "secenekler": [
+      "1923",
+      "1919",
+      "1920",
+      "1938"
+    ],
+    "dogru": 0,
+    "aciklama": "Cumhuriyet 29 Ekim 1923'te ilan edildi.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türkiye Cumhuriyeti'nin ilk cumhurbaşkanı kimdir?",
+    "secenekler": [
+      "İsmet İnönü",
+      "Mustafa Kemal Atatürk",
+      "Celal Bayar",
+      "Fevzi Çakmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Mustafa Kemal Atatürk ilk cumhurbaşkanıdır.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İstanbul'u fethederek Bizans İmparatorluğu'na son veren Osmanlı padişahı kimdir?",
+    "secenekler": [
+      "Yavuz Sultan Selim",
+      "Kanuni Sultan Süleyman",
+      "Fatih Sultan Mehmet",
+      "II. Beyazıt"
+    ],
+    "dogru": 2,
+    "aciklama": "Fatih Sultan Mehmet 1453'te İstanbul'u fethetti.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İstanbul'un fethi hangi yıl gerçekleşti?",
+    "secenekler": [
+      "1071",
+      "1299",
+      "1517",
+      "1453"
+    ],
+    "dogru": 3,
+    "aciklama": "İstanbul 1453'te fethedildi.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kurtuluş Savaşı sonunda imzalanan ve Türkiye'nin sınırlarını belirleyen antlaşma hangisidir?",
+    "secenekler": [
+      "Lozan Antlaşması",
+      "Sevr Antlaşması",
+      "Mondros Mütarekesi",
+      "Mudanya Mütarekesi"
+    ],
+    "dogru": 0,
+    "aciklama": "Lozan Antlaşması 1923'te imzalanarak yeni Türkiye'nin sınırlarını belirledi.",
+    "konu": "Kurtuluş Savaşı"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Mısır piramitlerinin en büyüğü olan Keops Piramidi hangi antik uygarlığa aittir?",
+    "secenekler": [
+      "Sümerler",
+      "Mısırlılar",
+      "Hititler",
+      "Persler"
+    ],
+    "dogru": 1,
+    "aciklama": "Keops Piramidi Antik Mısır uygarlığına aittir.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Birinci Dünya Savaşı hangi yıl başladı?",
+    "secenekler": [
+      "1918",
+      "1939",
+      "1914",
+      "1905"
+    ],
+    "dogru": 2,
+    "aciklama": "Birinci Dünya Savaşı 1914'te başladı.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İkinci Dünya Savaşı hangi yıl sona erdi?",
+    "secenekler": [
+      "1939",
+      "1941",
+      "1950",
+      "1945"
+    ],
+    "dogru": 3,
+    "aciklama": "İkinci Dünya Savaşı 1945'te sona erdi.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Amerika kıtasına 1492'de ulaşan ünlü denizci kimdir?",
+    "secenekler": [
+      "Kristof Kolomb",
+      "Vasco da Gama",
+      "Macellan",
+      "Marco Polo"
+    ],
+    "dogru": 0,
+    "aciklama": "Kristof Kolomb 1492'de Amerika kıtasına ulaştı.",
+    "konu": "Keşifler"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türkiye Büyük Millet Meclisi hangi yıl açıldı?",
+    "secenekler": [
+      "1919",
+      "1920",
+      "1923",
+      "1921"
+    ],
+    "dogru": 1,
+    "aciklama": "TBMM 23 Nisan 1920'de Ankara'da açıldı.",
+    "konu": "Kurtuluş Savaşı"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kanuni lakabıyla bilinen Osmanlı padişahı kimdir?",
+    "secenekler": [
+      "I. Selim",
+      "II. Mehmet",
+      "I. Süleyman",
+      "III. Murat"
+    ],
+    "dogru": 2,
+    "aciklama": "Kanuni Sultan Süleyman (I. Süleyman) döneminde Osmanlı en geniş sınırlarına ulaştı.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Osmanlı Devleti'nin kurucusu kimdir?",
+    "secenekler": [
+      "Orhan Bey",
+      "Ertuğrul Gazi",
+      "Murat Bey",
+      "Osman Bey"
+    ],
+    "dogru": 3,
+    "aciklama": "Osmanlı Devleti'nin kurucusu Osman Bey'dir.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Fransız İhtilali hangi yıl başladı?",
+    "secenekler": [
+      "1789",
+      "1776",
+      "1815",
+      "1848"
+    ],
+    "dogru": 0,
+    "aciklama": "Fransız İhtilali 1789'da başladı.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Antik çağda demokrasinin beşiği kabul edilen şehir devleti hangisidir?",
+    "secenekler": [
+      "Roma",
+      "Atina",
+      "Sparta",
+      "Kartaca"
+    ],
+    "dogru": 1,
+    "aciklama": "Atina, antik çağda demokrasinin doğduğu şehir kabul edilir.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Cumhuriyet'in ilanından sonra başkent neresi oldu?",
+    "secenekler": [
+      "İstanbul",
+      "İzmir",
+      "Ankara",
+      "Bursa"
+    ],
+    "dogru": 2,
+    "aciklama": "Ankara 13 Ekim 1923'te başkent oldu.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Matbaayı geliştirerek kitap basımını yaygınlaştıran kişi kimdir?",
+    "secenekler": [
+      "Leonardo da Vinci",
+      "Galileo",
+      "Isaac Newton",
+      "Johannes Gutenberg"
+    ],
+    "dogru": 3,
+    "aciklama": "Gutenberg 15. yüzyılda hareketli harf matbaasını geliştirdi.",
+    "konu": "İcatlar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Milli Mücadele döneminde Türk ordusunun Başkomutanı kimdi?",
+    "secenekler": [
+      "Mustafa Kemal",
+      "İsmet İnönü",
+      "Kazım Karabekir",
+      "Fevzi Çakmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Mustafa Kemal, Başkomutanlık yetkisiyle orduyu yönetti.",
+    "konu": "Kurtuluş Savaşı"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Pizza ve Kolezyum ile ünlü, antik çağın büyük imparatorluklarından biri hangisidir?",
+    "secenekler": [
+      "Pers İmparatorluğu",
+      "Roma İmparatorluğu",
+      "Mısır",
+      "Çin"
+    ],
+    "dogru": 1,
+    "aciklama": "Kolezyum, Roma İmparatorluğu'nun İtalya'daki ünlü amfi tiyatrosudur.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Ampulü geliştirmesiyle tanınan mucit kimdir?",
+    "secenekler": [
+      "Nikola Tesla",
+      "Alexander Bell",
+      "Thomas Edison",
+      "Michael Faraday"
+    ],
+    "dogru": 2,
+    "aciklama": "Thomas Edison kullanışlı akkor ampulü geliştirmesiyle tanınır.",
+    "konu": "İcatlar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İlk Türk devletlerinden biri olan ve Orhun Yazıtları'nı bırakan devlet hangisidir?",
+    "secenekler": [
+      "Selçuklular",
+      "Hunlar",
+      "Uygurlar",
+      "Göktürkler"
+    ],
+    "dogru": 3,
+    "aciklama": "Orhun Yazıtları Göktürklere aittir ve Türkçenin ilk yazılı belgeleridir.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Berlin Duvarı hangi yıl yıkıldı?",
+    "secenekler": [
+      "1989",
+      "1961",
+      "1991",
+      "1975"
+    ],
+    "dogru": 0,
+    "aciklama": "Berlin Duvarı 1989'da yıkıldı.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İnsanlığın Ay'a ilk kez ayak bastığı yıl hangisidir?",
+    "secenekler": [
+      "1957",
+      "1969",
+      "1961",
+      "1972"
+    ],
+    "dogru": 1,
+    "aciklama": "Apollo 11 ile 1969'da ilk insanlı Ay inişi gerçekleşti.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Malazgirt Savaşı hangi yıl yapıldı ve Anadolu'nun kapılarını Türklere açtı?",
+    "secenekler": [
+      "1176",
+      "1048",
+      "1071",
+      "1243"
+    ],
+    "dogru": 2,
+    "aciklama": "1071 Malazgirt Savaşı'nda Selçuklular Bizans'ı yenerek Anadolu'nun kapılarını açtı.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Sakarya Meydan Muharebesi hangi yıl kazanıldı?",
+    "secenekler": [
+      "1919",
+      "1922",
+      "1923",
+      "1921"
+    ],
+    "dogru": 3,
+    "aciklama": "Sakarya Meydan Muharebesi 1921'de kazanıldı.",
+    "konu": "Kurtuluş Savaşı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İstanbul'u fetheden Fatih Sultan Mehmet'ten önce İstanbul'u kuşatan ama alamayan Osmanlı padişahları da oldu; bu şehrin fetihten önceki Bizans dönemindeki adı neydi?",
+    "secenekler": [
+      "Bizantion/Konstantinopolis",
+      "Nikomedia",
+      "Smyrna",
+      "Troya"
+    ],
+    "dogru": 0,
+    "aciklama": "Şehir Konstantinopolis (eski adıyla Bizantion) olarak biliniyordu.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Fransız İhtilali'nin ünlü sloganı aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "Ekmek ve Barış",
+      "Özgürlük, Eşitlik, Kardeşlik",
+      "Kan ve Demir",
+      "Tanrı, Vatan, Aile"
+    ],
+    "dogru": 1,
+    "aciklama": "\"Özgürlük, Eşitlik, Kardeşlik\" Fransız İhtilali'nin sloganıdır.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Çanakkale Savaşı hangi yıl gerçekleşti?",
+    "secenekler": [
+      "1912",
+      "1918",
+      "1915",
+      "1920"
+    ],
+    "dogru": 2,
+    "aciklama": "Çanakkale Savaşı 1915'te yapıldı.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yazının ilk kez geliştirildiği ve 'medeniyetin beşiği' sayılan bölge neresidir?",
+    "secenekler": [
+      "Mısır",
+      "Anadolu",
+      "Çin",
+      "Mezopotamya"
+    ],
+    "dogru": 3,
+    "aciklama": "Yazı ilk olarak Mezopotamya'da Sümerler tarafından geliştirilmiştir.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İlk yazılı kanunları (Hammurabi Kanunları) hazırlayan uygarlık hangisidir?",
+    "secenekler": [
+      "Babil",
+      "Hitit",
+      "Asur",
+      "Pers"
+    ],
+    "dogru": 0,
+    "aciklama": "Hammurabi Kanunları Babil kralı Hammurabi döneminde hazırlandı.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Osmanlı Devleti Mısır'ı ve halifeliği hangi padişah döneminde ele geçirdi?",
+    "secenekler": [
+      "Fatih Sultan Mehmet",
+      "Yavuz Sultan Selim",
+      "Kanuni Sultan Süleyman",
+      "II. Beyazıt"
+    ],
+    "dogru": 1,
+    "aciklama": "Yavuz Sultan Selim 1517'de Mısır'ı alarak halifeliği Osmanlı'ya taşıdı.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Türk kadınlarına milletvekili seçme ve seçilme hakkı hangi yıl tanındı?",
+    "secenekler": [
+      "1923",
+      "1930",
+      "1934",
+      "1945"
+    ],
+    "dogru": 2,
+    "aciklama": "Kadınlara milletvekili seçme ve seçilme hakkı 1934'te tanındı.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Harf İnkılabı ile yeni Türk alfabesi hangi yıl kabul edildi?",
+    "secenekler": [
+      "1923",
+      "1925",
+      "1932",
+      "1928"
+    ],
+    "dogru": 3,
+    "aciklama": "Yeni Türk harfleri 1928'de kabul edildi.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Reform hareketini başlatarak Katolik Kilisesi'ne karşı çıkan din adamı kimdir?",
+    "secenekler": [
+      "Martin Luther",
+      "Jean Calvin",
+      "Thomas Müntzer",
+      "Erasmus"
+    ],
+    "dogru": 0,
+    "aciklama": "Martin Luther 1517'de 95 tezini yayımlayarak Reform'u başlattı.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünyanın çevresini dolaşan ilk seferi başlatan denizci kimdir?",
+    "secenekler": [
+      "Kolomb",
+      "Macellan",
+      "Vasco da Gama",
+      "Bartolomeu Dias"
+    ],
+    "dogru": 1,
+    "aciklama": "Macellan'ın başlattığı sefer dünyanın çevresini dolaşan ilk yolculuk oldu.",
+    "konu": "Keşifler"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Sanayi Devrimi öncelikle hangi ülkede başlamıştır?",
+    "secenekler": [
+      "Fransa",
+      "Almanya",
+      "İngiltere",
+      "ABD"
+    ],
+    "dogru": 2,
+    "aciklama": "Sanayi Devrimi 18. yüzyılda İngiltere'de başladı.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Buharlı makineyi geliştirerek Sanayi Devrimi'ne büyük katkı sağlayan kişi kimdir?",
+    "secenekler": [
+      "George Stephenson",
+      "Henry Ford",
+      "Eli Whitney",
+      "James Watt"
+    ],
+    "dogru": 3,
+    "aciklama": "James Watt'ın geliştirdiği buhar makinesi sanayileşmeyi hızlandırdı.",
+    "konu": "İcatlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İzmir'in işgalden kurtarılışı ve Büyük Taarruz'un zaferle sonuçlanması hangi yıldır?",
+    "secenekler": [
+      "1922",
+      "1920",
+      "1921",
+      "1923"
+    ],
+    "dogru": 0,
+    "aciklama": "Büyük Taarruz 1922'de kazanıldı ve İzmir aynı yıl kurtarıldı.",
+    "konu": "Kurtuluş Savaşı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Osmanlı'da Tanzimat Fermanı hangi yıl ilan edildi?",
+    "secenekler": [
+      "1808",
+      "1839",
+      "1876",
+      "1908"
+    ],
+    "dogru": 1,
+    "aciklama": "Tanzimat Fermanı 1839'da ilan edildi.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Telefonun icadıyla tanınan kişi kimdir?",
+    "secenekler": [
+      "Guglielmo Marconi",
+      "Samuel Morse",
+      "Alexander Graham Bell",
+      "Nikola Tesla"
+    ],
+    "dogru": 2,
+    "aciklama": "Alexander Graham Bell telefonun patentiyle tanınır.",
+    "konu": "İcatlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Roma İmparatorluğu'nun ikiye bölünmesinden sonra doğudaki devlet hangi isimle anıldı?",
+    "secenekler": [
+      "Kutsal Roma",
+      "Frank Krallığı",
+      "Pers",
+      "Bizans"
+    ],
+    "dogru": 3,
+    "aciklama": "Doğu Roma İmparatorluğu Bizans olarak anılır.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Gazi Mustafa Kemal'e 'Atatürk' soyadı hangi yıl verildi?",
+    "secenekler": [
+      "1934",
+      "1923",
+      "1928",
+      "1938"
+    ],
+    "dogru": 0,
+    "aciklama": "Soyadı Kanunu çıktıktan sonra 1934'te 'Atatürk' soyadı verildi.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Haçlı Seferleri temel olarak hangi şehri ele geçirmek amacıyla başladı?",
+    "secenekler": [
+      "İstanbul",
+      "Kudüs",
+      "Roma",
+      "Şam"
+    ],
+    "dogru": 1,
+    "aciklama": "Haçlı Seferleri öncelikle Kudüs'ü ele geçirmek amacıyla düzenlendi.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Anadolu Selçuklu Devleti'nin başkenti neresiydi?",
+    "secenekler": [
+      "Kayseri",
+      "Sivas",
+      "Konya",
+      "İznik"
+    ],
+    "dogru": 2,
+    "aciklama": "Anadolu Selçuklu Devleti'nin başkenti Konya'ydı.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Amerika Birleşik Devletleri bağımsızlığını hangi yıl ilan etti?",
+    "secenekler": [
+      "1789",
+      "1812",
+      "1865",
+      "1776"
+    ],
+    "dogru": 3,
+    "aciklama": "ABD Bağımsızlık Bildirgesi 1776'da ilan edildi.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Soğuk Savaş döneminde ABD'nin karşısında yer alan büyük devlet hangisiydi?",
+    "secenekler": [
+      "Sovyetler Birliği",
+      "Çin",
+      "Almanya",
+      "Japonya"
+    ],
+    "dogru": 0,
+    "aciklama": "Soğuk Savaş ABD ile Sovyetler Birliği arasında yaşandı.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Osmanlı Devleti'nin resmen sona ermesine yol açan saltanatın kaldırılması hangi yıl gerçekleşti?",
+    "secenekler": [
+      "1920",
+      "1922",
+      "1923",
+      "1924"
+    ],
+    "dogru": 1,
+    "aciklama": "Saltanat 1 Kasım 1922'de kaldırıldı.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Halifeliğin kaldırılması hangi yıl gerçekleşmiştir?",
+    "secenekler": [
+      "1922",
+      "1923",
+      "1924",
+      "1928"
+    ],
+    "dogru": 2,
+    "aciklama": "Halifelik 3 Mart 1924'te kaldırıldı.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Kadeş Antlaşması, tarihte bilinen ilk yazılı antlaşmadır; hangi iki uygarlık arasında imzalanmıştır?",
+    "secenekler": [
+      "Babil - Asur",
+      "Pers - Yunan",
+      "Sümer - Akad",
+      "Hitit - Mısır"
+    ],
+    "dogru": 3,
+    "aciklama": "Kadeş Antlaşması Hititler ile Mısırlılar arasında imzalandı.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İstanbul'u ilk başkent yapan ve şehre adını veren Roma imparatoru kimdir?",
+    "secenekler": [
+      "Konstantin",
+      "Jülyen",
+      "Jüstinyen",
+      "Theodosius"
+    ],
+    "dogru": 0,
+    "aciklama": "İmparator Konstantin şehri başkent yaptı ve şehir Konstantinopolis adını aldı.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Lozan Antlaşması'nın imzalandığı Türk heyetinin başkanı kimdi?",
+    "secenekler": [
+      "Rauf Orbay",
+      "İsmet İnönü",
+      "Kazım Karabekir",
+      "Fevzi Çakmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Lozan'da Türk heyetine İsmet İnönü başkanlık etti.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Büyük İskender hangi antik krallığın kralıydı?",
+    "secenekler": [
+      "Sparta",
+      "Atina",
+      "Makedonya",
+      "Pers"
+    ],
+    "dogru": 2,
+    "aciklama": "Büyük İskender Makedonya kralıydı ve büyük bir imparatorluk kurdu.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Osmanlı'da ilk anayasa olan Kanun-i Esasi hangi yıl ilan edildi?",
+    "secenekler": [
+      "1839",
+      "1856",
+      "1908",
+      "1876"
+    ],
+    "dogru": 3,
+    "aciklama": "Kanun-i Esasi 1876'da I. Meşrutiyet ile ilan edildi.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Fransa'da imparatorluk kurup birçok Avrupa savaşına giren, Waterloo'da yenilen lider kimdir?",
+    "secenekler": [
+      "Napolyon Bonapart",
+      "XIV. Louis",
+      "Robespierre",
+      "Charles de Gaulle"
+    ],
+    "dogru": 0,
+    "aciklama": "Napolyon Bonapart 1815'te Waterloo Savaşı'nda yenildi.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Mohaç Meydan Muharebesi hangi padişah döneminde kazanıldı?",
+    "secenekler": [
+      "Fatih Sultan Mehmet",
+      "Kanuni Sultan Süleyman",
+      "Yavuz Sultan Selim",
+      "III. Murat"
+    ],
+    "dogru": 1,
+    "aciklama": "Mohaç Savaşı 1526'da Kanuni döneminde kazanıldı.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Çin'de kâğıdın icadından sonra barutun da ilk kez geliştirildiği uygarlık hangisidir?",
+    "secenekler": [
+      "Hint",
+      "Pers",
+      "Çin",
+      "Arap"
+    ],
+    "dogru": 2,
+    "aciklama": "Hem kâğıt hem barut Çin'de geliştirilmiştir.",
+    "konu": "İcatlar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Dünya tarihinde ilk Olimpiyat Oyunları'nın düzenlendiği antik Yunan kenti hangisidir?",
+    "secenekler": [
+      "Atina",
+      "Delfi",
+      "Korint",
+      "Olimpia"
+    ],
+    "dogru": 3,
+    "aciklama": "Antik Olimpiyatlar Olimpia kentinde düzenlenirdi.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "1929 Dünya Ekonomik Buhranı hangi ülkedeki borsa çöküşüyle başlamıştır?",
+    "secenekler": [
+      "ABD",
+      "İngiltere",
+      "Almanya",
+      "Fransa"
+    ],
+    "dogru": 0,
+    "aciklama": "Büyük Buhran, 1929'da ABD borsasının çökmesiyle başladı.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yerçekimi ve hareket yasalarıyla bilim tarihine damga vuran İngiliz bilim insanı kimdir?",
+    "secenekler": [
+      "Galileo Galilei",
+      "Isaac Newton",
+      "Johannes Kepler",
+      "Robert Hooke"
+    ],
+    "dogru": 1,
+    "aciklama": "Isaac Newton hareket yasaları ve evrensel çekim yasasını ortaya koydu.",
+    "konu": "İcatlar"
+  }
+]

@@ -1,0 +1,717 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Çiğ köfte hangi ilimizle özdeşleşmiştir?",
+  "secenekler": [
+   "Şanlıurfa",
+   "Rize",
+   "Trabzon",
+   "Edirne"
+  ],
+  "dogru": 0,
+  "aciklama": "Çiğ köfte özellikle Şanlıurfa ve Adıyaman yöresiyle ünlüdür.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ciğer denince akla gelen, ciğer kebabıyla ünlü ilimiz hangisidir?",
+  "secenekler": [
+   "Edirne",
+   "Diyarbakır",
+   "İzmir",
+   "Konya"
+  ],
+  "dogru": 1,
+  "aciklama": "Diyarbakır ciğeriyle meşhur bir ilimizdir.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Baklavasıyla dünyaca ünlü ilimiz hangisidir?",
+  "secenekler": [
+   "Samsun",
+   "Bursa",
+   "Gaziantep",
+   "Kars"
+  ],
+  "dogru": 2,
+  "aciklama": "Gaziantep baklavası coğrafi işaret taşıyan ünlü bir tatlıdır.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İskender kebabı hangi ilimizde ortaya çıkmıştır?",
+  "secenekler": [
+   "Adana",
+   "Antep",
+   "Hatay",
+   "Bursa"
+  ],
+  "dogru": 3,
+  "aciklama": "İskender kebabı Bursa'da bulunmuş, adını mucidinden almıştır.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mantı en çok hangi ilimizle anılır?",
+  "secenekler": [
+   "Kayseri",
+   "Rize",
+   "İzmir",
+   "Muğla"
+  ],
+  "dogru": 0,
+  "aciklama": "Kayseri mantısı küçük hamur parçalarıyla ünlüdür.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Adana kebabının temel özelliği nedir?",
+  "secenekler": [
+   "Tavuk döner",
+   "Kıymadan yapılan acılı şiş kebap",
+   "Balık ızgara",
+   "Sebze yemeği"
+  ],
+  "dogru": 1,
+  "aciklama": "Adana kebabı zırhla kıyılmış etten yapılan acılı şiş kebaptır.",
+  "konu": "Kebap çeşitleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Lokum da denen geleneksel tatlının bir diğer adı nedir?",
+  "secenekler": [
+   "Kadayıf",
+   "Helva",
+   "Rahat lokum",
+   "Pişmaniye"
+  ],
+  "dogru": 2,
+  "aciklama": "Lokum, Türk lokumu olarak da bilinen geleneksel bir tatlıdır.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pişmaniye hangi ilimizle özdeşleşmiştir?",
+  "secenekler": [
+   "Van",
+   "Mardin",
+   "Sinop",
+   "Kocaeli (İzmit)"
+  ],
+  "dogru": 3,
+  "aciklama": "Pişmaniye özellikle İzmit (Kocaeli) ile ünlüdür.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türk kahvesi nasıl pişirilir?",
+  "secenekler": [
+   "Cezvede",
+   "Fırında",
+   "Buharda",
+   "Mangalda"
+  ],
+  "dogru": 0,
+  "aciklama": "Türk kahvesi ince çekilmiş çekirdekle cezvede pişirilir.",
+  "konu": "İçecekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çay üretimiyle ünlü ilimiz hangisidir?",
+  "secenekler": [
+   "Ankara",
+   "Rize",
+   "Konya",
+   "Aydın"
+  ],
+  "dogru": 1,
+  "aciklama": "Rize, Türkiye'de çay üretiminin merkezidir.",
+  "konu": "İçecekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Künefenin ana malzemesi nedir?",
+  "secenekler": [
+   "Un ve yumurta",
+   "Pirinç ve süt",
+   "Tel kadayıf ve peynir",
+   "Patates"
+  ],
+  "dogru": 2,
+  "aciklama": "Künefe tel kadayıf arasına peynir konarak yapılan sıcak bir tatlıdır.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Künefe hangi yöremizle özdeşleşmiştir?",
+  "secenekler": [
+   "Erzurum",
+   "Çanakkale",
+   "Tekirdağ",
+   "Hatay"
+  ],
+  "dogru": 3,
+  "aciklama": "Künefe özellikle Hatay yöresiyle ünlüdür.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Döner kebap genellikle nasıl pişirilir?",
+  "secenekler": [
+   "Dik şişte dönerek",
+   "Suda haşlanarak",
+   "Fırında tepside",
+   "Izgarada"
+  ],
+  "dogru": 0,
+  "aciklama": "Döner, dik bir şişe dizilen etin dönerek kızartılmasıyla yapılır.",
+  "konu": "Kebap çeşitleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi çorba işkembeden yapılır?",
+  "secenekler": [
+   "Mercimek çorbası",
+   "İşkembe çorbası",
+   "Domates çorbası",
+   "Yayla çorbası"
+  ],
+  "dogru": 1,
+  "aciklama": "İşkembe çorbası hayvanın mide (işkembe) kısmından yapılır.",
+  "konu": "Çorbalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yayla çorbasının temel malzemelerinden biri hangisidir?",
+  "secenekler": [
+   "Domates",
+   "Balık",
+   "Yoğurt",
+   "Et suyu yok"
+  ],
+  "dogru": 2,
+  "aciklama": "Yayla çorbası yoğurt ve pirinçle yapılan bir çorbadır.",
+  "konu": "Çorbalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi baharat safran gibi sarı renk verir ve pilavlarda kullanılır?",
+  "secenekler": [
+   "Karabiber",
+   "Tarçın",
+   "Kekik",
+   "Zerdeçal"
+  ],
+  "dogru": 3,
+  "aciklama": "Zerdeçal yemeklere sarı renk ve aroma katan bir baharattır.",
+  "konu": "Baharatlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tarçın en çok hangi tür yiyeceklerde kullanılır?",
+  "secenekler": [
+   "Tatlılar",
+   "Balıklar",
+   "Salatalar",
+   "Çorbalar"
+  ],
+  "dogru": 0,
+  "aciklama": "Tarçın özellikle tatlılarda ve sütlü tatlılarda kullanılır.",
+  "konu": "Baharatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lahmacun hangi bölgemizin mutfağıyla özdeşleşir?",
+  "secenekler": [
+   "Karadeniz",
+   "Güneydoğu Anadolu",
+   "Marmara",
+   "Ege"
+  ],
+  "dogru": 1,
+  "aciklama": "Lahmacun özellikle Güneydoğu Anadolu mutfağının bir lezzetidir.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Simidin üzerinde genellikle ne bulunur?",
+  "secenekler": [
+   "Haşhaş",
+   "Peynir",
+   "Susam",
+   "Zeytin"
+  ],
+  "dogru": 2,
+  "aciklama": "Türk simidi üzeri susamla kaplı halka ekmektir.",
+  "konu": "Fırın ürünleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hamsiyle ünlü, hamsili pilav gibi yemekleriyle bilinen bölgemiz hangisidir?",
+  "secenekler": [
+   "Akdeniz",
+   "İç Anadolu",
+   "Güneydoğu",
+   "Karadeniz"
+  ],
+  "dogru": 3,
+  "aciklama": "Hamsi Karadeniz mutfağının simgesi olan bir balıktır.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ayran neyden yapılır?",
+  "secenekler": [
+   "Yoğurt, su ve tuz",
+   "Süt ve şeker",
+   "Meyve suyu",
+   "Çay"
+  ],
+  "dogru": 0,
+  "aciklama": "Ayran yoğurdun su ve tuzla çırpılmasıyla elde edilir.",
+  "konu": "İçecekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangisi geleneksel bir Türk kahvaltısı ürünüdür?",
+  "secenekler": [
+   "Suşi",
+   "Menemen",
+   "Taco",
+   "Paella"
+  ],
+  "dogru": 1,
+  "aciklama": "Menemen domates, biber ve yumurtayla yapılan bir kahvaltılıktır.",
+  "konu": "Kahvaltı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Menemenin temel malzemeleri hangileridir?",
+  "secenekler": [
+   "Et, pirinç",
+   "Balık, limon",
+   "Yumurta, domates, biber",
+   "Un, şeker"
+  ],
+  "dogru": 2,
+  "aciklama": "Menemen yumurta, domates ve biberle yapılır.",
+  "konu": "Kahvaltı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Gaziantep'in fıstıklı tatlı dışında ünlü olan, bulgur ve kıymayla yapılan içi dolu köftesine ne denir?",
+  "secenekler": [
+   "Çiğ köfte",
+   "Sulu köfte",
+   "İnegöl köfte",
+   "İçli köfte"
+  ],
+  "dogru": 3,
+  "aciklama": "İçli köfte, bulgur kabuğunun içine kıymalı harç konan bir lezzettir.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi tatlı 'ekmek kadayıfı' olarak bilinir?",
+  "secenekler": [
+   "Şerbetli, ekmeksi bir tatlı",
+   "Çikolatalı pasta",
+   "Dondurma",
+   "Sütlü muhallebi"
+  ],
+  "dogru": 0,
+  "aciklama": "Ekmek kadayıfı şerbet emdirilmiş, genellikle kaymakla servis edilen bir tatlıdır.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sütlaç hangi tür bir tatlıdır?",
+  "secenekler": [
+   "Şerbetli tatlı",
+   "Sütlü tatlı",
+   "Hamur tatlısı",
+   "Dondurma"
+  ],
+  "dogru": 1,
+  "aciklama": "Sütlaç süt ve pirinçle yapılan sütlü bir tatlıdır.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dondurmasıyla ünlü, 'dövme dondurma' geleneği olan ilimiz hangisidir?",
+  "secenekler": [
+   "Bolu",
+   "Kütahya",
+   "Kahramanmaraş",
+   "Nevşehir"
+  ],
+  "dogru": 2,
+  "aciklama": "Kahramanmaraş dondurması salep ve keçi sütüyle yapılan yoğun kıvamıyla ünlüdür.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Salep hangi bitkinin kökünden elde edilen bir içecektir?",
+  "secenekler": [
+   "Gül",
+   "Nane",
+   "Zeytin",
+   "Orkide"
+  ],
+  "dogru": 3,
+  "aciklama": "Salep, bir orkide türünün kökünden elde edilen sıcak kış içeceğidir.",
+  "konu": "İçecekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pide genellikle neye benzetilir?",
+  "secenekler": [
+   "Kayık şeklinde açılmış hamur",
+   "Yuvarlak kek",
+   "Kare börek",
+   "Sıvı çorba"
+  ],
+  "dogru": 0,
+  "aciklama": "Pide, üzeri çeşitli malzemelerle kapatılan kayık biçimli bir hamur işidir.",
+  "konu": "Fırın ürünleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi yöre 'tava ciğeri' ve 'cağ kebabı' gibi lezzetlerle anılır?",
+  "secenekler": [
+   "İzmir",
+   "Erzurum",
+   "Antalya",
+   "Balıkesir"
+  ],
+  "dogru": 1,
+  "aciklama": "Cağ kebabı Erzurum yöresinin ünlü bir kebap türüdür.",
+  "konu": "Kebap çeşitleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Testi kebabı hangi yöremizle özdeşleşir?",
+  "secenekler": [
+   "Sinop",
+   "Edirne",
+   "Nevşehir (Kapadokya)",
+   "Aydın"
+  ],
+  "dogru": 2,
+  "aciklama": "Testi kebabı Kapadokya bölgesinde toprak testide pişirilen bir yemektir.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Zeytinyağlı yemekler en çok hangi bölgemizin mutfağında yaygındır?",
+  "secenekler": [
+   "Doğu Anadolu",
+   "İç Anadolu",
+   "Karadeniz",
+   "Ege"
+  ],
+  "dogru": 3,
+  "aciklama": "Zeytinyağlı yemekler özellikle Ege mutfağında öne çıkar.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dolmanın en bilinen türlerinden biri hangisidir?",
+  "secenekler": [
+   "Yaprak sarma",
+   "Elma dilimi",
+   "Patates kızartması",
+   "Peynirli tost"
+  ],
+  "dogru": 0,
+  "aciklama": "Asma yaprağına sarılan iç pilavlı yaprak sarma klasik bir dolmadır.",
+  "konu": "Anadolu yemekleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pilavın en çok kullanılan ana malzemesi hangisidir?",
+  "secenekler": [
+   "Un",
+   "Pirinç",
+   "Patates",
+   "Mısır"
+  ],
+  "dogru": 1,
+  "aciklama": "Pilav çoğunlukla pirinçten yapılır, bulgurdan da yapılabilir.",
+  "konu": "Anadolu yemekleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi İtalyan yemeği ince hamur üzerine malzemeler konarak fırınlanır?",
+  "secenekler": [
+   "Risotto",
+   "Lazanya",
+   "Pizza",
+   "Gnocchi"
+  ],
+  "dogru": 2,
+  "aciklama": "Pizza İtalya kökenli, fırınlanan ince hamurlu bir yemektir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Suşi hangi ülkenin geleneksel yemeğidir?",
+  "secenekler": [
+   "Meksika",
+   "İtalya",
+   "Hindistan",
+   "Japonya"
+  ],
+  "dogru": 3,
+  "aciklama": "Suşi Japon mutfağına ait pirinç ve balık temelli bir yemektir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Taco hangi ülkenin mutfağıyla özdeşleşmiştir?",
+  "secenekler": [
+   "Meksika",
+   "Çin",
+   "Fransa",
+   "Yunanistan"
+  ],
+  "dogru": 0,
+  "aciklama": "Taco Meksika mutfağının simgesi olan bir yemektir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Paella hangi ülkenin meşhur pirinç yemeğidir?",
+  "secenekler": [
+   "Almanya",
+   "İspanya",
+   "Brezilya",
+   "Mısır"
+  ],
+  "dogru": 1,
+  "aciklama": "Paella İspanya'nın safranlı ünlü pirinç yemeğidir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi baharat 'kırmızı pul biber' olarak Türk mutfağında çok kullanılır?",
+  "secenekler": [
+   "Vanilya",
+   "Zencefil",
+   "İsot/pul biber",
+   "Hindistan cevizi"
+  ],
+  "dogru": 2,
+  "aciklama": "Pul biber (Şanlıurfa'da isot) Türk mutfağının temel acı baharatıdır.",
+  "konu": "Baharatlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İsot biberi hangi ilimizle özdeşleşmiştir?",
+  "secenekler": [
+   "Ordu",
+   "Kırşehir",
+   "Uşak",
+   "Şanlıurfa"
+  ],
+  "dogru": 3,
+  "aciklama": "İsot, Şanlıurfa yöresine özgü kurutulmuş kırmızı biberdir.",
+  "konu": "Baharatlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Baklavanın arasına en çok hangi malzeme konur?",
+  "secenekler": [
+   "Ceviz veya fıstık",
+   "Peynir",
+   "Çikolata",
+   "Patates"
+  ],
+  "dogru": 0,
+  "aciklama": "Baklava genellikle ceviz ya da Antep fıstığıyla yapılır.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangisi bir hamur işi börek değildir?",
+  "secenekler": [
+   "Sigara böreği",
+   "Kuru fasulye",
+   "Su böreği",
+   "Kol böreği"
+  ],
+  "dogru": 1,
+  "aciklama": "Kuru fasulye bir baklagil yemeğidir, börek değildir.",
+  "konu": "Hamur işleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de 'milli yemek' sayılan, kuru fasulyenin klasik eşlikçisi nedir?",
+  "secenekler": [
+   "Makarna",
+   "Salata",
+   "Pilav",
+   "Çorba"
+  ],
+  "dogru": 2,
+  "aciklama": "Kuru fasulye geleneksel olarak pilavla birlikte servis edilir.",
+  "konu": "Anadolu yemekleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangisi bir Türk çorbası türüdür?",
+  "secenekler": [
+   "Minestrone",
+   "Miso",
+   "Gazpacho",
+   "Tarhana çorbası"
+  ],
+  "dogru": 3,
+  "aciklama": "Tarhana, kurutulmuş hamurdan yapılan geleneksel Türk çorbasıdır.",
+  "konu": "Çorbalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mardin ve Güneydoğu mutfağında bilinen, bulgur ve etle yapılan büyük köfte türü hangisidir?",
+  "secenekler": [
+   "Kibe/kibbeh",
+   "İnegöl köfte",
+   "Sulu köfte",
+   "Dalyan köfte"
+  ],
+  "dogru": 0,
+  "aciklama": "Kibe (kibbeh), bulgur kabuğu içine kıymalı harç konan bir Güneydoğu lezzetidir.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Peynir en çok neyden yapılır?",
+  "secenekler": [
+   "Un",
+   "Süt",
+   "Şeker",
+   "Pirinç"
+  ],
+  "dogru": 1,
+  "aciklama": "Peynir sütün mayalanıp suyunun süzülmesiyle elde edilir.",
+  "konu": "Süt ürünleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi ilimiz tulum peyniriyle ün yapmıştır?",
+  "secenekler": [
+   "Rize",
+   "Tekirdağ",
+   "İzmir (ve çevresi)",
+   "Sinop"
+  ],
+  "dogru": 2,
+  "aciklama": "İzmir tulum peyniri Ege yöresinin bilinen peynirlerindendir.",
+  "konu": "Süt ürünleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi içecek kahve çekirdeğinden yapılmaz?",
+  "secenekler": [
+   "Türk kahvesi",
+   "Espresso",
+   "Latte",
+   "Çay"
+  ],
+  "dogru": 3,
+  "aciklama": "Çay, çay bitkisinin yapraklarından demlenir; kahveyle ilgisi yoktur.",
+  "konu": "İçecekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi mutfak terimi 'yiyeceği yağda kızartmak' anlamına gelir?",
+  "secenekler": [
+   "Kızartma",
+   "Haşlama",
+   "Buğulama",
+   "Fermantasyon"
+  ],
+  "dogru": 0,
+  "aciklama": "Kızartma, besinin kızgın yağda pişirilmesidir.",
+  "konu": "Mutfak terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Marine etmek' ne anlama gelir?",
+  "secenekler": [
+   "Eti dondurmak",
+   "Eti baharatlı karışımda bekletmek",
+   "Eti haşlamak",
+   "Eti kurutmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Marine etmek, eti pişirmeden önce aromalı karışımda terbiye etmektir.",
+  "konu": "Mutfak terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hangisi fermente edilerek yapılan geleneksel bir Türk içeceğidir?",
+  "secenekler": [
+   "Boza",
+   "Limonata",
+   "Her ikisi (boza ve şalgam)",
+   "Şalgam suyu"
+  ],
+  "dogru": 2,
+  "aciklama": "Hem boza hem şalgam suyu fermantasyonla üretilen geleneksel içeceklerdir.",
+  "konu": "İçecekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Köfte genellikle neyden yapılır?",
+  "secenekler": [
+   "Pirinç",
+   "Un",
+   "Patates",
+   "Kıyma"
+  ],
+  "dogru": 3,
+  "aciklama": "Köfte temel olarak baharatlı kıymadan yapılır.",
+  "konu": "Anadolu yemekleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangisi bir Fransız hamur işidir?",
+  "secenekler": [
+   "Kruvasan",
+   "Pide",
+   "Lahmacun",
+   "Gözleme"
+  ],
+  "dogru": 0,
+  "aciklama": "Kruvasan Fransız mutfağına ait katmanlı bir hamur işidir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gözleme nasıl pişirilir?",
+  "secenekler": [
+   "Derin yağda",
+   "Sac üzerinde",
+   "Buharda",
+   "Mikrodalgada"
+  ],
+  "dogru": 1,
+  "aciklama": "Gözleme, açılan yufkanın sac üzerinde pişirilmesiyle yapılır.",
+  "konu": "Hamur işleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hünkar beğendi yemeğinin alt kısmındaki püre neyden yapılır?",
+  "secenekler": [
+   "Patates",
+   "Kabak",
+   "Közlenmiş patlıcan",
+   "Havuç"
+  ],
+  "dogru": 2,
+  "aciklama": "Hünkar beğendi, közlenmiş patlıcan püresi üzerine etli sosla servis edilir.",
+  "konu": "Anadolu yemekleri"
+ }
+]

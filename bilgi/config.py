@@ -59,8 +59,10 @@ GEN_CONCURRENCY = int(os.getenv("GEN_CONCURRENCY", "2"))
 DEDUP_THRESHOLD = float(os.getenv("DEDUP_THRESHOLD", "0.86"))
 FLAG_QUARANTINE = int(os.getenv("FLAG_QUARANTINE", "3"))  # kaç şikayette karantina
 # Büyük hedef: her kategoride CATEGORY_TARGET soru; günde DAILY_BUDGET üretim.
-CATEGORY_TARGET = int(os.getenv("CATEGORY_TARGET", "10000"))
-DAILY_BUDGET = int(os.getenv("DAILY_BUDGET", "500"))
+# 10.000 fazla geldi; kategori başına makul ama "aynı soru tekrar gelmez" diyecek
+# kadar geniş bir tavan. ~20 kategori × 300 ≈ 6.000 soruluk havuz tavanı.
+CATEGORY_TARGET = int(os.getenv("CATEGORY_TARGET", "300"))
+DAILY_BUDGET = int(os.getenv("DAILY_BUDGET", "600"))
 # Bellek sınırı: dedup için kategori başına en fazla bu kadar vektör tutulur.
 DEDUP_INDEX_MAX = int(os.getenv("DEDUP_INDEX_MAX", "1500"))
 
@@ -76,23 +78,29 @@ ZARTA_PTS_TRUTH = int(os.getenv("ZARTA_PTS_TRUTH", "1000"))         # gerçeği 
 ZARTA_PTS_FOOL = int(os.getenv("ZARTA_PTS_FOOL", "500"))            # kandırmak (kişi başı)
 ZARTA_PTS_MATCH = int(os.getenv("ZARTA_PTS_MATCH", "1000"))         # sahten gerçeğe denk gelirse
 
+# Kategoriler birleştirildi (duplike yok). Mevcut anahtarlar korunur (eski sorular
+# kaybolmasın), bazı görünen adlar yenilendi; 4 yeni anahtar eklendi.
 CATEGORIES = [
     {"key": "genel-kultur", "name": "Genel Kültür", "icon": "🧠", "color": "#6366f1"},
-    {"key": "tarih", "name": "Tarih", "icon": "🏛️", "color": "#b45309"},
-    {"key": "bilim", "name": "Bilim & Teknoloji", "icon": "🔬", "color": "#0ea5e9"},
+    {"key": "atasozu", "name": "Atasözleri & Deyimler", "icon": "📜", "color": "#d97706"},
     {"key": "cografya", "name": "Coğrafya", "icon": "🌍", "color": "#10b981"},
+    {"key": "baskentler", "name": "Başkentler", "icon": "🏙️", "color": "#0ea5e9"},
+    {"key": "tarih", "name": "Tarih", "icon": "🏛️", "color": "#b45309"},
+    {"key": "bilim", "name": "Bilim", "icon": "🔬", "color": "#06b6d4"},
+    {"key": "teknoloji", "name": "Teknoloji & İnternet", "icon": "💻", "color": "#3b82f6"},
+    {"key": "doga", "name": "Hayvanlar Âlemi & Doğa", "icon": "🦁", "color": "#84cc16"},
+    {"key": "yemek", "name": "Yeme-İçme & Mutfak", "icon": "🍽️", "color": "#f97316"},
+    {"key": "sinema-dizi", "name": "Filmler & Diziler", "icon": "🎬", "color": "#8b5cf6"},
+    {"key": "disney", "name": "Disney", "icon": "🏰", "color": "#e11d8f"},
+    {"key": "muzik", "name": "Müzik", "icon": "🎵", "color": "#f43f5e"},
     {"key": "spor", "name": "Spor", "icon": "⚽", "color": "#22c55e"},
     {"key": "sanat-edebiyat", "name": "Sanat & Edebiyat", "icon": "🎨", "color": "#ec4899"},
-    {"key": "sinema-dizi", "name": "Sinema & Dizi", "icon": "🎬", "color": "#8b5cf6"},
-    {"key": "muzik", "name": "Müzik", "icon": "🎵", "color": "#f43f5e"},
+    {"key": "hukuk", "name": "Hukuk", "icon": "⚖️", "color": "#64748b"},
     {"key": "turkiye", "name": "Türkiye", "icon": "🇹🇷", "color": "#ef4444"},
     {"key": "dunya", "name": "Dünya & Politika", "icon": "🗺️", "color": "#14b8a6"},
     {"key": "mitoloji", "name": "Mitoloji & Din", "icon": "⚡", "color": "#a855f7"},
     {"key": "matematik", "name": "Matematik & Mantık", "icon": "🔢", "color": "#f59e0b"},
-    {"key": "teknoloji", "name": "Teknoloji & Yazılım", "icon": "💻", "color": "#3b82f6"},
-    {"key": "yemek", "name": "Yemek & Mutfak", "icon": "🍽️", "color": "#f97316"},
-    {"key": "doga", "name": "Doğa & Hayvanlar", "icon": "🦁", "color": "#84cc16"},
-    {"key": "argo", "name": "Argo Deyimler & Atasözleri", "icon": "🤬", "color": "#f43f5e", "nsfw": True},
+    {"key": "argo", "name": "Atasözleri & Deyimler (18+)", "icon": "🤬", "color": "#be123c", "nsfw": True},
 ]
 # 18+ / küfürlü kategori: evren-refuseless ile üretilir, doğrulayıcı atlanır.
 NSFW_CATEGORIES = {"argo"}

@@ -335,6 +335,12 @@ async def room_ws(ws: WebSocket, code: str):
             t = msg.get("type")
             if t == "start" and uid == room.host_uid:
                 await manager.start(room)
+            elif t == "add_bot" and uid == room.host_uid and room.state == "lobby":
+                manager.add_bot(room)
+                await manager.broadcast(room, manager.lobby_state(room))
+            elif t == "remove_bot" and uid == room.host_uid and room.state == "lobby":
+                manager.remove_bot(room)
+                await manager.broadcast(room, manager.lobby_state(room))
             elif t == "answer":
                 await manager.submit(room, uid, int(msg.get("choice", -1)))
             elif t == "z_fake":

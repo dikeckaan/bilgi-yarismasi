@@ -1,0 +1,717 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin başkenti neresidir?",
+  "secenekler": [
+   "Ankara",
+   "İstanbul",
+   "İzmir",
+   "Bursa"
+  ],
+  "dogru": 0,
+  "aciklama": "Türkiye'nin başkenti Ankara'dır; İstanbul en büyük şehirdir.",
+  "konu": "Avrupa/Asya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fransa'nın başkenti neresidir?",
+  "secenekler": [
+   "Lyon",
+   "Paris",
+   "Marsilya",
+   "Nice"
+  ],
+  "dogru": 1,
+  "aciklama": "Fransa'nın başkenti Paris'tir.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya'nın başkenti neresidir?",
+  "secenekler": [
+   "Osaka",
+   "Kyoto",
+   "Tokyo",
+   "Nagoya"
+  ],
+  "dogru": 2,
+  "aciklama": "Japonya'nın başkenti Tokyo'dur.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İngiltere'nin (Birleşik Krallık) başkenti neresidir?",
+  "secenekler": [
+   "Manchester",
+   "Liverpool",
+   "Birmingham",
+   "Londra"
+  ],
+  "dogru": 3,
+  "aciklama": "Birleşik Krallık'ın başkenti Londra'dır.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Almanya'nın başkenti neresidir?",
+  "secenekler": [
+   "Berlin",
+   "Münih",
+   "Frankfurt",
+   "Hamburg"
+  ],
+  "dogru": 0,
+  "aciklama": "Almanya'nın başkenti Berlin'dir.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İtalya'nın başkenti neresidir?",
+  "secenekler": [
+   "Milano",
+   "Roma",
+   "Napoli",
+   "Venedik"
+  ],
+  "dogru": 1,
+  "aciklama": "İtalya'nın başkenti Roma'dır.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yunanistan'ın başkenti neresidir?",
+  "secenekler": [
+   "Selanik",
+   "Patras",
+   "Atina",
+   "Girit"
+  ],
+  "dogru": 2,
+  "aciklama": "Yunanistan'ın başkenti Atina'dır.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rusya'nın başkenti neresidir?",
+  "secenekler": [
+   "Saint Petersburg",
+   "Novosibirsk",
+   "Kazan",
+   "Moskova"
+  ],
+  "dogru": 3,
+  "aciklama": "Rusya'nın başkenti Moskova'dır.",
+  "konu": "Avrupa/Asya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İspanya'nın başkenti neresidir?",
+  "secenekler": [
+   "Madrid",
+   "Barselona",
+   "Sevilla",
+   "Valensiya"
+  ],
+  "dogru": 0,
+  "aciklama": "İspanya'nın başkenti Madrid'dir; Barselona en bilinen ikinci şehridir.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mısır'ın başkenti neresidir?",
+  "secenekler": [
+   "İskenderiye",
+   "Kahire",
+   "Luksor",
+   "Giza"
+  ],
+  "dogru": 1,
+  "aciklama": "Mısır'ın başkenti Kahire'dir.",
+  "konu": "Afrika"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çin'in başkenti neresidir?",
+  "secenekler": [
+   "Şanghay",
+   "Guangzhou",
+   "Pekin",
+   "Shenzhen"
+  ],
+  "dogru": 2,
+  "aciklama": "Çin'in başkenti Pekin'dir; Şanghay en kalabalık şehirdir.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Portekiz'in başkenti neresidir?",
+  "secenekler": [
+   "Porto",
+   "Faro",
+   "Braga",
+   "Lizbon"
+  ],
+  "dogru": 3,
+  "aciklama": "Portekiz'in başkenti Lizbon'dur.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hollanda'nın başkenti neresidir?",
+  "secenekler": [
+   "Amsterdam",
+   "Rotterdam",
+   "Lahey",
+   "Utrecht"
+  ],
+  "dogru": 0,
+  "aciklama": "Hollanda'nın başkenti Amsterdam'dır (hükümet merkezi Lahey'dedir).",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Avusturya'nın başkenti neresidir?",
+  "secenekler": [
+   "Salzburg",
+   "Viyana",
+   "Graz",
+   "Linz"
+  ],
+  "dogru": 1,
+  "aciklama": "Avusturya'nın başkenti Viyana'dır.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İran'ın başkenti neresidir?",
+  "secenekler": [
+   "İsfahan",
+   "Şiraz",
+   "Tahran",
+   "Tebriz"
+  ],
+  "dogru": 2,
+  "aciklama": "İran'ın başkenti Tahran'dır.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hindistan'ın başkenti neresidir?",
+  "secenekler": [
+   "Mumbai",
+   "Kalküta",
+   "Bangalore",
+   "Yeni Delhi"
+  ],
+  "dogru": 3,
+  "aciklama": "Hindistan'ın başkenti Yeni Delhi'dir; Mumbai en kalabalık şehirlerdendir.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Polonya'nın başkenti neresidir?",
+  "secenekler": [
+   "Varşova",
+   "Krakov",
+   "Gdansk",
+   "Wroclaw"
+  ],
+  "dogru": 0,
+  "aciklama": "Polonya'nın başkenti Varşova'dır.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İsveç'in başkenti neresidir?",
+  "secenekler": [
+   "Göteborg",
+   "Stockholm",
+   "Malmö",
+   "Uppsala"
+  ],
+  "dogru": 1,
+  "aciklama": "İsveç'in başkenti Stockholm'dür.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Norveç'in başkenti neresidir?",
+  "secenekler": [
+   "Bergen",
+   "Trondheim",
+   "Oslo",
+   "Stavanger"
+  ],
+  "dogru": 2,
+  "aciklama": "Norveç'in başkenti Oslo'dur.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Belçika'nın başkenti neresidir?",
+  "secenekler": [
+   "Anvers",
+   "Gent",
+   "Bruges",
+   "Brüksel"
+  ],
+  "dogru": 3,
+  "aciklama": "Belçika'nın başkenti Brüksel'dir.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Macaristan'ın başkenti neresidir?",
+  "secenekler": [
+   "Budapeşte",
+   "Debrecen",
+   "Szeged",
+   "Miskolc"
+  ],
+  "dogru": 0,
+  "aciklama": "Macaristan'ın başkenti Budapeşte'dir.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Meksika'nın başkenti neresidir?",
+  "secenekler": [
+   "Guadalajara",
+   "Meksiko (Mexico City)",
+   "Cancún",
+   "Monterrey"
+  ],
+  "dogru": 1,
+  "aciklama": "Meksika'nın başkenti Meksiko'dur (Mexico City).",
+  "konu": "Kuzey Amerika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya'nın başkenti neresidir?",
+  "secenekler": [
+   "Sydney",
+   "Melbourne",
+   "Canberra",
+   "Brisbane"
+  ],
+  "dogru": 2,
+  "aciklama": "Avustralya'nın başkenti, Sydney ya da Melbourne değil Canberra'dır.",
+  "konu": "Okyanusya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanada'nın başkenti neresidir?",
+  "secenekler": [
+   "Toronto",
+   "Vancouver",
+   "Montreal",
+   "Ottawa"
+  ],
+  "dogru": 3,
+  "aciklama": "Kanada'nın başkenti Toronto değil Ottawa'dır.",
+  "konu": "Kuzey Amerika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Brezilya'nın başkenti neresidir?",
+  "secenekler": [
+   "Brasília",
+   "Rio de Janeiro",
+   "São Paulo",
+   "Salvador"
+  ],
+  "dogru": 0,
+  "aciklama": "Brezilya'nın başkenti, Rio ya da São Paulo değil Brasília'dır.",
+  "konu": "Güney Amerika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD'nin başkenti neresidir?",
+  "secenekler": [
+   "New York",
+   "Washington D.C.",
+   "Los Angeles",
+   "Chicago"
+  ],
+  "dogru": 1,
+  "aciklama": "ABD'nin başkenti New York değil Washington D.C.'dir.",
+  "konu": "Kuzey Amerika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İsviçre'nin başkenti neresidir?",
+  "secenekler": [
+   "Zürih",
+   "Cenevre",
+   "Bern",
+   "Basel"
+  ],
+  "dogru": 2,
+  "aciklama": "İsviçre'nin başkenti Zürih ya da Cenevre değil Bern'dir.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yeni Zelanda'nın başkenti neresidir?",
+  "secenekler": [
+   "Auckland",
+   "Christchurch",
+   "Hamilton",
+   "Wellington"
+  ],
+  "dogru": 3,
+  "aciklama": "Yeni Zelanda'nın başkenti, en büyük şehri Auckland değil Wellington'dur.",
+  "konu": "Okyanusya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kazakistan'ın başkenti neresidir?",
+  "secenekler": [
+   "Astana",
+   "Almatı",
+   "Şımkent",
+   "Karaganda"
+  ],
+  "dogru": 0,
+  "aciklama": "Kazakistan'ın başkenti Almatı değil Astana'dır.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nijerya'nın başkenti neresidir?",
+  "secenekler": [
+   "Lagos",
+   "Abuja",
+   "Kano",
+   "İbadan"
+  ],
+  "dogru": 1,
+  "aciklama": "Nijerya'nın başkenti, en kalabalık şehri Lagos değil Abuja'dır.",
+  "konu": "Afrika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güney Afrika'nın yürütme (idari) başkenti neresidir?",
+  "secenekler": [
+   "Johannesburg",
+   "Cape Town",
+   "Pretoria",
+   "Durban"
+  ],
+  "dogru": 2,
+  "aciklama": "Güney Afrika'nın yürütme başkenti Pretoria'dır (üç başkenti vardır).",
+  "konu": "Afrika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fas'ın başkenti neresidir?",
+  "secenekler": [
+   "Kazablanka",
+   "Marakeş",
+   "Fes",
+   "Rabat"
+  ],
+  "dogru": 3,
+  "aciklama": "Fas'ın başkenti, en büyük şehri Kazablanka değil Rabat'tır.",
+  "konu": "Afrika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkmenistan'ın başkenti neresidir?",
+  "secenekler": [
+   "Aşkabat",
+   "Semerkant",
+   "Taşkent",
+   "Bişkek"
+  ],
+  "dogru": 0,
+  "aciklama": "Türkmenistan'ın başkenti Aşkabat'tır.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arjantin'in başkenti neresidir?",
+  "secenekler": [
+   "Córdoba",
+   "Buenos Aires",
+   "Rosario",
+   "Mendoza"
+  ],
+  "dogru": 1,
+  "aciklama": "Arjantin'in başkenti Buenos Aires'tir.",
+  "konu": "Güney Amerika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Suudi Arabistan'ın başkenti neresidir?",
+  "secenekler": [
+   "Cidde",
+   "Mekke",
+   "Riyad",
+   "Medine"
+  ],
+  "dogru": 2,
+  "aciklama": "Suudi Arabistan'ın başkenti Riyad'dır.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güney Kore'nin başkenti neresidir?",
+  "secenekler": [
+   "Busan",
+   "Incheon",
+   "Daegu",
+   "Seul"
+  ],
+  "dogru": 3,
+  "aciklama": "Güney Kore'nin başkenti Seul'dür.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vietnam'ın başkenti neresidir?",
+  "secenekler": [
+   "Hanoi",
+   "Ho Chi Minh",
+   "Da Nang",
+   "Hue"
+  ],
+  "dogru": 0,
+  "aciklama": "Vietnam'ın başkenti, en büyük şehri Ho Chi Minh değil Hanoi'dir.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Madrid hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Portekiz",
+   "İspanya",
+   "İtalya",
+   "Fransa"
+  ],
+  "dogru": 1,
+  "aciklama": "Madrid, İspanya'nın başkentidir.",
+  "konu": "Ters yön"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Oslo hangi ülkenin başkentidir?",
+  "secenekler": [
+   "İsveç",
+   "Danimarka",
+   "Norveç",
+   "Finlandiya"
+  ],
+  "dogru": 2,
+  "aciklama": "Oslo, Norveç'in başkentidir.",
+  "konu": "Ters yön"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ottawa hangi ülkenin başkentidir?",
+  "secenekler": [
+   "ABD",
+   "Avustralya",
+   "İngiltere",
+   "Kanada"
+  ],
+  "dogru": 3,
+  "aciklama": "Ottawa, Kanada'nın başkentidir.",
+  "konu": "Ters yön"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bangladeş'in başkenti neresidir?",
+  "secenekler": [
+   "Dakka",
+   "Çittagong",
+   "Khulna",
+   "Rajshahi"
+  ],
+  "dogru": 0,
+  "aciklama": "Bangladeş'in başkenti Dakka'dır.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tayland'ın başkenti neresidir?",
+  "secenekler": [
+   "Chiang Mai",
+   "Bangkok",
+   "Pattaya",
+   "Phuket"
+  ],
+  "dogru": 1,
+  "aciklama": "Tayland'ın başkenti Bangkok'tur.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İrlanda'nın başkenti neresidir?",
+  "secenekler": [
+   "Cork",
+   "Galway",
+   "Dublin",
+   "Limerick"
+  ],
+  "dogru": 2,
+  "aciklama": "İrlanda'nın başkenti Dublin'dir.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Danimarka'nın başkenti neresidir?",
+  "secenekler": [
+   "Aarhus",
+   "Odense",
+   "Aalborg",
+   "Kopenhag"
+  ],
+  "dogru": 3,
+  "aciklama": "Danimarka'nın başkenti Kopenhag'dır.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çekya'nın (Çek Cumhuriyeti) başkenti neresidir?",
+  "secenekler": [
+   "Prag",
+   "Brno",
+   "Ostrava",
+   "Plzen"
+  ],
+  "dogru": 0,
+  "aciklama": "Çekya'nın başkenti Prag'dır.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Finlandiya'nın başkenti neresidir?",
+  "secenekler": [
+   "Tampere",
+   "Helsinki",
+   "Turku",
+   "Espoo"
+  ],
+  "dogru": 1,
+  "aciklama": "Finlandiya'nın başkenti Helsinki'dir.",
+  "konu": "Avrupa"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Myanmar'ın (Burma) başkenti neresidir?",
+  "secenekler": [
+   "Yangon",
+   "Mandalay",
+   "Naypyidaw",
+   "Bago"
+  ],
+  "dogru": 2,
+  "aciklama": "Myanmar'ın başkenti, eski başkent Yangon değil 2005'ten beri Naypyidaw'dır.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fildişi Sahili'nin resmi başkenti neresidir?",
+  "secenekler": [
+   "Abidjan",
+   "Bouaké",
+   "Daloa",
+   "Yamoussoukro"
+  ],
+  "dogru": 3,
+  "aciklama": "Fildişi Sahili'nin resmi başkenti, en büyük şehri Abidjan değil Yamoussoukro'dur.",
+  "konu": "Afrika"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sri Lanka'nın resmi (yasama) başkenti neresidir?",
+  "secenekler": [
+   "Sri Jayawardenepura Kotte",
+   "Kolombo",
+   "Kandy",
+   "Galle"
+  ],
+  "dogru": 0,
+  "aciklama": "Sri Lanka'nın resmi başkenti Kolombo değil Sri Jayawardenepura Kotte'dir.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bolivya'nın anayasal (yasama) başkenti neresidir?",
+  "secenekler": [
+   "La Paz",
+   "Sucre",
+   "Santa Cruz",
+   "Cochabamba"
+  ],
+  "dogru": 1,
+  "aciklama": "Bolivya'nın anayasal başkenti Sucre'dir; La Paz yönetim merkezidir.",
+  "konu": "Güney Amerika"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Canberra hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Yeni Zelanda",
+   "Güney Afrika",
+   "Avustralya",
+   "Kanada"
+  ],
+  "dogru": 2,
+  "aciklama": "Canberra, Avustralya'nın başkentidir.",
+  "konu": "Ters yön"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kanada'nın Quebec eyaletinin adıyla anılan şehri başkent değildir; Brasília hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Arjantin",
+   "Portekiz",
+   "Şili",
+   "Brezilya"
+  ],
+  "dogru": 3,
+  "aciklama": "Brasília, Brezilya'nın planlı başkentidir.",
+  "konu": "Ters yön"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Nijer'in başkenti neresidir?",
+  "secenekler": [
+   "Niamey",
+   "Zinder",
+   "Maradi",
+   "Agadez"
+  ],
+  "dogru": 0,
+  "aciklama": "Nijer'in başkenti Niamey'dir.",
+  "konu": "Afrika"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Moğolistan'ın başkenti neresidir?",
+  "secenekler": [
+   "Darkhan",
+   "Ulan Batur",
+   "Erdenet",
+   "Choibalsan"
+  ],
+  "dogru": 1,
+  "aciklama": "Moğolistan'ın başkenti Ulan Batur'dur.",
+  "konu": "Asya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Wellington hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Avustralya",
+   "Fiji",
+   "Yeni Zelanda",
+   "Samoa"
+  ],
+  "dogru": 2,
+  "aciklama": "Wellington, Yeni Zelanda'nın başkentidir.",
+  "konu": "Ters yön"
+ }
+]

@@ -3,8 +3,11 @@ doğrulama (ikinci model), ve tüketildikçe arka planda doldurma.
 """
 from __future__ import annotations
 import asyncio
+import glob
 import hashlib
+import json
 import logging
+import os
 import random
 import re
 import struct
@@ -554,9 +557,113 @@ async def _nsfw_worker() -> None:
         await asyncio.sleep(20 if added > 0 else (90 if added == 0 else 600))
 
 
+# ---------------- dinamik içe alma (deploy'suz) ----------------
+INGEST_DIR = os.getenv("INGEST_DIR", "/app/gen")
+
+
+def _ingest_ok(it) -> bool:
+    try:
+        if not isinstance(it, dict):
+            return False
+        if len(str(it.get("soru", "")).strip()) < 6:
+            return False
+        ops = it.get("secenekler")
+        if not isinstance(ops, list) or len(ops) != 4:
+            return False
+        if any(not str(o).strip() for o in ops):
+            return False
+        if len({str(o).strip().lower() for o in ops}) != 4:
+            return False
+        d = it.get("dogru")
+        return isinstance(d, int) and 0 <= d <= 3
+    except Exception:
+        return False
+
+
+async def _ingest_file(path: str) -> int:
+    base = os.path.basename(path)
+    cat = base.split("__")[0].rsplit(".", 1)[0]
+    if cat not in config.CATEGORY_KEYS:
+        return 0
+    nsfw = cat in config.NSFW_CATEGORIES
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception as e:  # noqa
+        log.warning("ingest okunamadı %s: %s", base, e)
+        return 0
+    if isinstance(data, dict):
+        data = data.get("sorular") or data.get("questions") or data.get("items") or []
+    added = 0
+    for it in data:
+        if not _ingest_ok(it):
+            continue
+        diff = str(it.get("difficulty") or it.get("zorluk") or "kolay").strip().lower()
+        if diff not in config.DIFFICULTIES or nsfw:
+            diff = "kolay"
+        soru = str(it["soru"]).strip()
+        h = _hash(soru)
+        if await db.query_one("SELECT 1 FROM questions WHERE norm_hash=?", (h,)):
+            continue
+        qid = await db.execute(
+            "INSERT OR IGNORE INTO questions(category,difficulty,subtopic,question,options,"
+            "correct_index,explanation,norm_hash,embedding,model,status,created_at) "
+            "VALUES(?,?,?,?,?,?,?,?,?,?, 'active', ?)",
+            (cat, diff, str(it.get("konu", ""))[:80], soru,
+             db.jdump([str(o).strip() for o in it["secenekler"]]), int(it["dogru"]),
+             str(it.get("aciklama", ""))[:500], h, None,
+             str(it.get("model", "opus-5.5")), db.now()),
+        )
+        if qid:
+            added += 1
+    return added
+
+
+async def ingest_scan() -> int:
+    """gen/ klasörünü tarar; yeni/değişen JSON dosyalarını havuza ekler. Deploy gerekmez."""
+    await db.execute(
+        "CREATE TABLE IF NOT EXISTS ingested_files("
+        "path TEXT PRIMARY KEY, mtime REAL, size INTEGER, added INTEGER, at REAL)")
+    total = 0
+    for path in sorted(glob.glob(os.path.join(INGEST_DIR, "*.json"))):
+        try:
+            st = os.stat(path)
+        except OSError:
+            continue
+        row = await db.query_one(
+            "SELECT mtime, size FROM ingested_files WHERE path=?", (path,))
+        if row and abs(float(row["mtime"]) - st.st_mtime) < 0.5 and int(row["size"]) == st.st_size:
+            continue  # değişmemiş, atla
+        added = await _ingest_file(path)
+        await db.execute(
+            "INSERT OR REPLACE INTO ingested_files(path,mtime,size,added,at) VALUES(?,?,?,?,?)",
+            (path, st.st_mtime, st.st_size, added, db.now()))
+        if added:
+            log.info("İçe alındı: %s  (+%d soru)", os.path.basename(path), added)
+        total += added
+    return total
+
+
+async def _ingest_worker() -> None:
+    log.info("İçe-alma işçisi başladı (dizin=%s)", INGEST_DIR)
+    while True:
+        try:
+            await ingest_scan()
+        except Exception as e:  # noqa
+            log.warning("ingest tarama hatası: %s", e)
+        await asyncio.sleep(int(os.getenv("INGEST_INTERVAL", "30")))
+
+
 async def start_worker() -> None:
     global _worker_task
     await load_index()
+    # dinamik içe-alma: her zaman açık (gen/ klasörünü izler)
+    asyncio.create_task(_ingest_worker())
+    # EVREN üretimi: kullanıcı "Opus ile sen üret" dedi; varsayılan KAPALI.
+    # Açmak için POOL_EVREN_WORKER=1.
+    if os.getenv("POOL_EVREN_WORKER", "0") not in ("1", "true", "yes"):
+        log.info("EVREN worker kapalı (POOL_EVREN_WORKER=0); üretim harici (Opus) besleniyor")
+        return
     _worker_task = asyncio.create_task(_worker())
     asyncio.create_task(_nsfw_worker())
 

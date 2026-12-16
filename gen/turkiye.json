@@ -1,0 +1,652 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin başkenti hangi şehirdir?",
+  "secenekler": [
+   "Ankara",
+   "İzmir",
+   "İstanbul",
+   "Bursa"
+  ],
+  "dogru": 0,
+  "aciklama": "Türkiye'nin başkenti Ankara'dır.",
+  "konu": "Şehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İstanbul'un plaka kodu kaçtır?",
+  "secenekler": [
+   "34",
+   "16",
+   "06",
+   "35"
+  ],
+  "dogru": 0,
+  "aciklama": "İstanbul'un plaka kodu 34'tür.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Boğazı ve iki kıtayı birbirine bağlayan köprüleriyle ünlü şehir hangisidir?",
+  "secenekler": [
+   "İstanbul",
+   "Sivas",
+   "Konya",
+   "Ankara"
+  ],
+  "dogru": 0,
+  "aciklama": "İstanbul, Boğaz köprüleriyle Asya ve Avrupa'yı birbirine bağlar.",
+  "konu": "Şehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin en kalabalık şehri hangisidir?",
+  "secenekler": [
+   "İstanbul",
+   "Ankara",
+   "Antalya",
+   "İzmir"
+  ],
+  "dogru": 0,
+  "aciklama": "İstanbul, nüfusu en yüksek olan Türkiye şehridir.",
+  "konu": "Şehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Peri bacaları ve balon turlarıyla ünlü, Nevşehir'deki turistik bölge neresidir?",
+  "secenekler": [
+   "Pamukkale",
+   "Kapadokya",
+   "Sümela",
+   "Uludağ"
+  ],
+  "dogru": 1,
+  "aciklama": "Kapadokya, peri bacaları ve sıcak hava balonlarıyla meşhurdur.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Beyaz travertenleriyle ünlü, Denizli'deki doğal oluşum hangisidir?",
+  "secenekler": [
+   "Kapadokya",
+   "Nemrut",
+   "Göbeklitepe",
+   "Pamukkale"
+  ],
+  "dogru": 3,
+  "aciklama": "Pamukkale, bembeyaz traverten teraslarıyla tanınır.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin en büyük gölü hangisidir?",
+  "secenekler": [
+   "Van Gölü",
+   "Eğirdir Gölü",
+   "Tuz Gölü",
+   "Beyşehir Gölü"
+  ],
+  "dogru": 0,
+  "aciklama": "Van Gölü, Türkiye'nin yüzölçümü en büyük gölüdür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin en yüksek dağı hangisidir?",
+  "secenekler": [
+   "Ağrı Dağı",
+   "Erciyes",
+   "Uludağ",
+   "Kaçkar"
+  ],
+  "dogru": 0,
+  "aciklama": "Ağrı Dağı, yaklaşık 5137 metreyle Türkiye'nin en yüksek dağıdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Lokumu ve İnciri dünyaca meşhur olan, Ege'nin incisi şehrimiz hangisidir? (İncir ile anılan)",
+  "secenekler": [
+   "Aydın",
+   "Kars",
+   "Rize",
+   "Erzurum"
+  ],
+  "dogru": 0,
+  "aciklama": "Aydın, özellikle inciriyle ünlü bir Ege şehridir.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çay üretimiyle ünlü Karadeniz şehrimiz hangisidir?",
+  "secenekler": [
+   "Mersin",
+   "Rize",
+   "Konya",
+   "Edirne"
+  ],
+  "dogru": 1,
+  "aciklama": "Rize, Türkiye'nin çay üretiminin merkezidir.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kayseri hangi yöresel yiyeceğiyle meşhurdur?",
+  "secenekler": [
+   "Muz",
+   "Pastırma ve sucuk",
+   "Çay",
+   "Hamsi"
+  ],
+  "dogru": 1,
+  "aciklama": "Kayseri, pastırması ve mantısıyla ünlüdür.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Baklavasıyla dünyaca ünlü Güneydoğu şehrimiz hangisidir?",
+  "secenekler": [
+   "Bolu",
+   "Çanakkale",
+   "Gaziantep",
+   "Sinop"
+  ],
+  "dogru": 2,
+  "aciklama": "Gaziantep, baklavası ve zengin mutfağıyla tanınır.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ankara'nın plaka kodu kaçtır?",
+  "secenekler": [
+   "34",
+   "16",
+   "06",
+   "35"
+  ],
+  "dogru": 2,
+  "aciklama": "Ankara'nın plaka kodu 06'dır.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İzmir'in plaka kodu kaçtır?",
+  "secenekler": [
+   "06",
+   "35",
+   "34",
+   "16"
+  ],
+  "dogru": 1,
+  "aciklama": "İzmir'in plaka kodu 35'tir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kış turizmi ve kayak merkeziyle ünlü, Bursa'daki dağ hangisidir?",
+  "secenekler": [
+   "Erciyes",
+   "Kaçkar",
+   "Uludağ",
+   "Nemrut"
+  ],
+  "dogru": 2,
+  "aciklama": "Uludağ, Bursa'daki ünlü kayak merkezidir.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'yi Asya ve Avrupa olarak ayıran, İstanbul'daki su yolu hangisidir?",
+  "secenekler": [
+   "Panama Kanalı",
+   "İstanbul Boğazı",
+   "Haliç",
+   "Süveyş Kanalı"
+  ],
+  "dogru": 1,
+  "aciklama": "İstanbul Boğazı, Asya ile Avrupa'yı ayırır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çanakkale Boğazı'nın Avrupa yakasındaki yarımada, tarihi savaşlarıyla anılan neresidir?",
+  "secenekler": [
+   "Kapıdağ",
+   "Bozcaada",
+   "Datça",
+   "Gelibolu"
+  ],
+  "dogru": 3,
+  "aciklama": "Gelibolu Yarımadası, Çanakkale Savaşları ile tarihe geçmiştir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Portakal ve turizmiyle ünlü, 'Türkiye'nin turizm başkenti' denen Akdeniz şehrimiz hangisidir?",
+  "secenekler": [
+   "Samsun",
+   "Edirne",
+   "Van",
+   "Antalya"
+  ],
+  "dogru": 3,
+  "aciklama": "Antalya, turizmi ve narenciyesiyle öne çıkar.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mevlana'nın türbesi ve Şeb-i Arus törenleriyle ünlü şehrimiz hangisidir?",
+  "secenekler": [
+   "Rize",
+   "Trabzon",
+   "Muğla",
+   "Konya"
+  ],
+  "dogru": 3,
+  "aciklama": "Konya, Mevlana ve semazenleriyle tanınır.",
+  "konu": "Kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hamsisiyle ve horonuyla ünlü bölgemiz hangisidir?",
+  "secenekler": [
+   "Güneydoğu Anadolu",
+   "İç Anadolu",
+   "Akdeniz",
+   "Karadeniz"
+  ],
+  "dogru": 3,
+  "aciklama": "Karadeniz Bölgesi hamsi ve horon oyunuyla meşhurdur.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin en uzun nehri hangisidir?",
+  "secenekler": [
+   "Sakarya",
+   "Kızılırmak",
+   "Fırat",
+   "Yeşilırmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Kızılırmak, tamamı Türkiye sınırları içinde olan en uzun nehirdir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Efes Antik Kenti ve Meryem Ana Evi hangi ilimizdedir?",
+  "secenekler": [
+   "Manisa",
+   "Aydın",
+   "Muğla",
+   "İzmir"
+  ],
+  "dogru": 3,
+  "aciklama": "Efes Antik Kenti, İzmir'in Selçuk ilçesindedir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tarihi dokusu ve tahta evleriyle UNESCO listesinde yer alan, Karabük'teki kasaba neresidir?",
+  "secenekler": [
+   "Safranbolu",
+   "Amasra",
+   "Göynük",
+   "Beypazarı"
+  ],
+  "dogru": 0,
+  "aciklama": "Safranbolu, geleneksel Türk evleriyle UNESCO Dünya Mirası'ndadır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın bilinen en eski tapınaklarından olan Göbeklitepe hangi ilimizdedir?",
+  "secenekler": [
+   "Diyarbakır",
+   "Mardin",
+   "Şanlıurfa",
+   "Batman"
+  ],
+  "dogru": 2,
+  "aciklama": "Göbeklitepe, Şanlıurfa'da bulunan tarih öncesi bir yerleşimdir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dev heykel başlarıyla ünlü Nemrut Dağı hangi ilimizdedir?",
+  "secenekler": [
+   "Elazığ",
+   "Malatya",
+   "Adıyaman",
+   "Tunceli"
+  ],
+  "dogru": 2,
+  "aciklama": "Nemrut Dağı'ndaki dev heykeller Adıyaman sınırlarındadır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin en kuzeydeki ili hangisidir?",
+  "secenekler": [
+   "Samsun",
+   "Sinop",
+   "Zonguldak",
+   "Artvin"
+  ],
+  "dogru": 1,
+  "aciklama": "Sinop, Türkiye'nin en kuzey noktasını (İnceburun) barındırır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Taş evleri ve 'Taş Mektep' kültürüyle ünlü, 'leblebi' ile anılan İç Anadolu ilimiz hangisidir?",
+  "secenekler": [
+   "Kırşehir",
+   "Niğde",
+   "Yozgat",
+   "Çorum"
+  ],
+  "dogru": 3,
+  "aciklama": "Çorum, leblebisiyle ünlüdür.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sümela Manastırı hangi ilimizdeki vadide, kayalara oyulmuştur?",
+  "secenekler": [
+   "Trabzon",
+   "Gümüşhane",
+   "Rize",
+   "Giresun"
+  ],
+  "dogru": 0,
+  "aciklama": "Sümela Manastırı, Trabzon'da sarp bir kayalığa kuruludur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin ikinci büyük gölü olan tatlı su gölü hangisidir?",
+  "secenekler": [
+   "Beyşehir Gölü",
+   "Burdur Gölü",
+   "İznik Gölü",
+   "Tuz Gölü"
+  ],
+  "dogru": 3,
+  "aciklama": "Tuz Gölü yüzölçümüyle Türkiye'nin ikinci büyük gölüdür (tuzlu).",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kars yöresine özgü, ağır tempolu ve ciddi duruşuyla bilinen halk oyunu hangisidir?",
+  "secenekler": [
+   "Halay",
+   "Bar",
+   "Horon",
+   "Zeybek"
+  ],
+  "dogru": 1,
+  "aciklama": "'Bar', Kars ve Doğu Anadolu yöresinin karakteristik halk oyunudur.",
+  "konu": "Halk oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ege yöresine özgü, efe kültürüyle anılan ağırbaşlı halk oyunu hangisidir?",
+  "secenekler": [
+   "Bar",
+   "Kaşık oyunu",
+   "Zeybek",
+   "Horon"
+  ],
+  "dogru": 2,
+  "aciklama": "Zeybek, Ege Bölgesi'nin efe geleneğiyle özdeşleşmiş oyundur.",
+  "konu": "Halk oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kemeraltı Çarşısı ve Saat Kulesi hangi şehrimizdedir?",
+  "secenekler": [
+   "Adana",
+   "Bursa",
+   "İzmir",
+   "Mersin"
+  ],
+  "dogru": 2,
+  "aciklama": "Tarihi Kemeraltı ve Konak Saat Kulesi İzmir'dedir.",
+  "konu": "Şehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İpek ve kaplıcalarıyla, ayrıca 'İskender kebap' ile anılan Marmara şehrimiz hangisidir?",
+  "secenekler": [
+   "Çanakkale",
+   "Tekirdağ",
+   "Balıkesir",
+   "Bursa"
+  ],
+  "dogru": 3,
+  "aciklama": "Bursa, ipeği, kaplıcaları ve İskender kebabıyla ünlüdür.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin en batı ucundaki il hangisidir?",
+  "secenekler": [
+   "Kırklareli",
+   "Edirne",
+   "Tekirdağ",
+   "Çanakkale"
+  ],
+  "dogru": 1,
+  "aciklama": "Edirne, Türkiye'nin en batı noktasını barındırır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Her yıl Kırkpınar Yağlı Güreşleri hangi ilimizde düzenlenir?",
+  "secenekler": [
+   "Edirne",
+   "Kocaeli",
+   "Bursa",
+   "Sakarya"
+  ],
+  "dogru": 0,
+  "aciklama": "Tarihi Kırkpınar Yağlı Güreşleri Edirne'de yapılır.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fırat ve Dicle nehirleri hangi bölgemizden geçerek bereketli ovalar oluşturur?",
+  "secenekler": [
+   "Ege",
+   "Güneydoğu Anadolu",
+   "Karadeniz",
+   "Marmara"
+  ],
+  "dogru": 1,
+  "aciklama": "Fırat ve Dicle, Güneydoğu Anadolu'dan geçer.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyaca ünlü 'Ölüdeniz' koyu hangi ilimizdedir?",
+  "secenekler": [
+   "Aydın",
+   "Antalya",
+   "Muğla",
+   "İzmir"
+  ],
+  "dogru": 2,
+  "aciklama": "Ölüdeniz, Muğla'nın Fethiye ilçesindedir.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ani Harabeleri ve kaz etiyle ünlü, Doğu Anadolu'nun soğuk ilimiz hangisidir?",
+  "secenekler": [
+   "Kars",
+   "Iğdır",
+   "Ardahan",
+   "Erzurum"
+  ],
+  "dogru": 0,
+  "aciklama": "Kars, tarihi Ani Harabeleri ve kaz yemekleriyle bilinir.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de kaplıca ve termal turizmiyle öne çıkan, 'Karahayıt' ve 'Sarıkız' ile de anılan ilimiz hangisidir? (travertenlerle aynı il)",
+  "secenekler": [
+   "Denizli",
+   "Kütahya",
+   "Yalova",
+   "Afyonkarahisar"
+  ],
+  "dogru": 0,
+  "aciklama": "Denizli, Pamukkale travertenleri ve termal kaynaklarıyla ünlüdür.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk kahvesi geleneğinde fincan yanında ikram edilen tatlı ne olur genelde?",
+  "secenekler": [
+   "Helva",
+   "Lokum",
+   "Künefe",
+   "Baklava"
+  ],
+  "dogru": 1,
+  "aciklama": "Türk kahvesi yanında geleneksel olarak lokum ikram edilir.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin en derin gölü olarak bilinen, Burdur'daki krater benzeri göl hangisidir?",
+  "secenekler": [
+   "Eğirdir Gölü",
+   "Kovada Gölü",
+   "Salda Gölü",
+   "Acıgöl"
+  ],
+  "dogru": 2,
+  "aciklama": "Salda Gölü, berrak suları ve derinliğiyle bilinen Burdur gölüdür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mardin'de taş işçiliğiyle ünlü, tarihi mimarisiyle korunan kadim şehir dokusu neyle öne çıkar?",
+  "secenekler": [
+   "Buz mağaraları",
+   "Taş evleri ve dar sokakları",
+   "Ahşap yalıları",
+   "Volkanik kumsalları"
+  ],
+  "dogru": 1,
+  "aciklama": "Mardin, sarı taştan evleri ve tarihi dokusuyla tanınır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Karadeniz yaylalarında, özellikle Rize'de düzenlenen geleneksel yayla şenliklerinde çalınan üflemeli çalgı hangisidir?",
+  "secenekler": [
+   "Bağlama",
+   "Zurna",
+   "Tulum",
+   "Kaval"
+  ],
+  "dogru": 2,
+  "aciklama": "Tulum, Doğu Karadeniz'in karakteristik üflemeli çalgısıdır.",
+  "konu": "Kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin yüzölçümü bakımından en büyük ili hangisidir?",
+  "secenekler": [
+   "Ankara",
+   "Erzurum",
+   "Konya",
+   "Sivas"
+  ],
+  "dogru": 2,
+  "aciklama": "Konya, yüzölçümü bakımından Türkiye'nin en büyük ilidir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hititlerin başkenti Hattuşa hangi ilimizin sınırları içindedir?",
+  "secenekler": [
+   "Yozgat",
+   "Çorum",
+   "Amasya",
+   "Kırıkkale"
+  ],
+  "dogru": 1,
+  "aciklama": "Hattuşa, Çorum'un Boğazkale ilçesindedir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin en güneydeki ili hangisidir?",
+  "secenekler": [
+   "Kilis",
+   "Gaziantep",
+   "Mersin",
+   "Hatay"
+  ],
+  "dogru": 3,
+  "aciklama": "Hatay, Türkiye'nin en güney noktasını barındırır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Gaziantep mutfağına özgü, Antep fıstığıyla yapılan, tel tel peynirli meşhur tatlı hangisidir?",
+  "secenekler": [
+   "Künefe",
+   "Burma kadayıf",
+   "Kazandibi",
+   "Katmer"
+  ],
+  "dogru": 3,
+  "aciklama": "Katmer, Antep fıstığı ve kaymakla yapılan Gaziantep tatlısıdır.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Doğu Anadolu'da, sönmüş bir yanardağın ağzında oluşan ve dünyanın büyük krater göllerinden sayılan göl hangisidir?",
+  "secenekler": [
+   "Çıldır Gölü",
+   "Hazar Gölü",
+   "Van Gölü",
+   "Nemrut Krater Gölü"
+  ],
+  "dogru": 3,
+  "aciklama": "Bitlis'teki Nemrut Krater Gölü, dünyanın büyük krater göllerindendir.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kapadokya bölgesinde, yeraltına oyulmuş çok katlı antik yerleşimlere ne ad verilir?",
+  "secenekler": [
+   "Hanlar",
+   "Höyükler",
+   "Yeraltı şehirleri",
+   "Kümbetler"
+  ],
+  "dogru": 2,
+  "aciklama": "Derinkuyu ve Kaymaklı gibi yeraltı şehirleri Kapadokya'nın simgelerindendir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Osmanlı'ya başkentlik yapmış, 'Yeşil Bursa' öncesinde de payitaht olan ilk Osmanlı başkenti neresidir?",
+  "secenekler": [
+   "Söğüt/Bursa",
+   "Amasya",
+   "Edirne",
+   "Konya"
+  ],
+  "dogru": 0,
+  "aciklama": "Osmanlı Devleti'nin ilk merkezleri Söğüt ve ardından Bursa olmuştur.",
+  "konu": "Tarih"
+ }
+]

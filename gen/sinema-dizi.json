@@ -1,0 +1,704 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "'Titanic' filminde başrol çiftini canlandıran oyuncular kimlerdir?",
+  "secenekler": [
+   "Leonardo DiCaprio ve Kate Winslet",
+   "Tom Cruise ve Nicole Kidman",
+   "Johnny Depp ve Keira Knightley",
+   "Brad Pitt ve Angelina Jolie"
+  ],
+  "dogru": 0,
+  "aciklama": "1997 yapımı Titanic'te Jack ve Rose'u Leonardo DiCaprio ile Kate Winslet oynadı.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hababam Sınıfı' filmlerinde 'Mahmut Hoca' karakterini kim canlandırmıştır?",
+  "secenekler": [
+   "Kemal Sunal",
+   "Münir Özkul",
+   "Şener Şen",
+   "Adile Naşit"
+  ],
+  "dogru": 1,
+  "aciklama": "Mahmut Hoca'yı usta oyuncu Münir Özkul canlandırmıştır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi bir Star Wars karakteridir?",
+  "secenekler": [
+   "Neo",
+   "Frodo",
+   "Darth Vader",
+   "Gandalf"
+  ],
+  "dogru": 2,
+  "aciklama": "Darth Vader, Star Wars serisinin ikonik kötü karakteridir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kemal Sunal' en çok hangi tür filmlerle tanınır?",
+  "secenekler": [
+   "Bilim kurgu",
+   "Belgesel",
+   "Korku",
+   "Komedi"
+  ],
+  "dogru": 3,
+  "aciklama": "Kemal Sunal, Türk sinemasının en sevilen komedi oyuncularındandır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Harry Potter' serisinde Harry'nin okuduğu büyücülük okulunun adı nedir?",
+  "secenekler": [
+   "Hogwarts",
+   "Durmstrang",
+   "Beauxbatons",
+   "Narnia"
+  ],
+  "dogru": 0,
+  "aciklama": "Harry Potter, Hogwarts Cadılık ve Büyücülük Okulu'nda eğitim görür.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'The Lion King' (Aslan Kral) hangi hayvanın hikâyesini anlatır?",
+  "secenekler": [
+   "Fil",
+   "Aslan",
+   "Kaplan",
+   "Zebra"
+  ],
+  "dogru": 1,
+  "aciklama": "Film, genç aslan Simba'nın büyüme ve kral olma yolculuğunu anlatır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Recep İvedik' karakterini canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Yılmaz Erdoğan",
+   "Cem Yılmaz",
+   "Şahan Gökbakar",
+   "Ata Demirer"
+  ],
+  "dogru": 2,
+  "aciklama": "Recep İvedik karakterini Şahan Gökbakar oynamaktadır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Jurassic Park' filminde hangi canlılar başroldedir?",
+  "secenekler": [
+   "Köpekbalıkları",
+   "Uzaylılar",
+   "Robotlar",
+   "Dinozorlar"
+  ],
+  "dogru": 3,
+  "aciklama": "Jurassic Park, klonlanmış dinozorların yaşadığı bir tema parkını konu alır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'The Matrix' filminin başrol oyuncusu kimdir?",
+  "secenekler": [
+   "Keanu Reeves",
+   "Will Smith",
+   "Matt Damon",
+   "Tom Hanks"
+  ],
+  "dogru": 0,
+  "aciklama": "Neo karakterini Keanu Reeves canlandırmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi Marvel süper kahramanıdır?",
+  "secenekler": [
+   "Batman",
+   "Örümcek Adam",
+   "Süpermen",
+   "Aquaman"
+  ],
+  "dogru": 1,
+  "aciklama": "Örümcek Adam (Spider-Man) bir Marvel karakteridir; diğerleri DC'ye aittir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çalıkuşu' hangi yazarın romanından uyarlanan ünlü bir dizidir?",
+  "secenekler": [
+   "Orhan Pamuk",
+   "Halide Edib",
+   "Reşat Nuri Güntekin",
+   "Yaşar Kemal"
+  ],
+  "dogru": 2,
+  "aciklama": "Çalıkuşu, Reşat Nuri Güntekin'in aynı adlı romanından uyarlanmıştır.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Forrest Gump' filminde başrolü kim oynamıştır?",
+  "secenekler": [
+   "Robert De Niro",
+   "Al Pacino",
+   "Harrison Ford",
+   "Tom Hanks"
+  ],
+  "dogru": 3,
+  "aciklama": "Forrest Gump karakterini Tom Hanks canlandırmış ve Oscar kazanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Game of Thrones' dizisi hangi yazarın kitap serisinden uyarlanmıştır?",
+  "secenekler": [
+   "George R.R. Martin",
+   "J.K. Rowling",
+   "Stephen King",
+   "J.R.R. Tolkien"
+  ],
+  "dogru": 0,
+  "aciklama": "Dizi, George R.R. Martin'in 'Buz ve Ateşin Şarkısı' serisinden uyarlanmıştır.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Avatar' (2009) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Steven Spielberg",
+   "James Cameron",
+   "Christopher Nolan",
+   "Ridley Scott"
+  ],
+  "dogru": 1,
+  "aciklama": "Avatar'ın yönetmeni, Titanic'i de çeken James Cameron'dır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kurtlar Vadisi' dizisinin başkahramanının adı nedir?",
+  "secenekler": [
+   "Süleyman Çakır",
+   "Aslan Akbey",
+   "Polat Alemdar",
+   "Memati"
+  ],
+  "dogru": 2,
+  "aciklama": "Dizinin başkahramanı Polat Alemdar'dır.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Frozen' (Karlar Ülkesi) filminde Elsa'nın gücü nedir?",
+  "secenekler": [
+   "Görünmez olmak",
+   "Ateş yakmak",
+   "Uçmak",
+   "Buz ve kar yaratmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Elsa dokunduğu her şeyi buza çevirebilen bir güce sahiptir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Breaking Bad' dizisinin başkarakteri Walter White'ın mesleği neydi?",
+  "secenekler": [
+   "Kimya öğretmeni",
+   "Avukat",
+   "Polis",
+   "Doktor"
+  ],
+  "dogru": 0,
+  "aciklama": "Walter White bir lise kimya öğretmeniyken uyuşturucu üretimine başlar.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Şöhret' (Fame) gibi filmlerde sıkça geçen 'oyuncunun kamera karşısında rol yapması' sanatına ne denir?",
+  "secenekler": [
+   "Senaryo",
+   "Oyunculuk",
+   "Kurgu",
+   "Montaj"
+  ],
+  "dogru": 1,
+  "aciklama": "Kamera önünde karakteri canlandırma sanatına oyunculuk denir.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir filmin çekimlerini yöneten ve genel sorumluluğu taşıyan kişiye ne denir?",
+  "secenekler": [
+   "Oyuncu",
+   "Yapımcı",
+   "Yönetmen",
+   "Senarist"
+  ],
+  "dogru": 2,
+  "aciklama": "Filmin sanatsal yönetiminden yönetmen sorumludur.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Pirates of the Caribbean' serisinde Jack Sparrow karakterini kim oynar?",
+  "secenekler": [
+   "Russell Crowe",
+   "Colin Farrell",
+   "Orlando Bloom",
+   "Johnny Depp"
+  ],
+  "dogru": 3,
+  "aciklama": "Kaptan Jack Sparrow'u Johnny Depp canlandırmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Godfather' (Baba) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Francis Ford Coppola",
+   "Stanley Kubrick",
+   "Sidney Lumet",
+   "Martin Scorsese"
+  ],
+  "dogru": 0,
+  "aciklama": "Baba üçlemesinin yönetmeni Francis Ford Coppola'dır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yol' filmiyle 1982'de Cannes'da Altın Palmiye kazanan yönetmen kimdir?",
+  "secenekler": [
+   "Atıf Yılmaz",
+   "Yılmaz Güney",
+   "Metin Erksan",
+   "Ömer Lütfi Akad"
+  ],
+  "dogru": 1,
+  "aciklama": "Yılmaz Güney'in senaryosunu yazdığı 'Yol', Altın Palmiye'yi kazandı.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Pulp Fiction' ve 'Kill Bill' filmlerinin yönetmeni kimdir?",
+  "secenekler": [
+   "Paul Thomas Anderson",
+   "Wes Anderson",
+   "Quentin Tarantino",
+   "David Fincher"
+  ],
+  "dogru": 2,
+  "aciklama": "Her iki film de Quentin Tarantino imzasını taşır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Inception' ve 'Interstellar' filmlerinin ortak yönetmeni kimdir?",
+  "secenekler": [
+   "Ridley Scott",
+   "James Cameron",
+   "Denis Villeneuve",
+   "Christopher Nolan"
+  ],
+  "dogru": 3,
+  "aciklama": "Her iki filmin de yönetmeni Christopher Nolan'dır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşkıya' (1996) filminde Baran karakterini kim canlandırmıştır?",
+  "secenekler": [
+   "Şener Şen",
+   "Uğur Yücel",
+   "Tarık Akan",
+   "Kadir İnanır"
+  ],
+  "dogru": 0,
+  "aciklama": "Yavuz Turgul'un yönettiği Eşkıya'da Baran'ı Şener Şen oynamıştır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Silence of the Lambs' filminde Hannibal Lecter'ı kim canlandırmıştır?",
+  "secenekler": [
+   "Jack Nicholson",
+   "Anthony Hopkins",
+   "Gary Oldman",
+   "Kevin Spacey"
+  ],
+  "dogru": 1,
+  "aciklama": "Anthony Hopkins bu rolüyle Oscar kazanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Friends' dizisinde Ross'un kız kardeşi olan karakterin adı nedir?",
+  "secenekler": [
+   "Janice",
+   "Rachel",
+   "Monica",
+   "Phoebe"
+  ],
+  "dogru": 2,
+  "aciklama": "Monica Geller, Ross'un kız kardeşidir.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gladiator' (2000) filminde Maximus karakterini kim oynamıştır?",
+  "secenekler": [
+   "Mel Gibson",
+   "Brad Pitt",
+   "Gerard Butler",
+   "Russell Crowe"
+  ],
+  "dogru": 3,
+  "aciklama": "Russell Crowe bu rolüyle En İyi Erkek Oyuncu Oscar'ını kazanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Selvi Boylum Al Yazmalım' filminin unutulmaz 'sevgi' temalı repliğiyle anılan yönetmeni kimdir?",
+  "secenekler": [
+   "Atıf Yılmaz",
+   "Ömer Kavur",
+   "Zeki Demirkubuz",
+   "Nuri Bilge Ceylan"
+  ],
+  "dogru": 0,
+  "aciklama": "Film, Atıf Yılmaz tarafından yönetilmiştir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Lord of the Rings' üçlemesinin yönetmeni kimdir?",
+  "secenekler": [
+   "Sam Raimi",
+   "Peter Jackson",
+   "Guillermo del Toro",
+   "Tim Burton"
+  ],
+  "dogru": 1,
+  "aciklama": "Yüzüklerin Efendisi üçlemesini Peter Jackson yönetmiştir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Dark Knight' filminde Joker'i canlandırıp ölümünden sonra Oscar kazanan oyuncu kimdir?",
+  "secenekler": [
+   "Jack Nicholson",
+   "Jared Leto",
+   "Heath Ledger",
+   "Joaquin Phoenix"
+  ],
+  "dogru": 2,
+  "aciklama": "Heath Ledger, Joker rolüyle ölümünden sonra En İyi Yardımcı Erkek Oyuncu Oscar'ı aldı.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Stranger Things' dizisi hangi ülkede, hangi onlarca yılda geçer?",
+  "secenekler": [
+   "1990'lar İngiltere",
+   "1970'ler Fransa",
+   "2000'ler Kanada",
+   "1980'ler ABD"
+  ],
+  "dogru": 3,
+  "aciklama": "Dizi 1980'ler Amerika'sında, kurgusal Hawkins kasabasında geçer.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Schindler's List' (Schindler'in Listesi) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Steven Spielberg",
+   "Roman Polanski",
+   "Oliver Stone",
+   "Clint Eastwood"
+  ],
+  "dogru": 0,
+  "aciklama": "Film Steven Spielberg tarafından yönetilmiş ve En İyi Film Oscar'ını kazanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Muhsin Bey' ve 'Züğürt Ağa' gibi filmlerle tanınan usta oyuncu kimdir?",
+  "secenekler": [
+   "Tarık Akan",
+   "Şener Şen",
+   "Kadir İnanır",
+   "İlyas Salman"
+  ],
+  "dogru": 1,
+  "aciklama": "Her iki filmin de başrolünde Şener Şen yer alır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Breaking Bad'in devam/ön dizisi niteliğindeki yapımın adı nedir?",
+  "secenekler": [
+   "Narcos",
+   "Fargo",
+   "Better Call Saul",
+   "Ozark"
+  ],
+  "dogru": 2,
+  "aciklama": "Better Call Saul, avukat Saul Goodman'ı anlatan bir ön dizidir.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Shawshank Redemption' (Esaretin Bedeli) hangi yazarın eserinden uyarlanmıştır?",
+  "secenekler": [
+   "John Grisham",
+   "Dan Brown",
+   "Michael Crichton",
+   "Stephen King"
+  ],
+  "dogru": 3,
+  "aciklama": "Film, Stephen King'in bir novellasından uyarlanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Avengers' filmlerinde Iron Man karakterini kim canlandırmıştır?",
+  "secenekler": [
+   "Robert Downey Jr.",
+   "Chris Hemsworth",
+   "Mark Ruffalo",
+   "Chris Evans"
+  ],
+  "dogru": 0,
+  "aciklama": "Tony Stark/Iron Man'i Robert Downey Jr. canlandırmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Vizontele' filminin yönetmenlerinden ve başrol oyuncularından biri olan kişi kimdir?",
+  "secenekler": [
+   "Cem Yılmaz",
+   "Yılmaz Erdoğan",
+   "Ata Demirer",
+   "Şahan Gökbakar"
+  ],
+  "dogru": 1,
+  "aciklama": "Vizontele'yi Yılmaz Erdoğan yönetmiş ve başrolde oynamıştır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Office' dizisinin ABD versiyonunda Michael Scott'ı kim canlandırmıştır?",
+  "secenekler": [
+   "John Krasinski",
+   "Ed Helms",
+   "Steve Carell",
+   "Rainn Wilson"
+  ],
+  "dogru": 2,
+  "aciklama": "Patron Michael Scott rolünü Steve Carell üstlenmiştir.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir sahnenin birden fazla kez çekilen her denemesine İngilizce ne denir?",
+  "secenekler": [
+   "Cut",
+   "Frame",
+   "Scene",
+   "Take"
+  ],
+  "dogru": 3,
+  "aciklama": "Her çekim denemesine 'take' denir.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Parasite' (Parazit) ile 2020'de En İyi Film Oscar'ını kazanan yönetmen kimdir?",
+  "secenekler": [
+   "Bong Joon-ho",
+   "Park Chan-wook",
+   "Hirokazu Koreeda",
+   "Wong Kar-wai"
+  ],
+  "dogru": 0,
+  "aciklama": "Güney Koreli yönetmen Bong Joon-ho tarih yazmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Cennet Sineması' (Nuovo Cinema Paradiso) hangi ülkenin filmidir?",
+  "secenekler": [
+   "Yunanistan",
+   "İtalya",
+   "Fransa",
+   "İspanya"
+  ],
+  "dogru": 1,
+  "aciklama": "Giuseppe Tornatore'nin yönettiği film bir İtalyan yapımıdır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sherlock' dizisinde Sherlock Holmes'u kim canlandırmıştır?",
+  "secenekler": [
+   "Tom Hiddleston",
+   "Hugh Laurie",
+   "Benedict Cumberbatch",
+   "Martin Freeman"
+  ],
+  "dogru": 2,
+  "aciklama": "Modern uyarlamada Sherlock'u Benedict Cumberbatch oynar.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kibar Feyzo' ve 'Şaban' tiplemeleriyle anılan oyuncu kimdir?",
+  "secenekler": [
+   "İlyas Salman",
+   "Münir Özkul",
+   "Zeki Alasya",
+   "Kemal Sunal"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu ikonik tiplemeler Kemal Sunal'a aittir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'La La Land' filminde başrolleri kim paylaşmıştır?",
+  "secenekler": [
+   "Ryan Gosling ve Emma Stone",
+   "Bradley Cooper ve Lady Gaga",
+   "Ryan Reynolds ve Blake Lively",
+   "Timothée Chalamet ve Saoirse Ronan"
+  ],
+  "dogru": 0,
+  "aciklama": "Filmde Ryan Gosling ve Emma Stone başroldeydi.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Casablanca' (1942) filminin ünlü repliği hangisidir?",
+  "secenekler": [
+   "Here's Johnny",
+   "Here's looking at you, kid",
+   "I'll be back",
+   "May the Force be with you"
+  ],
+  "dogru": 1,
+  "aciklama": "'Here's looking at you, kid' Casablanca'nın en bilinen repliğidir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Üç Maymun' filmiyle 2008 Cannes'da En İyi Yönetmen ödülünü kazanan Türk yönetmen kimdir?",
+  "secenekler": [
+   "Reha Erdem",
+   "Semih Kaplanoğlu",
+   "Nuri Bilge Ceylan",
+   "Zeki Demirkubuz"
+  ],
+  "dogru": 2,
+  "aciklama": "Nuri Bilge Ceylan bu filmle En İyi Yönetmen ödülünü almıştır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İlk 'En İyi Film' Oscar'ını (1929) kazanan film hangisidir?",
+  "secenekler": [
+   "Sunrise",
+   "The Jazz Singer",
+   "Metropolis",
+   "Wings"
+  ],
+  "dogru": 3,
+  "aciklama": "İlk Akademi Ödülü'nde En İyi Film 'Wings' oldu.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Bal' filmiyle 2010 Berlin Film Festivali'nde Altın Ayı kazanan yönetmen kimdir?",
+  "secenekler": [
+   "Semih Kaplanoğlu",
+   "Nuri Bilge Ceylan",
+   "Fatih Akın",
+   "Yeşim Ustaoğlu"
+  ],
+  "dogru": 0,
+  "aciklama": "Semih Kaplanoğlu, 'Bal' ile Altın Ayı'yı kazandı.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Citizen Kane' filminde gizemli kalan son söz hangisidir?",
+  "secenekler": [
+   "Adieu",
+   "Rosebud",
+   "Nevermore",
+   "Goodbye"
+  ],
+  "dogru": 1,
+  "aciklama": "Charles Foster Kane'in son sözü 'Rosebud' idi.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Duvara Karşı' (Gegen die Wand) filmiyle Altın Ayı kazanan Türk kökenli yönetmen kimdir?",
+  "secenekler": [
+   "Kutluğ Ataman",
+   "Derviş Zaim",
+   "Fatih Akın",
+   "Ferzan Özpetek"
+  ],
+  "dogru": 2,
+  "aciklama": "Alman-Türk yönetmen Fatih Akın 2004'te Altın Ayı'yı kazandı.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Walt Disney dışında, en çok Oscar kazanan kişiler arasında anılan efsanevi besteci 'Star Wars' ve 'Jaws' müzikleriyle ünlüdür. Kimdir?",
+  "secenekler": [
+   "Ennio Morricone",
+   "Howard Shore",
+   "Hans Zimmer",
+   "John Williams"
+  ],
+  "dogru": 3,
+  "aciklama": "John Williams, bu ikonik film müziklerinin bestecisidir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'The Usual Suspects' filmindeki ünlü gizemli karakter 'Keyser Söze' ile ilgili sürpriz finaliyle tanınır. Filmin ödüllü senaristi kimdir?",
+  "secenekler": [
+   "Christopher McQuarrie",
+   "Aaron Sorkin",
+   "Charlie Kaufman",
+   "David Mamet"
+  ],
+  "dogru": 0,
+  "aciklama": "Senaryosuyla Oscar kazanan isim Christopher McQuarrie'dir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yeşilçam'da 'Sultan' lakabıyla anılan ünlü kadın oyuncu kimdir?",
+  "secenekler": [
+   "Filiz Akın",
+   "Türkan Şoray",
+   "Fatma Girik",
+   "Hülya Koçyiğit"
+  ],
+  "dogru": 1,
+  "aciklama": "Türkan Şoray, 'Sultan' lakabıyla tanınır.",
+  "konu": "Türk sineması"
+ }
+]

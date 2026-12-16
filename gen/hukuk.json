@@ -1,0 +1,652 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Bir mahkemede sanığı savunan, onun haklarını koruyan kişiye ne ad verilir?",
+  "secenekler": [
+   "Avukat",
+   "Katip",
+   "Hakim",
+   "Savcı"
+  ],
+  "dogru": 0,
+  "aciklama": "Avukat, müvekkilini mahkemede temsil edip savunan hukukçudur.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mahkemede davayı yöneten ve karar veren kişi kimdir?",
+  "secenekler": [
+   "Tanık",
+   "Savcı",
+   "Bilirkişi",
+   "Hakim"
+  ],
+  "dogru": 3,
+  "aciklama": "Hakim, davayı yürütür ve nihai kararı verir.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kamu adına suçu soruşturan ve iddia makamını temsil eden kişi kimdir?",
+  "secenekler": [
+   "Noter",
+   "Avukat",
+   "Savcı",
+   "Mübaşir"
+  ],
+  "dogru": 2,
+  "aciklama": "Savcı, kamu adına suçları soruşturur ve iddia makamını temsil eder.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir olayı gördüğü veya bildiği için mahkemede ifade veren kişiye ne denir?",
+  "secenekler": [
+   "Zanlı",
+   "Bilirkişi",
+   "Hakim",
+   "Tanık"
+  ],
+  "dogru": 3,
+  "aciklama": "Tanık, bildiği olaylar hakkında mahkemeye ifade veren kişidir.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir devletin temel kurallarını belirleyen en üst hukuk belgesine ne denir?",
+  "secenekler": [
+   "Yönetmelik",
+   "Tüzük",
+   "Anayasa",
+   "Genelge"
+  ],
+  "dogru": 2,
+  "aciklama": "Anayasa, bir devletin en üstün ve temel hukuk metnidir.",
+  "konu": "Anayasa"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuvvetler ayrılığı ilkesinde yasama organı neyi yapar?",
+  "secenekler": [
+   "Kanun yapar",
+   "Kanunu uygular",
+   "Suçluyu yakalar",
+   "Kanunu yorumlar"
+  ],
+  "dogru": 0,
+  "aciklama": "Yasama organı kanun yapma yetkisine sahiptir.",
+  "konu": "Kuvvetler ayrılığı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de yasama yetkisi hangi organa aittir?",
+  "secenekler": [
+   "Cumhurbaşkanı",
+   "Danıştay",
+   "Yargıtay",
+   "TBMM"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkiye Büyük Millet Meclisi yasama yetkisini kullanır.",
+  "konu": "Kuvvetler ayrılığı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi bir temel hak ve özgürlüktür?",
+  "secenekler": [
+   "Düşünce ve ifade özgürlüğü",
+   "Vergi kaçırma",
+   "Kaçak yapı",
+   "Trafik kuralını ihlal"
+  ],
+  "dogru": 0,
+  "aciklama": "Düşünce ve ifade özgürlüğü anayasal temel bir haktır.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İki kişinin karşılıklı irade beyanıyla kurduğu hukuki işleme ne denir?",
+  "secenekler": [
+   "Sözleşme",
+   "İhtar",
+   "Tebligat",
+   "Ceza"
+  ],
+  "dogru": 0,
+  "aciklama": "Sözleşme, tarafların karşılıklı ve uygun irade beyanıyla kurulur.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tapu, nüfus gibi resmi belgeleri düzenleyip onaylayan hukukçuya ne denir?",
+  "secenekler": [
+   "Savcı",
+   "Noter",
+   "Hakim",
+   "Bilirkişi"
+  ],
+  "dogru": 1,
+  "aciklama": "Noter, belgeleri resmi olarak düzenleyen ve onaylayan kişidir.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Suçun kanıtlanmasına kadar kişinin suçsuz sayılması ilkesine ne denir?",
+  "secenekler": [
+   "Alenilik",
+   "Eşitlik",
+   "Masumiyet karinesi",
+   "Kanunilik"
+  ],
+  "dogru": 2,
+  "aciklama": "Masumiyet karinesi, suçluluk kanıtlanana dek herkesin masum sayılmasıdır.",
+  "konu": "Ceza hukuku ilkeleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir kişinin ölümünden sonra malvarlığının yakınlarına geçmesine ne denir?",
+  "secenekler": [
+   "Kira",
+   "Rehin",
+   "Miras",
+   "Vekalet"
+  ],
+  "dogru": 2,
+  "aciklama": "Miras, ölen kişinin malvarlığının mirasçılarına geçmesidir.",
+  "konu": "Miras hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir konuda uzmanlık bilgisiyle mahkemeye görüş bildiren kişiye ne denir?",
+  "secenekler": [
+   "Tanık",
+   "Mübaşir",
+   "Bilirkişi",
+   "Zabıt katibi"
+  ],
+  "dogru": 2,
+  "aciklama": "Bilirkişi, teknik konularda uzman görüşü sunar.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "18 yaşını doldurmuş kişi hukuken ne sayılır?",
+  "secenekler": [
+   "Ergin (reşit)",
+   "Kayyım",
+   "Küçük",
+   "Vasi"
+  ],
+  "dogru": 0,
+  "aciklama": "18 yaşını dolduran kişi ergin (reşit) kabul edilir.",
+  "konu": "Kişiler hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hukuka aykırı bir fiil nedeniyle açılan ve kişiler arası uyuşmazlığı çözen davaya genel olarak ne denir?",
+  "secenekler": [
+   "Hukuk davası",
+   "Seçim",
+   "Referandum",
+   "Askeri tatbikat"
+  ],
+  "dogru": 0,
+  "aciklama": "Hukuk davası, kişiler arası uyuşmazlıkların çözümü için açılır.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir kanunun nasıl uygulanacağını ayrıntılandıran, kanundan sonra gelen düzenlemeye ne denir?",
+  "secenekler": [
+   "Berat",
+   "Antlaşma",
+   "Yönetmelik",
+   "Anayasa"
+  ],
+  "dogru": 2,
+  "aciklama": "Yönetmelik, kanunların uygulanmasını ayrıntılandıran alt düzenlemedir.",
+  "konu": "Normlar hiyerarşisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mahkemede verilen karara karşı üst mahkemeye başvurmaya ne denir?",
+  "secenekler": [
+   "Celse",
+   "Tebligat",
+   "İmza",
+   "İtiraz/temyiz"
+  ],
+  "dogru": 3,
+  "aciklama": "Temyiz, kararın üst mahkemede denetlenmesi için yapılan başvurudur.",
+  "konu": "Yargılama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir davanın görüldüğü oturumların her birine ne denir?",
+  "secenekler": [
+   "Celse (duruşma)",
+   "Vasiyet",
+   "İcra",
+   "Tapu"
+  ],
+  "dogru": 0,
+  "aciklama": "Celse, mahkemenin davaya ilişkin her bir oturumudur.",
+  "konu": "Yargılama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Herkesin kanun önünde eşit olması ilkesine ne denir?",
+  "secenekler": [
+   "Zamanaşımı",
+   "Kanun önünde eşitlik",
+   "Gizlilik",
+   "Takas"
+  ],
+  "dogru": 1,
+  "aciklama": "Kanun önünde eşitlik, herkese eşit davranılmasını güvence altına alır.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir kişiyi yetkili kılarak onun adına işlem yapma yetkisi vermeye ne denir?",
+  "secenekler": [
+   "Haciz",
+   "İflas",
+   "Şikayet",
+   "Vekalet"
+  ],
+  "dogru": 3,
+  "aciklama": "Vekalet, bir kişiye başkası adına işlem yapma yetkisi verir.",
+  "konu": "Borçlar hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Latince 'in dubio pro reo' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Kanun geriye yürümez",
+   "Söz uçar yazı kalır",
+   "Herkes kanunu bilmekle yükümlüdür",
+   "Şüpheden sanık yararlanır"
+  ],
+  "dogru": 3,
+  "aciklama": "'In dubio pro reo', şüphe durumunda sanık lehine karar verilmesidir.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Pacta sunt servanda' ilkesi neyi ifade eder?",
+  "secenekler": [
+   "Suç kişiseldir",
+   "Devlet yargılanamaz",
+   "Sözleşmelere uyulmalıdır",
+   "Kanun açıktır"
+  ],
+  "dogru": 2,
+  "aciklama": "'Pacta sunt servanda', yapılan sözleşmelere bağlı kalınması ilkesidir.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de anayasaya aykırılık iddialarını inceleyen yüksek mahkeme hangisidir?",
+  "secenekler": [
+   "Yargıtay",
+   "Anayasa Mahkemesi",
+   "Danıştay",
+   "Sayıştay"
+  ],
+  "dogru": 1,
+  "aciklama": "Anayasa Mahkemesi, kanunların anayasaya uygunluğunu denetler.",
+  "konu": "Yüksek mahkemeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Adli yargıda hukuk ve ceza davalarının son inceleme (temyiz) mercii hangi yüksek mahkemedir?",
+  "secenekler": [
+   "Anayasa Mahkemesi",
+   "Uyuşmazlık Mahkemesi",
+   "Danıştay",
+   "Yargıtay"
+  ],
+  "dogru": 3,
+  "aciklama": "Yargıtay, adli yargının en yüksek temyiz merciidir.",
+  "konu": "Yüksek mahkemeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İdari davalara bakan ve idari yargının en yüksek mercii olan mahkeme hangisidir?",
+  "secenekler": [
+   "Yargıtay",
+   "Anayasa Mahkemesi",
+   "Sayıştay",
+   "Danıştay"
+  ],
+  "dogru": 3,
+  "aciklama": "Danıştay, idari yargının en yüksek mahkemesidir.",
+  "konu": "Yüksek mahkemeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Suç ve cezaların ancak kanunla konulabileceği ilkesine ne denir?",
+  "secenekler": [
+   "Kusur sorumluluğu",
+   "Sözleşme serbestisi",
+   "Suçta ve cezada kanunilik",
+   "İvedilik"
+  ],
+  "dogru": 2,
+  "aciklama": "Kanunilik ilkesi, suç ve cezaların yalnızca kanunla belirlenebileceğini söyler.",
+  "konu": "Ceza hukuku ilkeleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir alacağın tahsili için borçlunun malına el konulmasına ne denir?",
+  "secenekler": [
+   "İcap",
+   "Haciz",
+   "Vasiyet",
+   "Vekalet"
+  ],
+  "dogru": 1,
+  "aciklama": "Haciz, borcun ödenmesi için borçlunun mallarına el konulmasıdır.",
+  "konu": "İcra ve iflas"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de ceza davalarına ilk derecede bakan mahkemelerden biri hangisidir?",
+  "secenekler": [
+   "Sayıştay",
+   "Asliye Ceza Mahkemesi",
+   "Danıştay",
+   "Anayasa Mahkemesi"
+  ],
+  "dogru": 1,
+  "aciklama": "Asliye Ceza Mahkemesi, birçok ceza davasına ilk derecede bakar.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Boşanma, velayet, nafaka gibi davalara hangi mahkeme bakar?",
+  "secenekler": [
+   "Aile Mahkemesi",
+   "İş Mahkemesi",
+   "Ağır Ceza Mahkemesi",
+   "Vergi Mahkemesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Aile Mahkemeleri, aile hukukuna ilişkin uyuşmazlıklara bakar.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir hakkın kullanılması için kanunda belirtilen sürenin geçmesiyle hakkın istenemez hale gelmesine ne denir?",
+  "secenekler": [
+   "Tebligat",
+   "Zamanaşımı",
+   "Takas",
+   "İcap"
+  ],
+  "dogru": 1,
+  "aciklama": "Zamanaşımı, belli sürenin geçmesiyle hakkın talep edilemez olmasıdır.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir sözleşme teklifine 'icap' denirse, bu teklifin kabul edilmesine ne denir?",
+  "secenekler": [
+   "Kabul",
+   "Haciz",
+   "İhtar",
+   "Ret"
+  ],
+  "dogru": 0,
+  "aciklama": "Sözleşmede icabı karşılayan uygun irade beyanına kabul denir.",
+  "konu": "Borçlar hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de bir kişi en erken kaç yaşında milletvekili seçilebilir (2017 sonrası düzenleme)?",
+  "secenekler": [
+   "30",
+   "20",
+   "25",
+   "18"
+  ],
+  "dogru": 3,
+  "aciklama": "Anayasa değişikliğiyle milletvekili seçilme yaşı 18'e indirilmiştir.",
+  "konu": "Anayasa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Devletin temel organlarının birbirinden ayrılması ve birbirini denetlemesi ilkesine ne denir?",
+  "secenekler": [
+   "Kuvvetler ayrılığı",
+   "Hukuk devleti",
+   "Laiklik",
+   "Sosyal devlet"
+  ],
+  "dogru": 0,
+  "aciklama": "Kuvvetler ayrılığı; yasama, yürütme ve yargının ayrılmasıdır.",
+  "konu": "Kuvvetler ayrılığı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir kanunun yürürlüğe girmesi için genellikle nerede yayımlanması gerekir?",
+  "secenekler": [
+   "Belediye ilan tahtası",
+   "Günlük gazete",
+   "Resmi Gazete",
+   "Mahkeme panosu"
+  ],
+  "dogru": 2,
+  "aciklama": "Kanunlar Resmi Gazete'de yayımlanarak yürürlüğe girer.",
+  "konu": "Normlar hiyerarşisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Suçun sadece onu işleyeni bağlaması, başkasına sirayet etmemesi ilkesine ne denir?",
+  "secenekler": [
+   "Takas",
+   "Kıyas yasağı",
+   "Alenilik",
+   "Cezaların şahsiliği"
+  ],
+  "dogru": 3,
+  "aciklama": "Cezaların şahsiliği, cezanın yalnızca suçu işleyene verilmesidir.",
+  "konu": "Ceza hukuku ilkeleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir davada iddiasını ispatlamakla kim yükümlüdür (genel kural)?",
+  "secenekler": [
+   "Hakim",
+   "İddia eden",
+   "Tanık",
+   "Her zaman davalı"
+  ],
+  "dogru": 1,
+  "aciklama": "Genel kurala göre bir vakıayı iddia eden onu ispatlamakla yükümlüdür.",
+  "konu": "Yargılama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de yürütme yetkisi kime aittir (2018 sonrası sistem)?",
+  "secenekler": [
+   "TBMM Başkanı",
+   "Danıştay",
+   "Cumhurbaşkanı",
+   "Yargıtay"
+  ],
+  "dogru": 2,
+  "aciklama": "Cumhurbaşkanlığı sisteminde yürütme yetkisi Cumhurbaşkanı'ndadır.",
+  "konu": "Kuvvetler ayrılığı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İş ilişkisinden doğan uyuşmazlıklara hangi mahkeme bakar?",
+  "secenekler": [
+   "Ağır Ceza",
+   "İş Mahkemesi",
+   "Aile Mahkemesi",
+   "Vergi Mahkemesi"
+  ],
+  "dogru": 1,
+  "aciklama": "İş Mahkemeleri, işçi-işveren uyuşmazlıklarına bakar.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir kişinin mallarını ölümünden sonra kime bırakacağını belirten tek taraflı işleme ne denir?",
+  "secenekler": [
+   "Vasiyetname",
+   "Vekaletname",
+   "İhtarname",
+   "Kira sözleşmesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Vasiyetname, kişinin ölüme bağlı tasarrufudur.",
+  "konu": "Miras hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hukuk devletinde idarenin işlemlerinin yargı tarafından denetlenebilmesine ne denir?",
+  "secenekler": [
+   "Dokunulmazlık",
+   "Yargı denetimi",
+   "Takas",
+   "Zamanaşımı"
+  ],
+  "dogru": 1,
+  "aciklama": "Hukuk devletinde idarenin eylem ve işlemleri yargı denetimine tabidir.",
+  "konu": "Hukuk devleti"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Nulla poena sine lege' Latince deyimi neyi ifade eder?",
+  "secenekler": [
+   "Kimse kendi davasında hakim olamaz",
+   "Kanunsuz ceza olmaz",
+   "Şüpheden sanık yararlanır",
+   "Kanunsuz suç olmaz"
+  ],
+  "dogru": 1,
+  "aciklama": "'Nulla poena sine lege', kanunsuz ceza olmaz ilkesidir.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Res judicata' hukuk terimi neyi ifade eder?",
+  "secenekler": [
+   "Geçici tedbir",
+   "Delil yetersizliği",
+   "Tanık beyanı",
+   "Kesin hüküm"
+  ],
+  "dogru": 3,
+  "aciklama": "'Res judicata', kesinleşmiş ve bir daha tartışılamayacak hükmü ifade eder.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Nemo iudex in causa sua' ilkesi neyi anlatır?",
+  "secenekler": [
+   "Söz senettir",
+   "Kanun herkese açıktır",
+   "Kimse kendi davasında hakim olamaz",
+   "Suç kişiseldir"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu ilke, kimsenin kendi davasına hakimlik edemeyeceğini belirtir.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İki ayrı yargı kolu (adli-idari) arasındaki görev ve hüküm uyuşmazlıklarını çözen mahkeme hangisidir?",
+  "secenekler": [
+   "Sayıştay",
+   "Aile Mahkemesi",
+   "Uyuşmazlık Mahkemesi",
+   "Yargıtay"
+  ],
+  "dogru": 2,
+  "aciklama": "Uyuşmazlık Mahkemesi, yargı kolları arasındaki uyuşmazlıkları çözer.",
+  "konu": "Yüksek mahkemeler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kamu kurumlarının mali işlemlerini denetleyen yüksek denetim kurumu hangisidir?",
+  "secenekler": [
+   "Sayıştay",
+   "Yargıtay",
+   "Anayasa Mahkemesi",
+   "Danıştay"
+  ],
+  "dogru": 0,
+  "aciklama": "Sayıştay, kamu kaynaklarının kullanımını denetleyen yüksek kurumdur.",
+  "konu": "Yüksek mahkemeler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ceza hukukunda failin daha önce ortaya çıkmamış bir fiilini sonradan suç sayan kanunun uygulanamamasına ne denir?",
+  "secenekler": [
+   "Zamanaşımı",
+   "İvedilik",
+   "Takas",
+   "Kanunun geriye yürümezliği"
+  ],
+  "dogru": 3,
+  "aciklama": "Aleyhe ceza kanunu geriye yürümez; bu, hukuk güvenliği ilkesidir.",
+  "konu": "Ceza hukuku ilkeleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir borcun, karşılıklı ve aynı türden alacakla ortadan kaldırılmasına ne denir?",
+  "secenekler": [
+   "İcap",
+   "Takas",
+   "Tebliğ",
+   "Haciz"
+  ],
+  "dogru": 1,
+  "aciklama": "Takas, karşılıklı borçların belli ölçüde sona erdirilmesidir.",
+  "konu": "Borçlar hukuku"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Milletlerarası antlaşmalar Türk hukukunda hangi özelliğe sahiptir?",
+  "secenekler": [
+   "Yalnızca tavsiye niteliğindedir",
+   "Usulüne göre yürürlüğe konulanlar kanun hükmündedir",
+   "Hiçbir bağlayıcılığı yoktur",
+   "Anayasa'nın üstündedir her konuda"
+  ],
+  "dogru": 1,
+  "aciklama": "Anayasa'ya göre usulüne uygun yürürlüğe konulan antlaşmalar kanun hükmündedir.",
+  "konu": "Normlar hiyerarşisi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ağır cezalık suçlara bakan mahkemede kural olarak kaç hakim görev yapar?",
+  "secenekler": [
+   "Yedi hakim",
+   "Bir başkan ve iki üye (üç hakim)",
+   "Beş hakim",
+   "Tek hakim"
+  ],
+  "dogru": 1,
+  "aciklama": "Ağır Ceza Mahkemesi bir başkan ve iki üyeden oluşan heyetle çalışır.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kişinin temel hak ve özgürlükleri ihlal edildiğinde, iç hukuk yolları tükendikten sonra Anayasa Mahkemesi'ne yaptığı başvuruya ne denir?",
+  "secenekler": [
+   "Bireysel başvuru",
+   "İtiraz",
+   "Toplu dilekçe",
+   "Kanun teklifi"
+  ],
+  "dogru": 0,
+  "aciklama": "Bireysel başvuru, hak ihlallerinde Anayasa Mahkemesi'ne yapılan başvurudur.",
+  "konu": "Temel haklar"
+ }
+]

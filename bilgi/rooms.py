@@ -35,6 +35,8 @@ class Player:
     last_time: float = 999.0
     last_points: int = 0
     connected: bool = True
+    is_bot: bool = False
+    skill: float = 0.6   # bot: doğru bilme olasılığı tabanı
     # zarta
     fake: str = ""
     voted: int = -1
@@ -53,6 +55,7 @@ class Room:
     qids: list[int] = field(default_factory=list)
     idx: int = -1
     q_started: float = 0.0
+    cur_correct: int = 0       # bu soruda GÖSTERİLEN sıradaki doğru indeks (karışık)
     task: Optional[asyncio.Task] = None
     prev_ranks: dict = field(default_factory=dict)  # uid -> önceki sıra (delta için)
     empty_since: float = 0.0  # herkesin düştüğü an (grace süresi için)
@@ -86,6 +89,138 @@ class RoomManager:
     def get(self, code: str) -> Optional[Room]:
         return self.rooms.get(code.upper())
 
+    # ---------------- botlar ----------------
+    BOT_NAMES = ["Zeki Bot", "Bilgiç Banu", "Profesör Pat", "Hızlı Hasan", "Ukala Umut",
+                 "Çılgın Çiğdem", "Kurnaz Kerem", "Afacan Ayşe", "Deli Dumrul", "Megabyte Mert",
+                 "Terminatör Taner", "Fısıltı Feyza", "Blöfçü Burak", "Şanslı Şebnem", "Atmasyon Atıf",
+                 "Robo Rıza", "Dâhi Derya", "Palavra Pelin", "Keskin Kaya", "Düşün Dilara"]
+    BOT_AVATARS = ["🤖", "👾", "🦾", "🧠", "🐱‍💻", "🤡", "🎓", "🦉", "🐙", "🧙"]
+
+    def add_bot(self, room: Room) -> Optional["Player"]:
+        bots = [p for p in room.players.values() if p.is_bot]
+        if len(bots) >= 8 or len(room.players) >= 12:
+            return None
+        used = {p.nickname for p in room.players.values()}
+        names = [n for n in self.BOT_NAMES if n not in used] or self.BOT_NAMES
+        uid = min([p.uid for p in room.players.values() if p.is_bot] + [0]) - 1
+        bot = Player(uid=uid, nickname=random.choice(names),
+                     avatar=random.choice(self.BOT_AVATARS),
+                     is_bot=True, skill=round(random.uniform(0.45, 0.82), 2))
+        room.players[uid] = bot
+        return bot
+
+    def remove_bot(self, room: Room) -> bool:
+        bots = [p for p in room.players.values() if p.is_bot]
+        if not bots:
+            return False
+        victim = max(bots, key=lambda p: p.uid)  # en son eklenen (uid'si en büyük, 0'a yakın)
+        del room.players[victim.uid]
+        return True
+
+    def _bot_choice(self, correct: int, skill: float, difficulty: str) -> int:
+        """Bot doğru şıkkı seçer mi? Zorluğa göre ayarlı olasılık."""
+        adj = {"kolay": 0.12, "orta": 0.0, "zor": -0.15}.get(difficulty, 0.0)
+        p = max(0.1, min(0.95, skill + adj))
+        if random.random() < p:
+            return correct
+        return random.choice([i for i in range(4) if i != correct])
+
+    def _schedule_bot_answers(self, room: Room, idx: int, correct: int,
+                              difficulty: str, seconds: int) -> None:
+        for p in list(room.players.values()):
+            if not p.is_bot:
+                continue
+            delay = random.uniform(1.5, max(2.0, seconds - 2))
+            asyncio.create_task(self._bot_answer_later(room, p.uid, idx, correct, difficulty, delay))
+
+    async def _bot_answer_later(self, room: Room, uid: int, idx: int,
+                                correct: int, difficulty: str, delay: float) -> None:
+        try:
+            await asyncio.sleep(delay)
+            if room.state != "playing" or room.idx != idx:
+                return
+            p = room.players.get(uid)
+            if not p or p.answered:
+                return
+            await self.submit(room, uid, self._bot_choice(correct, p.skill, difficulty))
+        except asyncio.CancelledError:
+            pass
+        except Exception:  # noqa
+            pass
+
+    # --- zarta botları ---
+    _BOT_FILLERS = ["Bilmiyorum valla", "Mavi", "Patates", "Kırk iki", "Atmasyon",
+                    "Yok öyle bir şey", "Pes", "Hiçbiri", "Efsane", "Gizli"]
+
+    def _schedule_bot_fakes(self, room: Room, idx: int, realn: str, botpool: list) -> None:
+        for p in list(room.players.values()):
+            if not p.is_bot:
+                continue
+            delay = random.uniform(2.0, max(3.0, config.ZARTA_WRITE_SECONDS - 3))
+            asyncio.create_task(self._bot_fake_later(room, p.uid, idx, realn, botpool, delay))
+
+    async def _bot_fake_later(self, room: Room, uid: int, idx: int, realn: str,
+                              botpool: list, delay: float) -> None:
+        try:
+            await asyncio.sleep(delay)
+            if room.mode != "zarta" or room.z_phase != "write" or room.idx != idx:
+                return
+            p = room.players.get(uid)
+            if not p or p.fake:
+                return
+            cands = list(botpool) + self._BOT_FILLERS
+            random.shuffle(cands)
+            used = {pool._norm(pp.fake) for pp in room.players.values() if pp.fake}
+            for c in cands:
+                cn = pool._norm(c)
+                if not cn or cn == realn or cn in used:
+                    continue
+                p.fake = str(c)[:80]
+                break
+            if not p.fake:
+                return
+            act = [pp for pp in room.players.values() if pp.connected]
+            await self.broadcast(room, {"type": "z_progress", "phase": "write",
+                "count": sum(1 for pp in act if pp.fake), "total": len(act)})
+        except Exception:  # noqa
+            pass
+
+    def _schedule_bot_votes(self, room: Room, idx: int, real_oid: int) -> None:
+        for p in list(room.players.values()):
+            if not p.is_bot:
+                continue
+            delay = random.uniform(1.5, max(2.5, config.ZARTA_VOTE_SECONDS - 2))
+            asyncio.create_task(self._bot_vote_later(room, p.uid, idx, real_oid, delay))
+
+    async def _bot_vote_later(self, room: Room, uid: int, idx: int,
+                              real_oid: int, delay: float) -> None:
+        try:
+            await asyncio.sleep(delay)
+            if room.mode != "zarta" or room.z_phase != "vote" or room.idx != idx:
+                return
+            p = room.players.get(uid)
+            if not p or p.voted >= 0:
+                return
+            own = -1
+            for oid, us in room.z_owners.items():
+                if uid in us:
+                    own = oid
+                    break
+            choices = [o["id"] for o in room.z_options if o["id"] != own]
+            if not choices:
+                return
+            if random.random() < max(0.15, min(0.9, p.skill)) and real_oid in choices:
+                pick = real_oid
+            else:
+                wrong = [c for c in choices if c != real_oid] or choices
+                pick = random.choice(wrong)
+            p.voted = pick
+            act = [pp for pp in room.players.values() if pp.connected]
+            await self.broadcast(room, {"type": "z_progress", "phase": "vote",
+                "count": sum(1 for pp in act if pp.voted >= 0), "total": len(act)})
+        except Exception:  # noqa
+            pass
+
     async def broadcast(self, room: Room, msg: dict) -> None:
         dead = []
         for p in room.players.values():
@@ -112,7 +247,7 @@ class RoomManager:
             "count": room.count,
             "players": [
                 {"uid": p.uid, "nickname": p.nickname, "avatar": p.avatar,
-                 "score": p.score, "connected": p.connected}
+                 "score": p.score, "connected": p.connected, "is_bot": p.is_bot}
                 for p in room.players.values()
             ],
         }
@@ -126,7 +261,7 @@ class RoomManager:
             delta = (prev - rank) if prev is not None else 0  # + = yükseldi
             out.append({"uid": p.uid, "nickname": p.nickname, "avatar": p.avatar,
                         "score": p.score, "rank": rank, "delta": delta,
-                        "last_points": p.last_points})
+                        "last_points": p.last_points, "is_bot": p.is_bot})
         return out
 
     async def _prepare_questions(self, room: Room) -> list[int]:
@@ -181,6 +316,10 @@ class RoomManager:
                     p.last_correct = False
                     p.last_time = 999.0
                     p.last_points = 0
+                # şıkları herkese karışık göster (oda+soru bazında sabit sıra)
+                shown, shown_correct, _ = game.shuffle_for(
+                    json.loads(q["options"]), q["correct_index"], f"{room.code}|{q['id']}|{i}")
+                room.cur_correct = shown_correct
                 room.q_started = time.time()
                 await self.broadcast(room, {
                     "type": "question", "index": i, "total": len(room.qids),
@@ -188,12 +327,15 @@ class RoomManager:
                     "double": is_last and len(room.qids) > 1,
                     "question": {
                         "id": q["id"], "question": q["question"],
-                        "options": json.loads(q["options"]),
+                        "options": shown,
                         "category_name": cat.get("name", q["category"]),
                         "category_icon": cat.get("icon", "❓"),
                         "difficulty": q["difficulty"],
                     },
                 })
+                # botlar da cevaplasın
+                self._schedule_bot_answers(room, i, shown_correct,
+                                           q["difficulty"], config.QUESTION_SECONDS)
                 # cevapları bekle (süre dolana ya da herkes cevaplayana kadar)
                 deadline = room.q_started + config.QUESTION_SECONDS
                 while time.time() < deadline:
@@ -201,7 +343,7 @@ class RoomManager:
                     active = [p for p in room.players.values() if p.connected]
                     if active and all(p.answered for p in active):
                         break
-                correct_index = q["correct_index"]
+                correct_index = room.cur_correct   # gösterilen karışık sıradaki doğru
                 await db.execute(
                     "UPDATE questions SET times_served=times_served+1 WHERE id=?", (qid,))
                 # en hızlı doğru cevaplayan
@@ -238,7 +380,7 @@ class RoomManager:
         qid = room.qids[room.idx]
         q = await db.query_one("SELECT * FROM questions WHERE id=?", (qid,))
         elapsed = time.time() - room.q_started
-        is_correct = (choice == q["correct_index"])
+        is_correct = (choice == room.cur_correct)   # karışık sıradaki doğru
         p.answered = True
         p.last_choice = choice
         p.last_correct = is_correct
@@ -274,6 +416,7 @@ class RoomManager:
                     "message": "Zarta sorusu bulunamadı, birazdan tekrar deneyin."})
                 return
             room.z_total = len(picks)
+            botpool = [str(x.get("answer", "")) for x in picks]  # botların sahte cevap kaynağı
             for i, q in enumerate(picks):
                 room.idx = i
                 await pool.zarta_bump(q["id"])
@@ -288,6 +431,7 @@ class RoomManager:
                     "seconds": config.ZARTA_WRITE_SECONDS, "question": q["question"],
                     "category_name": cat.get("name", q["category"]),
                     "category_icon": cat.get("icon", "❓")})
+                self._schedule_bot_fakes(room, i, pool._norm(q["answer"]), botpool)
                 dl = room.q_started + config.ZARTA_WRITE_SECONDS
                 while time.time() < dl:
                     await asyncio.sleep(0.3)
@@ -321,6 +465,7 @@ class RoomManager:
                 # --- 2) OYLAMA (kişiye özel; kendi şıkkını işaretle) ---
                 room.z_phase = "vote"; room.q_started = time.time()
                 await self._zarta_send_vote(room)
+                self._schedule_bot_votes(room, i, real_oid)
                 dl = room.q_started + config.ZARTA_VOTE_SECONDS
                 while time.time() < dl:
                     await asyncio.sleep(0.3)
@@ -405,7 +550,32 @@ class RoomManager:
         p = room.players.get(uid)
         if not p:
             return
-        p.fake = str(text or "").strip()[:80]
+        val = str(text or "").strip()[:80]
+
+        async def _reject(reason: str):
+            if p.ws is not None:
+                try:
+                    await p.ws.send_text(json.dumps(
+                        {"type": "z_reject", "reason": reason}, ensure_ascii=False))
+                except Exception:
+                    pass
+
+        if len(val) < 1:
+            return await _reject("Önce bir cevap yaz.")
+        fn = pool._norm(val)
+        # doğru cevaba eşitse kabul etme
+        if fn == pool._norm(room.z_question.get("answer", "")):
+            return await _reject("Bu zaten doğru cevap 😏 Kandıracak başka bir şey yaz.")
+        # başka biri aynı cevabı yazmışsa kabul etme
+        for pp in room.players.values():
+            if pp.uid != uid and pp.fake and pool._norm(pp.fake) == fn:
+                return await _reject("Bu cevabı başkası yazmış, farklı bir blöf bul.")
+        p.fake = val
+        if p.ws is not None:
+            try:
+                await p.ws.send_text(json.dumps({"type": "z_fake_ok"}, ensure_ascii=False))
+            except Exception:
+                pass
         act = [pp for pp in room.players.values() if pp.connected]
         await self.broadcast(room, {"type": "z_progress", "phase": "write",
             "count": sum(1 for pp in act if pp.fake), "total": len(act)})
@@ -459,6 +629,9 @@ class RoomManager:
                 cat = config.CATEGORY_BY_KEY.get(q["category"], {})
                 remaining = max(2, int(config.QUESTION_SECONDS - (time.time() - room.q_started)))
                 p = room.players.get(uid)
+                shown, _, _ = game.shuffle_for(
+                    json.loads(q["options"]), q["correct_index"],
+                    f"{room.code}|{q['id']}|{room.idx}")
                 msg = {
                     "type": "question", "index": room.idx, "total": len(room.qids),
                     "seconds": remaining, "resume": True,
@@ -466,7 +639,7 @@ class RoomManager:
                     "standings": self.standings(room),
                     "question": {
                         "id": q["id"], "question": q["question"],
-                        "options": json.loads(q["options"]),
+                        "options": shown,
                         "category_name": cat.get("name", q["category"]),
                         "category_icon": cat.get("icon", "❓"),
                         "difficulty": q["difficulty"],

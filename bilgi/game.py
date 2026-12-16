@@ -84,15 +84,28 @@ async def start_game(user_id: int, mode: str, category: Optional[str],
         "created_at,cur_diff) VALUES(?,?,?,?,?,?,0,?,?,?)",
         (gid, user_id, mode, category, difficulty, db.jdump(qids), db.now(), db.now(), start_diff),
     )
-    q = await _question_public(qids[0])
+    q = await _question_public(qids[0], seed=f"{gid}|{qids[0]}")
     total = count if adaptive else len(qids)
     return {"ok": True, "game_id": gid, "total": total, "index": 0,
             "question": q, "adaptive": adaptive}
 
 
-async def _question_public(qid: int) -> dict:
+def shuffle_for(options: list, correct_index: int, seed: str):
+    """Şıkları deterministik biçimde karıştırır (aynı seed -> aynı sıra).
+    Döndürür: (gösterilecek şıklar, gösterilen doğru indeks, sıra)."""
+    order = list(range(len(options)))
+    random.Random(seed).shuffle(order)
+    shown = [options[i] for i in order]
+    shown_correct = order.index(correct_index) if 0 <= correct_index < len(options) else 0
+    return shown, shown_correct, order
+
+
+async def _question_public(qid: int, seed: Optional[str] = None) -> dict:
     r = await db.query_one("SELECT * FROM questions WHERE id=?", (qid,))
     cat = config.CATEGORY_BY_KEY.get(r["category"], {})
+    opts = json.loads(r["options"])
+    if seed:
+        opts, _, _ = shuffle_for(opts, r["correct_index"], seed)
     return {
         "id": r["id"],
         "category": r["category"],
@@ -100,7 +113,7 @@ async def _question_public(qid: int) -> dict:
         "category_icon": cat.get("icon", "❓"),
         "difficulty": r["difficulty"],
         "question": r["question"],
-        "options": json.loads(r["options"]),
+        "options": opts,
         "seconds": config.QUESTION_SECONDS,
     }
 
@@ -135,7 +148,9 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
 
     q = await db.query_one("SELECT * FROM questions WHERE id=?", (question_id,))
     correct_index = q["correct_index"]
-    is_correct = (choice == correct_index)
+    # kullanıcı şıkları karışık gördü; aynı seed ile gösterilen doğru indeksi bul
+    _, shown_correct, _ = shuffle_for(json.loads(q["options"]), correct_index, f"{game_id}|{question_id}")
+    is_correct = (choice == shown_correct)
     elapsed = db.now() - (g["issued_at"] or db.now())
     difficulty = q["difficulty"]
     streak = g["streak"] + 1 if is_correct else 0
@@ -189,7 +204,7 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
                     "UPDATE games SET question_ids=?, idx=?, issued_at=?, cur_diff=? WHERE id=?",
                     (db.jdump(qids), next_index, db.now(), nd, game_id),
                 )
-                next_q = await _question_public(nid)
+                next_q = await _question_public(nid, seed=f"{game_id}|{nid}")
     else:
         if next_index >= len(qids):
             finished = True
@@ -198,12 +213,13 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
                 "UPDATE games SET idx=?, issued_at=? WHERE id=?",
                 (next_index, db.now(), game_id),
             )
-            next_q = await _question_public(qids[next_index])
+            nid2 = qids[next_index]
+            next_q = await _question_public(nid2, seed=f"{game_id}|{nid2}")
 
     result = {
         "ok": True,
         "correct": is_correct,
-        "correct_index": correct_index,
+        "correct_index": shown_correct,
         "explanation": q["explanation"],
         "score_delta": delta,
         "breakdown": sc,

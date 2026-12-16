@@ -289,6 +289,10 @@ h1,h2,h3{font-family:var(--disp);font-weight:700;letter-spacing:-.01em}
 .player .pa{font-size:28px}
 .player .pn{font-weight:650;font-size:13px;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .player .ps{font-family:var(--disp);color:var(--gold);font-weight:700;font-size:12px;margin-top:2px}
+.player.is-bot{border-color:var(--line-2);background:rgba(72,182,255,.08)}
+.player .ps.bot{color:var(--cyan)}
+.bot-ctrl{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:var(--inset);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .podium{display:flex;align-items:flex-end;justify-content:center;gap:12px;margin:22px 0}
 .pod{background:rgba(10,37,80,.7);border:1px solid var(--line-2);border-radius:14px 14px 0 0;padding:14px;text-align:center;width:98px;animation:rise .5s var(--ease) both}
 .pod.p1{height:158px;border-color:var(--gold);background:linear-gradient(180deg,rgba(245,200,75,.22),rgba(10,37,80,.7))}
@@ -330,6 +334,7 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:90}
   padding:6px 14px;border-radius:999px;margin-bottom:6px}
 .z-write{margin-top:20px}
 .z-write .field{text-align:left;letter-spacing:0;font-size:17px}
+.z-up{text-transform:uppercase}
 .z-mine{margin-left:auto;font-size:10.5px;font-weight:800;background:rgba(0,0,0,.35);color:#ffd98a;
   padding:3px 9px;border-radius:999px;white-space:nowrap}
 .z-reveal{text-align:center;font-size:17px;margin-top:16px;color:var(--dim)}

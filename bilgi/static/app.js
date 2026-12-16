@@ -426,6 +426,10 @@ function handleRoom(m){
   else if(m.type==='z_write'){ paintZartaWrite(m); }
   else if(m.type==='z_vote'){ paintZartaVote(m); }
   else if(m.type==='z_progress'){ const b=$('#ans-count'); if(b) b.textContent=`${m.count}/${m.total}`; }
+  else if(m.type==='z_reject'){ const inp=$('#z-fake'), send=$('#z-send');
+    if(inp){ inp.disabled=false; inp.focus(); } if(send){ send.disabled=false; send.textContent='Blöfü gönder'; } toast(m.reason||'Bu cevap kabul edilmedi'); }
+  else if(m.type==='z_fake_ok'){ const inp=$('#z-fake'), send=$('#z-send');
+    if(inp) inp.disabled=true; if(send){ send.disabled=true; send.textContent='Blöfün alındı ✓'; } toast('Blöfün alındı ✓',1200); }
   else if(m.type==='z_result'){ paintZartaResult(m); }
   else if(m.type==='end'){ paintPodium(m.podium); }
   else if(m.type==='error'){ toast(m.message); }
@@ -445,17 +449,19 @@ function paintZartaWrite(m){
       <div class="q-cat">${m.category_icon} ${esc(m.category_name)}</div>
       <div class="q-text">${esc(m.question)}</div>
       <div class="z-write" id="zwrap">
-        <input class="field" id="z-fake" maxlength="80" placeholder="İnandırıcı bir sahte cevap yaz…" autocomplete="off">
+        <input class="field z-up" id="z-fake" maxlength="80" placeholder="İNANDIRICI BİR SAHTE CEVAP YAZ…" autocomplete="off" autocapitalize="characters" spellcheck="false">
         <button class="btn primary block" id="z-send" style="margin-top:10px">Blöfü gönder</button>
-        <div class="muted small" style="margin-top:10px">Cevabı bilmesen de olur — amaç arkadaşlarını gerçek sanıp oy versin. Gerçeği yazarsan da puan var 😏</div>
+        <div class="muted small" style="margin-top:10px">Amaç: arkadaşların senin uydurmanı gerçek sanıp oy versin 😏 Gerçek cevabı ya da başkasının yazdığını yazamazsın — özgün ve kandırıcı olsun.</div>
       </div></div>`;
   const inp=$('#z-fake'), send=$('#z-send');
-  const lock=()=>{ inp.disabled=true; send.disabled=true; send.textContent='Blöfün alındı ✓'; };
-  const submit=()=>{ const v=inp.value.trim(); if(v.length<1){ toast('Önce bir cevap yaz'); return; } lock(); roomSend({type:'z_fake',text:v}); };
+  const UP=s=>(s||'').toLocaleUpperCase('tr-TR');
+  inp.addEventListener('input',()=>{ const p=inp.selectionStart; inp.value=UP(inp.value); try{inp.setSelectionRange(p,p);}catch(e){} });
+  const submit=()=>{ const v=UP(inp.value.trim()); if(v.length<1){ toast('Önce bir cevap yaz'); return; }
+    inp.value=v; inp.disabled=true; send.disabled=true; send.textContent='Gönderiliyor…'; roomSend({type:'z_fake',text:v}); };
   send.onclick=submit;
   inp.addEventListener('keydown',e=>{ if(e.key==='Enter') submit(); });
   startTimer(m.seconds);
-  if(m.resume && m.your_fake){ inp.value=m.your_fake; lock(); }
+  if(m.resume && m.your_fake){ inp.value=UP(m.your_fake); inp.disabled=true; send.disabled=true; send.textContent='Blöfün alındı ✓'; }
   if(m.resume) toast('Oyuna geri döndün 👋',1600); else setTimeout(()=>inp.focus(),120);
 }
 function paintZartaVote(m){
@@ -469,7 +475,7 @@ function paintZartaVote(m){
   const opts=$('#opts'); S.room.voted=false;
   m.options.forEach((o,i)=>{ const b=el('button','opt');
     const own=(o.id===m.own_oid);
-    b.innerHTML=`<span class="key">${String.fromCharCode(65+i)}</span><span>${esc(o.text)}</span>${own?'<span class="z-mine">senin blöfün</span>':''}`;
+    b.innerHTML=`<span class="key">${String.fromCharCode(65+i)}</span><span>${esc((o.text||'').toLocaleUpperCase('tr-TR'))}</span>${own?'<span class="z-mine">senin blöfün</span>':''}`;
     if(own){ b.classList.add('dim'); b.disabled=true; }
     else b.onclick=()=>{ if(S.room.voted)return; S.room.voted=true; [...opts.children].forEach(x=>x.disabled=true);
       b.classList.add('chosen'); roomSend({type:'z_vote',oid:o.id}); toast('Oyun alındı ✓',1200); };
@@ -523,14 +529,14 @@ function paintZartaResult(m){
     const by=o.is_real?'<span class="z-by ok">gerçek cevap</span>'
       :((o.owners||[]).length?`<span class="z-by">✍️ ${o.owners.map(w=>esc(w.nickname)).join(', ')}</span>`:'<span class="z-by muted">(yazan yok)</span>');
     return `<div class="z-opt ${o.is_real?'real':''}">
-      <div class="z-opt-h"><span class="z-opt-txt">${esc(o.text)}</span>${o.is_real?'<span class="z-real-badge">GERÇEK</span>':foolBadge}</div>
+      <div class="z-opt-h"><span class="z-opt-txt">${esc((o.text||'').toLocaleUpperCase('tr-TR'))}</span>${o.is_real?'<span class="z-real-badge">GERÇEK</span>':foolBadge}</div>
       <div class="z-opt-b">${by}<span class="z-mini">${o.voters.map(v=>v.avatar).join('')||'—'}</span></div></div>`;
   }).join('');
 
   r.innerHTML=`${zRingTop('Tur',m.index,m.total,0)}
     <div class="card q-card">
       <div class="q-text">${esc(zq)}</div>
-      <div class="z-reveal">Doğru cevap: <b>${esc(m.real)}</b></div>
+      <div class="z-reveal">Doğru cevap: <b>${esc((m.real||'').toLocaleUpperCase('tr-TR'))}</b></div>
       ${verdict}
       ${champ}
       <div class="z-grid">
@@ -563,8 +569,9 @@ function paintLobby(m){
     <div class="players" id="players"></div>
     <div style="margin-top:18px" id="host-ctrl"></div>
   </div>`;
-  const pl=$('#players'); m.players.forEach(p=>{ const d=el('div','player');
-    d.innerHTML=`<div class="pa">${p.avatar}</div><div class="pn">${esc(p.nickname)}</div>${p.uid===m.host?'<div class="ps">👑 kurucu</div>':'<div class="ps small">hazır</div>'}`; pl.appendChild(d); });
+  const pl=$('#players'); m.players.forEach(p=>{ const d=el('div','player'); if(p.is_bot) d.classList.add('is-bot');
+    const tag=p.is_bot?'<div class="ps bot">🤖 bot</div>':(p.uid===m.host?'<div class="ps">👑 kurucu</div>':'<div class="ps small">hazır</div>');
+    d.innerHTML=`<div class="pa">${p.avatar}</div><div class="pn">${esc(p.nickname)}</div>${tag}`; pl.appendChild(d); });
   const inviteUrl=`${location.origin}/?oda=${m.code}`;
   $('#copy-code').onclick=()=>{ navigator.clipboard?.writeText(m.code); toast('Kod kopyalandı ✓'); };
   $('#share-link').onclick=async()=>{
@@ -573,10 +580,21 @@ function paintLobby(m){
     try{ await navigator.clipboard.writeText(inviteUrl); toast('Davet linki kopyalandı ✓'); }
     catch(e){ prompt('Davet linki:', inviteUrl); }
   };
-  const hc=$('#host-ctrl');
-  if(amHost){ hc.innerHTML=`<button class="btn primary block" id="start-room">${m.players.length<2?'Tek başına başlat':'Oyunu başlat ('+m.players.length+' kişi)'}</button>`;
-    $('#start-room').onclick=()=>roomSend({type:'start'}); }
-  else hc.innerHTML=`<div class="muted small">Kurucunun başlatması bekleniyor…</div>`;
+  const hc=$('#host-ctrl'); const botCount=m.players.filter(p=>p.is_bot).length;
+  if(amHost){ hc.innerHTML=`
+    <div class="bot-ctrl">
+      <span class="muted small">🤖 Botlar (${botCount})</span>
+      <div class="row" style="gap:8px">
+        <button class="btn sm ghost" id="bot-minus" ${botCount<1?'disabled':''}>− Bot</button>
+        <button class="btn sm ghost" id="bot-plus" ${botCount>=8?'disabled':''}>+ Bot</button>
+      </div>
+    </div>
+    <button class="btn primary block" id="start-room" style="margin-top:12px">${m.players.length<2?'Tek başına başlat':'Oyunu başlat ('+m.players.length+' yarışmacı)'}</button>`;
+    $('#start-room').onclick=()=>roomSend({type:'start'});
+    $('#bot-plus').onclick=()=>roomSend({type:'add_bot'});
+    $('#bot-minus').onclick=()=>roomSend({type:'remove_bot'});
+  }
+  else hc.innerHTML=`<div class="muted small">Kurucunun başlatması bekleniyor…${botCount?` · 🤖 ${botCount} bot`:''}</div>`;
 }
 function paintRoomQuestion(m){
   const r=$('#room'); const q=m.question;
