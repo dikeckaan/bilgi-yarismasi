@@ -59,10 +59,10 @@ GEN_CONCURRENCY = int(os.getenv("GEN_CONCURRENCY", "2"))
 DEDUP_THRESHOLD = float(os.getenv("DEDUP_THRESHOLD", "0.86"))
 FLAG_QUARANTINE = int(os.getenv("FLAG_QUARANTINE", "3"))  # kaç şikayette karantina
 # Büyük hedef: her kategoride CATEGORY_TARGET soru; günde DAILY_BUDGET üretim.
-# 10.000 fazla geldi; kategori başına makul ama "aynı soru tekrar gelmez" diyecek
-# kadar geniş bir tavan. ~20 kategori × 300 ≈ 6.000 soruluk havuz tavanı.
-CATEGORY_TARGET = int(os.getenv("CATEGORY_TARGET", "300"))
-DAILY_BUDGET = int(os.getenv("DAILY_BUDGET", "600"))
+# "Hunharca" üretim: yüksek tavan. ~20 kategori × 2000 ≈ 40.000 soru.
+# (Pratik sınır; bundan fazlası ORDER BY RANDOM() sorgularını yavaşlatır.)
+CATEGORY_TARGET = int(os.getenv("CATEGORY_TARGET", "2000"))
+DAILY_BUDGET = int(os.getenv("DAILY_BUDGET", "8000"))
 # Bellek sınırı: dedup için kategori başına en fazla bu kadar vektör tutulur.
 DEDUP_INDEX_MAX = int(os.getenv("DEDUP_INDEX_MAX", "1500"))
 
