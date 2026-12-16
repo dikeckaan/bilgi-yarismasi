@@ -9,7 +9,8 @@ from typing import Any, Optional
 from . import config
 
 _conn: Optional[sqlite3.Connection] = None
-_write_lock = asyncio.Lock()
+# Tek bağlantı thread'ler arası eşzamanlı kullanılamaz; tüm erişimi serile.
+_lock = asyncio.Lock()
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS users (
@@ -132,15 +133,17 @@ def _exec(sql: str, params: tuple = ()) -> int:
 
 
 async def query(sql: str, params: tuple = ()) -> list[sqlite3.Row]:
-    return await asyncio.to_thread(_q, sql, params)
+    async with _lock:
+        return await asyncio.to_thread(_q, sql, params)
 
 
 async def query_one(sql: str, params: tuple = ()) -> Optional[sqlite3.Row]:
-    return await asyncio.to_thread(_q1, sql, params)
+    async with _lock:
+        return await asyncio.to_thread(_q1, sql, params)
 
 
 async def execute(sql: str, params: tuple = ()) -> int:
-    async with _write_lock:
+    async with _lock:
         return await asyncio.to_thread(_exec, sql, params)
 
 
@@ -149,7 +152,7 @@ async def execute_many(sql: str, rows: list[tuple]) -> None:
         c = conn()
         c.executemany(sql, rows)
         c.commit()
-    async with _write_lock:
+    async with _lock:
         await asyncio.to_thread(run)
 
 

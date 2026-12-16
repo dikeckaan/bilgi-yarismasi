@@ -290,6 +290,7 @@ async def room_ws(ws: WebSocket, code: str):
         room.players[uid] = Player(uid=uid, nickname=urow["nickname"],
                                     avatar=urow["avatar"], ws=ws)
     await manager.broadcast(room, manager.lobby_state(room))
+    await manager.send_resume(ws, room, uid)  # yeniden bağlananı oyunun içine al
     try:
         while True:
             raw = await ws.receive_text()
