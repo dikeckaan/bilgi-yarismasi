@@ -40,7 +40,8 @@ ALLOW_DOMAINS = {d.strip().lower().lstrip("@") for d in os.getenv("ALLOW_DOMAINS
 MODEL_BY_DIFF = {
     "kolay": os.getenv("MODEL_KOLAY", "qwen3.8-flash-next"),
     "orta": os.getenv("MODEL_ORTA", "deepseek-v4.1-flash"),
-    "zor": os.getenv("MODEL_ZOR", "glm-5.3"),
+    # router'ın kalite profili: önce glm-5.3, doluysa otomatik yedeğe düşer
+    "zor": os.getenv("MODEL_ZOR", "evren-router-quality"),
 }
 VERIFY_MODEL = os.getenv("VERIFY_MODEL", "deepseek-v4.1-flash")
 EMBED_MODEL = os.getenv("EMBED_MODEL", "qwen3-embedding-8b")

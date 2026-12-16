@@ -9,14 +9,15 @@ services:
     env_file: .env
     environment:
       BILGI_DATA_DIR: /data
-      # EVREN router'a evren-army ağından ulaş (aşağıdaki external network)
-      EVREN_BASE_URL: ${EVREN_BASE_URL:-http://router:8790/v1}
+      EVREN_BASE_URL: http://router:8790/v1
+      PUBLIC_URL: https://bilgi.kaandikec.com
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # host'taki docker-mailserver :587 için
     volumes:
       - ./data:/data
     ports:
-      - "127.0.0.1:8080:8080"   # cloudflared/nginx buradan proxy'ler
+      - "127.0.0.1:8088:8080"   # yerel test / sağlık kontrolü
     networks:
-      - default
       - evren
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8080/healthz')"]
@@ -27,10 +28,24 @@ services:
       driver: json-file
       options: { max-size: "10m", max-file: "3" }
 
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: bilgi-cloudflared
+    restart: unless-stopped
+    user: root   # mount edilen cert/credentials (uid 1000, 600) okunabilsin
+    # Yerel-yönetimli tünel: ingress kuralları cloudflared/config.yml'de.
+    command: tunnel --no-autoupdate --config /etc/cloudflared/config.yml run
+    volumes:
+      - ./cloudflared:/etc/cloudflared:ro
+    networks:
+      - evren   # app ile aynı ağ: config.yml service = http://app:8080
+    depends_on:
+      app: { condition: service_healthy }
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
 networks:
-  default:
-  # EVREN router konteynerinin bulunduğu ağ (evren-army compose'u oluşturur).
-  # `docker network ls | grep edge` ile adını doğrula; farklıysa burada güncelle.
   evren:
     external: true
     name: evren-army_edge
