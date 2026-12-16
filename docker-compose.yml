@@ -15,6 +15,7 @@ services:
       - "host.docker.internal:host-gateway"   # host'taki docker-mailserver :587 için
     volumes:
       - ./data:/data
+      - ./gen:/app/gen:ro   # dinamik soru içe-alma: buraya düşen JSON'lar deploy'suz oyuna girer
     ports:
       - "127.0.0.1:8088:8080"   # yerel test / sağlık kontrolü
     networks:

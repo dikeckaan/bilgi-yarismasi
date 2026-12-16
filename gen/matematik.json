@@ -1,0 +1,652 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Bir üçgenin iç açılarının toplamı kaç derecedir?",
+    "secenekler": [
+      "180",
+      "90",
+      "270",
+      "360"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir üçgenin iç açıları toplamı her zaman 180 derecedir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Aşağıdakilerden hangisi bir asal sayıdır?",
+    "secenekler": [
+      "4",
+      "7",
+      "6",
+      "9"
+    ],
+    "dogru": 1,
+    "aciklama": "7, yalnızca 1'e ve kendisine bölünebildiği için asaldır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir karenin kaç kenarı vardır?",
+    "secenekler": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "dogru": 2,
+    "aciklama": "Kare, dört eşit kenara sahip bir şekildir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Pi sayısının yaklaşık değeri nedir?",
+    "secenekler": [
+      "2,14",
+      "4,13",
+      "1,41",
+      "3,14"
+    ],
+    "dogru": 3,
+    "aciklama": "Pi sayısı yaklaşık olarak 3,14'tür.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir düzlemde 90 derecelik açıya ne ad verilir?",
+    "secenekler": [
+      "Dik açı",
+      "Dar açı",
+      "Geniş açı",
+      "Doğru açı"
+    ],
+    "dogru": 0,
+    "aciklama": "90 derecelik açıya dik açı denir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Aşağıdakilerden hangisi bir çift sayıdır?",
+    "secenekler": [
+      "3",
+      "10",
+      "7",
+      "15"
+    ],
+    "dogru": 1,
+    "aciklama": "10, 2'ye tam bölünebildiği için çift sayıdır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir düzgün altıgenin kaç kenarı vardır?",
+    "secenekler": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "dogru": 2,
+    "aciklama": "Altıgen, altı kenarlı bir çokgendir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "7 x 8 işleminin sonucu kaçtır?",
+    "secenekler": [
+      "54",
+      "48",
+      "64",
+      "56"
+    ],
+    "dogru": 3,
+    "aciklama": "7 çarpı 8, 56 eder.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir düzgün zarda en büyük sayı kaçtır?",
+    "secenekler": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "dogru": 0,
+    "aciklama": "Standart bir zarın yüzlerinde 1'den 6'ya kadar sayılar vardır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir dairenin merkezinden çevresine olan uzaklığa ne denir?",
+    "secenekler": [
+      "Çap",
+      "Yarıçap",
+      "Kiriş",
+      "Teğet"
+    ],
+    "dogru": 1,
+    "aciklama": "Merkezden çevreye olan uzaklık yarıçaptır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yarısı 25 olan sayı kaçtır?",
+    "secenekler": [
+      "40",
+      "30",
+      "50",
+      "75"
+    ],
+    "dogru": 2,
+    "aciklama": "50'nin yarısı 25'tir.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir düzlemde en az kaç nokta bir doğruyu belirler?",
+    "secenekler": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "dogru": 3,
+    "aciklama": "İki nokta bir doğru belirler.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "100'ün yarısı kaçtır?",
+    "secenekler": [
+      "50",
+      "25",
+      "75",
+      "200"
+    ],
+    "dogru": 0,
+    "aciklama": "100'ün yarısı 50'dir.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Aşağıdakilerden hangisi en küçük asal sayıdır?",
+    "secenekler": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "dogru": 1,
+    "aciklama": "2, en küçük asal sayıdır ve aynı zamanda tek çift asal sayıdır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir üçgenin kaç kenarı vardır?",
+    "secenekler": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "dogru": 2,
+    "aciklama": "Üçgen üç kenarlı bir çokgendir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir düzinede kaç adet bulunur?",
+    "secenekler": [
+      "10",
+      "15",
+      "20",
+      "12"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir düzine 12 adet demektir.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "3'ün karesi kaçtır?",
+    "secenekler": [
+      "9",
+      "6",
+      "12",
+      "27"
+    ],
+    "dogru": 0,
+    "aciklama": "3'ün karesi 3 çarpı 3, yani 9'dur.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir saatte kaç dakika vardır?",
+    "secenekler": [
+      "30",
+      "60",
+      "90",
+      "120"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir saat 60 dakikaya eşittir.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kenar sayısı 5 olan çokgenin adı nedir?",
+    "secenekler": [
+      "Dörtgen",
+      "Altıgen",
+      "Beşgen",
+      "Üçgen"
+    ],
+    "dogru": 2,
+    "aciklama": "Beş kenarlı çokgene beşgen denir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "10 sayısının 3 katı kaçtır?",
+    "secenekler": [
+      "13",
+      "20",
+      "33",
+      "30"
+    ],
+    "dogru": 3,
+    "aciklama": "10'un 3 katı 30'dur.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Fibonacci dizisinde 0, 1, 1, 2, 3, 5'ten sonra gelen sayı kaçtır?",
+    "secenekler": [
+      "8",
+      "6",
+      "7",
+      "9"
+    ],
+    "dogru": 0,
+    "aciklama": "Fibonacci'de her sayı önceki iki sayının toplamıdır: 3 + 5 = 8.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "90 dereceden küçük açıya ne denir?",
+    "secenekler": [
+      "Dik açı",
+      "Dar açı",
+      "Geniş açı",
+      "Tam açı"
+    ],
+    "dogru": 1,
+    "aciklama": "90 dereceden küçük açılar dar açıdır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir dikdörtgenin karşılıklı kenarları için hangisi doğrudur?",
+    "secenekler": [
+      "Her zaman farklıdır",
+      "Açılıdır",
+      "Eşit uzunluktadır",
+      "Eğridir"
+    ],
+    "dogru": 2,
+    "aciklama": "Dikdörtgende karşılıklı kenarlar eşit uzunluktadır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Aşağıdakilerden hangisi 12'nin bir böleni değildir?",
+    "secenekler": [
+      "2",
+      "3",
+      "6",
+      "5"
+    ],
+    "dogru": 3,
+    "aciklama": "12; 1, 2, 3, 4, 6 ve 12'ye bölünür ama 5'e bölünmez.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir sayının karesi 64 ise bu sayı (pozitif) kaçtır?",
+    "secenekler": [
+      "8",
+      "6",
+      "7",
+      "9"
+    ],
+    "dogru": 0,
+    "aciklama": "8 çarpı 8, 64 eder; yani 64'ün karekökü 8'dir.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Düzgün bir karede her iç açı kaç derecedir?",
+    "secenekler": [
+      "60",
+      "90",
+      "120",
+      "180"
+    ],
+    "dogru": 1,
+    "aciklama": "Karenin her iç açısı 90 derecedir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir sayı hem 2'ye hem 3'e tam bölünüyorsa, aşağıdakilerden hangisine de kesin bölünür?",
+    "secenekler": [
+      "5",
+      "7",
+      "6",
+      "11"
+    ],
+    "dogru": 2,
+    "aciklama": "2 ve 3'e bölünen bir sayı, 6'ya da tam bölünür.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir çemberin çapı yarıçapının kaç katıdır?",
+    "secenekler": [
+      "1 katı",
+      "3 katı",
+      "Yarısı",
+      "2 katı"
+    ],
+    "dogru": 3,
+    "aciklama": "Çap, yarıçapın 2 katıdır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "25'in %20'si kaçtır?",
+    "secenekler": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "dogru": 0,
+    "aciklama": "25'in %20'si 25 x 0,20 = 5'tir.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir eşkenar üçgenin her iç açısı kaç derecedir?",
+    "secenekler": [
+      "45",
+      "60",
+      "90",
+      "120"
+    ],
+    "dogru": 1,
+    "aciklama": "Eşkenar üçgende üç açı eşit olup her biri 60 derecedir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir ineğin 2 bacağı, bir tavuğun 2 bacağı varsa 3 tavuk toplam kaç bacağa sahiptir?",
+    "secenekler": [
+      "4",
+      "8",
+      "6",
+      "3"
+    ],
+    "dogru": 2,
+    "aciklama": "Her tavuğun 2 bacağı vardır: 3 x 2 = 6 bacak.",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Aşağıdakilerden hangisi bir tek sayıdır?",
+    "secenekler": [
+      "12",
+      "18",
+      "30",
+      "21"
+    ],
+    "dogru": 3,
+    "aciklama": "21, 2'ye tam bölünemediği için tek sayıdır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir küpün kaç yüzü vardır?",
+    "secenekler": [
+      "6",
+      "4",
+      "8",
+      "12"
+    ],
+    "dogru": 0,
+    "aciklama": "Küpün 6 kare yüzü vardır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İki ardışık sayının toplamı 9 ise, bu sayılardan büyük olanı kaçtır?",
+    "secenekler": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "dogru": 1,
+    "aciklama": "4 + 5 = 9 olduğundan büyük sayı 5'tir.",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir düzlemde 180 derecelik açıya ne denir?",
+    "secenekler": [
+      "Dik açı",
+      "Dar açı",
+      "Doğru açı",
+      "Tam açı"
+    ],
+    "dogru": 2,
+    "aciklama": "180 derecelik açıya doğru açı denir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Çeyrek, yarım ve tam saat sırasıyla kaç dakikadır?",
+    "secenekler": [
+      "10, 20, 60",
+      "15, 45, 60",
+      "20, 40, 60",
+      "15, 30, 60"
+    ],
+    "dogru": 3,
+    "aciklama": "Çeyrek saat 15, yarım saat 30, tam saat 60 dakikadır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "5! (5 faktöriyel) işleminin anlamı nedir?",
+    "secenekler": [
+      "5x4x3x2x1",
+      "5+4+3+2+1",
+      "5x5",
+      "5-1"
+    ],
+    "dogru": 0,
+    "aciklama": "5 faktöriyel, 1'den 5'e kadar olan sayıların çarpımıdır: 5x4x3x2x1 = 120.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir dik üçgende en uzun kenara ne ad verilir?",
+    "secenekler": [
+      "Dik kenar",
+      "Hipotenüs",
+      "Taban",
+      "Yükseklik"
+    ],
+    "dogru": 1,
+    "aciklama": "Dik üçgende dik açının karşısındaki en uzun kenar hipotenüstür.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir kutuda 3 kırmızı ve 1 mavi top varken rastgele çekilen topun kırmızı olma olasılığı daha mı yüksektir?",
+    "secenekler": [
+      "Hayır, daha düşük",
+      "Eşittir",
+      "Evet, daha yüksek",
+      "Hiç kırmızı yoktur"
+    ],
+    "dogru": 2,
+    "aciklama": "4 toptan 3'ü kırmızı olduğu için kırmızı çekme olasılığı daha yüksektir.",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir çemberin çevresini bulurken kullanılan sabit sayı hangisidir?",
+    "secenekler": [
+      "e",
+      "phi",
+      "i",
+      "pi"
+    ],
+    "dogru": 3,
+    "aciklama": "Çember çevresi hesabında pi (yaklaşık 3,14) sabiti kullanılır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Aşağıdakilerden hangisi bir asal sayı değildir?",
+    "secenekler": [
+      "15",
+      "11",
+      "13",
+      "17"
+    ],
+    "dogru": 0,
+    "aciklama": "15 = 3 x 5 olduğu için asal değildir.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir sayı 0'a bölünemez; bunun nedeni matematiksel olarak sonucun ne olmasıdır?",
+    "secenekler": [
+      "Sıfır",
+      "Tanımsız",
+      "Bir",
+      "Sonsuz tam sayı"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir sayının sıfıra bölümü matematikte tanımsızdır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Pisagor teoremi hangi tür üçgen için geçerlidir?",
+    "secenekler": [
+      "Eşkenar üçgen",
+      "Geniş açılı üçgen",
+      "Dik üçgen",
+      "Her üçgen"
+    ],
+    "dogru": 2,
+    "aciklama": "Pisagor teoremi yalnızca dik üçgenler için geçerlidir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Düzgün bir beşgenin iç açıları toplamı kaç derecedir?",
+    "secenekler": [
+      "360",
+      "720",
+      "900",
+      "540"
+    ],
+    "dogru": 3,
+    "aciklama": "Beşgenin iç açıları toplamı (5-2)x180 = 540 derecedir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "1'den 10'a kadar olan sayıların toplamı kaçtır?",
+    "secenekler": [
+      "55",
+      "45",
+      "50",
+      "60"
+    ],
+    "dogru": 0,
+    "aciklama": "1'den 10'a kadar sayıların toplamı 55'tir.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir sayının hem tek hem çift olması mümkün müdür?",
+    "secenekler": [
+      "Evet, bazıları",
+      "Hayır, mümkün değil",
+      "Sadece sıfır için",
+      "Sadece asal sayılarda"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir tam sayı ya tek ya çifttir; ikisi birden olamaz.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir açı ile tümler açısının toplamı kaç derecedir?",
+    "secenekler": [
+      "180",
+      "270",
+      "90",
+      "360"
+    ],
+    "dogru": 2,
+    "aciklama": "İki açının toplamı 90 derece ise bunlar birbirinin tümleridir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir açı ile bütünler açısının toplamı kaç derecedir?",
+    "secenekler": [
+      "90",
+      "270",
+      "360",
+      "180"
+    ],
+    "dogru": 3,
+    "aciklama": "İki açının toplamı 180 derece ise bunlar birbirinin bütünleridir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Üç kişinin her biri diğer herkesle bir kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "secenekler": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "dogru": 0,
+    "aciklama": "3 kişi için tokalaşma sayısı 3'tür (her ikili bir kez).",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir sayının rakamları toplamı 3'e bölünüyorsa, sayının kendisi için ne söylenebilir?",
+    "secenekler": [
+      "Asaldır",
+      "3'e tam bölünür",
+      "Çifttir",
+      "Tek olamaz"
+    ],
+    "dogru": 1,
+    "aciklama": "Rakamları toplamı 3'e bölünen her sayı, 3'e tam bölünür.",
+    "konu": "sayılar"
+  }
+]

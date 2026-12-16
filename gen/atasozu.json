@@ -1,0 +1,717 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Boşluğu tamamlayın: 'Sakla samanı, gelir ...'",
+    "secenekler": [
+      "yağı",
+      "parası",
+      "zamanı",
+      "tadı"
+    ],
+    "dogru": 2,
+    "aciklama": "İşe yaramaz görünen şey ileride gerekebilir.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Damlaya damlaya göl olur' atasözü ne anlatır?",
+    "secenekler": [
+      "Az şeyle yetinmek gerekir",
+      "Suyu israf etmemeli",
+      "Sabırlı olmak zordur",
+      "Küçük birikimler zamanla büyür"
+    ],
+    "dogru": 3,
+    "aciklama": "Küçük birikimler zamanla büyük sonuç verir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Ak akçe kara gün içindir' ne anlama gelir?",
+    "secenekler": [
+      "Para mutluluk getirmez",
+      "Zor günler için biriktirmeli",
+      "Her zaman cömert olmalı",
+      "Beyaz para değerlidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Para, sıkıntılı günler için biriktirilmelidir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Bir elin nesi var, iki elin sesi var' ne anlatır?",
+    "secenekler": [
+      "Çok konuşmamalı",
+      "El işi değerlidir",
+      "Birlikte iş daha kolay olur",
+      "Yalnız çalışmak iyidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Dayanışmayla işler kolaylaşır.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Boşluğu tamamlayın: 'Besle kargayı, oysun ...'",
+    "secenekler": [
+      "elini",
+      "gözünü",
+      "yuvanı",
+      "bağını"
+    ],
+    "dogru": 1,
+    "aciklama": "İyilik ettiğin kişi bazen kötülük yapabilir.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'İşleyen demir pas tutmaz' ne anlatır?",
+    "secenekler": [
+      "Temizlik önemlidir",
+      "Yeni aletler iyidir",
+      "Sürekli çalışan canlı ve verimli kalır",
+      "Demir dayanıklıdır"
+    ],
+    "dogru": 2,
+    "aciklama": "Çalışmayı sürdüren kişi körelmez.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Son pişmanlık fayda etmez' ne anlatır?",
+    "secenekler": [
+      "Pişman olmak iyidir",
+      "Çok düşünmeli",
+      "Son hep kötüdür",
+      "İş işten geçince pişmanlık yarar sağlamaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Fırsat kaçınca pişmanlık işe yaramaz.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Acele işe şeytan karışır' ne demektir?",
+    "secenekler": [
+      "İşten kaçmamalı",
+      "Aceleyle yapılan iş iyi olmaz",
+      "Şeytan her yerdedir",
+      "Acele etmek iyidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Acele edilen işte hata olur.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Boşluğu tamamlayın: 'Sabır acıdır, meyvesi ...'",
+    "secenekler": [
+      "ekşi",
+      "acı",
+      "tatlı",
+      "sert"
+    ],
+    "dogru": 2,
+    "aciklama": "Sabrın sonu güzel sonuç verir.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Ağaç yaşken eğilir' ne anlatır?",
+    "secenekler": [
+      "Ağaçlar gençken güzeldir",
+      "Doğayı korumalı",
+      "Yaşlılık zordur",
+      "İnsan küçük yaşta eğitilir"
+    ],
+    "dogru": 3,
+    "aciklama": "İyi alışkanlıklar küçük yaşta kazanılır.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Komşunun tavuğu komşuya kaz görünür' ne anlatır?",
+    "secenekler": [
+      "Kıskançlık kötü",
+      "Başkasının malı insana daha büyük görünür",
+      "Komşuluk önemlidir",
+      "Tavuk beslemeli"
+    ],
+    "dogru": 1,
+    "aciklama": "İnsana başkasının malı daha değerli gelir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Tatlı dil yılanı deliğinden çıkarır' ne demektir?",
+    "secenekler": [
+      "Az konuşmalı",
+      "Yılanlar tehlikelidir",
+      "Tatlı yemek iyidir",
+      "Güzel söz en zor işi başarır"
+    ],
+    "dogru": 3,
+    "aciklama": "Nazik söz zor durumları çözer.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Boşluğu tamamlayın: 'Ne ekersen onu ...'",
+    "secenekler": [
+      "görürsün",
+      "satarsın",
+      "biçersin",
+      "yersin"
+    ],
+    "dogru": 2,
+    "aciklama": "Yaptığın şeyin karşılığını alırsın.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Bugünün işini yarına bırakma' ne öğütler?",
+    "secenekler": [
+      "Yarını düşünmeyi",
+      "Tatil yapmayı",
+      "İşi ertelememeyi",
+      "Çok çalışmayı"
+    ],
+    "dogru": 2,
+    "aciklama": "İşler ertelenmemelidir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Sütten ağzı yanan yoğurdu üfleyerek yer' ne anlatır?",
+    "secenekler": [
+      "Sıcak süt tehlikelidir",
+      "Yemeyi bilmeli",
+      "Yoğurt sağlıklıdır",
+      "Bir kez zarar gören çok dikkatli olur"
+    ],
+    "dogru": 3,
+    "aciklama": "Zarar gören kişi sonra fazla temkinli olur.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Aşağıdakilerden hangisi bir deyimdir?",
+    "secenekler": [
+      "Gözden düşmek",
+      "Hava çok güzel",
+      "Kitap okumak",
+      "Yemek yemek"
+    ],
+    "dogru": 0,
+    "aciklama": "'Gözden düşmek' değerini yitirmek anlamında bir deyimdir.",
+    "konu": "deyim tanıma"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Etekleri zil çalmak' deyimi ne anlama gelir?",
+    "secenekler": [
+      "Çok sevinmek",
+      "Yorulmak",
+      "Çok üzülmek",
+      "Korkmak"
+    ],
+    "dogru": 0,
+    "aciklama": "Aşırı sevinç durumunu anlatır.",
+    "konu": "deyim"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'Pabucu dama atılmak' ne anlama gelir?",
+    "secenekler": [
+      "Taşınmak",
+      "Önemini ve itibarını yitirmek",
+      "Zengin olmak",
+      "Evlenmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Gözden düşüp itibar kaybetmeyi anlatır.",
+    "konu": "deyim"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Ağzı kulaklarına varmak' deyimi neyi anlatır?",
+    "secenekler": [
+      "Hastalanmak",
+      "Çok mutlu olmak",
+      "Şaşırmak",
+      "Çok bağırmak"
+    ],
+    "dogru": 1,
+    "aciklama": "Büyük bir mutluluğu ifade eder.",
+    "konu": "deyim"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'İğne ile kuyu kazmak' deyimi ne demektir?",
+    "secenekler": [
+      "Su bulmak",
+      "Kolay para kazanmak",
+      "Boşa uğraşmak",
+      "Çok zahmetli ve uzun bir işle uğraşmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Büyük emek isteyen zorlu işi anlatır.",
+    "konu": "deyim"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Boşluğu tamamlayın: 'Horoz ölür, gözü ... kalır'",
+    "secenekler": [
+      "çöplükte",
+      "yuvada",
+      "yemde",
+      "samanlıkta"
+    ],
+    "dogru": 0,
+    "aciklama": "İnsan düşkün olduğu şeyi son ana dek bırakmaz.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'Taşıma su ile değirmen dönmez' ne anlatır?",
+    "secenekler": [
+      "Su değerlidir",
+      "Dışarıdan destekle iş sürekli yürümez",
+      "Çok çalışmalı",
+      "Değirmen eskidir"
+    ],
+    "dogru": 1,
+    "aciklama": "Kalıcı kaynak olmadan iş süremez.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Üzüm üzüme baka baka kararır' ne anlatır?",
+    "secenekler": [
+      "Dikkatli bakmalı",
+      "Üzüm sağlıklıdır",
+      "Sabırlı olmalı",
+      "İnsan arkadaşından etkilenir"
+    ],
+    "dogru": 3,
+    "aciklama": "Kişi çevresindekilere benzer.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Gülü seven dikenine katlanır' ne demektir?",
+    "secenekler": [
+      "Dikkatli olmalı",
+      "Sevdiği uğruna sıkıntıya katlanılır",
+      "Bahçıvanlık zor",
+      "Çiçekler güzeldir"
+    ],
+    "dogru": 1,
+    "aciklama": "Sevilen şey için zahmete razı olunur.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Boş çuval ayakta durmaz' ne anlatır?",
+    "secenekler": [
+      "Tembel olmamalı",
+      "Aç insan iş göremez",
+      "Çuvallar boş olmamalı",
+      "Yardım etmeli"
+    ],
+    "dogru": 1,
+    "aciklama": "Karnı aç kişi güç bulamaz.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Denize düşen yılana sarılır' ne anlatır?",
+    "secenekler": [
+      "Denize dikkat etmeli",
+      "Yüzme bilmeli",
+      "Yılanlar tehlikeli",
+      "Zor durumdaki kişi her çareye başvurur"
+    ],
+    "dogru": 3,
+    "aciklama": "Çaresiz kalan her yola başvurur.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Dost kara günde belli olur' ne anlatır?",
+    "secenekler": [
+      "Gerçek dost zor zamanda ortaya çıkar",
+      "Dostlar eğlencelidir",
+      "Herkes dosttur",
+      "Kara renk uğursuz"
+    ],
+    "dogru": 0,
+    "aciklama": "Gerçek dostluk zor günde anlaşılır.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Boşluğu tamamlayın: 'Zararın neresinden dönülse ...'",
+    "secenekler": [
+      "kârdır",
+      "zarardır",
+      "geçtir",
+      "iyidir"
+    ],
+    "dogru": 0,
+    "aciklama": "Zararı fark edince durmak kazançtır.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Ayağını yorganına göre uzat' ne öğütler?",
+    "secenekler": [
+      "Uzun uyumayı",
+      "Erken yatmayı",
+      "Rahat durmayı",
+      "İmkanına göre harcama yapmayı"
+    ],
+    "dogru": 3,
+    "aciklama": "Gelirine göre harcamak gerekir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Bir çöplükte iki horoz ötmez' ne anlatır?",
+    "secenekler": [
+      "Horozlar kavgacıdır",
+      "Aynı yerde iki patron geçinemez",
+      "Çöp toplanmalı",
+      "Erken kalkmalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Aynı yerde iki yetkili çekişir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'El eli yıkar, iki el de yüzü yıkar' ne anlatır?",
+    "secenekler": [
+      "Yüz güzelliği",
+      "Temizlik önemli",
+      "Çok yıkanmalı",
+      "İnsanlar birbirine yardım etmeli"
+    ],
+    "dogru": 3,
+    "aciklama": "Dayanışma vurgulanır.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'Lafla peynir gemisi yürümez' ne anlatır?",
+    "secenekler": [
+      "Sadece konuşmakla iş olmaz",
+      "Gemiler yavaş",
+      "Peynir değerli",
+      "Çok yememeli"
+    ],
+    "dogru": 0,
+    "aciklama": "İş, sözle değil eylemle olur.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Ateş olmayan yerden duman çıkmaz' ne anlatır?",
+    "secenekler": [
+      "Yangın tehlikeli",
+      "Ateşe dikkat",
+      "Her söylentinin bir temeli vardır",
+      "Duman zararlı"
+    ],
+    "dogru": 2,
+    "aciklama": "Söylentiler çoğunlukla bir gerçeğe dayanır.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Boşluğu tamamlayın: 'Çok naz âşık ...'",
+    "secenekler": [
+      "sevindirir",
+      "bekletir",
+      "usandırır",
+      "güldürür"
+    ],
+    "dogru": 2,
+    "aciklama": "Aşırı naz karşıdakini bıktırır.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Görünen köy kılavuz istemez' ne anlatır?",
+    "secenekler": [
+      "Köyler güzeldir",
+      "Rehber gerekli",
+      "Besbelli olan şey açıklama gerektirmez",
+      "Yolculuk zor"
+    ],
+    "dogru": 2,
+    "aciklama": "Açık sonuç izaha gerek bırakmaz.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'Yuvarlanan taş yosun tutmaz' ne anlatır?",
+    "secenekler": [
+      "Taşlar yosunlu olur",
+      "Dağlar güzel",
+      "Sürekli yer değiştiren birikim yapamaz",
+      "Hareket sağlıklı"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir yerde durmayan kalıcı kazanç sağlayamaz.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Boşluğu tamamlayın: 'Rüzgar eken ... biçer'",
+    "secenekler": [
+      "fırtına",
+      "bulut",
+      "yağmur",
+      "toz"
+    ],
+    "dogru": 0,
+    "aciklama": "Kötülük eken daha büyük kötülükle karşılaşır.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Keskin sirke küpüne zarar' ne anlatır?",
+    "secenekler": [
+      "Küpler kırılgan",
+      "Sirke sağlıklı",
+      "Yemek ekşi olmamalı",
+      "Aşırı öfke önce kişinin kendine zarar verir"
+    ],
+    "dogru": 3,
+    "aciklama": "Öfke en çok öfkeleneni yıpratır.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Vakit nakittir' sözü neyi vurgular?",
+    "secenekler": [
+      "Zamanın değerli olduğunu",
+      "Paranın önemini",
+      "Bankaların iyiliğini",
+      "Çalışmanın zorluğunu"
+    ],
+    "dogru": 0,
+    "aciklama": "Zaman para kadar değerlidir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Boşluğu tamamlayın: 'Minareyi çalan kılıfını ...'",
+    "secenekler": [
+      "hazırlar",
+      "kaybeder",
+      "yapar",
+      "satar"
+    ],
+    "dogru": 0,
+    "aciklama": "Büyük bir işe kalkışan tedbirini önceden alır.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Parayı veren düdüğü çalar' ne anlatır?",
+    "secenekler": [
+      "Ödeyen kişi istediğini elde eder",
+      "Düdük ucuzdur",
+      "Müzik güzeldir",
+      "Cömert olmalı"
+    ],
+    "dogru": 0,
+    "aciklama": "Parayı veren söz sahibi olur.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'Aç tavuk kendini buğday ambarında görür' ne anlatır?",
+    "secenekler": [
+      "Çok yemeli",
+      "Buğday değerli",
+      "Yoksun kişi hep istediğini hayal eder",
+      "Tavuklar aç kalır"
+    ],
+    "dogru": 2,
+    "aciklama": "Mahrum kalan kişi düş kurar.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Öfke ile kalkan zararla oturur' ne anlatır?",
+    "secenekler": [
+      "Oturmak iyidir",
+      "Sinirli olmalı",
+      "Öfkeyle hareket eden zarar görür",
+      "Ayakta durmamalı"
+    ],
+    "dogru": 2,
+    "aciklama": "Öfkeli karar zarar getirir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Bir fincan kahvenin kırk yıl hatırı vardır' ne anlatır?",
+    "secenekler": [
+      "Misafir ağırlanmalı",
+      "Kırk yıl uzundur",
+      "Küçük iyilik uzun süre unutulmaz",
+      "Kahve lezzetlidir"
+    ],
+    "dogru": 2,
+    "aciklama": "Küçük bir iyilik bile kalıcı iz bırakır.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Boşluğu tamamlayın: 'Su uyur, ... uyumaz'",
+    "secenekler": [
+      "düşman",
+      "çocuk",
+      "kuş",
+      "dost"
+    ],
+    "dogru": 0,
+    "aciklama": "Düşmana karşı her zaman uyanık olunmalı.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Nerede birlik, orada dirlik' ne anlatır?",
+    "secenekler": [
+      "Yalnızlık iyidir",
+      "Her yer iyidir",
+      "Kavga gereklidir",
+      "Birlik olan yerde huzur olur"
+    ],
+    "dogru": 3,
+    "aciklama": "Beraberlik huzuru getirir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Gözden ırak olan gönülden de ırak olur' ne anlatır?",
+    "secenekler": [
+      "Uzaklaşan kişi zamanla unutulur",
+      "Göz sağlığı önemli",
+      "Yakınlık kötü",
+      "Seyahat güzel"
+    ],
+    "dogru": 0,
+    "aciklama": "Uzak kalanlar zamanla unutulabilir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Çalma elin kapısını, çalarlar kapını' ne anlatır?",
+    "secenekler": [
+      "Sessiz olmalı",
+      "Başkasına yaptığın kötülük sana döner",
+      "Komşuluk iyidir",
+      "Kapılar çalınmalı"
+    ],
+    "dogru": 1,
+    "aciklama": "Yapılan kötülüğün karşılığı alınır.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Her yiğidin bir yoğurt yiyişi vardır' ne anlatır?",
+    "secenekler": [
+      "Herkesin kendine özgü iş yapma tarzı vardır",
+      "Yoğurt sağlıklı",
+      "Yiğitlik önemli",
+      "Yemek paylaşılmalı"
+    ],
+    "dogru": 0,
+    "aciklama": "Herkesin yöntemi farklıdır.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Boşluğu tamamlayın: 'Armut piş, ağzıma ...'",
+    "secenekler": [
+      "düş",
+      "kaç",
+      "gel",
+      "in"
+    ],
+    "dogru": 0,
+    "aciklama": "Emek vermeden hazır sonuç beklemeyi anlatır.",
+    "konu": "boşluk tamamlama"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Dağ dağa kavuşmaz, insan insana kavuşur' ne anlatır?",
+    "secenekler": [
+      "Dostluk bitmez",
+      "Yolculuk uzundur",
+      "Dağlar sabittir",
+      "İnsanlar bir gün yeniden karşılaşabilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Ayrılanlar yine bir araya gelebilir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'Perşembenin gelişi çarşambadan bellidir' ne anlatır?",
+    "secenekler": [
+      "Günler önemlidir",
+      "Takvim gereklidir",
+      "Hafta kısadır",
+      "Bir işin sonu başından anlaşılır"
+    ],
+    "dogru": 3,
+    "aciklama": "Gidişata bakıp sonuç tahmin edilebilir.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Aç ayı oynamaz' atasözü ne anlatır?",
+    "secenekler": [
+      "Açlık kötüdür",
+      "Karşılık olmadan iş görülmez",
+      "Oyun eğlenceli",
+      "Ayılar tehlikeli"
+    ],
+    "dogru": 1,
+    "aciklama": "Karşılığı olmayan işe kimse girişmez.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Sakınan göze çöp batar' ne anlatır?",
+    "secenekler": [
+      "Temizlik şarttır",
+      "Dikkatli olmamalı",
+      "Göz nazik bir organdır",
+      "Çok çekinilen şey yine de başa gelebilir"
+    ],
+    "dogru": 3,
+    "aciklama": "Aşırı sakınılan durum bazen kaçınılmaz olur.",
+    "konu": "anlam"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Boşluğu tamamlayın: 'Bakarsan bağ olur, bakmazsan ...'",
+    "secenekler": [
+      "bağ kalır",
+      "yok olur",
+      "kurur",
+      "dağ olur"
+    ],
+    "dogru": 3,
+    "aciklama": "İlgilenirsen gelişir, ilgilenmezsen bozulur.",
+    "konu": "boşluk tamamlama"
+  }
+]

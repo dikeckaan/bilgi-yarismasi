@@ -1,0 +1,652 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Fransa'nın başkenti neresidir?",
+  "secenekler": [
+   "Marsilya",
+   "Paris",
+   "Nice",
+   "Lyon"
+  ],
+  "dogru": 1,
+  "aciklama": "Fransa'nın başkenti Paris'tir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya'nın başkenti neresidir?",
+  "secenekler": [
+   "Tokyo",
+   "Nagoya",
+   "Osaka",
+   "Kyoto"
+  ],
+  "dogru": 0,
+  "aciklama": "Japonya'nın başkenti Tokyo'dur.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Eyfel Kulesi hangi şehirdedir?",
+  "secenekler": [
+   "Roma",
+   "Berlin",
+   "Paris",
+   "Londra"
+  ],
+  "dogru": 2,
+  "aciklama": "Eyfel Kulesi Paris'te bulunur.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İtalya'nın para birimi nedir?",
+  "secenekler": [
+   "Euro",
+   "Frank",
+   "Dolar",
+   "Lira"
+  ],
+  "dogru": 0,
+  "aciklama": "İtalya, Euro kullanan Avrupa Birliği üyesidir.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'nin para birimi nedir?",
+  "secenekler": [
+   "Yen",
+   "Pound",
+   "Euro",
+   "Dolar"
+  ],
+  "dogru": 3,
+  "aciklama": "ABD'nin para birimi Amerikan Doları'dır.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Özgürlük Heykeli hangi şehirdedir?",
+  "secenekler": [
+   "Washington",
+   "New York",
+   "Chicago",
+   "Boston"
+  ],
+  "dogru": 1,
+  "aciklama": "Özgürlük Heykeli New York limanındadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birleşmiş Milletler kısaltması hangisidir?",
+  "secenekler": [
+   "OPEC",
+   "BM (UN)",
+   "AB",
+   "NATO"
+  ],
+  "dogru": 1,
+  "aciklama": "Birleşmiş Milletler İngilizce UN, Türkçe BM olarak kısaltılır.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en büyük okyanusu hangisidir?",
+  "secenekler": [
+   "Arktik",
+   "Hint",
+   "Pasifik",
+   "Atlas"
+  ],
+  "dogru": 2,
+  "aciklama": "Pasifik Okyanusu, dünyanın en büyük okyanusudur.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mısır'daki ünlü anıtsal yapılar nelerdir?",
+  "secenekler": [
+   "Piramitler",
+   "Gökdelenler",
+   "Buz sarayları",
+   "Çan kuleleri"
+  ],
+  "dogru": 0,
+  "aciklama": "Giza Piramitleri, Mısır'ın en ünlü antik yapılarıdır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Almanya'nın başkenti neresidir?",
+  "secenekler": [
+   "Berlin",
+   "Münih",
+   "Frankfurt",
+   "Hamburg"
+  ],
+  "dogru": 0,
+  "aciklama": "Almanya'nın başkenti Berlin'dir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pizza ve makarnasıyla ünlü, çizme şeklindeki Avrupa ülkesi hangisidir?",
+  "secenekler": [
+   "İspanya",
+   "İtalya",
+   "Portekiz",
+   "Yunanistan"
+  ],
+  "dogru": 1,
+  "aciklama": "İtalya, çizme şekli ve mutfağıyla bilinir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İngiltere'nin (Birleşik Krallık) para birimi nedir?",
+  "secenekler": [
+   "Euro",
+   "Frank",
+   "Sterlin (Pound)",
+   "Dolar"
+  ],
+  "dogru": 2,
+  "aciklama": "Birleşik Krallık'ın para birimi İngiliz Sterlini'dir.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kanguru ile özdeşleşmiş, hem ülke hem kıta olan yer neresidir?",
+  "secenekler": [
+   "Endonezya",
+   "Brezilya",
+   "Avustralya",
+   "Yeni Zelanda"
+  ],
+  "dogru": 2,
+  "aciklama": "Avustralya, kendi başına bir kıta ve ülkedir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kırmızı zemin üzerinde beyaz haç bulunan bayrağıyla bilinen, çikolata ve saatiyle ünlü ülke hangisidir?",
+  "secenekler": [
+   "Hollanda",
+   "İsviçre",
+   "Belçika",
+   "Avusturya"
+  ],
+  "dogru": 1,
+  "aciklama": "İsviçre'nin bayrağı beyaz haçlı kırmızı zemindir.",
+  "konu": "Bayraklar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rusya'nın başkenti neresidir?",
+  "secenekler": [
+   "Minsk",
+   "Kiev",
+   "St. Petersburg",
+   "Moskova"
+  ],
+  "dogru": 3,
+  "aciklama": "Rusya'nın başkenti Moskova'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en kalabalık kıtası hangisidir?",
+  "secenekler": [
+   "Avrupa",
+   "Amerika",
+   "Afrika",
+   "Asya"
+  ],
+  "dogru": 3,
+  "aciklama": "Asya, dünya nüfusunun büyük bölümünü barındırır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çin'in başkenti neresidir?",
+  "secenekler": [
+   "Pekin",
+   "Şanghay",
+   "Hong Kong",
+   "Guangzhou"
+  ],
+  "dogru": 0,
+  "aciklama": "Çin'in başkenti Pekin'dir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pizza Kulesi'yle ünlü İtalyan şehri hangisidir?",
+  "secenekler": [
+   "Floransa",
+   "Piza",
+   "Venedik",
+   "Napoli"
+  ],
+  "dogru": 1,
+  "aciklama": "Eğik Kule, İtalya'nın Piza (Pisa) şehrindedir.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuzey Atlantik Antlaşması Örgütü'nün kısaltması nedir?",
+  "secenekler": [
+   "AB",
+   "NATO",
+   "UNESCO",
+   "BM"
+  ],
+  "dogru": 1,
+  "aciklama": "NATO, askeri bir ittifak olan Kuzey Atlantik Antlaşması Örgütü'dür.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İspanya'da konuşulan resmi dil hangisidir?",
+  "secenekler": [
+   "İspanyolca",
+   "Portekizce",
+   "İtalyanca",
+   "Fransızca"
+  ],
+  "dogru": 0,
+  "aciklama": "İspanya'nın resmi dili İspanyolca'dır.",
+  "konu": "Diller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avrupa Birliği'nin kısaltması İngilizcede nedir?",
+  "secenekler": [
+   "UN",
+   "US",
+   "EU",
+   "UK"
+  ],
+  "dogru": 2,
+  "aciklama": "Avrupa Birliği İngilizce 'European Union', yani EU'dur.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "UNESCO hangi alanda faaliyet gösteren bir BM kuruluşudur?",
+  "secenekler": [
+   "Askeri savunma",
+   "Ticaret tarifeleri",
+   "Uzay araştırması",
+   "Eğitim, bilim ve kültür"
+  ],
+  "dogru": 3,
+  "aciklama": "UNESCO, eğitim, bilim ve kültür alanında çalışan BM kuruluşudur.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Japonya'nın para birimi nedir?",
+  "secenekler": [
+   "Yuan",
+   "Yen",
+   "Ringgit",
+   "Won"
+  ],
+  "dogru": 1,
+  "aciklama": "Japonya'nın para birimi Yen'dir.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanada'nın başkenti neresidir?",
+  "secenekler": [
+   "Vancouver",
+   "Montreal",
+   "Ottawa",
+   "Toronto"
+  ],
+  "dogru": 2,
+  "aciklama": "Kanada'nın başkenti Ottawa'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Brezilya'nın başkenti neresidir?",
+  "secenekler": [
+   "Salvador",
+   "Brasilia",
+   "Sao Paulo",
+   "Rio de Janeiro"
+  ],
+  "dogru": 1,
+  "aciklama": "Brezilya'nın başkenti Brasilia'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya'nın başkenti neresidir?",
+  "secenekler": [
+   "Perth",
+   "Sidney",
+   "Canberra",
+   "Melbourne"
+  ],
+  "dogru": 2,
+  "aciklama": "Avustralya'nın başkenti Canberra'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kolezyum (Colosseum) hangi şehirdedir?",
+  "secenekler": [
+   "Madrid",
+   "Atina",
+   "Roma",
+   "Lizbon"
+  ],
+  "dogru": 2,
+  "aciklama": "Antik Kolezyum, İtalya'nın başkenti Roma'dadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Big Ben olarak bilinen saat kulesi hangi şehirdedir?",
+  "secenekler": [
+   "Edinburgh",
+   "Dublin",
+   "Manchester",
+   "Londra"
+  ],
+  "dogru": 3,
+  "aciklama": "Big Ben, Londra'daki parlamento binasının saat kulesidir.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Brezilya'da konuşulan resmi dil hangisidir?",
+  "secenekler": [
+   "Portekizce",
+   "İngilizce",
+   "İspanyolca",
+   "Fransızca"
+  ],
+  "dogru": 0,
+  "aciklama": "Brezilya'nın resmi dili Portekizce'dir.",
+  "konu": "Diller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hint ülkesinin para birimi nedir?",
+  "secenekler": [
+   "Baht",
+   "Rupi",
+   "Dinar",
+   "Peso"
+  ],
+  "dogru": 1,
+  "aciklama": "Hindistan'ın para birimi Rupi'dir.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en büyük yüzölçümüne sahip ülkesi hangisidir?",
+  "secenekler": [
+   "Kanada",
+   "ABD",
+   "Çin",
+   "Rusya"
+  ],
+  "dogru": 3,
+  "aciklama": "Rusya, yüzölçümü bakımından dünyanın en büyük ülkesidir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünya Sağlık Örgütü'nün kısaltması nedir?",
+  "secenekler": [
+   "WHO",
+   "WTO",
+   "IMF",
+   "FAO"
+  ],
+  "dogru": 0,
+  "aciklama": "Dünya Sağlık Örgütü İngilizce WHO olarak kısaltılır.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çin Seddi hangi ülkededir?",
+  "secenekler": [
+   "Moğolistan",
+   "Japonya",
+   "Kore",
+   "Çin"
+  ],
+  "dogru": 3,
+  "aciklama": "Büyük Çin Seddi, Çin'de bulunan antik savunma yapısıdır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hollanda'nın resmi başkenti neresidir?",
+  "secenekler": [
+   "Lahey",
+   "Utrecht",
+   "Rotterdam",
+   "Amsterdam"
+  ],
+  "dogru": 3,
+  "aciklama": "Hollanda'nın anayasal başkenti Amsterdam'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tac Mahal hangi ülkededir?",
+  "secenekler": [
+   "İran",
+   "Pakistan",
+   "Bangladeş",
+   "Hindistan"
+  ],
+  "dogru": 3,
+  "aciklama": "Tac Mahal, Hindistan'ın Agra şehrindedir.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mısır'ın başkenti neresidir?",
+  "secenekler": [
+   "Kahire",
+   "İskenderiye",
+   "Giza",
+   "Luksor"
+  ],
+  "dogru": 0,
+  "aciklama": "Mısır'ın başkenti Kahire'dir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en yüksek dağı olan Everest hangi sıradağlardadır?",
+  "secenekler": [
+   "Alpler",
+   "Andlar",
+   "Kayalık Dağlar",
+   "Himalayalar"
+  ],
+  "dogru": 3,
+  "aciklama": "Everest, Himalaya sıradağlarında yer alır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İsveç, Norveç ve Danimarka hangi coğrafi bölgede yer alır?",
+  "secenekler": [
+   "Baltık dışı Orta Avrupa",
+   "İskandinavya",
+   "Kafkasya",
+   "Balkanlar"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu ülkeler İskandinavya bölgesinde yer alır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güney Kore'nin başkenti neresidir?",
+  "secenekler": [
+   "Daegu",
+   "Seul",
+   "Incheon",
+   "Busan"
+  ],
+  "dogru": 1,
+  "aciklama": "Güney Kore'nin başkenti Seul'dür.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Akropolis ve Parthenon hangi şehirdedir?",
+  "secenekler": [
+   "Roma",
+   "İstanbul",
+   "Kahire",
+   "Atina"
+  ],
+  "dogru": 3,
+  "aciklama": "Akropolis ve Parthenon, Yunanistan'ın başkenti Atina'dadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın en uzun nehri olarak kabul edilen nehir hangisidir?",
+  "secenekler": [
+   "Nil",
+   "Mississippi",
+   "Yangçe",
+   "Amazon"
+  ],
+  "dogru": 0,
+  "aciklama": "Nil Nehri, uzunluğuyla genellikle dünyanın en uzun nehri sayılır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İsviçre'nin fiili başkenti (federal şehri) neresidir?",
+  "secenekler": [
+   "Cenevre",
+   "Basel",
+   "Zürih",
+   "Bern"
+  ],
+  "dogru": 3,
+  "aciklama": "İsviçre'nin federal şehri Bern'dir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Machu Picchu antik kenti hangi ülkededir?",
+  "secenekler": [
+   "Şili",
+   "Peru",
+   "Meksika",
+   "Bolivya"
+  ],
+  "dogru": 1,
+  "aciklama": "İnka kenti Machu Picchu, Peru'da yer alır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Avustralya'nın para birimi nedir?",
+  "secenekler": [
+   "Yen",
+   "Pound",
+   "Avustralya Doları",
+   "Euro"
+  ],
+  "dogru": 2,
+  "aciklama": "Avustralya'nın para birimi Avustralya Doları'dır.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "BM Güvenlik Konseyi'nde veto yetkisine sahip beş daimi üyeden biri hangisidir?",
+  "secenekler": [
+   "Brezilya",
+   "Japonya",
+   "Fransa",
+   "Almanya"
+  ],
+  "dogru": 2,
+  "aciklama": "Daimi beş üye ABD, Rusya, Çin, Fransa ve Birleşik Krallık'tır.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın yüzölçümü bakımından en küçük ülkesi hangisidir?",
+  "secenekler": [
+   "Vatikan",
+   "Nauru",
+   "San Marino",
+   "Monako"
+  ],
+  "dogru": 0,
+  "aciklama": "Vatikan, dünyanın en küçük bağımsız devletidir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Petra antik kenti hangi ülkededir?",
+  "secenekler": [
+   "Ürdün",
+   "Lübnan",
+   "Suriye",
+   "Mısır"
+  ],
+  "dogru": 0,
+  "aciklama": "Kayalara oyulu Petra, Ürdün'de bulunur.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kanada'da İngilizcenin yanı sıra resmi olan diğer dil hangisidir?",
+  "secenekler": [
+   "Fransızca",
+   "Almanca",
+   "İtalyanca",
+   "İspanyolca"
+  ],
+  "dogru": 0,
+  "aciklama": "Kanada'nın iki resmi dili İngilizce ve Fransızca'dır.",
+  "konu": "Diller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Angkor Wat tapınak kompleksi hangi ülkededir?",
+  "secenekler": [
+   "Laos",
+   "Tayland",
+   "Kamboçya",
+   "Vietnam"
+  ],
+  "dogru": 2,
+  "aciklama": "Angkor Wat, Kamboçya'da yer alan büyük tapınak kompleksidir.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güney Afrika'nın yürütme (idari) başkenti neresidir?",
+  "secenekler": [
+   "Cape Town",
+   "Durban",
+   "Pretoria",
+   "Johannesburg"
+  ],
+  "dogru": 2,
+  "aciklama": "Güney Afrika'nın yürütme başkenti Pretoria'dır.",
+  "konu": "Başkentler"
+ }
+]

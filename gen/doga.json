@@ -1,0 +1,717 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Karada yaşayan en büyük hayvan hangisidir?",
+  "secenekler": [
+   "Afrika fili",
+   "Gergedan",
+   "Su aygırı",
+   "Zürafa"
+  ],
+  "dogru": 0,
+  "aciklama": "Afrika fili karada yaşayan en büyük ve en ağır hayvandır.",
+  "konu": "Rekorlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en hızlı kara hayvanı hangisidir?",
+  "secenekler": [
+   "Aslan",
+   "Çita",
+   "At",
+   "Antilop"
+  ],
+  "dogru": 1,
+  "aciklama": "Çita kısa mesafede saatte 100 km'nin üzerine çıkabilir.",
+  "konu": "Rekorlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yavru köpeğe ne ad verilir?",
+  "secenekler": [
+   "Buzağı",
+   "Kuzu",
+   "Enik",
+   "Tay"
+  ],
+  "dogru": 2,
+  "aciklama": "Köpek yavrusuna Türkçede enik veya yavru köpek denir.",
+  "konu": "Yavru adları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın bilinen en büyük hayvanı hangisidir?",
+  "secenekler": [
+   "Afrika fili",
+   "Katil balina",
+   "Balina köpekbalığı",
+   "Mavi balina"
+  ],
+  "dogru": 3,
+  "aciklama": "Mavi balina, yaşamış olduğu bilinen en büyük hayvandır.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi hayvan 'çöl gemisi' olarak bilinir?",
+  "secenekler": [
+   "Deve",
+   "At",
+   "Eşek",
+   "Katır"
+  ],
+  "dogru": 0,
+  "aciklama": "Deve çölde uzun süre susuz dayanabildiği için çöl gemisi denir.",
+  "konu": "Hayvan gerçekleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Baldan sorumlu olan arı türü hangisidir?",
+  "secenekler": [
+   "Erkek arı",
+   "İşçi arı",
+   "Kraliçe arı",
+   "Oğul arı"
+  ],
+  "dogru": 1,
+  "aciklama": "Kovanda nektar toplayıp bal yapan işçi arılardır.",
+  "konu": "Böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi kuş uçamaz?",
+  "secenekler": [
+   "Kartal",
+   "Serçe",
+   "Penguen",
+   "Martı"
+  ],
+  "dogru": 2,
+  "aciklama": "Penguenler kanatlarını yüzmek için kullanır, uçamazlar.",
+  "konu": "Kuşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir ahtapotun kaç kalbi vardır?",
+  "secenekler": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "dogru": 3,
+  "aciklama": "Ahtapotun üç kalbi bulunur; ikisi solungaçlara, biri vücuda kan pompalar.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Karınca kaç kalp taşır değil de, bir karıncanın kaldırabildiği ağırlık kendi vücudunun kaç katına kadar çıkabilir?",
+  "secenekler": [
+   "20-50 katı",
+   "2-3 katı",
+   "5-10 katı",
+   "200 katı"
+  ],
+  "dogru": 0,
+  "aciklama": "Karıncalar vücut ağırlıklarının çok üzerinde, onlarca katı yükü taşıyabilir.",
+  "konu": "Böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnek yavrusuna ne ad verilir?",
+  "secenekler": [
+   "Kuzu",
+   "Buzağı",
+   "Tay",
+   "Oğlak"
+  ],
+  "dogru": 1,
+  "aciklama": "İneğin yavrusuna buzağı denir.",
+  "konu": "Yavru adları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Koyun yavrusuna ne denir?",
+  "secenekler": [
+   "Oğlak",
+   "Buzağı",
+   "Kuzu",
+   "Enik"
+  ],
+  "dogru": 2,
+  "aciklama": "Koyunun yavrusuna kuzu denir.",
+  "konu": "Yavru adları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi hayvan en uzun süre yaşayabilir?",
+  "secenekler": [
+   "Köpek",
+   "Tavşan",
+   "Fil",
+   "Dev kaplumbağa"
+  ],
+  "dogru": 3,
+  "aciklama": "Dev kaplumbağalar 100 yılın üzerinde yaşayabilir.",
+  "konu": "Yaşam süreleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Deniz yıldızının merkezinde bulunan sindirimle ilgili özelliği nedir?",
+  "secenekler": [
+   "Beyni yoktur",
+   "Üç beyni vardır",
+   "Kanı mavidir",
+   "Kemikleri vardır"
+  ],
+  "dogru": 0,
+  "aciklama": "Deniz yıldızlarının merkezi bir beyni yoktur, sinir ağıyla hareket ederler.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi hayvan geceleri avlanan, sessiz uçuşuyla bilinen bir kuştur?",
+  "secenekler": [
+   "Papağan",
+   "Baykuş",
+   "Güvercin",
+   "Leylek"
+  ],
+  "dogru": 1,
+  "aciklama": "Baykuşlar gece avlanır ve çok sessiz uçar.",
+  "konu": "Kuşlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir sineğin kanat çırpışı saniyede yaklaşık kaç kez olabilir?",
+  "secenekler": [
+   "5-10",
+   "50-60",
+   "200-300",
+   "1000'den fazla"
+  ],
+  "dogru": 2,
+  "aciklama": "Sinekler saniyede birkaç yüz kez kanat çırpabilir.",
+  "konu": "Böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir deniz memelisidir?",
+  "secenekler": [
+   "Köpekbalığı",
+   "Ahtapot",
+   "Denizanası",
+   "Yunus"
+  ],
+  "dogru": 3,
+  "aciklama": "Yunuslar akciğerle nefes alan deniz memelileridir.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en yüksek hayvanı hangisidir?",
+  "secenekler": [
+   "Zürafa",
+   "Fil",
+   "Deve",
+   "At"
+  ],
+  "dogru": 0,
+  "aciklama": "Zürafa uzun boynu sayesinde en uzun boylu kara hayvanıdır.",
+  "konu": "Rekorlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kurbağa yaşamına hangi evrede başlar?",
+  "secenekler": [
+   "İribaş",
+   "Yumurta",
+   "Yetişkin",
+   "Koza"
+  ],
+  "dogru": 1,
+  "aciklama": "Kurbağalar yumurtadan çıkar, sonra iribaş evresine geçer.",
+  "konu": "Yaşam döngüsü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi hayvan derisiyle nefes alabilir?",
+  "secenekler": [
+   "Kedi",
+   "Kuş",
+   "Kurbağa",
+   "Yılan"
+  ],
+  "dogru": 2,
+  "aciklama": "Kurbağalar nemli derileri aracılığıyla da oksijen alabilir.",
+  "konu": "Hayvan gerçekleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tardigrad (su ayısı) hangi özelliğiyle ünlüdür?",
+  "secenekler": [
+   "En hızlı yüzücü olması",
+   "En büyük böcek olması",
+   "Uçabilmesi",
+   "Aşırı koşullara dayanıklılığı"
+  ],
+  "dogru": 3,
+  "aciklama": "Tardigradlar uzay boşluğu dahil aşırı koşullara dayanabilen minik canlılardır.",
+  "konu": "İlginç gerçekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi hayvan ağacı kemirerek baraj ve yuva yapar?",
+  "secenekler": [
+   "Kunduz",
+   "Sincap",
+   "Tavşan",
+   "Fare"
+  ],
+  "dogru": 0,
+  "aciklama": "Kunduzlar nehirlerde ağaçlardan barajlar inşa eder.",
+  "konu": "Hayvan davranışı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arı kovanında yumurtlayan tek birey hangisidir?",
+  "secenekler": [
+   "İşçi arı",
+   "Kraliçe arı",
+   "Erkek arı",
+   "Nöbetçi arı"
+  ],
+  "dogru": 1,
+  "aciklama": "Kovanda yumurtlayan tek birey kraliçe arıdır.",
+  "konu": "Böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi dünyanın en büyük okyanusudur?",
+  "secenekler": [
+   "Atlas",
+   "Hint",
+   "Pasifik",
+   "Arktik"
+  ],
+  "dogru": 2,
+  "aciklama": "Pasifik Okyanusu dünyanın en büyük ve en derin okyanusudur.",
+  "konu": "Doğa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Volkandan püsküren erimiş kayaya ne ad verilir?",
+  "secenekler": [
+   "Magma",
+   "Kül",
+   "Bazalt",
+   "Lav"
+  ],
+  "dogru": 3,
+  "aciklama": "Yeryüzüne çıkan erimiş kayaya lav, yer altındakine magma denir.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Depremlerin büyüklüğünü ölçen ve logaritmik olan ölçek hangisidir?",
+  "secenekler": [
+   "Richter",
+   "Beaufort",
+   "Celsius",
+   "Mohs"
+  ],
+  "dogru": 0,
+  "aciklama": "Deprem büyüklüğü genellikle Richter benzeri logaritmik ölçekle ifade edilir.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir yılda kaç mevsim vardır?",
+  "secenekler": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "dogru": 1,
+  "aciklama": "İlkbahar, yaz, sonbahar ve kış olmak üzere dört mevsim vardır.",
+  "konu": "Doğa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bitkiler güneş ışığını kullanarak besin ürettiği olaya ne denir?",
+  "secenekler": [
+   "Solunum",
+   "Terleme",
+   "Fotosentez",
+   "Çimlenme"
+  ],
+  "dogru": 2,
+  "aciklama": "Bitkiler fotosentezle ışık enerjisini kimyasal enerjiye çevirir.",
+  "konu": "Bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fotosentez sırasında bitkiler havaya hangi gazı verir?",
+  "secenekler": [
+   "Karbondioksit",
+   "Azot",
+   "Hidrojen",
+   "Oksijen"
+  ],
+  "dogru": 3,
+  "aciklama": "Bitkiler fotosentez sonucu havaya oksijen bırakır.",
+  "konu": "Bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi dünyanın en büyük kara canlısı değil, en büyük kedigil türüdür?",
+  "secenekler": [
+   "Kaplan",
+   "Aslan",
+   "Leopar",
+   "Jaguar"
+  ],
+  "dogru": 0,
+  "aciklama": "Kaplan, kedigiller arasındaki en büyük türdür.",
+  "konu": "Hayvan gerçekleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hangi deniz canlısı rengini ve dokusunu değiştirerek kamuflaj yapmakta ustadır?",
+  "secenekler": [
+   "Deniz atı",
+   "Mürekkep balığı",
+   "Istakoz",
+   "Midye"
+  ],
+  "dogru": 1,
+  "aciklama": "Mürekkep balığı (sepia) deri hücreleriyle anında renk değiştirebilir.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Örümceklerin kaç bacağı vardır?",
+  "secenekler": [
+   "6",
+   "10",
+   "8",
+   "12"
+  ],
+  "dogru": 2,
+  "aciklama": "Örümcekler sekiz bacaklıdır ve böcek değil, araknittir.",
+  "konu": "Böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Böceklerin kaç bacağı vardır?",
+  "secenekler": [
+   "4",
+   "8",
+   "10",
+   "6"
+  ],
+  "dogru": 3,
+  "aciklama": "Tüm böceklerin altı bacağı vardır.",
+  "konu": "Böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi kuş çok uzun mesafe göç etmesiyle bilinir ve kutuptan kutba gider?",
+  "secenekler": [
+   "Kutup sumrusu",
+   "Serçe",
+   "Tavuk",
+   "Karga"
+  ],
+  "dogru": 0,
+  "aciklama": "Kutup sumrusu her yıl Arktik ile Antarktika arasında göç eder.",
+  "konu": "Kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İpek böceği hangi bitkinin yaprağıyla beslenir?",
+  "secenekler": [
+   "Elma",
+   "Dut",
+   "Çam",
+   "Gül"
+  ],
+  "dogru": 1,
+  "aciklama": "İpek böcekleri dut yaprağı yiyerek ipek koza örer.",
+  "konu": "Böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi hayvanın parmak izi gibi her bireyde farklı olan bir deseni vardır?",
+  "secenekler": [
+   "Fil kulağı",
+   "Kedi bıyığı",
+   "Zebra çizgileri",
+   "Tavşan kulağı"
+  ],
+  "dogru": 2,
+  "aciklama": "Her zebranın çizgi deseni, insan parmak izi gibi kendine özgüdür.",
+  "konu": "İlginç gerçekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Denizanaları vücudunun yaklaşık yüzde kaçı sudan oluşur?",
+  "secenekler": [
+   "Yüzde 50",
+   "Yüzde 70",
+   "Yüzde 30",
+   "Yüzde 95"
+  ],
+  "dogru": 3,
+  "aciklama": "Denizanalarının vücudu yaklaşık yüzde 95 oranında sudur.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi hayvan 'ormanların kralı' olarak anılır?",
+  "secenekler": [
+   "Aslan",
+   "Kaplan",
+   "Ayı",
+   "Kurt"
+  ],
+  "dogru": 0,
+  "aciklama": "Aslan geleneksel olarak ormanların kralı diye anılır.",
+  "konu": "Hayvan gerçekleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "At yavrusuna ne ad verilir?",
+  "secenekler": [
+   "Buzağı",
+   "Tay",
+   "Sıpa",
+   "Enik"
+  ],
+  "dogru": 1,
+  "aciklama": "Atın yavrusuna tay denir.",
+  "konu": "Yavru adları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Eşek yavrusuna ne ad verilir?",
+  "secenekler": [
+   "Tay",
+   "Kuzu",
+   "Sıpa",
+   "Oğlak"
+  ],
+  "dogru": 2,
+  "aciklama": "Eşeğin yavrusuna sıpa denir.",
+  "konu": "Yavru adları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi hayvan 'miyav' sesi çıkarır?",
+  "secenekler": [
+   "Köpek",
+   "İnek",
+   "Koyun",
+   "Kedi"
+  ],
+  "dogru": 3,
+  "aciklama": "Kedilerin çıkardığı tipik ses miyavlamadır.",
+  "konu": "Hayvan sesleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi hayvan 'mö' diye ses çıkarır?",
+  "secenekler": [
+   "İnek",
+   "Koyun",
+   "Keçi",
+   "At"
+  ],
+  "dogru": 0,
+  "aciklama": "İnekler mö sesi çıkarır.",
+  "konu": "Hayvan sesleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yarasalar karanlıkta yollarını bulmak için hangi yöntemi kullanır?",
+  "secenekler": [
+   "Koku alma",
+   "Ekolokasyon",
+   "Manyetik his",
+   "Kızılötesi görme"
+  ],
+  "dogru": 1,
+  "aciklama": "Yarasalar ses dalgalarının yankısını kullanan ekolokasyonla yön bulur.",
+  "konu": "Hayvan davranışı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangisi bir sürüngen değildir?",
+  "secenekler": [
+   "Yılan",
+   "Kertenkele",
+   "Kurbağa",
+   "Kaplumbağa"
+  ],
+  "dogru": 2,
+  "aciklama": "Kurbağa bir amfibi (iki yaşamlı) canlıdır, sürüngen değildir.",
+  "konu": "Sınıflandırma"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Balıklar suda nefes almak için hangi organı kullanır?",
+  "secenekler": [
+   "Akciğer",
+   "Deri",
+   "Yüzgeç",
+   "Solungaç"
+  ],
+  "dogru": 3,
+  "aciklama": "Balıklar sudaki oksijeni solungaçlarıyla alır.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir grup kurda ne ad verilir?",
+  "secenekler": [
+   "Sürü",
+   "Sürek",
+   "Dürtü",
+   "Küme"
+  ],
+  "dogru": 0,
+  "aciklama": "Birlikte avlanan kurtlar sürü halinde yaşar.",
+  "konu": "Sürü adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kolibri kuşuyla ilgili doğru olan hangisidir?",
+  "secenekler": [
+   "Hiç uçamaz",
+   "Geriye doğru uçabilir",
+   "Suda yaşar",
+   "En büyük kuştur"
+  ],
+  "dogru": 1,
+  "aciklama": "Kolibriler havada asılı kalabilen ve geriye uçabilen tek kuşlardandır.",
+  "konu": "Kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi mevsimde ağaçların yaprakları genellikle dökülür?",
+  "secenekler": [
+   "İlkbahar",
+   "Yaz",
+   "Sonbahar",
+   "Kış"
+  ],
+  "dogru": 2,
+  "aciklama": "Yaprak dökümü çoğunlukla sonbaharda gerçekleşir.",
+  "konu": "Mevsimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gökkuşağı hangi doğa olayı sonucu oluşur?",
+  "secenekler": [
+   "Rüzgar",
+   "Volkan",
+   "Deprem",
+   "Işığın su damlalarında kırılması"
+  ],
+  "dogru": 3,
+  "aciklama": "Güneş ışığının yağmur damlalarında kırılıp ayrışmasıyla gökkuşağı oluşur.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Salyangozların dişleri vücutlarının neresinde yoğunlaşır?",
+  "secenekler": [
+   "Dilinde (radula)",
+   "Kabuğunda",
+   "Ayağında",
+   "Gözünde"
+  ],
+  "dogru": 0,
+  "aciklama": "Salyangozların radula denen dilimsi yapılarında binlerce minik diş bulunur.",
+  "konu": "İlginç gerçekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi dünyanın en yüksek dağıdır?",
+  "secenekler": [
+   "Ağrı Dağı",
+   "Everest",
+   "Kilimanjaro",
+   "Alpler"
+  ],
+  "dogru": 1,
+  "aciklama": "Everest Dağı, deniz seviyesinden ölçülen en yüksek dağdır.",
+  "konu": "Doğa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi hayvanın boynunda, insandaki kadar, yedi omur bulunur?",
+  "secenekler": [
+   "Yılan",
+   "Balık",
+   "Zürafa",
+   "Kurbağa"
+  ],
+  "dogru": 2,
+  "aciklama": "Zürafanın uzun boynunda da memelilerdeki gibi yedi boyun omuru vardır.",
+  "konu": "İlginç gerçekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kelebekler yaşamlarının hangi evresinde koza örer?",
+  "secenekler": [
+   "Yumurta",
+   "Tırtıl (pupa öncesi)",
+   "Yetişkin",
+   "Krizalit/pupa"
+  ],
+  "dogru": 3,
+  "aciklama": "Tırtıl, krizalit (pupa) evresinde kozaya girip kelebeğe dönüşür.",
+  "konu": "Yaşam döngüsü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Penguenlerin çoğunluğu dünyanın hangi yarım küresinde yaşar?",
+  "secenekler": [
+   "Güney",
+   "Kuzey",
+   "Her ikisi eşit",
+   "Hiçbiri"
+  ],
+  "dogru": 0,
+  "aciklama": "Penguen türlerinin büyük çoğunluğu güney yarım kürede yaşar.",
+  "konu": "Kuşlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fil derisinin kalınlığına rağmen bu hayvanlar vücut ısısını düşürmek için en çok neyi kullanır?",
+  "secenekler": [
+   "Hortumunu",
+   "Büyük kulaklarını",
+   "Kuyruğunu",
+   "Dişlerini"
+  ],
+  "dogru": 1,
+  "aciklama": "Filler geniş kulaklarındaki damarlar sayesinde vücutlarını serinletir.",
+  "konu": "Hayvan gerçekleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir arı ürünüdür?",
+  "secenekler": [
+   "Süt",
+   "Yumurta",
+   "Bal",
+   "Yün"
+  ],
+  "dogru": 2,
+  "aciklama": "Arılar nektardan bal üretir.",
+  "konu": "Böcekler"
+ }
+]

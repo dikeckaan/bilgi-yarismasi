@@ -1,0 +1,717 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde tanrıların kralı ve gök gürültüsünün tanrısı kimdir?",
+    "secenekler": [
+      "Zeus",
+      "Poseidon",
+      "Hades",
+      "Apollon"
+    ],
+    "dogru": 0,
+    "aciklama": "Zeus, Olimpos'un başı ve gök gürültüsünün tanrısıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde denizlerin tanrısı kimdir?",
+    "secenekler": [
+      "Zeus",
+      "Poseidon",
+      "Ares",
+      "Hermes"
+    ],
+    "dogru": 1,
+    "aciklama": "Poseidon denizlerin tanrısıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde yeraltı ve ölüler diyarının tanrısı kimdir?",
+    "secenekler": [
+      "Apollon",
+      "Dionysos",
+      "Hades",
+      "Hephaistos"
+    ],
+    "dogru": 2,
+    "aciklama": "Hades yeraltı dünyasının tanrısıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde aşk ve güzellik tanrıçası kimdir?",
+    "secenekler": [
+      "Hera",
+      "Athena",
+      "Artemis",
+      "Afrodit"
+    ],
+    "dogru": 3,
+    "aciklama": "Afrodit aşk ve güzellik tanrıçasıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde savaş tanrısı kimdir?",
+    "secenekler": [
+      "Ares",
+      "Hermes",
+      "Apollon",
+      "Pan"
+    ],
+    "dogru": 0,
+    "aciklama": "Ares savaş tanrısıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İnsan vücudu ile at bedenini birleştiren mitolojik yaratığa ne denir?",
+    "secenekler": [
+      "Minotor",
+      "Kentaur",
+      "Siren",
+      "Harpi"
+    ],
+    "dogru": 1,
+    "aciklama": "Kentaurlar belden yukarısı insan, aşağısı at olan yaratıklardır.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Başında yılanlar bulunan, bakanları taşa çeviren Yunan mitolojisi yaratığı kimdir?",
+    "secenekler": [
+      "Hydra",
+      "Sfenks",
+      "Medusa",
+      "Kimera"
+    ],
+    "dogru": 2,
+    "aciklama": "Medusa, saçları yılan olan ve bakışıyla insanları taşa çeviren bir Gorgon'dur.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İskandinav mitolojisinde çekiç taşıyan gök gürültüsü tanrısı kimdir?",
+    "secenekler": [
+      "Odin",
+      "Loki",
+      "Freyr",
+      "Thor"
+    ],
+    "dogru": 3,
+    "aciklama": "Thor, Mjölnir adlı çekiciyle bilinen gök gürültüsü tanrısıdır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İskandinav mitolojisinde tanrıların başı, bilgelik tanrısı kimdir?",
+    "secenekler": [
+      "Odin",
+      "Thor",
+      "Baldr",
+      "Tyr"
+    ],
+    "dogru": 0,
+    "aciklama": "Odin, İskandinav mitolojisinde baştanrı ve bilgelik tanrısıdır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Mısır mitolojisinde güneş tanrısı olarak bilinen tanrı kimdir?",
+    "secenekler": [
+      "Anubis",
+      "Ra",
+      "Osiris",
+      "Seth"
+    ],
+    "dogru": 1,
+    "aciklama": "Ra, Mısır mitolojisinde güneş tanrısıdır.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Mısır mitolojisinde çakal başlı, mumyalama ve ölülerle ilişkilendirilen tanrı kimdir?",
+    "secenekler": [
+      "Horus",
+      "Thoth",
+      "Anubis",
+      "Set"
+    ],
+    "dogru": 2,
+    "aciklama": "Anubis, çakal başlı mumyalama ve ölüler tanrısıdır.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kanatlı bir at olan ünlü mitolojik yaratığın adı nedir?",
+    "secenekler": [
+      "Kerberos",
+      "Grifon",
+      "Minotor",
+      "Pegasus"
+    ],
+    "dogru": 3,
+    "aciklama": "Pegasus, Yunan mitolojisinde kanatlı attır.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde tanrıların habercisi ve ayağında kanatlı sandaletler taşıyan tanrı kimdir?",
+    "secenekler": [
+      "Hermes",
+      "Apollon",
+      "Dionysos",
+      "Hephaistos"
+    ],
+    "dogru": 0,
+    "aciklama": "Hermes tanrıların habercisidir.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde avcılık ve Ay tanrıçası kimdir?",
+    "secenekler": [
+      "Hestia",
+      "Artemis",
+      "Demeter",
+      "Persephone"
+    ],
+    "dogru": 1,
+    "aciklama": "Artemis avcılık ve Ay tanrıçasıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Üç başlı ve yeraltı dünyasının kapısını bekleyen köpek yaratığın adı nedir?",
+    "secenekler": [
+      "Hydra",
+      "Fenrir",
+      "Kerberos",
+      "Kimera"
+    ],
+    "dogru": 2,
+    "aciklama": "Kerberos, Hades'in kapısını bekleyen üç başlı köpektir.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde bilgelik ve zanaat tanrıçası, Atina kentinin koruyucusu kimdir?",
+    "secenekler": [
+      "Hera",
+      "Afrodit",
+      "Nike",
+      "Athena"
+    ],
+    "dogru": 3,
+    "aciklama": "Athena bilgelik tanrıçasıdır ve Atina onun adıyla anılır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kış mevsiminde yılbaşıyla ilişkilendirilen pek çok kültürde ağaç süsleme geleneği hangi mevsimle ilişkilidir?",
+    "secenekler": [
+      "Kış",
+      "Yaz",
+      "İlkbahar",
+      "Sonbahar"
+    ],
+    "dogru": 0,
+    "aciklama": "Birçok kültürde ağaç süsleme ve ışık gelenekleri kış mevsimiyle ilişkilendirilir.",
+    "konu": "Din kültürü"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Roma mitolojisinde Yunan tanrısı Zeus'un karşılığı olan baştanrı kimdir?",
+    "secenekler": [
+      "Mars",
+      "Jüpiter",
+      "Neptün",
+      "Satürn"
+    ],
+    "dogru": 1,
+    "aciklama": "Jüpiter, Roma mitolojisinde Zeus'un karşılığıdır.",
+    "konu": "Roma mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Roma mitolojisinde aşk tanrıçası Venüs, Yunan mitolojisindeki hangi tanrıçanın karşılığıdır?",
+    "secenekler": [
+      "Hera",
+      "Athena",
+      "Afrodit",
+      "Artemis"
+    ],
+    "dogru": 2,
+    "aciklama": "Venüs, Yunan tanrıçası Afrodit'in Roma karşılığıdır.",
+    "konu": "Roma mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İnsanlara ateşi getirdiği için cezalandırılan Yunan mitolojisi kahramanı kimdir?",
+    "secenekler": [
+      "Herakles",
+      "Theseus",
+      "Atlas",
+      "Prometheus"
+    ],
+    "dogru": 3,
+    "aciklama": "Prometheus ateşi insanlara verdiği için Zeus tarafından cezalandırıldı.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Göklerin yükünü omuzlarında taşıdığına inanılan Yunan mitolojisi titanı kimdir?",
+    "secenekler": [
+      "Atlas",
+      "Kronos",
+      "Hiperion",
+      "Okeanos"
+    ],
+    "dogru": 0,
+    "aciklama": "Atlas, göğü omuzlarında taşımakla cezalandırılan titandır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Dünyanın üç büyük tek tanrılı dininden biri değildir?",
+    "secenekler": [
+      "Hristiyanlık",
+      "Budizm",
+      "Müslümanlık",
+      "Yahudilik"
+    ],
+    "dogru": 1,
+    "aciklama": "Budizm genellikle tek tanrılı din olarak sınıflandırılmaz; diğer üçü İbrahimi tek tanrılı dinlerdir.",
+    "konu": "Din kültürü"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde on iki görevi tamamlamasıyla ünlü, olağanüstü güçlü kahraman kimdir?",
+    "secenekler": [
+      "Theseus",
+      "Perseus",
+      "Herakles",
+      "Akhilleus"
+    ],
+    "dogru": 2,
+    "aciklama": "Herakles (Herkül) on iki zorlu görevi tamamlamasıyla ünlüdür.",
+    "konu": "Kahramanlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Girit'teki labirentte yaşayan, yarı insan yarı boğa yaratığın adı nedir?",
+    "secenekler": [
+      "Kentaur",
+      "Kimera",
+      "Siren",
+      "Minotor"
+    ],
+    "dogru": 3,
+    "aciklama": "Minotor, Girit labirentinde yaşayan yarı boğa yaratıktır.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde kahramanların öldükten sonra topuğundaki zayıf noktayla ünlü savaşçısı kimdir?",
+    "secenekler": [
+      "Akhilleus",
+      "Hektor",
+      "Odysseus",
+      "Aias"
+    ],
+    "dogru": 0,
+    "aciklama": "Akhilleus'un tek zayıf noktası topuğuydu; 'Aşil topuğu' deyimi buradan gelir.",
+    "konu": "Kahramanlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İskandinav mitolojisinde hilebaz (düzenbaz) tanrı olarak bilinen figür kimdir?",
+    "secenekler": [
+      "Baldr",
+      "Loki",
+      "Heimdall",
+      "Tyr"
+    ],
+    "dogru": 1,
+    "aciklama": "Loki, İskandinav mitolojisinde kurnaz ve hilebaz tanrıdır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İskandinav mitolojisinde ölen kahraman savaşçıların gittiğine inanılan salon neresidir?",
+    "secenekler": [
+      "Asgard",
+      "Midgard",
+      "Valhalla",
+      "Helheim"
+    ],
+    "dogru": 2,
+    "aciklama": "Valhalla, savaşta ölen seçkin savaşçıların gittiği Odin'in salonudur.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mısır mitolojisinde ölüler diyarının ve yeniden dirilişin tanrısı kimdir?",
+    "secenekler": [
+      "Ra",
+      "Horus",
+      "Thoth",
+      "Osiris"
+    ],
+    "dogru": 3,
+    "aciklama": "Osiris, ölüler diyarı ve yeniden diriliş tanrısıdır.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mısır mitolojisinde şahin başıyla tasvir edilen gök ve krallık tanrısı kimdir?",
+    "secenekler": [
+      "Horus",
+      "Anubis",
+      "Seth",
+      "Ptah"
+    ],
+    "dogru": 0,
+    "aciklama": "Horus, şahin başlı gök tanrısıdır.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde Medusa'yı öldüren kahraman kimdir?",
+    "secenekler": [
+      "Herakles",
+      "Perseus",
+      "Theseus",
+      "Iason"
+    ],
+    "dogru": 1,
+    "aciklama": "Perseus, Medusa'nın başını keserek onu öldürdü.",
+    "konu": "Kahramanlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde güzel sesleriyle denizcileri tuzağa düşüren yarı kuş yarı kadın yaratıklara ne denir?",
+    "secenekler": [
+      "Harpiler",
+      "Nympheler",
+      "Sirenler",
+      "Gorgonlar"
+    ],
+    "dogru": 2,
+    "aciklama": "Sirenler, büyüleyici şarkılarıyla denizcileri kayalıklara çeken yaratıklardır.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde şarap, bağ ve coşkunun tanrısı kimdir?",
+    "secenekler": [
+      "Apollon",
+      "Pan",
+      "Hermes",
+      "Dionysos"
+    ],
+    "dogru": 3,
+    "aciklama": "Dionysos şarap ve coşku tanrısıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde güneş, müzik, şiir ve okçuluk tanrısı kimdir?",
+    "secenekler": [
+      "Apollon",
+      "Ares",
+      "Hephaistos",
+      "Hermes"
+    ],
+    "dogru": 0,
+    "aciklama": "Apollon güneş, müzik ve sanatların tanrısıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Roma mitolojisinde savaş tanrısı kimdir?",
+    "secenekler": [
+      "Merkür",
+      "Mars",
+      "Vulkan",
+      "Neptün"
+    ],
+    "dogru": 1,
+    "aciklama": "Mars, Roma'nın savaş tanrısıdır (Yunan Ares'in karşılığı).",
+    "konu": "Roma mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Roma'nın efsanevi kuruluşunu bir dişi kurdun emzirdiği iki kardeşe bağlayan efsanedeki kardeşler kimlerdir?",
+    "secenekler": [
+      "Castor ve Pollux",
+      "Aeneas ve Ascanius",
+      "Romulus ve Remus",
+      "Numa ve Tullus"
+    ],
+    "dogru": 2,
+    "aciklama": "Efsaneye göre Roma, dişi kurdun emzirdiği Romulus ve Remus tarafından kuruldu.",
+    "konu": "Roma mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mezopotamya mitolojisinde ölümsüzlüğü arayan efsanevi kral ve destanın kahramanı kimdir?",
+    "secenekler": [
+      "Enkidu",
+      "Marduk",
+      "Sargon",
+      "Gılgamış"
+    ],
+    "dogru": 3,
+    "aciklama": "Gılgamış Destanı'nda kral Gılgamış ölümsüzlüğü arar.",
+    "konu": "Mezopotamya mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde Olimpos tanrılarının evi kabul edilen yer neresidir?",
+    "secenekler": [
+      "Olimpos Dağı",
+      "Parnassos",
+      "Ida Dağı",
+      "Delfi"
+    ],
+    "dogru": 0,
+    "aciklama": "Olimpos tanrılarının Olimpos Dağı'nda yaşadığına inanılırdı.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde ocak ve aile tanrıçası kimdir?",
+    "secenekler": [
+      "Demeter",
+      "Hestia",
+      "Hera",
+      "Hebe"
+    ],
+    "dogru": 1,
+    "aciklama": "Hestia ocak ve aile tanrıçasıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde tarım ve bereket tanrıçası kimdir?",
+    "secenekler": [
+      "Artemis",
+      "Afrodit",
+      "Demeter",
+      "Hera"
+    ],
+    "dogru": 2,
+    "aciklama": "Demeter tarım ve bereket tanrıçasıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İskandinav mitolojisinde Thor'un sahip olduğu sihirli çekicin adı nedir?",
+    "secenekler": [
+      "Gungnir",
+      "Gram",
+      "Draupnir",
+      "Mjölnir"
+    ],
+    "dogru": 3,
+    "aciklama": "Mjölnir, Thor'un gök gürültüsü yaratan çekicidir.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Aslan başı, keçi gövdesi ve yılan kuyruğuna sahip, ateş püskürten Yunan yaratığı hangisidir?",
+    "secenekler": [
+      "Kimera",
+      "Hydra",
+      "Grifon",
+      "Sfenks"
+    ],
+    "dogru": 0,
+    "aciklama": "Kimera, farklı hayvanların birleşiminden oluşan ateş püsküren yaratıktır.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Hristiyanlıkta kutsal kabul edilen kitap aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "Tevrat",
+      "İncil",
+      "Kur'an",
+      "Veda"
+    ],
+    "dogru": 1,
+    "aciklama": "İncil, Hristiyanlığın kutsal kitabıdır.",
+    "konu": "Din kültürü"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Her kesildiğinde yerine yeni başlar çıkan çok başlı yılan yaratığın adı nedir?",
+    "secenekler": [
+      "Kimera",
+      "Kraken",
+      "Hydra",
+      "Basilisk"
+    ],
+    "dogru": 2,
+    "aciklama": "Lerna Hydra'sı, kesilen her başın yerine yenisini çıkaran yaratıktır.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde Zeus'un babası olan ve çocuklarını yuttuğu anlatılan titan kimdir?",
+    "secenekler": [
+      "Uranos",
+      "Hiperion",
+      "Koios",
+      "Kronos"
+    ],
+    "dogru": 3,
+    "aciklama": "Kronos, çocuklarını yuttuğu anlatılan titandır; Zeus ona karşı ayaklandı.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İskandinav mitolojisinde dünyayı çevreleyen devasa yılanın adı nedir?",
+    "secenekler": [
+      "Jörmungandr",
+      "Fenrir",
+      "Nidhogg",
+      "Sleipnir"
+    ],
+    "dogru": 0,
+    "aciklama": "Jörmungandr, Midgard'ı çevreleyen devasa deniz yılanıdır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İskandinav mitolojisinde dünyanın sonu olarak kabul edilen büyük savaşa ne ad verilir?",
+    "secenekler": [
+      "Fimbulwinter",
+      "Ragnarök",
+      "Yggdrasil",
+      "Bifrost"
+    ],
+    "dogru": 1,
+    "aciklama": "Ragnarök, tanrıların ve dünyanın yıkımını anlatan kıyamet savaşıdır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İskandinav mitolojisinde dokuz dünyayı birbirine bağlayan devasa kutsal ağacın adı nedir?",
+    "secenekler": [
+      "Bifrost",
+      "Gungnir",
+      "Yggdrasil",
+      "Valhalla"
+    ],
+    "dogru": 2,
+    "aciklama": "Yggdrasil, dokuz dünyayı birbirine bağlayan dünya ağacıdır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Mezopotamya mitolojisinde Babil'in baş tanrısı ve kaos canavarı Tiamat'ı yendiğine inanılan tanrı kimdir?",
+    "secenekler": [
+      "Enlil",
+      "Anu",
+      "Ea",
+      "Marduk"
+    ],
+    "dogru": 3,
+    "aciklama": "Marduk, Babil'in baş tanrısı olup Tiamat'ı yenerek dünyayı yaratmıştır.",
+    "konu": "Mezopotamya mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Mısır mitolojisinde Osiris'i öldüren, kaos ve çöl tanrısı kardeşi kimdir?",
+    "secenekler": [
+      "Seth",
+      "Horus",
+      "Anubis",
+      "Thoth"
+    ],
+    "dogru": 0,
+    "aciklama": "Seth, kardeşi Osiris'i öldüren kaos ve çöl tanrısıdır.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde labirentten çıkmak için bir ip yumağı kullanan ve Minotor'u öldüren kahraman kimdir?",
+    "secenekler": [
+      "Perseus",
+      "Theseus",
+      "Iason",
+      "Bellerophon"
+    ],
+    "dogru": 1,
+    "aciklama": "Theseus, Ariadne'nin ipi sayesinde labirentten çıkıp Minotor'u öldürdü.",
+    "konu": "Kahramanlar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde Altın Post'u aramak için Argonotlar'a liderlik eden kahraman kimdir?",
+    "secenekler": [
+      "Theseus",
+      "Herakles",
+      "Iason",
+      "Orpheus"
+    ],
+    "dogru": 2,
+    "aciklama": "Iason, Altın Post'u bulmak için Argonotlar seferine önderlik etti.",
+    "konu": "Kahramanlar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde kanatlarını balmumuyla yapıştırdığı için güneşe fazla yaklaşıp düşen genç kimdir?",
+    "secenekler": [
+      "Faethon",
+      "Ganymedes",
+      "Narkissos",
+      "İkaros"
+    ],
+    "dogru": 3,
+    "aciklama": "İkaros, güneşe çok yaklaşınca balmumu kanatları eriyip düştü.",
+    "konu": "Kahramanlar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Mısır mitolojisinde ölülerin kalbinin tartıldığı 'gerçeklik tüyü' ile ilişkilendirilen adalet tanrıçası kimdir?",
+    "secenekler": [
+      "Maat",
+      "İsis",
+      "Bastet",
+      "Nut"
+    ],
+    "dogru": 0,
+    "aciklama": "Maat, gerçeklik ve adaleti temsil eder; ölünün kalbi onun tüyüyle tartılırdı.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde su perilerine (deniz ve pınar perileri) genel olarak ne ad verilir?",
+    "secenekler": [
+      "Moiralar",
+      "Nympheler",
+      "Erinyler",
+      "Muse'ler"
+    ],
+    "dogru": 1,
+    "aciklama": "Nympheler, doğayla ilişkilendirilen genç tanrıça perileridir.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde insanların kaderini belirleyen üç kader tanrıçasına ne ad verilir?",
+    "secenekler": [
+      "Charitler",
+      "Horalar",
+      "Moiralar",
+      "Gorgonlar"
+    ],
+    "dogru": 2,
+    "aciklama": "Moiralar, insan yaşamının ipliğini eğiren, ölçen ve kesen üç kader tanrıçasıdır.",
+    "konu": "Yunan mitolojisi"
+  }
+]

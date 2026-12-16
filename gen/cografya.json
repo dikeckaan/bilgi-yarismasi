@@ -1,0 +1,717 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en yüksek dağı hangisidir?",
+  "secenekler": [
+   "Everest",
+   "K2",
+   "Kilimanjaro",
+   "Ağrı Dağı"
+  ],
+  "dogru": 0,
+  "aciklama": "Everest Dağı 8.849 metre ile dünyanın en yüksek zirvesidir.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en büyük okyanusu hangisidir?",
+  "secenekler": [
+   "Atlas Okyanusu",
+   "Pasifik Okyanusu",
+   "Hint Okyanusu",
+   "Arktik Okyanusu"
+  ],
+  "dogru": 1,
+  "aciklama": "Pasifik Okyanusu yüzölçümü bakımından en büyük okyanustur.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin en yüksek dağı hangisidir?",
+  "secenekler": [
+   "Erciyes",
+   "Uludağ",
+   "Ağrı Dağı",
+   "Kaçkar"
+  ],
+  "dogru": 2,
+  "aciklama": "Ağrı Dağı 5.137 metre ile Türkiye'nin en yüksek dağıdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en uzun nehri olarak kabul edilen nehir hangisidir?",
+  "secenekler": [
+   "Amazon",
+   "Mississippi",
+   "Yangtze",
+   "Nil"
+  ],
+  "dogru": 3,
+  "aciklama": "Nil Nehri yaklaşık 6.650 km ile geleneksel olarak en uzun nehir kabul edilir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi bir kıta değildir?",
+  "secenekler": [
+   "Grönland",
+   "Avrupa",
+   "Asya",
+   "Antarktika"
+  ],
+  "dogru": 0,
+  "aciklama": "Grönland bir ada olup bir kıta değildir.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en büyük çölü (sıcak çöl) hangisidir?",
+  "secenekler": [
+   "Gobi",
+   "Sahra",
+   "Kalahari",
+   "Atacama"
+  ],
+  "dogru": 1,
+  "aciklama": "Sahra Çölü, dünyanın en büyük sıcak çölüdür.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin en büyük gölü hangisidir?",
+  "secenekler": [
+   "Tuz Gölü",
+   "Beyşehir Gölü",
+   "Van Gölü",
+   "Eğirdir Gölü"
+  ],
+  "dogru": 2,
+  "aciklama": "Van Gölü, Türkiye'nin yüzölçümü en büyük gölüdür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi deniz Türkiye'nin kuzeyinde yer alır?",
+  "secenekler": [
+   "Akdeniz",
+   "Ege Denizi",
+   "Kızıldeniz",
+   "Karadeniz"
+  ],
+  "dogru": 3,
+  "aciklama": "Karadeniz, Türkiye'nin kuzey kıyısını oluşturur.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en büyük kıtası hangisidir?",
+  "secenekler": [
+   "Asya",
+   "Afrika",
+   "Kuzey Amerika",
+   "Avrupa"
+  ],
+  "dogru": 0,
+  "aciklama": "Asya hem yüzölçümü hem nüfus bakımından en büyük kıtadır.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Güney Amerika'da akan büyük yağmur ormanı nehri hangisidir?",
+  "secenekler": [
+   "Nil",
+   "Amazon",
+   "Kongo",
+   "Tuna"
+  ],
+  "dogru": 1,
+  "aciklama": "Amazon Nehri Güney Amerika'da akar ve su hacmi en yüksek nehirdir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ekvator hangi iklimi karakterize eder?",
+  "secenekler": [
+   "Kutup iklimi",
+   "Çöl iklimi",
+   "Ekvatoral yağmurlu iklim",
+   "Tundra iklimi"
+  ],
+  "dogru": 2,
+  "aciklama": "Ekvator çevresinde sıcak ve yağışlı ekvatoral iklim görülür.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İtalya hangi şekliyle tanınan bir yarımadadır?",
+  "secenekler": [
+   "Eldiven",
+   "Yıldız",
+   "Üçgen",
+   "Bot/çizme"
+  ],
+  "dogru": 3,
+  "aciklama": "İtalya haritada çizme (bot) şekline benzetilir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en kalabalık nüfusa sahip kıtası hangisidir?",
+  "secenekler": [
+   "Asya",
+   "Afrika",
+   "Avrupa",
+   "Güney Amerika"
+  ],
+  "dogru": 0,
+  "aciklama": "Asya dünya nüfusunun yarısından fazlasını barındırır.",
+  "konu": "Beşeri Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye hangi iki kıta üzerinde topraklara sahiptir?",
+  "secenekler": [
+   "Asya ve Afrika",
+   "Avrupa ve Asya",
+   "Avrupa ve Afrika",
+   "Asya ve Okyanusya"
+  ],
+  "dogru": 1,
+  "aciklama": "Türkiye hem Avrupa (Trakya) hem Asya (Anadolu) topraklarına sahiptir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi bir okyanustur?",
+  "secenekler": [
+   "Akdeniz",
+   "Marmara Denizi",
+   "Hint Okyanusu",
+   "Baltık Denizi"
+  ],
+  "dogru": 2,
+  "aciklama": "Hint Okyanusu dünyanın üç büyük okyanusundan biridir.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin başkentinin de bulunduğu iç bölge hangisidir?",
+  "secenekler": [
+   "Karadeniz",
+   "Ege",
+   "Akdeniz",
+   "İç Anadolu"
+  ],
+  "dogru": 3,
+  "aciklama": "Ankara İç Anadolu Bölgesi'nde yer alır.",
+  "konu": "Türkiye Coğrafyası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en büyük adası hangisidir?",
+  "secenekler": [
+   "Grönland",
+   "Madagaskar",
+   "Borneo",
+   "Yeni Gine"
+  ],
+  "dogru": 0,
+  "aciklama": "Grönland, kıta sayılmayan en büyük adadır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İki kıtayı birbirinden ayıran İstanbul Boğazı hangi iki denizi birleştirir?",
+  "secenekler": [
+   "Akdeniz ve Ege",
+   "Karadeniz ve Marmara",
+   "Ege ve Marmara",
+   "Kızıldeniz ve Akdeniz"
+  ],
+  "dogru": 1,
+  "aciklama": "İstanbul Boğazı Karadeniz ile Marmara Denizi'ni birbirine bağlar.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi gezegende yaşadığımız için coğrafya çalışırız?",
+  "secenekler": [
+   "Mars",
+   "Venüs",
+   "Dünya",
+   "Jüpiter"
+  ],
+  "dogru": 2,
+  "aciklama": "Coğrafya, üzerinde yaşadığımız gezegen olan Dünya'yı inceler.",
+  "konu": "Genel"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Afrika'nın en yüksek dağı hangisidir?",
+  "secenekler": [
+   "Kenya Dağı",
+   "Atlas Dağları",
+   "Everest",
+   "Kilimanjaro"
+  ],
+  "dogru": 3,
+  "aciklama": "Kilimanjaro, Tanzanya'da bulunan Afrika'nın en yüksek dağıdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Akdeniz'e kıyısı olmayan ülke hangisidir?",
+  "secenekler": [
+   "İsviçre",
+   "İspanya",
+   "Mısır",
+   "İtalya"
+  ],
+  "dogru": 0,
+  "aciklama": "İsviçre denize kıyısı olmayan (karayla çevrili) bir ülkedir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuzey Kutbu'nun bulunduğu okyanus hangisidir?",
+  "secenekler": [
+   "Pasifik",
+   "Arktik (Kuzey Buz) Okyanusu",
+   "Hint",
+   "Atlas"
+  ],
+  "dogru": 1,
+  "aciklama": "Kuzey Kutbu Arktik (Kuzey Buz) Okyanusu üzerinde yer alır.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en derin okyanus noktası olan Mariana Çukuru hangi okyanustadır?",
+  "secenekler": [
+   "Atlas",
+   "Hint",
+   "Pasifik",
+   "Arktik"
+  ],
+  "dogru": 2,
+  "aciklama": "Mariana Çukuru Pasifik Okyanusu'nda yer alır ve en derin noktadır.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avrupa'yı Asya'dan ayıran dağ sırası hangisidir?",
+  "secenekler": [
+   "Alpler",
+   "Kafkaslar",
+   "Pireneler",
+   "Ural Dağları"
+  ],
+  "dogru": 3,
+  "aciklama": "Ural Dağları geleneksel olarak Avrupa ile Asya arasındaki sınırı oluşturur.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en büyük yüzölçümüne sahip ülkesi hangisidir?",
+  "secenekler": [
+   "Rusya",
+   "Kanada",
+   "Çin",
+   "ABD"
+  ],
+  "dogru": 0,
+  "aciklama": "Rusya, yüzölçümü bakımından dünyanın en büyük ülkesidir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avrupa'nın en uzun nehri hangisidir?",
+  "secenekler": [
+   "Tuna",
+   "Volga",
+   "Ren",
+   "Sena"
+  ],
+  "dogru": 1,
+  "aciklama": "Volga Nehri Avrupa'nın en uzun nehridir ve Rusya'da akar.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın yüzey alanı en büyük gölü hangisidir?",
+  "secenekler": [
+   "Superior Gölü",
+   "Victoria Gölü",
+   "Hazar Denizi",
+   "Baykal Gölü"
+  ],
+  "dogru": 2,
+  "aciklama": "Hazar Denizi aslında dünyanın en büyük gölüdür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en derin tatlı su gölü hangisidir?",
+  "secenekler": [
+   "Tanganika Gölü",
+   "Van Gölü",
+   "Michigan Gölü",
+   "Baykal Gölü"
+  ],
+  "dogru": 3,
+  "aciklama": "Rusya'daki Baykal Gölü dünyanın en derin gölüdür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fırat ve Dicle nehirleri hangi denize dökülür?",
+  "secenekler": [
+   "Basra Körfezi (Hint Okyanusu)",
+   "Akdeniz",
+   "Karadeniz",
+   "Hazar Denizi"
+  ],
+  "dogru": 0,
+  "aciklama": "Fırat ve Dicle birleşerek Basra Körfezi'ne dökülür.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en kurak çöllerinden biri olan Atacama Çölü hangi kıtadadır?",
+  "secenekler": [
+   "Afrika",
+   "Güney Amerika",
+   "Asya",
+   "Avustralya"
+  ],
+  "dogru": 1,
+  "aciklama": "Atacama Çölü Şili'de, Güney Amerika'da yer alır.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Panama Kanalı hangi iki okyanusu birbirine bağlar?",
+  "secenekler": [
+   "Atlas ve Hint",
+   "Pasifik ve Hint",
+   "Pasifik ve Atlas",
+   "Arktik ve Atlas"
+  ],
+  "dogru": 2,
+  "aciklama": "Panama Kanalı Atlas ile Pasifik okyanuslarını birleştirir.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Süveyş Kanalı hangi iki denizi birbirine bağlar?",
+  "secenekler": [
+   "Karadeniz ve Akdeniz",
+   "Kızıldeniz ve Hazar",
+   "Ege ve Marmara",
+   "Akdeniz ve Kızıldeniz"
+  ],
+  "dogru": 3,
+  "aciklama": "Süveyş Kanalı Akdeniz ile Kızıldeniz'i birbirine bağlar.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en büyük yağmur ormanı hangi havzada bulunur?",
+  "secenekler": [
+   "Amazon",
+   "Kongo",
+   "Mekong",
+   "Mississippi"
+  ],
+  "dogru": 0,
+  "aciklama": "Amazon Havzası dünyanın en büyük tropikal yağmur ormanını barındırır.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İskandinav ülkesi olmayan hangisidir?",
+  "secenekler": [
+   "Norveç",
+   "Polonya",
+   "İsveç",
+   "Finlandiya"
+  ],
+  "dogru": 1,
+  "aciklama": "Polonya Orta Avrupa ülkesidir, İskandinavya'nın parçası değildir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin en uzun nehri hangisidir?",
+  "secenekler": [
+   "Sakarya",
+   "Fırat",
+   "Kızılırmak",
+   "Yeşilırmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Kızılırmak, tamamı Türkiye sınırları içinde olan en uzun nehirdir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Alpler sıradağları ağırlıklı olarak hangi kıtada yer alır?",
+  "secenekler": [
+   "Asya",
+   "Afrika",
+   "Kuzey Amerika",
+   "Avrupa"
+  ],
+  "dogru": 3,
+  "aciklama": "Alpler Avrupa'nın en önemli dağ sırasıdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Afrika ile Avrupa arasındaki dar deniz geçidi hangisidir?",
+  "secenekler": [
+   "Cebelitarık Boğazı",
+   "Bering Boğazı",
+   "Malakka Boğazı",
+   "Hürmüz Boğazı"
+  ],
+  "dogru": 0,
+  "aciklama": "Cebelitarık Boğazı İspanya ile Fas arasında yer alır.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi ülke bir ada ülkesidir?",
+  "secenekler": [
+   "Avusturya",
+   "Japonya",
+   "Macaristan",
+   "Moğolistan"
+  ],
+  "dogru": 1,
+  "aciklama": "Japonya adalardan oluşan bir ülkedir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en büyük yarımadası hangisidir?",
+  "secenekler": [
+   "İberya",
+   "Balkan",
+   "Arap Yarımadası",
+   "Anadolu"
+  ],
+  "dogru": 2,
+  "aciklama": "Arap Yarımadası dünyanın en büyük yarımadasıdır.",
+  "konu": "Genel"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi ülke dünyanın en uzun kıyı şeridine sahiptir?",
+  "secenekler": [
+   "Rusya",
+   "Avustralya",
+   "ABD",
+   "Kanada"
+  ],
+  "dogru": 3,
+  "aciklama": "Kanada çok sayıda adasıyla en uzun kıyı şeridine sahiptir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Himalayalar hangi iki ülke arasında doğal bir sınır oluşturur?",
+  "secenekler": [
+   "Çin ve Hindistan",
+   "Rusya ve Çin",
+   "İran ve Pakistan",
+   "Nepal ve Japonya"
+  ],
+  "dogru": 0,
+  "aciklama": "Himalayalar büyük ölçüde Çin ve Hindistan arasında uzanır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Akdeniz iklimi hangi mevsim yağışlıdır?",
+  "secenekler": [
+   "Yaz",
+   "Kış",
+   "İlkbahar ve yaz",
+   "Hiçbiri"
+  ],
+  "dogru": 1,
+  "aciklama": "Akdeniz ikliminde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi deniz dünyanın en tuzlu su kütlelerinden biridir ve çok düşük rakımdadır?",
+  "secenekler": [
+   "Kızıldeniz",
+   "Karadeniz",
+   "Ölü Deniz",
+   "Baltık Denizi"
+  ],
+  "dogru": 2,
+  "aciklama": "Ölü Deniz aşırı tuzluluğu ve deniz seviyesinin çok altındaki konumuyla bilinir.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Afrika kıtasını ikiye bölen hayali çizgi hangisidir?",
+  "secenekler": [
+   "Yengeç Dönencesi",
+   "Greenwich meridyeni",
+   "Oğlak Dönencesi",
+   "Ekvator"
+  ],
+  "dogru": 3,
+  "aciklama": "Ekvator Afrika'nın ortasından geçer.",
+  "konu": "Genel"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi ülke hem Avrupa hem Asya'da büyük topraklara sahiptir ve en çok komşuya sahip ülkelerdendir?",
+  "secenekler": [
+   "Rusya",
+   "Çin",
+   "Hindistan",
+   "Brezilya"
+  ],
+  "dogru": 0,
+  "aciklama": "Rusya iki kıtaya yayılır ve çok sayıda ülkeyle komşudur.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en büyük takımadası (ada ülkesi) hangisidir?",
+  "secenekler": [
+   "Filipinler",
+   "Endonezya",
+   "Japonya",
+   "Yeni Zelanda"
+  ],
+  "dogru": 1,
+  "aciklama": "Endonezya binlerce adadan oluşan en büyük takımada ülkesidir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Karadeniz'e kıyısı olmayan ülke hangisidir?",
+  "secenekler": [
+   "Bulgaristan",
+   "Romanya",
+   "Yunanistan",
+   "Gürcistan"
+  ],
+  "dogru": 2,
+  "aciklama": "Yunanistan'ın Karadeniz'e kıyısı yoktur; Ege ve Akdeniz'e kıyısı vardır.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en yüksek şelalesi olan Angel Şelalesi hangi ülkededir?",
+  "secenekler": [
+   "Brezilya",
+   "Kolombiya",
+   "Peru",
+   "Venezuela"
+  ],
+  "dogru": 3,
+  "aciklama": "Angel Şelalesi Venezuela'da bulunan dünyanın en yüksek şelalesidir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın en kalabalık ikinci kıtası hangisidir?",
+  "secenekler": [
+   "Afrika",
+   "Avrupa",
+   "Kuzey Amerika",
+   "Güney Amerika"
+  ],
+  "dogru": 0,
+  "aciklama": "Afrika, Asya'dan sonra en kalabalık ikinci kıtadır.",
+  "konu": "Beşeri Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Volta Nehri ve Volta Gölü hangi Batı Afrika ülkesindedir?",
+  "secenekler": [
+   "Nijerya",
+   "Gana",
+   "Senegal",
+   "Mali"
+  ],
+  "dogru": 1,
+  "aciklama": "Dünyanın yüzey alanı en büyük yapay göllerinden Volta Gölü Gana'dadır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın en büyük tuz gölü düzlüğü olan Salar de Uyuni hangi ülkededir?",
+  "secenekler": [
+   "Şili",
+   "Arjantin",
+   "Bolivya",
+   "Peru"
+  ],
+  "dogru": 2,
+  "aciklama": "Salar de Uyuni Bolivya'daki dünyanın en büyük tuz düzlüğüdür.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kilimanjaro'nun bulunduğu ülke hangisidir?",
+  "secenekler": [
+   "Kenya",
+   "Uganda",
+   "Etiyopya",
+   "Tanzanya"
+  ],
+  "dogru": 3,
+  "aciklama": "Afrika'nın en yüksek dağı Kilimanjaro Tanzanya'dadır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bering Boğazı hangi iki kıtayı birbirinden ayırır?",
+  "secenekler": [
+   "Asya ve Kuzey Amerika",
+   "Avrupa ve Asya",
+   "Afrika ve Asya",
+   "Kuzey ve Güney Amerika"
+  ],
+  "dogru": 0,
+  "aciklama": "Bering Boğazı Asya (Rusya) ile Kuzey Amerika (Alaska) arasındadır.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın en uzun dağ sırası olan Andlar hangi kıtadadır?",
+  "secenekler": [
+   "Asya",
+   "Güney Amerika",
+   "Afrika",
+   "Avrupa"
+  ],
+  "dogru": 1,
+  "aciklama": "Andlar, Güney Amerika'nın batı kıyısı boyunca uzanan en uzun dağ sırasıdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kongo Nehri hangi okyanusa dökülür?",
+  "secenekler": [
+   "Hint Okyanusu",
+   "Pasifik Okyanusu",
+   "Atlas Okyanusu",
+   "Akdeniz"
+  ],
+  "dogru": 2,
+  "aciklama": "Kongo Nehri Orta Afrika'dan Atlas Okyanusu'na dökülür.",
+  "konu": "Nehirler"
+ }
+]

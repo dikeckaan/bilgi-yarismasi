@@ -1,0 +1,717 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Bir günde kaç saat vardır?",
+    "secenekler": [
+      "36",
+      "12",
+      "48",
+      "24"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir gün 24 saatten oluşur.",
+    "konu": "zaman"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Suyun kimyasal formülü nedir?",
+    "secenekler": [
+      "NaCl",
+      "O2",
+      "H2O",
+      "CO2"
+    ],
+    "dogru": 2,
+    "aciklama": "Su iki hidrojen ve bir oksijen atomundan oluşur.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Gökkuşağında geleneksel olarak kaç renk sayılır?",
+    "secenekler": [
+      "5",
+      "9",
+      "6",
+      "7"
+    ],
+    "dogru": 3,
+    "aciklama": "Gökkuşağı geleneksel olarak yedi renkle anılır.",
+    "konu": "renkler"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Trafik lambasında hangi renk 'dur' anlamına gelir?",
+    "secenekler": [
+      "Yeşil",
+      "Sarı",
+      "Kırmızı",
+      "Mavi"
+    ],
+    "dogru": 2,
+    "aciklama": "Kırmızı ışık durmayı bildirir.",
+    "konu": "günlük hayat"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir futbol takımı sahaya kaç oyuncuyla çıkar?",
+    "secenekler": [
+      "9",
+      "10",
+      "12",
+      "11"
+    ],
+    "dogru": 3,
+    "aciklama": "Futbolda her takım kaleci dahil 11 oyuncuyla başlar.",
+    "konu": "spor"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Dünya'nın doğal uydusu hangisidir?",
+    "secenekler": [
+      "Güneş",
+      "Venüs",
+      "Mars",
+      "Ay"
+    ],
+    "dogru": 3,
+    "aciklama": "Ay, Dünya'nın tek doğal uydusudur.",
+    "konu": "uzay"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir yılda kaç ay vardır?",
+    "secenekler": [
+      "11",
+      "10",
+      "12",
+      "13"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir yıl 12 aydan oluşur.",
+    "konu": "zaman"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İnsan vücudundaki en büyük organ hangisidir?",
+    "secenekler": [
+      "Karaciğer",
+      "Beyin",
+      "Deri",
+      "Kalp"
+    ],
+    "dogru": 2,
+    "aciklama": "Deri, vücudun en büyük organıdır.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kara taşıtlarında hız genellikle hangi birimle ölçülür?",
+    "secenekler": [
+      "Km/saat",
+      "Litre",
+      "Kilogram",
+      "Volt"
+    ],
+    "dogru": 0,
+    "aciklama": "Hız kilometre/saat ile ölçülür.",
+    "konu": "ölçü birimleri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Elektrik akımının birimi hangisidir?",
+    "secenekler": [
+      "Saniye",
+      "Kelvin",
+      "Amper",
+      "Metre"
+    ],
+    "dogru": 2,
+    "aciklama": "Elektrik akımı amper ile ölçülür.",
+    "konu": "ölçü birimleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Sıcaklığı ölçmek için hangi alet kullanılır?",
+    "secenekler": [
+      "Pusula",
+      "Barometre",
+      "Mikroskop",
+      "Termometre"
+    ],
+    "dogru": 3,
+    "aciklama": "Termometre sıcaklık ölçer.",
+    "konu": "aletler"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türkiye'nin başkenti neresidir?",
+    "secenekler": [
+      "Bursa",
+      "İzmir",
+      "İstanbul",
+      "Ankara"
+    ],
+    "dogru": 3,
+    "aciklama": "Türkiye'nin başkenti Ankara'dır.",
+    "konu": "coğrafya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Fransa bayrağında hangi renkler bulunur?",
+    "secenekler": [
+      "Sarı-kırmızı",
+      "Kırmızı-beyaz",
+      "Mavi-beyaz-kırmızı",
+      "Yeşil-beyaz"
+    ],
+    "dogru": 2,
+    "aciklama": "Fransa bayrağı mavi, beyaz ve kırmızıdır.",
+    "konu": "bayraklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'TBMM' kısaltması neyi ifade eder?",
+    "secenekler": [
+      "Türkiye Belediyeler Meclisi",
+      "Türk Bankaları Merkezi",
+      "Türk Basın Meslek Merkezi",
+      "Türkiye Büyük Millet Meclisi"
+    ],
+    "dogru": 3,
+    "aciklama": "TBMM, Türkiye Büyük Millet Meclisi demektir.",
+    "konu": "kısaltmalar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Ampulü geliştirmesiyle tanınan mucit kimdir?",
+    "secenekler": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Albert Einstein",
+      "Isaac Newton"
+    ],
+    "dogru": 0,
+    "aciklama": "Ampulün yaygınlaşmasında Edison öne çıkar.",
+    "konu": "icatlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Telefonun mucidi olarak bilinen kişi kimdir?",
+    "secenekler": [
+      "Guglielmo Marconi",
+      "Alexander Graham Bell",
+      "Nikola Tesla",
+      "Thomas Edison"
+    ],
+    "dogru": 1,
+    "aciklama": "Telefonun patenti Graham Bell'e aittir.",
+    "konu": "icatlar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Dünya'nın en büyük okyanusu hangisidir?",
+    "secenekler": [
+      "Atlas Okyanusu",
+      "Arktik Okyanus",
+      "Hint Okyanusu",
+      "Pasifik Okyanusu"
+    ],
+    "dogru": 3,
+    "aciklama": "Pasifik, en büyük okyanustur.",
+    "konu": "coğrafya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Dünya'nın en yüksek dağı hangisidir?",
+    "secenekler": [
+      "K2",
+      "Kilimanjaro",
+      "Everest",
+      "Ağrı Dağı"
+    ],
+    "dogru": 2,
+    "aciklama": "Everest, deniz seviyesinden en yüksek dağdır.",
+    "konu": "dünya harikaları"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mona Lisa tablosunu kim yapmıştır?",
+    "secenekler": [
+      "Michelangelo",
+      "Vincent van Gogh",
+      "Pablo Picasso",
+      "Leonardo da Vinci"
+    ],
+    "dogru": 3,
+    "aciklama": "Mona Lisa'yı Leonardo da Vinci yapmıştır.",
+    "konu": "sanat"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Pizza hangi ülkenin mutfağıyla özdeşleşmiştir?",
+    "secenekler": [
+      "İtalya",
+      "Fransa",
+      "İspanya",
+      "Yunanistan"
+    ],
+    "dogru": 0,
+    "aciklama": "Pizza İtalyan mutfağına aittir.",
+    "konu": "günlük hayat"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "1 kilogram kaç gramdır?",
+    "secenekler": [
+      "1000",
+      "500",
+      "10000",
+      "100"
+    ],
+    "dogru": 0,
+    "aciklama": "1 kilogram 1000 grama eşittir.",
+    "konu": "ölçü birimleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "1 metre kaç santimetredir?",
+    "secenekler": [
+      "100",
+      "1000",
+      "50",
+      "10"
+    ],
+    "dogru": 0,
+    "aciklama": "1 metre 100 santimetredir.",
+    "konu": "ölçü birimleri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Güneş'e en yakın gezegen hangisidir?",
+    "secenekler": [
+      "Venüs",
+      "Mars",
+      "Dünya",
+      "Merkür"
+    ],
+    "dogru": 3,
+    "aciklama": "Merkür, Güneş'e en yakın gezegendir.",
+    "konu": "uzay"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Kırmızı ile sarı karıştırılırsa hangi renk elde edilir?",
+    "secenekler": [
+      "Mor",
+      "Gri",
+      "Turuncu",
+      "Yeşil"
+    ],
+    "dogru": 2,
+    "aciklama": "Kırmızı ve sarı turuncuyu verir.",
+    "konu": "renkler"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mavi ile sarı karıştırılırsa hangi renk oluşur?",
+    "secenekler": [
+      "Mor",
+      "Yeşil",
+      "Turuncu",
+      "Kahverengi"
+    ],
+    "dogru": 1,
+    "aciklama": "Mavi ve sarı yeşili verir.",
+    "konu": "renkler"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kalp vücutta neyi pompalar?",
+    "secenekler": [
+      "Hava",
+      "Mide asidi",
+      "Kan",
+      "Su"
+    ],
+    "dogru": 2,
+    "aciklama": "Kalp kanı pompalar.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir haftada kaç gün vardır?",
+    "secenekler": [
+      "8",
+      "6",
+      "5",
+      "7"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir hafta 7 gündür.",
+    "konu": "zaman"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Deniz seviyesinde saf su kaç derecede donar?",
+    "secenekler": [
+      "-10 °C",
+      "32 °C",
+      "0 °C",
+      "10 °C"
+    ],
+    "dogru": 2,
+    "aciklama": "Su 0 santigrat derecede donar.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Deniz seviyesinde su kaç derecede kaynar?",
+    "secenekler": [
+      "120 °C",
+      "50 °C",
+      "100 °C",
+      "80 °C"
+    ],
+    "dogru": 2,
+    "aciklama": "Su 100 santigrat derecede kaynar.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Olimpiyat bayrağında kaç halka bulunur?",
+    "secenekler": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "dogru": 0,
+    "aciklama": "Olimpiyat bayrağında beş halka vardır.",
+    "konu": "semboller"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Satrançta her oyuncu kaç taşla başlar?",
+    "secenekler": [
+      "12",
+      "16",
+      "20",
+      "8"
+    ],
+    "dogru": 1,
+    "aciklama": "Her oyuncu 16 taşla başlar.",
+    "konu": "oyun"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yüzölçümü en büyük kıta hangisidir?",
+    "secenekler": [
+      "Asya",
+      "Antarktika",
+      "Avrupa",
+      "Afrika"
+    ],
+    "dogru": 0,
+    "aciklama": "Asya en büyük kıtadır.",
+    "konu": "coğrafya"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'WWW' kısaltması neyin karşılığıdır?",
+    "secenekler": [
+      "World Wide Web",
+      "Wide Web World",
+      "Web Wide World",
+      "World Web Wide"
+    ],
+    "dogru": 0,
+    "aciklama": "WWW, World Wide Web'in kısaltmasıdır.",
+    "konu": "kısaltmalar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Gize piramitleri hangi ülkededir?",
+    "secenekler": [
+      "Meksika",
+      "Yunanistan",
+      "Mısır",
+      "Irak"
+    ],
+    "dogru": 2,
+    "aciklama": "Ünlü piramitler Mısır'dadır.",
+    "konu": "dünya harikaları"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Eyfel Kulesi hangi şehirdedir?",
+    "secenekler": [
+      "Londra",
+      "Roma",
+      "Paris",
+      "Berlin"
+    ],
+    "dogru": 2,
+    "aciklama": "Eyfel Kulesi Paris'tedir.",
+    "konu": "dünya harikaları"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Özgürlük Heykeli hangi şehirdedir?",
+    "secenekler": [
+      "Washington",
+      "Los Angeles",
+      "Chicago",
+      "New York"
+    ],
+    "dogru": 3,
+    "aciklama": "Özgürlük Heykeli New York'tadır.",
+    "konu": "dünya harikaları"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Karada en hızlı koşan hayvan hangisidir?",
+    "secenekler": [
+      "Aslan",
+      "Çita",
+      "Leopar",
+      "Kaplan"
+    ],
+    "dogru": 1,
+    "aciklama": "Çita, karadaki en hızlı hayvandır.",
+    "konu": "hayvanlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Karadaki en büyük hayvan hangisidir?",
+    "secenekler": [
+      "Fil",
+      "Su aygırı",
+      "Gergedan",
+      "Zürafa"
+    ],
+    "dogru": 0,
+    "aciklama": "Fil, karadaki en büyük hayvandır.",
+    "konu": "hayvanlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Balıklar suda nefesini neyle alır?",
+    "secenekler": [
+      "Akciğer",
+      "Solungaç",
+      "Burun",
+      "Deri"
+    ],
+    "dogru": 1,
+    "aciklama": "Balıklar solungaçla solunum yapar.",
+    "konu": "hayvanlar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Arılar hangi besini üretir?",
+    "secenekler": [
+      "Pamuk",
+      "Süt",
+      "İpek",
+      "Bal"
+    ],
+    "dogru": 3,
+    "aciklama": "Arılar bal üretir.",
+    "konu": "hayvanlar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İpek böceği neyin üretiminde kullanılır?",
+    "secenekler": [
+      "Pamuk",
+      "Bal",
+      "İpek",
+      "Yün"
+    ],
+    "dogru": 2,
+    "aciklama": "İpek böceği ipek üretir.",
+    "konu": "hayvanlar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Elmas hangi elementten oluşur?",
+    "secenekler": [
+      "Silisyum",
+      "Altın",
+      "Karbon",
+      "Demir"
+    ],
+    "dogru": 2,
+    "aciklama": "Elmas saf karbondan oluşur.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Güneş aslında nedir?",
+    "secenekler": [
+      "Kuyruklu yıldız",
+      "Gezegen",
+      "Uydu",
+      "Yıldız"
+    ],
+    "dogru": 3,
+    "aciklama": "Güneş bir yıldızdır.",
+    "konu": "uzay"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Pusulanın ibresi hangi ana yönü gösterir?",
+    "secenekler": [
+      "Batı",
+      "Kuzey",
+      "Doğu",
+      "Güney"
+    ],
+    "dogru": 1,
+    "aciklama": "Pusula kuzeyi gösterir.",
+    "konu": "aletler"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İnsanlı ilk Ay'a iniş hangi yıl gerçekleşti?",
+    "secenekler": [
+      "1959",
+      "1969",
+      "1989",
+      "1979"
+    ],
+    "dogru": 1,
+    "aciklama": "Apollo 11 ile 1969'da gerçekleşti.",
+    "konu": "tarih/ilkler"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Ay'a ayak basan ilk insan kimdir?",
+    "secenekler": [
+      "Buzz Aldrin",
+      "Neil Armstrong",
+      "John Glenn",
+      "Yuri Gagarin"
+    ],
+    "dogru": 1,
+    "aciklama": "Ay'a ilk ayak basan Neil Armstrong'dur.",
+    "konu": "tarih/ilkler"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türk bayrağında hangi semboller yer alır?",
+    "secenekler": [
+      "Güneş",
+      "Kartal",
+      "Aslan",
+      "Ay ve yıldız"
+    ],
+    "dogru": 3,
+    "aciklama": "Türk bayrağında ay ve yıldız bulunur.",
+    "konu": "semboller"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir düzine kaç eder?",
+    "secenekler": [
+      "6",
+      "10",
+      "12",
+      "20"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir düzine 12'dir.",
+    "konu": "günlük hayat"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Normal bir insanın toplam el ve ayak parmağı sayısı kaçtır?",
+    "secenekler": [
+      "24",
+      "20",
+      "10",
+      "16"
+    ],
+    "dogru": 1,
+    "aciklama": "10 el ve 10 ayak parmağı toplam 20 eder.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yağmur sonrası gökyüzünde beliren renkli yaya ne denir?",
+    "secenekler": [
+      "Şimşek",
+      "Sis",
+      "Bulut",
+      "Gökkuşağı"
+    ],
+    "dogru": 3,
+    "aciklama": "Buna gökkuşağı denir.",
+    "konu": "doğa"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "En küçük asal sayı hangisidir?",
+    "secenekler": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "dogru": 3,
+    "aciklama": "En küçük asal sayı 2'dir.",
+    "konu": "matematik"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir üçgenin iç açıları toplamı kaç derecedir?",
+    "secenekler": [
+      "90",
+      "360",
+      "270",
+      "180"
+    ],
+    "dogru": 3,
+    "aciklama": "Üçgenin iç açıları toplamı 180 derecedir.",
+    "konu": "matematik"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir karenin kaç kenarı vardır?",
+    "secenekler": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "dogru": 0,
+    "aciklama": "Karenin 4 kenarı vardır.",
+    "konu": "matematik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünya'nın şekli aşağıdakilerden hangisine en yakındır?",
+    "secenekler": [
+      "Küre",
+      "Kare",
+      "Silindir",
+      "Düz bir disk"
+    ],
+    "dogru": 0,
+    "aciklama": "Dünya küreye yakın bir şekle sahiptir.",
+    "konu": "coğrafya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'km' kısaltması hangi birimi ifade eder?",
+    "secenekler": [
+      "Kilovat",
+      "Kilometre",
+      "Kilolitre",
+      "Kilogram"
+    ],
+    "dogru": 1,
+    "aciklama": "km, kilometre demektir.",
+    "konu": "kısaltmalar"
+  }
+]

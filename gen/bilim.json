@@ -1,0 +1,652 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Suyun kimyasal formülü nedir?",
+    "secenekler": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "dogru": 0,
+    "aciklama": "Su, iki hidrojen ve bir oksijen atomundan oluşur.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Güneş Sistemi'ndeki en büyük gezegen hangisidir?",
+    "secenekler": [
+      "Mars",
+      "Jüpiter",
+      "Satürn",
+      "Dünya"
+    ],
+    "dogru": 1,
+    "aciklama": "Jüpiter, Güneş Sistemi'nin en büyük gezegenidir.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İnsan vücudunda kanı pompalayan organ hangisidir?",
+    "secenekler": [
+      "Akciğer",
+      "Böbrek",
+      "Kalp",
+      "Karaciğer"
+    ],
+    "dogru": 2,
+    "aciklama": "Kalp, kanı tüm vücuda pompalayan kaslı bir organdır.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Altının element sembolü nedir?",
+    "secenekler": [
+      "Ag",
+      "Al",
+      "Gd",
+      "Au"
+    ],
+    "dogru": 3,
+    "aciklama": "Altının sembolü Latince 'aurum' kelimesinden gelen Au'dur.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bitkiler güneş ışığını kullanarak besin ürettiği olaya ne denir?",
+    "secenekler": [
+      "Fotosentez",
+      "Solunum",
+      "Terleme",
+      "Sindirim"
+    ],
+    "dogru": 0,
+    "aciklama": "Fotosentez, bitkilerin ışık enerjisiyle besin ürettiği süreçtir.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Dünya'nın tek doğal uydusu nedir?",
+    "secenekler": [
+      "Güneş",
+      "Ay",
+      "Mars",
+      "Venüs"
+    ],
+    "dogru": 1,
+    "aciklama": "Ay, Dünya'nın tek doğal uydusudur.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Oksijenin element sembolü nedir?",
+    "secenekler": [
+      "Ok",
+      "Ox",
+      "O",
+      "On"
+    ],
+    "dogru": 2,
+    "aciklama": "Oksijenin sembolü O harfidir.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yetişkin bir insanın normal vücut sıcaklığı yaklaşık kaç derecedir?",
+    "secenekler": [
+      "30 °C",
+      "42 °C",
+      "25 °C",
+      "37 °C"
+    ],
+    "dogru": 3,
+    "aciklama": "Sağlıklı bir insanın vücut sıcaklığı ortalama 37 santigrat derecedir.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Hangi gezegen 'Kızıl Gezegen' olarak bilinir?",
+    "secenekler": [
+      "Mars",
+      "Venüs",
+      "Merkür",
+      "Neptün"
+    ],
+    "dogru": 0,
+    "aciklama": "Mars, yüzeyindeki demir oksit nedeniyle kırmızı göründüğü için Kızıl Gezegen denir.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Ses boşlukta (uzayda) yayılabilir mi?",
+    "secenekler": [
+      "Evet, çok hızlı",
+      "Hayır, yayılamaz",
+      "Sadece gündüz",
+      "Sadece sıcakta"
+    ],
+    "dogru": 1,
+    "aciklama": "Ses bir ortam gerektirir; boşlukta yayılamaz.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İnsan vücudundaki en büyük organ hangisidir?",
+    "secenekler": [
+      "Beyin",
+      "Mide",
+      "Deri",
+      "Akciğer"
+    ],
+    "dogru": 2,
+    "aciklama": "Deri, yüzey alanı ve ağırlığıyla vücudun en büyük organıdır.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Buz eridiğinde hangi hale geçer?",
+    "secenekler": [
+      "Gaz",
+      "Plazma",
+      "Katı",
+      "Sıvı"
+    ],
+    "dogru": 3,
+    "aciklama": "Buz (katı) eriyerek sıvı hale (su) geçer.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yerçekimi yasasıyla ünlü bilim insanı kimdir?",
+    "secenekler": [
+      "Isaac Newton",
+      "Charles Darwin",
+      "Nikola Tesla",
+      "Galileo"
+    ],
+    "dogru": 0,
+    "aciklama": "Isaac Newton evrensel kütle çekim yasasını ortaya koymuştur.",
+    "konu": "bilim insanları"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Hangi gaz solunumla verdiğimiz havada bol bulunur?",
+    "secenekler": [
+      "Oksijen",
+      "Karbondioksit",
+      "Helyum",
+      "Hidrojen"
+    ],
+    "dogru": 1,
+    "aciklama": "Nefes verirken karbondioksit açığa çıkarırız.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Güneş bir nedir?",
+    "secenekler": [
+      "Gezegen",
+      "Uydu",
+      "Yıldız",
+      "Kuyruklu yıldız"
+    ],
+    "dogru": 2,
+    "aciklama": "Güneş, Dünya'ya en yakın yıldızdır.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İnsanın normalde kaç dişi (kalıcı diş) olur?",
+    "secenekler": [
+      "20",
+      "28",
+      "40",
+      "32"
+    ],
+    "dogru": 3,
+    "aciklama": "Yetişkin bir insanda 20'lik dişler dahil 32 kalıcı diş bulunur.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Mıknatısın birbirini iten uçları hangileridir?",
+    "secenekler": [
+      "Aynı kutuplar",
+      "Zıt kutuplar",
+      "Hiçbiri",
+      "Hepsi"
+    ],
+    "dogru": 0,
+    "aciklama": "Aynı kutuplar birbirini iter, zıt kutuplar çeker.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kanımıza kırmızı rengini veren hangi maddedir?",
+    "secenekler": [
+      "Melanin",
+      "Hemoglobin",
+      "Klorofil",
+      "Kolajen"
+    ],
+    "dogru": 1,
+    "aciklama": "Hemoglobin içindeki demir, kana kırmızı rengini verir.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Suyun kaç santigrat derecede kaynadığı (deniz seviyesinde) kabul edilir?",
+    "secenekler": [
+      "50 °C",
+      "200 °C",
+      "100 °C",
+      "0 °C"
+    ],
+    "dogru": 2,
+    "aciklama": "Deniz seviyesinde su 100 santigrat derecede kaynar.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Gökkuşağında kaç ana renk sayılır?",
+    "secenekler": [
+      "5",
+      "9",
+      "3",
+      "7"
+    ],
+    "dogru": 3,
+    "aciklama": "Gökkuşağı geleneksel olarak 7 renk içerir.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Işığın boşluktaki hızı yaklaşık kaçtır?",
+    "secenekler": [
+      "300.000 km/s",
+      "1.500 km/s",
+      "30.000 km/s",
+      "3.000 km/s"
+    ],
+    "dogru": 0,
+    "aciklama": "Işık boşlukta saniyede yaklaşık 300.000 kilometre yol alır.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Demirin element sembolü nedir?",
+    "secenekler": [
+      "Ir",
+      "Fe",
+      "Dm",
+      "Fr"
+    ],
+    "dogru": 1,
+    "aciklama": "Demirin sembolü Latince 'ferrum' kelimesinden gelen Fe'dir.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Hücrenin enerji üreten organeline ne denir?",
+    "secenekler": [
+      "Ribozom",
+      "Çekirdek",
+      "Mitokondri",
+      "Vakuol"
+    ],
+    "dogru": 2,
+    "aciklama": "Mitokondri, hücrenin enerji santrali olarak bilinir.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Güneş Sistemi'nde Güneş'e en yakın gezegen hangisidir?",
+    "secenekler": [
+      "Venüs",
+      "Mars",
+      "Dünya",
+      "Merkür"
+    ],
+    "dogru": 3,
+    "aciklama": "Merkür, Güneş'e en yakın gezegendir.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Evrim teorisiyle tanınan bilim insanı kimdir?",
+    "secenekler": [
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Gregor Mendel",
+      "Marie Curie"
+    ],
+    "dogru": 0,
+    "aciklama": "Charles Darwin, doğal seçilim yoluyla evrim teorisini geliştirmiştir.",
+    "konu": "bilim insanları"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İnsan vücudundaki en uzun kemik hangisidir?",
+    "secenekler": [
+      "Kaval kemiği",
+      "Uyluk kemiği (femur)",
+      "Kol kemiği",
+      "Kaburga"
+    ],
+    "dogru": 1,
+    "aciklama": "Uyluk kemiği (femur) vücuttaki en uzun ve güçlü kemiktir.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Sodyum klorürün (yemek tuzu) kimyasal formülü nedir?",
+    "secenekler": [
+      "KCl",
+      "CaCl2",
+      "NaCl",
+      "NaOH"
+    ],
+    "dogru": 2,
+    "aciklama": "Yemek tuzu sodyum (Na) ve klor (Cl) içerir: NaCl.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Hangi vitamini vücudumuz güneş ışığı yardımıyla üretir?",
+    "secenekler": [
+      "C vitamini",
+      "B12 vitamini",
+      "A vitamini",
+      "D vitamini"
+    ],
+    "dogru": 3,
+    "aciklama": "Deri, güneş ışığı etkisiyle D vitamini sentezler.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Periyodik tabloda en hafif element hangisidir?",
+    "secenekler": [
+      "Hidrojen",
+      "Helyum",
+      "Oksijen",
+      "Karbon"
+    ],
+    "dogru": 0,
+    "aciklama": "Hidrojen, atom numarası 1 olan en hafif elementtir.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Hangi gezegenin belirgin halkaları en ünlüdür?",
+    "secenekler": [
+      "Jüpiter",
+      "Satürn",
+      "Uranüs",
+      "Mars"
+    ],
+    "dogru": 1,
+    "aciklama": "Satürn, geniş ve parlak halka sistemiyle ünlüdür.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Radyoaktivite çalışmalarıyla iki Nobel Ödülü kazanan bilim insanı kimdir?",
+    "secenekler": [
+      "Rosalind Franklin",
+      "Ada Lovelace",
+      "Marie Curie",
+      "Lise Meitner"
+    ],
+    "dogru": 2,
+    "aciklama": "Marie Curie, fizik ve kimya dallarında iki Nobel Ödülü kazanmıştır.",
+    "konu": "bilim insanları"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İnsan kanında oksijen taşıyan hücreler hangileridir?",
+    "secenekler": [
+      "Akyuvarlar",
+      "Trombositler",
+      "Plazma",
+      "Alyuvarlar"
+    ],
+    "dogru": 3,
+    "aciklama": "Alyuvarlar (eritrositler) hemoglobin sayesinde oksijen taşır.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Karbondioksitin kimyasal formülü nedir?",
+    "secenekler": [
+      "CO2",
+      "CO",
+      "C2O",
+      "CaO"
+    ],
+    "dogru": 0,
+    "aciklama": "Karbondioksit bir karbon ve iki oksijen atomundan oluşur: CO2.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünya'nın kendi ekseni etrafında bir tam dönüşü ne kadar sürer?",
+    "secenekler": [
+      "Yaklaşık 365 gün",
+      "Yaklaşık 24 saat",
+      "Yaklaşık 12 saat",
+      "Yaklaşık 48 saat"
+    ],
+    "dogru": 1,
+    "aciklama": "Dünya kendi ekseni etrafındaki dönüşünü yaklaşık 24 saatte tamamlar.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İnsan beyninde düşünme ve karar vermeden sorumlu bölgeye genel olarak ne denir?",
+    "secenekler": [
+      "Omurilik",
+      "Beyincik",
+      "Beyin kabuğu (korteks)",
+      "Hipofiz"
+    ],
+    "dogru": 2,
+    "aciklama": "Beyin kabuğu (serebral korteks) üst düzey düşünme işlevlerinden sorumludur.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Hangi gaz atmosferin yaklaşık %78'ini oluşturur?",
+    "secenekler": [
+      "Oksijen",
+      "Karbondioksit",
+      "Argon",
+      "Azot"
+    ],
+    "dogru": 3,
+    "aciklama": "Atmosferin büyük kısmını azot (nitrojen) gazı oluşturur.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Elektrik akımının birimi nedir?",
+    "secenekler": [
+      "Amper",
+      "Volt",
+      "Watt",
+      "Ohm"
+    ],
+    "dogru": 0,
+    "aciklama": "Elektrik akımı amper (A) birimiyle ölçülür.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Kalıtımın temel birimi nedir?",
+    "secenekler": [
+      "Hücre",
+      "Gen",
+      "Doku",
+      "Protein"
+    ],
+    "dogru": 1,
+    "aciklama": "Gen, kalıtsal bilgiyi taşıyan temel birimdir.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Telefonun icadıyla anılan kişi kimdir?",
+    "secenekler": [
+      "Thomas Edison",
+      "Guglielmo Marconi",
+      "Alexander Graham Bell",
+      "Nikola Tesla"
+    ],
+    "dogru": 2,
+    "aciklama": "Alexander Graham Bell, telefonun ilk patentini almasıyla tanınır.",
+    "konu": "bilim insanları"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mum alevi hangi süreçle ışık ve ısı verir?",
+    "secenekler": [
+      "Fotosentez",
+      "Buharlaşma",
+      "Erime",
+      "Yanma"
+    ],
+    "dogru": 3,
+    "aciklama": "Mum, oksijenle birleşen yanma tepkimesiyle ışık ve ısı yayar.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Suyun pH değeri (nötr) kaçtır?",
+    "secenekler": [
+      "7",
+      "0",
+      "14",
+      "1"
+    ],
+    "dogru": 0,
+    "aciklama": "Saf su nötrdür ve pH değeri 7'dir.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "DNA'nın çift sarmal yapısını açıklayan ikiliden biri kimdir?",
+    "secenekler": [
+      "Alexander Fleming",
+      "James Watson",
+      "Isaac Newton",
+      "Albert Einstein"
+    ],
+    "dogru": 1,
+    "aciklama": "James Watson ve Francis Crick, DNA'nın çift sarmal yapısını tanımlamıştır.",
+    "konu": "bilim insanları"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Görelilik teorisiyle tanınan bilim insanı kimdir?",
+    "secenekler": [
+      "Max Planck",
+      "Niels Bohr",
+      "Albert Einstein",
+      "Michael Faraday"
+    ],
+    "dogru": 2,
+    "aciklama": "Albert Einstein, özel ve genel görelilik teorilerini geliştirmiştir.",
+    "konu": "bilim insanları"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Penisilini keşfeden bilim insanı kimdir?",
+    "secenekler": [
+      "Louis Pasteur",
+      "Robert Koch",
+      "Edward Jenner",
+      "Alexander Fleming"
+    ],
+    "dogru": 3,
+    "aciklama": "Alexander Fleming 1928'de penisilini keşfetmiştir.",
+    "konu": "bilim insanları"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İnsan vücudundaki en küçük kemik nerede bulunur?",
+    "secenekler": [
+      "Kulakta",
+      "Elde",
+      "Ayakta",
+      "Burunda"
+    ],
+    "dogru": 0,
+    "aciklama": "En küçük kemik olan üzengi kemiği orta kulakta bulunur.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Güneş Sistemi'nde en çok bilinen uyduya sahip olan gezegenlerden hangisi devasa boyutuyla öne çıkar?",
+    "secenekler": [
+      "Mars",
+      "Jüpiter",
+      "Merkür",
+      "Venüs"
+    ],
+    "dogru": 1,
+    "aciklama": "Jüpiter, çok sayıda uydusu ve büyük kütlesiyle öne çıkar.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Karbonun element sembolü nedir?",
+    "secenekler": [
+      "Ca",
+      "Co",
+      "C",
+      "Cr"
+    ],
+    "dogru": 2,
+    "aciklama": "Karbonun sembolü C harfidir.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir maddenin katı halden doğrudan gaz haline geçmesine ne denir?",
+    "secenekler": [
+      "Erime",
+      "Kaynama",
+      "Yoğuşma",
+      "Süblimleşme"
+    ],
+    "dogru": 3,
+    "aciklama": "Süblimleşme, katının sıvı olmadan doğrudan gaza dönüşmesidir.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İnsan vücudunda bağışıklıkta görev alan kan hücreleri hangileridir?",
+    "secenekler": [
+      "Akyuvarlar",
+      "Alyuvarlar",
+      "Trombositler",
+      "Plazma"
+    ],
+    "dogru": 0,
+    "aciklama": "Akyuvarlar (lökositler) vücudu enfeksiyonlara karşı korur.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Çiçek aşısını geliştirerek aşılamanın öncüsü olan kişi kimdir?",
+    "secenekler": [
+      "Gregor Mendel",
+      "Edward Jenner",
+      "Charles Darwin",
+      "Dmitri Mendeleyev"
+    ],
+    "dogru": 1,
+    "aciklama": "Edward Jenner, ilk çiçek aşısını geliştirmesiyle tanınır.",
+    "konu": "bilim insanları"
+  }
+]
