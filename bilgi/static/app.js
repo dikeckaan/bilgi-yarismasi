@@ -414,7 +414,7 @@ function renderRooms(){
     <div class="sec-h"><h3>Oda kur</h3></div>
     <div class="z-modes">
       <button class="z-mode active" data-mode="klasik"><b>🎯 Klasik</b><small>Çoktan seçmeli, hız yarışı</small></button>
-      <button class="z-mode" data-mode="zarta"><b>🤡 Zarta (Blöf)</b><small>Sahte cevap yaz, kandır, puan topla</small></button>
+      <button class="z-mode" data-mode="zarta"><b>🤡 Zortlama (Blöf)</b><small>Sahte cevap yaz, kandır, puan topla</small></button>
     </div>
     <div class="row" style="gap:10px;flex-wrap:wrap;margin-top:12px">
       <select class="field" id="r-cat" style="flex:1;text-align:left"></select>
@@ -481,7 +481,7 @@ function zRingTop(label,idx,total,seconds){
       <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffcf4a"/><stop offset="1" stop-color="#ff9d2e"/></linearGradient></defs></svg>
       <div class="num" id="ring-num">${seconds}</div></div>
       <div style="flex:1"><div class="row small muted"><span>${label} ${idx+1}/${total}</span><span class="spacer"></span><span id="ans-count" class="muted">0/0</span></div>
-      <div class="q-cat" style="margin-top:8px">🤡 Zarta — Blöf Modu</div></div></div>`;
+      <div class="q-cat" style="margin-top:8px">🤡 Zortlama — Blöf Modu</div></div></div>`;
 }
 function paintZartaWrite(m){
   const r=$('#room'); S.room.zq=m.question; S.room.zcat={icon:m.category_icon,name:m.category_name};
@@ -506,7 +506,7 @@ function paintZartaWrite(m){
   if(m.resume) toast('Oyuna geri döndün 👋',1600); else setTimeout(()=>inp.focus(),120);
 }
 function paintZartaVote(m){
-  const r=$('#room'); const zq=S.room.zq||''; const zc=S.room.zcat||{icon:'🤡',name:'Zarta'};
+  const r=$('#room'); const zq=S.room.zq||''; const zc=S.room.zcat||{icon:'🤡',name:'Zortlama'};
   r.innerHTML=`${zRingTop('Tur',m.index,m.total,m.seconds)}
     <div class="card q-card">
       <div class="q-cat">${zc.icon} ${esc(zc.name)}</div>
@@ -541,9 +541,9 @@ function paintZartaResult(m){
   let vClass='miss', vIc='🫤', vMain='Ne buldun ne kandırdın', vSub='';
   if(iMatched){ vClass='win'; vIc='🏅'; vMain='Gerçeği tıpatıp bildin!'; }
   else if(iFound){ vClass='win'; vIc='🎯'; vMain='Doğruyu buldun!'; }
-  else if(fooledBy){ vClass='fooled'; vIc='😵'; vMain='ZARTALANDIN!';
-    vSub=`${esc((fooledBy.owners||[]).map(w=>w.nickname).join(', ')||'biri')} seni kandırdı → “${esc(fooledBy.text)}”`; }
-  if(myFooled>0){ vSub+=`${vSub?'<br>':''}🤡 ${myFooled} kişiyi zartaladın!`; if(vClass==='miss'){vClass='bluff';vIc='🤡';vMain='Blöfün tuttu!';} }
+  else if(fooledBy){ vClass='fooled'; vIc='😵'; vMain='ZORT! Zortlatıldın!';
+    vSub=`${esc((fooledBy.owners||[]).map(w=>w.nickname).join(', ')||'biri')} seni zortladı → “${esc(fooledBy.text)}”`; }
+  if(myFooled>0){ vSub+=`${vSub?'<br>':''}🤡 ${myFooled} kişiyi zortladın!`; if(vClass==='miss'){vClass='bluff';vIc='🤡';vMain='Zortladın!';} }
   const verdict=`<div class="z-verdict ${vClass}">
     <div class="z-v-ic">${vIc}</div>
     <div class="z-v-txt"><div class="z-v-main">${vMain}</div>${vSub?`<div class="z-v-sub">${vSub}</div>`:''}</div>
@@ -555,7 +555,7 @@ function paintZartaResult(m){
   const champs=Object.values(tally).sort((a,b)=>b.c-a.c);
   const champ=champs.length?`<div class="z-champ"><span class="z-champ-ic">🏆</span>
     <span class="z-face"><span class="z-av">${champs[0].av}</span><em>${esc(champs[0].nick)}</em></span>
-    <span>turun blöf ustası — <b>${champs[0].c} kişiyi</b> zartaladı</span></div>`:'';
+    <span>turun zortçusu — <b>${champs[0].c} kişiyi</b> zortladı</span></div>`:'';
 
   // --- zartalananlar ---
   const fl=[]; fakes.forEach(o=>o.voters.forEach(v=>{
@@ -583,7 +583,7 @@ function paintZartaResult(m){
       <div class="z-grid">
         <div class="z-section"><h4>🎯 Doğruyu bulanlar</h4>
           ${realOpt.voters.length?`<div class="z-faces">${faces(realOpt.voters)}</div>`:'<div class="z-empty">Kimse bilemedi 😱</div>'}</div>
-        <div class="z-section"><h4>😵 Zartalananlar</h4>
+        <div class="z-section"><h4>😵 Zortlatılanlar</h4>
           ${fl.length?fl.join(''):'<div class="z-empty">Kimse kanmadı, kadro uyanık 😎</div>'}</div>
       </div>
       ${m.matched&&m.matched.length?`<div class="z-section"><h4>✍️ Gerçeği yazanlar</h4><div class="z-faces">${faces(m.matched)}</div></div>`:''}
@@ -599,7 +599,7 @@ function paintLobby(m){
   const r=$('#room'); const amHost=(m.host===S.meUid);
   r.innerHTML=`<div class="card" style="text-align:center">
     <button class="btn ghost sm" style="float:left" onclick="go('rooms')">Çık</button>
-    <div class="z-modebadge">${m.mode==='zarta'?'🤡 Zarta — Blöf Modu':'🎯 Klasik Yarışma'} · ${m.count} ${m.mode==='zarta'?'tur':'soru'}</div>
+    <div class="z-modebadge">${m.mode==='zarta'?'🤡 Zortlama — Blöf Modu':'🎯 Klasik Yarışma'} · ${m.count} ${m.mode==='zarta'?'tur':'soru'}</div>
     <div class="muted" style="margin-top:4px">Oda kodu</div>
     <div class="room-code">${m.code}</div>
     <div class="muted small">${m.mode==='zarta'?'Blöf için en az 2-3 kişi daha eğlenceli':'Linki paylaş; tıklayan direkt bu odaya katılır'}</div>

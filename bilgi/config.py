@@ -14,7 +14,9 @@ EVREN_BASE_URL = os.getenv("EVREN_BASE_URL", "http://127.0.0.1:8790/v1").rstrip(
 EVREN_TOKEN = os.getenv("EVREN_TOKEN", os.getenv("ARMY_TOKEN", ""))
 
 # --- Oturum imzası ---
-SECRET = os.getenv("BILGI_SECRET", "degistir-beni-cok-gizli-bir-anahtar")
+# Oturum token'larını imzalayan anahtar. Herkesin bildiği bir varsayılan OLMAMALI (repo public):
+# ayarlanmamışsa her açılışta rastgele üretilir (oturumlar yeniden başlatmada düşer → .env'de ayarla).
+SECRET = os.getenv("BILGI_SECRET") or __import__("secrets").token_urlsafe(32)
 SESSION_TTL = 60 * 60 * 24 * 30  # 30 gün
 
 # --- E-posta (SMTP) ---
