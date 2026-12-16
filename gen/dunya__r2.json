@@ -1,0 +1,717 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Yunanistan'ın başkenti neresidir?",
+  "secenekler": [
+   "Atina",
+   "Selanik",
+   "Patras",
+   "Girit"
+  ],
+  "dogru": 0,
+  "aciklama": "Yunanistan'ın başkenti Atina'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Portekiz'in başkenti neresidir?",
+  "secenekler": [
+   "Porto",
+   "Lizbon",
+   "Faro",
+   "Sevilla"
+  ],
+  "dogru": 1,
+  "aciklama": "Portekiz'in başkenti Lizbon'dur.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İspanya'nın başkenti neresidir?",
+  "secenekler": [
+   "Barselona",
+   "Valensiya",
+   "Madrid",
+   "Sevilla"
+  ],
+  "dogru": 2,
+  "aciklama": "İspanya'nın başkenti Madrid'dir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İsveç'in başkenti neresidir?",
+  "secenekler": [
+   "Oslo",
+   "Helsinki",
+   "Kopenhag",
+   "Stockholm"
+  ],
+  "dogru": 3,
+  "aciklama": "İsveç'in başkenti Stockholm'dür.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Norveç'in başkenti neresidir?",
+  "secenekler": [
+   "Oslo",
+   "Bergen",
+   "Stockholm",
+   "Helsinki"
+  ],
+  "dogru": 0,
+  "aciklama": "Norveç'in başkenti Oslo'dur.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çin'in para birimi nedir?",
+  "secenekler": [
+   "Yen",
+   "Yuan",
+   "Won",
+   "Ringgit"
+  ],
+  "dogru": 1,
+  "aciklama": "Çin'in para birimi Yuan (Renminbi)'dir.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Meksika'nın para birimi nedir?",
+  "secenekler": [
+   "Real",
+   "Dolar",
+   "Peso",
+   "Peseta"
+  ],
+  "dogru": 2,
+  "aciklama": "Meksika'nın para birimi Peso'dur.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rusya'nın para birimi nedir?",
+  "secenekler": [
+   "Grivna",
+   "Zloti",
+   "Leu",
+   "Ruble"
+  ],
+  "dogru": 3,
+  "aciklama": "Rusya'nın para birimi Ruble'dir.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en büyük sıcak çölü Sahra hangi kıtadadır?",
+  "secenekler": [
+   "Afrika",
+   "Asya",
+   "Avustralya",
+   "Güney Amerika"
+  ],
+  "dogru": 0,
+  "aciklama": "Sahra Çölü Afrika'dadır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Amazon Yağmur Ormanları ağırlıkla hangi kıtadadır?",
+  "secenekler": [
+   "Afrika",
+   "Güney Amerika",
+   "Asya",
+   "Avustralya"
+  ],
+  "dogru": 1,
+  "aciklama": "Amazon, Güney Amerika'dadır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Suşi hangi ülkenin geleneksel mutfağına aittir?",
+  "secenekler": [
+   "Çin",
+   "Tayland",
+   "Japonya",
+   "Güney Kore"
+  ],
+  "dogru": 2,
+  "aciklama": "Suşi, Japon mutfağının simgesidir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dev panda hangi ülkeyle özdeşleşmiştir?",
+  "secenekler": [
+   "Hindistan",
+   "Nepal",
+   "Vietnam",
+   "Çin"
+  ],
+  "dogru": 3,
+  "aciklama": "Dev panda Çin ile özdeşleşir.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Günümüzde dünyanın en kalabalık ülkesi hangisidir?",
+  "secenekler": [
+   "Hindistan",
+   "Çin",
+   "ABD",
+   "Endonezya"
+  ],
+  "dogru": 0,
+  "aciklama": "Hindistan, nüfusça dünyanın en kalabalık ülkesidir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'nin başkenti neresidir?",
+  "secenekler": [
+   "New York",
+   "Washington D.C.",
+   "Los Angeles",
+   "Chicago"
+  ],
+  "dogru": 1,
+  "aciklama": "ABD'nin başkenti Washington D.C.'dir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Arjantin'in başkenti neresidir?",
+  "secenekler": [
+   "Santiago",
+   "Montevideo",
+   "Buenos Aires",
+   "Lima"
+  ],
+  "dogru": 2,
+  "aciklama": "Arjantin'in başkenti Buenos Aires'tir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Meksika'nın başkenti neresidir?",
+  "secenekler": [
+   "Guadalajara",
+   "Cancun",
+   "Monterrey",
+   "Meksiko"
+  ],
+  "dogru": 3,
+  "aciklama": "Meksika'nın başkenti Meksiko'dur.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Belçika'nın başkenti neresidir?",
+  "secenekler": [
+   "Brüksel",
+   "Anvers",
+   "Gent",
+   "Bruges"
+  ],
+  "dogru": 0,
+  "aciklama": "Belçika'nın başkenti Brüksel'dir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Avusturya'nın başkenti neresidir?",
+  "secenekler": [
+   "Salzburg",
+   "Viyana",
+   "Graz",
+   "Linz"
+  ],
+  "dogru": 1,
+  "aciklama": "Avusturya'nın başkenti Viyana'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fransa'nın resmi dili hangisidir?",
+  "secenekler": [
+   "İngilizce",
+   "Almanca",
+   "Fransızca",
+   "İtalyanca"
+  ],
+  "dogru": 2,
+  "aciklama": "Fransa'nın resmi dili Fransızca'dır.",
+  "konu": "Diller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mısır büyük ölçüde hangi kıtada yer alır?",
+  "secenekler": [
+   "Asya",
+   "Avrupa",
+   "Okyanusya",
+   "Afrika"
+  ],
+  "dogru": 3,
+  "aciklama": "Mısır'ın büyük bölümü Afrika kıtasındadır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yunanistan'ın para birimi nedir?",
+  "secenekler": [
+   "Euro",
+   "Drahmi",
+   "Dinar",
+   "Leva"
+  ],
+  "dogru": 0,
+  "aciklama": "Yunanistan, Euro kullanır.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İsviçre'nin para birimi nedir?",
+  "secenekler": [
+   "Euro",
+   "İsviçre Frangı",
+   "Kron",
+   "Şilin"
+  ],
+  "dogru": 1,
+  "aciklama": "İsviçre'nin para birimi İsviçre Frangı'dır.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hindistan'ın başkenti neresidir?",
+  "secenekler": [
+   "Mumbai",
+   "Kalküta",
+   "Yeni Delhi",
+   "Bangalor"
+  ],
+  "dogru": 2,
+  "aciklama": "Hindistan'ın başkenti Yeni Delhi'dir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kuzey Kore'nin başkenti neresidir?",
+  "secenekler": [
+   "Seul",
+   "Busan",
+   "Kaesong",
+   "Pyongyang"
+  ],
+  "dogru": 3,
+  "aciklama": "Kuzey Kore'nin başkenti Pyongyang'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tayland'ın başkenti neresidir?",
+  "secenekler": [
+   "Bangkok",
+   "Phuket",
+   "Hanoi",
+   "Kuala Lumpur"
+  ],
+  "dogru": 0,
+  "aciklama": "Tayland'ın başkenti Bangkok'tur.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vietnam'ın başkenti neresidir?",
+  "secenekler": [
+   "Ho Chi Minh",
+   "Hanoi",
+   "Da Nang",
+   "Hue"
+  ],
+  "dogru": 1,
+  "aciklama": "Vietnam'ın başkenti Hanoi'dir.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Endonezya'nın geleneksel başkenti ve en kalabalık şehri neresidir?",
+  "secenekler": [
+   "Bali",
+   "Surabaya",
+   "Cakarta",
+   "Bandung"
+  ],
+  "dogru": 2,
+  "aciklama": "Endonezya'nın geleneksel başkenti Cakarta'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arjantin'in para birimi nedir?",
+  "secenekler": [
+   "Real",
+   "Sol",
+   "Bolivar",
+   "Peso"
+  ],
+  "dogru": 3,
+  "aciklama": "Arjantin'in para birimi Peso'dur.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Brezilya'nın para birimi nedir?",
+  "secenekler": [
+   "Real",
+   "Peso",
+   "Dolar",
+   "Sol"
+  ],
+  "dogru": 0,
+  "aciklama": "Brezilya'nın para birimi Real'dir.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güney Afrika'nın para birimi nedir?",
+  "secenekler": [
+   "Dinar",
+   "Rand",
+   "Kwanza",
+   "Birr"
+  ],
+  "dogru": 1,
+  "aciklama": "Güney Afrika'nın para birimi Rand'dır.",
+  "konu": "Para birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nüfusça kalabalık ülke Nijerya hangi kıtadadır?",
+  "secenekler": [
+   "Asya",
+   "Güney Amerika",
+   "Afrika",
+   "Okyanusya"
+  ],
+  "dogru": 2,
+  "aciklama": "Nijerya, Afrika kıtasındadır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yelken benzeri çatısıyla ünlü Opera Binası hangi ülkededir?",
+  "secenekler": [
+   "Yeni Zelanda",
+   "İngiltere",
+   "ABD",
+   "Avustralya"
+  ],
+  "dogru": 3,
+  "aciklama": "Sidney Opera Binası Avustralya'dadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dev 'Kurtarıcı İsa' heykeli hangi şehirdedir?",
+  "secenekler": [
+   "Rio de Janeiro",
+   "Sao Paulo",
+   "Lima",
+   "Bogota"
+  ],
+  "dogru": 0,
+  "aciklama": "Kurtarıcı İsa heykeli Rio de Janeiro'dadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gaudi'nin ünlü Sagrada Familia kilisesi hangi şehirdedir?",
+  "secenekler": [
+   "Madrid",
+   "Barselona",
+   "Sevilla",
+   "Valensiya"
+  ],
+  "dogru": 1,
+  "aciklama": "Sagrada Familia, Barselona'dadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tarihi Brandenburg Kapısı hangi şehirdedir?",
+  "secenekler": [
+   "Münih",
+   "Frankfurt",
+   "Berlin",
+   "Hamburg"
+  ],
+  "dogru": 2,
+  "aciklama": "Brandenburg Kapısı Berlin'dedir.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ünlü Kızıl Meydan hangi şehirdedir?",
+  "secenekler": [
+   "St. Petersburg",
+   "Kiev",
+   "Minsk",
+   "Moskova"
+  ],
+  "dogru": 3,
+  "aciklama": "Kızıl Meydan Moskova'dadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en yüksek binası Burç Halife hangi şehirdedir?",
+  "secenekler": [
+   "Dubai",
+   "Abu Dabi",
+   "Doha",
+   "Riyad"
+  ],
+  "dogru": 0,
+  "aciklama": "Burç Halife, Dubai'dedir.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İkiz Petronas Kuleleri hangi şehirdedir?",
+  "secenekler": [
+   "Singapur",
+   "Kuala Lumpur",
+   "Bangkok",
+   "Cakarta"
+  ],
+  "dogru": 1,
+  "aciklama": "Petronas Kuleleri Kuala Lumpur'dadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ünlü kırmızı Golden Gate Köprüsü hangi şehirdedir?",
+  "secenekler": [
+   "New York",
+   "Los Angeles",
+   "San Francisco",
+   "Seattle"
+  ],
+  "dogru": 2,
+  "aciklama": "Golden Gate Köprüsü San Francisco'dadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "IMF kısaltması hangi kuruluşu ifade eder?",
+  "secenekler": [
+   "Dünya Sağlık Örgütü",
+   "Kuzey Atlantik İttifakı",
+   "Avrupa Birliği",
+   "Uluslararası Para Fonu"
+  ],
+  "dogru": 3,
+  "aciklama": "IMF, Uluslararası Para Fonu'dur.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "OPEC hangi alanda iş birliği yapan ülkelerin örgütüdür?",
+  "secenekler": [
+   "Petrol ihracı",
+   "Uzay araştırması",
+   "Spor",
+   "Sağlık"
+  ],
+  "dogru": 0,
+  "aciklama": "OPEC, petrol ihraç eden ülkeler örgütüdür.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "FIFA hangi sporun uluslararası yönetim kuruluşudur?",
+  "secenekler": [
+   "Basketbol",
+   "Futbol",
+   "Tenis",
+   "Voleybol"
+  ],
+  "dogru": 1,
+  "aciklama": "FIFA, futbolun uluslararası federasyonudur.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "WTO kısaltması hangi kuruluşu ifade eder?",
+  "secenekler": [
+   "Dünya Sağlık Örgütü",
+   "Birleşmiş Milletler",
+   "Dünya Ticaret Örgütü",
+   "Avrupa Birliği"
+  ],
+  "dogru": 2,
+  "aciklama": "WTO, Dünya Ticaret Örgütü'dür.",
+  "konu": "Uluslararası kuruluşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Rusya hariç tutulduğunda Avrupa'nın en kalabalık ülkesi hangisidir?",
+  "secenekler": [
+   "Fransa",
+   "İtalya",
+   "İngiltere",
+   "Almanya"
+  ],
+  "dogru": 3,
+  "aciklama": "Almanya, Avrupa'nın en kalabalık ülkelerindendir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın en yüksek ikinci dağı hangisidir?",
+  "secenekler": [
+   "K2",
+   "Kangçecunga",
+   "Lhotse",
+   "Makalu"
+  ],
+  "dogru": 0,
+  "aciklama": "K2, Everest'ten sonra en yüksek dağdır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın en büyük sıcak çölü hangisidir?",
+  "secenekler": [
+   "Gobi",
+   "Sahra",
+   "Kalahari",
+   "Atacama"
+  ],
+  "dogru": 1,
+  "aciklama": "Sahra, en büyük sıcak çöldür.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Okyanusların bilinen en derin noktası hangisidir?",
+  "secenekler": [
+   "Porto Riko Çukuru",
+   "Java Çukuru",
+   "Mariana Çukuru",
+   "Tonga Çukuru"
+  ],
+  "dogru": 2,
+  "aciklama": "Mariana Çukuru, en derin okyanus noktasıdır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kazakistan'ın başkenti neresidir?",
+  "secenekler": [
+   "Almatı",
+   "Taşkent",
+   "Bişkek",
+   "Astana"
+  ],
+  "dogru": 3,
+  "aciklama": "Kazakistan'ın başkenti Astana'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yeni Zelanda'nın başkenti neresidir?",
+  "secenekler": [
+   "Wellington",
+   "Auckland",
+   "Christchurch",
+   "Queenstown"
+  ],
+  "dogru": 0,
+  "aciklama": "Yeni Zelanda'nın başkenti Wellington'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Nijerya'nın başkenti neresidir?",
+  "secenekler": [
+   "Lagos",
+   "Abuja",
+   "Kano",
+   "Ibadan"
+  ],
+  "dogru": 1,
+  "aciklama": "Nijerya'nın başkenti Abuja'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kolombiya'nın başkenti neresidir?",
+  "secenekler": [
+   "Medellin",
+   "Cali",
+   "Bogota",
+   "Cartagena"
+  ],
+  "dogru": 2,
+  "aciklama": "Kolombiya'nın başkenti Bogota'dır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fas'ın (Morocco) başkenti neresidir?",
+  "secenekler": [
+   "Kazablanka",
+   "Marakeş",
+   "Fez",
+   "Rabat"
+  ],
+  "dogru": 3,
+  "aciklama": "Fas'ın başkenti Rabat'tır.",
+  "konu": "Başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dev taş insan başı heykelleri (Moai) hangi adadadır?",
+  "secenekler": [
+   "Paskalya Adası",
+   "Galapagos",
+   "Fiji",
+   "Tahiti"
+  ],
+  "dogru": 0,
+  "aciklama": "Moai heykelleri Paskalya Adası'ndadır (Şili).",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Maya-Toltek piramidi Chichen Itza hangi ülkededir?",
+  "secenekler": [
+   "Guatemala",
+   "Meksika",
+   "Peru",
+   "Honduras"
+  ],
+  "dogru": 1,
+  "aciklama": "Chichen Itza, Meksika'dadır.",
+  "konu": "Ünlü yapılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın en büyük yağmur ormanı hangisidir?",
+  "secenekler": [
+   "Kongo",
+   "Borneo",
+   "Amazon",
+   "Daintree"
+  ],
+  "dogru": 2,
+  "aciklama": "Amazon, dünyanın en büyük yağmur ormanıdır.",
+  "konu": "Coğrafya"
+ }
+]

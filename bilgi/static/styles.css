@@ -282,8 +282,8 @@ h1,h2,h3{font-family:var(--disp);font-weight:700;letter-spacing:-.01em}
 .result .emoji{font-size:62px;margin-bottom:6px}
 
 /* ---------- odalar ---------- */
-.room-code{font-family:var(--disp);font-size:46px;font-weight:700;letter-spacing:14px;color:var(--gold);
-  margin:4px 0;font-variant-numeric:tabular-nums;text-shadow:0 0 30px rgba(245,200,75,.4)}
+.room-code{font-family:var(--disp);font-size:clamp(30px,8vw,46px);font-weight:700;letter-spacing:5px;color:var(--gold);
+  margin:4px 0;word-break:break-all;text-shadow:0 0 30px rgba(245,200,75,.4)}
 .players{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:11px;margin-top:16px}
 .player{background:rgba(10,37,80,.6);border:1px solid var(--line-2);border-radius:13px;padding:13px;text-align:center;animation:pop .25s var(--ease)}
 .player .pa{font-size:28px}

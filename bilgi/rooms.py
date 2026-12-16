@@ -16,7 +16,7 @@ from typing import Optional
 
 from fastapi import WebSocket
 
-from . import config, db, pool, game
+from . import config, db, pool, game, wordcodes
 
 log = logging.getLogger("bilgi.rooms")
 
@@ -73,8 +73,13 @@ class RoomManager:
         self.rooms: dict[str, Room] = {}
 
     def _new_code(self) -> str:
+        # telaffuzu kolay, Türkçe özel karakter içermeyen kelime havuzundan
+        pool = [w for w in wordcodes.WORDS if w not in self.rooms]
+        if pool:
+            return random.choice(pool)
+        # havuz tükendiyse (çok fazla aktif oda) kelime + sayı
         while True:
-            code = "".join(random.choices(string.ascii_uppercase.replace("O", "").replace("I", ""), k=4))
+            code = random.choice(wordcodes.WORDS) + str(random.randint(2, 99))
             if code not in self.rooms:
                 return code
 

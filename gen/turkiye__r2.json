@@ -1,0 +1,717 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Adana ili hangi yöresel kebabıyla dünyaca ünlüdür?",
+  "secenekler": [
+   "Adana kebabı",
+   "Künefe",
+   "Mantı",
+   "Hamsi tava"
+  ],
+  "dogru": 0,
+  "aciklama": "Adana, acılı kıyma kebabı Adana kebabıyla ünlüdür.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Malatya özellikle hangi meyvesiyle (ve kurusuyla) meşhurdur?",
+  "secenekler": [
+   "Muz",
+   "Kayısı",
+   "Çilek",
+   "Kiraz"
+  ],
+  "dogru": 1,
+  "aciklama": "Malatya, kayısı üretiminin merkezidir.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Giresun ve Ordu çevresi hangi sert kabuklu ürünün üretim merkezidir?",
+  "secenekler": [
+   "Fıstık",
+   "Ceviz",
+   "Fındık",
+   "Badem"
+  ],
+  "dogru": 2,
+  "aciklama": "Doğu Karadeniz, Türkiye fındık üretiminin kalbidir.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi Türkiye'yi çevreleyen denizlerden biridir?",
+  "secenekler": [
+   "Kızıldeniz",
+   "Hazar Denizi",
+   "Baltık Denizi",
+   "Karadeniz"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkiye; Karadeniz, Marmara, Ege ve Akdeniz ile çevrilidir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çanakkale'nin plaka kodu kaçtır?",
+  "secenekler": [
+   "17",
+   "34",
+   "06",
+   "35"
+  ],
+  "dogru": 0,
+  "aciklama": "Çanakkale'nin plaka kodu 17'dir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Antalya'nın plaka kodu kaçtır?",
+  "secenekler": [
+   "16",
+   "07",
+   "42",
+   "35"
+  ],
+  "dogru": 1,
+  "aciklama": "Antalya'nın plaka kodu 07'dir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bursa'nın plaka kodu kaçtır?",
+  "secenekler": [
+   "06",
+   "34",
+   "16",
+   "35"
+  ],
+  "dogru": 2,
+  "aciklama": "Bursa'nın plaka kodu 16'dır.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Konya'nın plaka kodu kaçtır?",
+  "secenekler": [
+   "06",
+   "34",
+   "35",
+   "42"
+  ],
+  "dogru": 3,
+  "aciklama": "Konya'nın plaka kodu 42'dir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yoğun kıvamlı, çiğnenen dondurmasıyla ünlü ilimiz hangisidir?",
+  "secenekler": [
+   "Kahramanmaraş",
+   "Rize",
+   "Sinop",
+   "Edirne"
+  ],
+  "dogru": 0,
+  "aciklama": "Kahramanmaraş, dövme dondurmasıyla ünlüdür.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Manisa her yıl hangi geleneksel macun şenliğiyle anılır?",
+  "secenekler": [
+   "Pekmez",
+   "Mesir macunu",
+   "Tahin",
+   "Reçel"
+  ],
+  "dogru": 1,
+  "aciklama": "Manisa Mesir Macunu Festivali geleneksel bir şenliktir.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Beyaz tüylü, iki ayrı renk gözüyle ünlü kedi türü hangi ilimizin adını taşır?",
+  "secenekler": [
+   "Ankara",
+   "Bursa",
+   "Van",
+   "Konya"
+  ],
+  "dogru": 2,
+  "aciklama": "Van kedisi, farklı renk gözleriyle tanınır.",
+  "konu": "Kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tiftik keçisi (Angora) hangi ilimizin adıyla anılır?",
+  "secenekler": [
+   "İzmir",
+   "Bursa",
+   "Konya",
+   "Ankara"
+  ],
+  "dogru": 3,
+  "aciklama": "Tiftik keçisi Ankara ile özdeşleşmiştir.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin nüfusça ikinci büyük şehri hangisidir?",
+  "secenekler": [
+   "Ankara",
+   "İzmir",
+   "Bursa",
+   "Antalya"
+  ],
+  "dogru": 0,
+  "aciklama": "Ankara, İstanbul'dan sonra en kalabalık şehirdir.",
+  "konu": "Şehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tatil beldesi Bodrum hangi ilimizin ilçesidir?",
+  "secenekler": [
+   "İzmir",
+   "Muğla",
+   "Aydın",
+   "Antalya"
+  ],
+  "dogru": 1,
+  "aciklama": "Bodrum, Muğla'ya bağlı bir ilçedir.",
+  "konu": "Şehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yel değirmenleri ve plajlarıyla ünlü Çeşme hangi ilin ilçesidir?",
+  "secenekler": [
+   "Muğla",
+   "Aydın",
+   "İzmir",
+   "Balıkesir"
+  ],
+  "dogru": 2,
+  "aciklama": "Çeşme, İzmir'in ilçesidir.",
+  "konu": "Şehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kalesi ve plajlarıyla ünlü Alanya hangi ilin ilçesidir?",
+  "secenekler": [
+   "Muğla",
+   "Mersin",
+   "Aydın",
+   "Antalya"
+  ],
+  "dogru": 3,
+  "aciklama": "Alanya, Antalya'nın ilçesidir.",
+  "konu": "Şehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yeşilliği ve gölüyle ünlü Uzungöl hangi ilimizdedir?",
+  "secenekler": [
+   "Trabzon",
+   "Rize",
+   "Artvin",
+   "Giresun"
+  ],
+  "dogru": 0,
+  "aciklama": "Uzungöl, Trabzon'un Çaykara ilçesindedir.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Doğası ve göletiyle ünlü Abant hangi ilimizdedir?",
+  "secenekler": [
+   "Düzce",
+   "Bolu",
+   "Sakarya",
+   "Zonguldak"
+  ],
+  "dogru": 1,
+  "aciklama": "Abant Gölü, Bolu'dadır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Şehrin yakınında denize dökülen Manavgat Şelalesi hangi ildedir?",
+  "secenekler": [
+   "Muğla",
+   "Mersin",
+   "Antalya",
+   "Adana"
+  ],
+  "dogru": 2,
+  "aciklama": "Manavgat Şelalesi, Antalya'dadır.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye toprakları hangi iki kıta üzerinde yer alır?",
+  "secenekler": [
+   "Afrika ve Asya",
+   "Avrupa ve Afrika",
+   "Asya ve Amerika",
+   "Asya ve Avrupa"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkiye'nin toprakları Asya ve Avrupa kıtalarındadır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ege Bölgesi özellikle hangi ağaç ürünü ve yağıyla ünlüdür?",
+  "secenekler": [
+   "Zeytin",
+   "Çay",
+   "Fındık",
+   "Muz"
+  ],
+  "dogru": 0,
+  "aciklama": "Ege, zeytin ve zeytinyağı üretiminde öndedir.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Isparta hangi çiçeği ve ondan elde edilen yağıyla ünlüdür?",
+  "secenekler": [
+   "Lale",
+   "Gül",
+   "Papatya",
+   "Karanfil"
+  ],
+  "dogru": 1,
+  "aciklama": "Isparta, gül ve gülyağıyla ünlüdür.",
+  "konu": "Yöresel ünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin büyük barajlarından Atatürk Barajı hangi nehir üzerindedir?",
+  "secenekler": [
+   "Kızılırmak",
+   "Sakarya",
+   "Fırat",
+   "Dicle"
+  ],
+  "dogru": 2,
+  "aciklama": "Atatürk Barajı, Fırat Nehri üzerindedir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Keban Barajı hangi ilimizin sınırlarındadır?",
+  "secenekler": [
+   "Malatya",
+   "Diyarbakır",
+   "Şanlıurfa",
+   "Elazığ"
+  ],
+  "dogru": 3,
+  "aciklama": "Keban Barajı Elazığ'dadır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pamukkale travertenlerinin hemen yanındaki antik kent hangisidir?",
+  "secenekler": [
+   "Hierapolis",
+   "Efes",
+   "Troya",
+   "Bergama"
+  ],
+  "dogru": 0,
+  "aciklama": "Pamukkale'nin üzerinde antik Hierapolis kenti yer alır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İyi korunmuş antik tiyatrosuyla ünlü Aspendos hangi ildedir?",
+  "secenekler": [
+   "Muğla",
+   "Antalya",
+   "Aydın",
+   "Mersin"
+  ],
+  "dogru": 1,
+  "aciklama": "Aspendos Antik Tiyatrosu Antalya'dadır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Efsanevi Troya (Truva) antik kenti hangi ilimizdedir?",
+  "secenekler": [
+   "İzmir",
+   "Balıkesir",
+   "Çanakkale",
+   "Aydın"
+  ],
+  "dogru": 2,
+  "aciklama": "Troya, Çanakkale'dedir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Side ve Perge antik kentleri hangi ildedir?",
+  "secenekler": [
+   "İzmir",
+   "Muğla",
+   "Mersin",
+   "Antalya"
+  ],
+  "dogru": 3,
+  "aciklama": "Side ve Perge, Antalya sınırlarındadır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Efsaneye konu olan Balıklıgöl hangi ilimizdedir?",
+  "secenekler": [
+   "Şanlıurfa",
+   "Diyarbakır",
+   "Mardin",
+   "Gaziantep"
+  ],
+  "dogru": 0,
+  "aciklama": "Balıklıgöl Şanlıurfa'dadır.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Konik kubbeli geleneksel evleriyle ünlü Harran hangi ildedir?",
+  "secenekler": [
+   "Mardin",
+   "Şanlıurfa",
+   "Diyarbakır",
+   "Batman"
+  ],
+  "dogru": 1,
+  "aciklama": "Harran, Şanlıurfa'nın ilçesidir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Büyük tatlı su göllerinden Beyşehir Gölü ağırlıkla hangi ildedir?",
+  "secenekler": [
+   "Isparta",
+   "Burdur",
+   "Konya",
+   "Afyonkarahisar"
+  ],
+  "dogru": 2,
+  "aciklama": "Beyşehir Gölü, büyük bölümüyle Konya'dadır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Eğirdir Gölü hangi ilimizdedir?",
+  "secenekler": [
+   "Konya",
+   "Burdur",
+   "Antalya",
+   "Isparta"
+  ],
+  "dogru": 3,
+  "aciklama": "Eğirdir Gölü Isparta'dadır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İznik Gölü ve tarihi İznik (Nicea) hangi ildedir?",
+  "secenekler": [
+   "Bursa",
+   "Yalova",
+   "Sakarya",
+   "Bilecik"
+  ],
+  "dogru": 0,
+  "aciklama": "İznik, Bursa'ya bağlıdır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sapanca Gölü ağırlıkla hangi ilimizdedir?",
+  "secenekler": [
+   "Kocaeli",
+   "Sakarya",
+   "Bolu",
+   "Düzce"
+  ],
+  "dogru": 1,
+  "aciklama": "Sapanca Gölü, Sakarya'dadır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin en doğusundaki ili hangisidir?",
+  "secenekler": [
+   "Kars",
+   "Ağrı",
+   "Iğdır",
+   "Van"
+  ],
+  "dogru": 2,
+  "aciklama": "Iğdır, Türkiye'nin en doğu noktasını barındırır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kaçkar Dağları hangi bölgemizde yükselir?",
+  "secenekler": [
+   "Akdeniz",
+   "İç Anadolu",
+   "Marmara",
+   "Karadeniz"
+  ],
+  "dogru": 3,
+  "aciklama": "Kaçkarlar, Doğu Karadeniz'de yer alır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Erciyes kayak merkezi hangi ilimizdedir?",
+  "secenekler": [
+   "Kayseri",
+   "Sivas",
+   "Niğde",
+   "Nevşehir"
+  ],
+  "dogru": 0,
+  "aciklama": "Erciyes Dağı Kayseri'dedir.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Palandöken kayak merkezi hangi ildedir?",
+  "secenekler": [
+   "Kars",
+   "Erzurum",
+   "Ardahan",
+   "Bayburt"
+  ],
+  "dogru": 1,
+  "aciklama": "Palandöken, Erzurum'dadır.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kartalkaya kayak merkezi hangi ildedir?",
+  "secenekler": [
+   "Düzce",
+   "Sakarya",
+   "Bolu",
+   "Zonguldak"
+  ],
+  "dogru": 2,
+  "aciklama": "Kartalkaya, Bolu'dadır.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nemrut ve Süphan gibi volkanik dağlar ağırlıkla hangi bölgededir?",
+  "secenekler": [
+   "Ege",
+   "Marmara",
+   "Karadeniz",
+   "Doğu Anadolu"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu volkanik dağlar Doğu Anadolu'dadır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Rafting ile ünlü Köprülü Kanyon hangi ildedir?",
+  "secenekler": [
+   "Antalya",
+   "Muğla",
+   "Mersin",
+   "Adana"
+  ],
+  "dogru": 0,
+  "aciklama": "Köprülü Kanyon, Antalya'dadır.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Boğaz girişindeki Kız Kulesi hangi şehirdedir?",
+  "secenekler": [
+   "İzmir",
+   "İstanbul",
+   "Çanakkale",
+   "Mersin"
+  ],
+  "dogru": 1,
+  "aciklama": "Kız Kulesi İstanbul'dadır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tarihi Galata Kulesi hangi şehirdedir?",
+  "secenekler": [
+   "Ankara",
+   "İzmir",
+   "İstanbul",
+   "Bursa"
+  ],
+  "dogru": 2,
+  "aciklama": "Galata Kulesi İstanbul'dadır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ankara'daki Anıtkabir kimin anıt mezarıdır?",
+  "secenekler": [
+   "Fatih Sultan Mehmet",
+   "Mimar Sinan",
+   "Yunus Emre",
+   "Mustafa Kemal Atatürk"
+  ],
+  "dogru": 3,
+  "aciklama": "Anıtkabir, Mustafa Kemal Atatürk'ün anıt mezarıdır.",
+  "konu": "Tarih"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin yüzölçümü en küçük ili hangisidir?",
+  "secenekler": [
+   "Yalova",
+   "Kilis",
+   "Rize",
+   "Bartın"
+  ],
+  "dogru": 0,
+  "aciklama": "Yalova, yüzölçümü en küçük ildir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin nüfusu en az olan ili hangisidir?",
+  "secenekler": [
+   "Tunceli",
+   "Bayburt",
+   "Ardahan",
+   "Gümüşhane"
+  ],
+  "dogru": 1,
+  "aciklama": "Bayburt, nüfusu en az olan ildir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Taş işçiliğiyle UNESCO listesindeki Divriği Ulu Camii hangi ildedir?",
+  "secenekler": [
+   "Erzincan",
+   "Malatya",
+   "Sivas",
+   "Tokat"
+  ],
+  "dogru": 2,
+  "aciklama": "Divriği Ulu Camii ve Şifahanesi Sivas'tadır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Neolitik Çağ yerleşimi Çatalhöyük hangi ilimizdedir?",
+  "secenekler": [
+   "Aksaray",
+   "Niğde",
+   "Karaman",
+   "Konya"
+  ],
+  "dogru": 3,
+  "aciklama": "Çatalhöyük, Konya'da bir Neolitik yerleşimdir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kaya kiliseleri ve vadisiyle ünlü Ihlara Vadisi hangi ildedir?",
+  "secenekler": [
+   "Aksaray",
+   "Nevşehir",
+   "Niğde",
+   "Kayseri"
+  ],
+  "dogru": 0,
+  "aciklama": "Ihlara Vadisi, Aksaray'dadır.",
+  "konu": "Turistik yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tarihi Akdamar Kilisesi hangi gölün adasındadır?",
+  "secenekler": [
+   "Tuz Gölü",
+   "Van Gölü",
+   "Beyşehir Gölü",
+   "Eğirdir Gölü"
+  ],
+  "dogru": 1,
+  "aciklama": "Akdamar Kilisesi, Van Gölü'ndeki adadadır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik Assos (Behramkale) hangi ilimizdedir?",
+  "secenekler": [
+   "Balıkesir",
+   "İzmir",
+   "Çanakkale",
+   "Aydın"
+  ],
+  "dogru": 2,
+  "aciklama": "Assos, Çanakkale'nin Ayvacık ilçesindedir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Çingene Kızı' mozaiğiyle ünlü Zeugma Mozaik Müzesi hangi ildedir?",
+  "secenekler": [
+   "Şanlıurfa",
+   "Adıyaman",
+   "Kilis",
+   "Gaziantep"
+  ],
+  "dogru": 3,
+  "aciklama": "Zeugma Mozaik Müzesi Gaziantep'tedir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mardin'deki tarihi Deyrulzafaran Manastırı hangi inanca ait bir yapıdır?",
+  "secenekler": [
+   "Süryani Hristiyanlık",
+   "Budizm",
+   "Musevilik",
+   "Sihizm"
+  ],
+  "dogru": 0,
+  "aciklama": "Deyrulzafaran, Süryani Ortodoks geleneğine ait bir manastırdır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin yüzölçümü en büyük adası hangisidir?",
+  "secenekler": [
+   "Bozcaada",
+   "Gökçeada",
+   "Marmara Adası",
+   "Avşa Adası"
+  ],
+  "dogru": 1,
+  "aciklama": "Gökçeada (İmroz), Türkiye'nin en büyük adasıdır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik stadyumu ve mermer yapılarıyla ünlü Afrodisias hangi ildedir?",
+  "secenekler": [
+   "Denizli",
+   "Muğla",
+   "Aydın",
+   "İzmir"
+  ],
+  "dogru": 2,
+  "aciklama": "Afrodisias, Aydın'ın Karacasu ilçesindedir.",
+  "konu": "Tarihi yerler"
+ }
+]
