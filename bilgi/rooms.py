@@ -8,6 +8,7 @@ import asyncio
 import json
 import logging
 import random
+import re
 import secrets
 import string
 import time
@@ -19,6 +20,36 @@ from fastapi import WebSocket
 from . import config, db, pool, game, wordcodes
 
 log = logging.getLogger("bilgi.rooms")
+
+# --- Zarta cevap eşleştirme: "KIRK"=="kırk", "%70"=="Yaklaşık %70", "sekiz"=="8" ---
+_Z_FILLER = {"yaklasik", "yaklaşık", "civari", "civarı", "kadar", "tam", "olarak", "ortalama"}
+_Z_NUMWORDS = {"sifir": "0", "bir": "1", "iki": "2", "uc": "3", "dort": "4", "bes": "5", "alti": "6",
+               "yedi": "7", "sekiz": "8", "dokuz": "9", "on": "10", "yirmi": "20", "otuz": "30",
+               "kirk": "40", "elli": "50", "altmis": "60", "yetmis": "70", "seksen": "80",
+               "doksan": "90", "yuz": "100", "bin": "1000"}
+
+
+def _zkey(s: str) -> str:
+    import unicodedata
+    s = str(s or "").replace("İ", "i").replace("I", "i").lower().replace("ı", "i")
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    toks = [t for t in s.split() if t not in _Z_FILLER]
+    if len(toks) == 1 and toks[0] in _Z_NUMWORDS:
+        toks = [_Z_NUMWORDS[toks[0]]]
+    return " ".join(toks)
+
+
+def zarta_same(a: str, b: str) -> bool:
+    """İki zarta cevabı aynı mı? (büyük/küçük, Türkçe I, dolgu kelime, sayı eşdeğeri)"""
+    ka, kb = _zkey(a), _zkey(b)
+    if not ka or not kb:
+        return False
+    if ka == kb:
+        return True
+    da, db_ = re.sub(r"\D", "", ka), re.sub(r"\D", "", kb)
+    return bool(da) and da == db_
 
 
 @dataclass
@@ -183,10 +214,11 @@ class RoomManager:
             rest = list(botpool) + self._BOT_FILLERS
             random.shuffle(rest)
             cands = own + rest
-            used = {pool._norm(pp.fake) for pp in room.players.values() if pp.fake}
+            used = {_zkey(pp.fake) for pp in room.players.values() if pp.fake}
+            real_ans = (room.z_question or {}).get("answer", "")
             for c in cands:
-                cn = pool._norm(c)
-                if not cn or cn == realn or cn in used:
+                cn = _zkey(c)
+                if not cn or zarta_same(c, real_ans) or cn in used:
                     continue
                 p.fake = str(c)[:80]
                 break
@@ -452,14 +484,13 @@ class RoomManager:
                     if act and all(p.fake for p in act):
                         break
                 # --- şıkları kur ---
-                realn = pool._norm(q["answer"])
                 options, owners, seen, matched = [], {}, {}, []
                 for p in room.players.values():
                     f = (p.fake or "").strip()
                     if not f:
                         continue
-                    fn = pool._norm(f)
-                    if fn == realn:          # gerçeğe denk gelen sahte -> puan
+                    fn = _zkey(f)
+                    if zarta_same(f, q["answer"]):   # gerçeğe denk gelen sahte -> puan
                         matched.append(p.uid); continue
                     if fn in seen:
                         owners[seen[fn]].append(p.uid)
@@ -575,13 +606,13 @@ class RoomManager:
 
         if len(val) < 1:
             return await _reject("Önce bir cevap yaz.")
-        fn = pool._norm(val)
-        # doğru cevaba eşitse kabul etme
-        if fn == pool._norm(room.z_question.get("answer", "")):
+        fn = _zkey(val)
+        # doğru cevaba eşitse kabul etme (KIRK=kırk, %70=Yaklaşık %70, sekiz=8)
+        if zarta_same(val, room.z_question.get("answer", "")):
             return await _reject("Bu zaten doğru cevap 😏 Kandıracak başka bir şey yaz.")
         # başka biri aynı cevabı yazmışsa kabul etme
         for pp in room.players.values():
-            if pp.uid != uid and pp.fake and pool._norm(pp.fake) == fn:
+            if pp.uid != uid and pp.fake and _zkey(pp.fake) == fn:
                 return await _reject("Bu cevabı başkası yazmış, farklı bir blöf bul.")
         p.fake = val
         if p.ws is not None:
