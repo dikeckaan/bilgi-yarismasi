@@ -339,6 +339,25 @@ async function renderLeaderboard(which){
 }
 
 /* ===== PROFILE ===== */
+/* ---------- Uygulama olarak kurma (PWA) ---------- */
+const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+let deferredInstall=null;
+window.addEventListener('beforeinstallprompt',e=>{ e.preventDefault(); deferredInstall=e; });
+window.addEventListener('appinstalled',()=>{ deferredInstall=null; toast('Uygulama yüklendi ✓'); });
+if('serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+function installBlock(){
+  if(isStandalone()) return '';
+  if(deferredInstall) return `<div class="install-card"><div><b>📲 Uygulama olarak yükle</b><div class="muted">Ana ekrandan tek dokunuşla aç, tam ekran oyna.</div></div><button class="btn sm" id="install-btn">Yükle</button></div>`;
+  if(isIOS()) return `<div class="install-card"><div><b>📲 Ana ekrana ekle</b><div class="muted">Safari'de alttaki <b>Paylaş</b> düğmesine dokun, sonra <b>Ana Ekrana Ekle</b>'yi seç.</div></div></div>`;
+  return `<div class="install-card"><div><b>📲 Uygulama olarak yükle</b><div class="muted">Tarayıcı menüsünden <b>Uygulamayı yükle</b> ya da <b>Ana ekrana ekle</b>'yi seç.</div></div></div>`;
+}
+async function doInstall(){
+  if(!deferredInstall) return;
+  deferredInstall.prompt(); const {outcome}=await deferredInstall.userChoice; deferredInstall=null;
+  if(outcome==='accepted') go('profile');
+}
+
 async function renderProfile(){
   const me=await api('/api/me'); S.me=me;
   const v=$('#view'); const c=el('div','card'); c.style.maxWidth='640px'; c.style.margin='24px auto';
@@ -360,6 +379,7 @@ async function renderProfile(){
     </div>
     ${me.badges&&me.badges.length?`<div class="sec-h"><h3>Rozetler</h3></div><div class="badges">${me.badges.map(b=>`<div class="badge-chip">${b.icon} ${esc(b.name)}</div>`).join('')}</div>`:''}
     ${cats.length?`<div class="sec-h"><h3>Kategori isabetin</h3></div><div id="catbars"></div>`:''}
+    ${installBlock()}
     <button class="btn ghost block" id="logout-btn" style="margin-top:22px;color:#fca5a5">Çıkış yap</button>`;
   v.appendChild(c);
   if(cats.length){ const cb=$('#catbars'); cats.forEach(ct=>{ const d=el('div','catbar');
@@ -369,6 +389,7 @@ async function renderProfile(){
   emojis.forEach(e=>{ const b=el('button',e===sel?'sel':'',e); b.onclick=()=>{sel=e;$('#pf-av').textContent=e;ep.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x.textContent===e));}; ep.appendChild(b); });
   $('#pf-save').onclick=async()=>{ await api('/api/me',{nickname:$('#pf-nick').value,avatar:sel}); await refreshMe(); toast('Kaydedildi ✓'); };
   $('#logout-btn').onclick=logout;
+  const ib=$('#install-btn'); if(ib) ib.onclick=doInstall;
 }
 
 /* ===== ROOMS (lobby / join) ===== */

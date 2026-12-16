@@ -1680,18 +1680,6 @@
   "konu": "bitki tuhaflıkları"
  },
  {
-  "soru": "Olgunlaşmış ayçiçekleri hep hangi yöne bakar?",
-  "cevap": "Doğu",
-  "sahte": [
-   "Batı",
-   "Kuzey",
-   "Güney",
-   "Kuzeybatı",
-   "Güneybatı"
-  ],
-  "konu": "bitki tuhaflıkları"
- },
- {
   "soru": "Dalları kök gibi göründüğü için baobaba verilen lakap nedir?",
   "cevap": "Baş aşağı ağaç",
   "sahte": [
