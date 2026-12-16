@@ -364,7 +364,7 @@ async function renderProfile(){
   v.appendChild(c);
   if(cats.length){ const cb=$('#catbars'); cats.forEach(ct=>{ const d=el('div','catbar');
     d.innerHTML=`<div class="lab"><span>${ct.icon} ${esc(ct.name)}</span><span class="muted">%${ct.accuracy} · ${ct.games} oyun</span></div><div class="track"><i style="width:${ct.accuracy}%"></i></div>`; cb.appendChild(d); }); }
-  const emojis="🙂😎🦊🐼🦉🐯🦁🐵🐸🐙🦄🐲🤖👾🎩🧙🦸🐺🦅🐬🐧🐨🐷🦖🐳🦋🌟🔥💎🚀".split('');
+  const emojis=[..."🙂😎🦊🐼🦉🐯🦁🐵🐸🐙🦄🐲🤖👾🎩🧙🦸🐺🦅🐬🐧🐨🐷🦖🐳🦋🌟🔥💎🚀"];  // [...] emojileri bütün böler; split('') yarım karakter üretir
   const ep=$('#pf-emoji'); let sel=me.avatar;
   emojis.forEach(e=>{ const b=el('button',e===sel?'sel':'',e); b.onclick=()=>{sel=e;$('#pf-av').textContent=e;ep.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x.textContent===e));}; ep.appendChild(b); });
   $('#pf-save').onclick=async()=>{ await api('/api/me',{nickname:$('#pf-nick').value,avatar:sel}); await refreshMe(); toast('Kaydedildi ✓'); };
