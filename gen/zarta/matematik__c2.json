@@ -1,0 +1,1410 @@
+[
+ {
+  "soru": "Karekök işaretini (√) 1525'te ilk kez basılı olarak kullanan Alman matematikçi kimdir?",
+  "cevap": "Christoph Rudolff",
+  "sahte": [
+   "Michael Stifel",
+   "Adam Ries",
+   "Johannes Widmann",
+   "Simon Stevin"
+  ],
+  "konu": "semboller"
+ },
+ {
+  "soru": "Küçüktür ve büyüktür (< >) işaretlerini ilk kullanan İngiliz matematikçi kimdir?",
+  "cevap": "Thomas Harriot",
+  "sahte": [
+   "Henry Briggs",
+   "John Dee",
+   "Isaac Barrow",
+   "Edmund Gunter"
+  ],
+  "konu": "semboller"
+ },
+ {
+  "soru": "Faktöriyel için ünlem işaretini (n!) 1808'de getiren Fransız matematikçi kimdir?",
+  "cevap": "Christian Kramp",
+  "sahte": [
+   "Joseph Fourier",
+   "Adrien-Marie Legendre",
+   "Lazare Carnot",
+   "Sylvestre Lacroix"
+  ],
+  "konu": "semboller"
+ },
+ {
+  "soru": "Ondalık kesirleri Avrupa'da yaygınlaştıran 1585 tarihli 'De Thiende' kitabının Flaman yazarı kimdir?",
+  "cevap": "Simon Stevin",
+  "sahte": [
+   "Gerardus Mercator",
+   "Adriaan van Roomen",
+   "Ludolph van Ceulen",
+   "Willebrord Snell"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "'Kalkülüs' kelimesi Latincede aslen ne anlama gelir?",
+  "cevap": "Küçük taş",
+  "sahte": [
+   "Hesap tahtası",
+   "Sayı çubuğu",
+   "Parmak",
+   "Boncuk"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Matris' terimi Latincede aslen ne anlama gelir?",
+  "cevap": "Rahim",
+  "sahte": [
+   "Tablo",
+   "Ağ",
+   "Kafes",
+   "Satranç tahtası"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Eski İspanyolcada 'algebrista' kelimesi matematikçi dışında hangi meslek sahibine de denirdi?",
+  "cevap": "Kırıkçı (kemik sarıcı)",
+  "sahte": [
+   "Berber",
+   "Eczacı",
+   "Tüccar",
+   "Saatçi"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Elips, parabol ve hiperbol adlarını konik kesitlere veren antik matematikçi kimdir?",
+  "cevap": "Pergeli Apollonios",
+  "sahte": [
+   "Öklid",
+   "Arşimet",
+   "Eudoksos",
+   "İskenderiyeli Pappus"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Fraktal' terimini 1975'te ortaya atan matematikçi kimdir?",
+  "cevap": "Benoit Mandelbrot",
+  "sahte": [
+   "Helge von Koch",
+   "Gaston Julia",
+   "Pierre Fatou",
+   "Wacław Sierpiński"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Rakamları toplamına tam bölünen sayılara verilen 'Harshad' adı Sanskritçede ne demektir?",
+  "cevap": "Neşe veren",
+  "sahte": [
+   "Bölünen",
+   "Kutsal",
+   "Uyumlu",
+   "Bilge"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Nasîrüddin Tûsî'nin 1259'da kurduğu ünlü rasathane hangi şehirdedir?",
+  "cevap": "Meraga",
+  "sahte": [
+   "Tebriz",
+   "Semerkant",
+   "Rey",
+   "Nişabur"
+  ],
+  "konu": "Türk-İslam matematiği"
+ },
+ {
+  "soru": "Dünya'nın yarıçapını bir dağın tepesinden ufka bakarak hesaplayan 11. yüzyıl bilgini kimdir?",
+  "cevap": "Bîrûnî",
+  "sahte": [
+   "İbn Sina",
+   "Farabi",
+   "Battani",
+   "İbnü'l-Heysem"
+  ],
+  "konu": "Türk-İslam matematiği"
+ },
+ {
+  "soru": "Dost sayıları üretmek için bir formül bulan 9. yüzyıl Harranlı matematikçi kimdir?",
+  "cevap": "Sabit bin Kurra",
+  "sahte": [
+   "Kindi",
+   "Battani",
+   "Ebu Kamil",
+   "Ebu'l-Vefa"
+  ],
+  "konu": "Türk-İslam matematiği"
+ },
+ {
+  "soru": "Kanuni döneminde matematik kitapları ve minyatürleriyle tanınan, adını icat ettiği bir oyundan alan bilgin kimdir?",
+  "cevap": "Matrakçı Nasuh",
+  "sahte": [
+   "Piri Reis",
+   "Takiyüddin",
+   "Seydi Ali Reis",
+   "Katip Çelebi"
+  ],
+  "konu": "Türk-İslam matematiği"
+ },
+ {
+  "soru": "Osmanlı'da ilk kapsamlı matematik tarihi kitabı 'Âsâr-ı Bâkiye'yi yazan bilgin kimdir?",
+  "cevap": "Salih Zeki",
+  "sahte": [
+   "Kerim Erim",
+   "Ahmet Cevdet Paşa",
+   "Başhoca İshak Efendi",
+   "Mehmed Nadir"
+  ],
+  "konu": "Türk-İslam matematiği"
+ },
+ {
+  "soru": "1882'de İstanbul'da İngilizce 'Linear Algebra' kitabını yayımlayan Osmanlı paşası kimdir?",
+  "cevap": "Vidinli Hüseyin Tevfik Paşa",
+  "sahte": [
+   "Gazi Ahmed Muhtar Paşa",
+   "Mehmed Nadir Bey",
+   "Başhoca İshak Efendi",
+   "Ahmed Vefik Paşa"
+  ],
+  "konu": "Türk-İslam matematiği"
+ },
+ {
+  "soru": "Atatürk'ün yazdığı 'Geometri' kitabında 'zaviye' yerine önerdiği terim nedir?",
+  "cevap": "Açı",
+  "sahte": [
+   "Köşe",
+   "Kenar",
+   "Eğim",
+   "Dönme"
+  ],
+  "konu": "Türk-İslam matematiği"
+ },
+ {
+  "soru": "Arap harflerine sayı değeri verilerek tarih düşürmede kullanılan sisteme ne ad verilir?",
+  "cevap": "Ebced",
+  "sahte": [
+   "Ta'lik",
+   "Rakamiye",
+   "Hurufat",
+   "Divani"
+  ],
+  "konu": "Türk-İslam matematiği"
+ },
+ {
+  "soru": "Ali Nesin'in kurduğu Matematik Köyü hangi köydedir?",
+  "cevap": "Şirince",
+  "sahte": [
+   "Kayaköy",
+   "Adatepe",
+   "Cumalıkızık",
+   "Behramkale"
+  ],
+  "konu": "Türk-İslam matematiği"
+ },
+ {
+  "soru": "Ali Nesin 2018'de matematiği yaygınlaştırma çalışmaları için hangi uluslararası ödülü aldı?",
+  "cevap": "Leelavati Ödülü",
+  "sahte": [
+   "Chern Ödülü",
+   "Gauss Ödülü",
+   "Shaw Ödülü",
+   "Wolf Ödülü"
+  ],
+  "konu": "ödüller"
+ },
+ {
+  "soru": "Efsaneye göre √2'nin irrasyonel olduğunu açığa vurduğu için denizde boğulan Pisagorcu kimdir?",
+  "cevap": "Hippasos",
+  "sahte": [
+   "Philolaos",
+   "Arkhytas",
+   "Alkmaion",
+   "Eudoksos"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Pisagorcuların üzerine yemin ettiği, 10 noktadan oluşan üçgen şekle ne ad verilir?",
+  "cevap": "Tetraktys",
+  "sahte": [
+   "Pentaktys",
+   "Triaktys",
+   "Monas",
+   "Heksagram"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Öklid'in 'Elemanlar' eseri kaç kitaptan oluşur?",
+  "cevap": "13",
+  "sahte": [
+   "9",
+   "12",
+   "17",
+   "21"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Öklid 'Geometride krallara özel yol yoktur' sözünü hangi hükümdara söylemiştir?",
+  "cevap": "I. Ptolemaios",
+  "sahte": [
+   "Büyük İskender",
+   "Jül Sezar",
+   "Kleopatra",
+   "Perikles"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Arşimet π'yi tahmin ederken çemberin içine ve dışına kaç kenarlı çokgenler çizdi?",
+  "cevap": "96",
+  "sahte": [
+   "64",
+   "100",
+   "120",
+   "72"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Arşimet 'Kum Sayacı' eserinde neyi dolduracak kum tanelerinin sayısını hesapladı?",
+  "cevap": "Evreni",
+  "sahte": [
+   "Sicilya adasını",
+   "Akdeniz'i",
+   "Sirakuza limanını",
+   "Bir tapınağı"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Eratosthenes Dünya'nın çevresini İskenderiye ile hangi şehir arasındaki gölge farkından hesapladı?",
+  "cevap": "Siene (Asvan)",
+  "sahte": [
+   "Memfis",
+   "Teb",
+   "Gize",
+   "Rodos"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Küpün hacmini iki katına çıkarma problemi hangi ada halkının kâhine danıştığı efsane yüzünden onların adıyla anılır?",
+  "cevap": "Delos",
+  "sahte": [
+   "Naksos",
+   "Rodos",
+   "Girit",
+   "Kos"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "'Bütün Giritliler yalancıdır' dediği aktarılan Giritli düşünür kimdir?",
+  "cevap": "Epimenides",
+  "sahte": [
+   "Zenon",
+   "Parmenides",
+   "Diogenes",
+   "Protagoras"
+  ],
+  "konu": "paradokslar"
+ },
+ {
+  "soru": "Pisagor üçlülerini içeren ünlü Babil kil tabletinin adı nedir?",
+  "cevap": "Plimpton 322",
+  "sahte": [
+   "Rhind 87",
+   "Moskova 14",
+   "Nippur 300",
+   "Ur 145"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Rhind Matematik Papirüsü'nü kopyalayan Mısırlı katibin adı nedir?",
+  "cevap": "Ahmes",
+  "sahte": [
+   "Imhotep",
+   "Senenmut",
+   "Amenhotep",
+   "Ptahhotep"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Maya uygarlığının sayı sistemi kaç tabanlıydı?",
+  "cevap": "20",
+  "sahte": [
+   "12",
+   "16",
+   "24",
+   "60"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "İnkaların sayıları kaydetmek için kullandığı düğümlü ip sistemine ne ad verilir?",
+  "cevap": "Kipu",
+  "sahte": [
+   "Tzolkin",
+   "Chakana",
+   "Ayllu",
+   "Tumi"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Antik Yunanca 'myrias' (miryad) sözcüğü tam olarak hangi sayıyı ifade ederdi?",
+  "cevap": "10.000",
+  "sahte": [
+   "1.000",
+   "100.000",
+   "1.000.000",
+   "5.000"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "Platon 'Yasalar' eserinde ideal bir şehirde kaç yurttaş hanesi olmasını önerir?",
+  "cevap": "5040",
+  "sahte": [
+   "10.000",
+   "3600",
+   "1000",
+   "7200"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "Pascal üçgeni Çin'de hangi matematikçinin adıyla anılır?",
+  "cevap": "Yang Hui",
+  "sahte": [
+   "Liu Hui",
+   "Qin Jiushao",
+   "Shen Kuo",
+   "Zhu Shijie"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Efsaneye göre ilk sihirli kare olan Lo Shu hangi hayvanın kabuğu üzerinde görülmüştür?",
+  "cevap": "Kaplumbağa",
+  "sahte": [
+   "Yengeç",
+   "Salyangoz",
+   "Kirpi",
+   "Midye"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Ramanujan'ın formüllerini rüyasında kendisine gösterdiğini söylediği tanrıça kimdir?",
+  "cevap": "Namagiri",
+  "sahte": [
+   "Saraswati",
+   "Durga",
+   "Parvati",
+   "Kali"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Kübik denklemleriyle ünlü Niccolò Fontana'nın lakabı 'Tartaglia' ne anlama gelir?",
+  "cevap": "Kekeme",
+  "sahte": [
+   "Kambur",
+   "Topal",
+   "Kel",
+   "Şaşı"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Şans oyunları üzerine ilk sistematik olasılık kitabını yazan kumarbaz İtalyan matematikçi kimdir?",
+  "cevap": "Gerolamo Cardano",
+  "sahte": [
+   "Niccolò Tartaglia",
+   "Luca Pacioli",
+   "Rafael Bombelli",
+   "Lodovico Ferrari"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Çift taraflı muhasebenin babası sayılan, Leonardo da Vinci'nin dostu İtalyan matematikçi keşiş kimdir?",
+  "cevap": "Luca Pacioli",
+  "sahte": [
+   "Rafael Bombelli",
+   "Niccolò Tartaglia",
+   "Francesco Maurolico",
+   "Scipione del Ferro"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Albrecht Dürer'in 'Melankoli I' gravüründeki sihirli karenin alt satırında hangi yıl gizlidir?",
+  "cevap": "1514",
+  "sahte": [
+   "1504",
+   "1517",
+   "1492",
+   "1525"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Almanya'da π sayısına bir dönem hangi matematikçinin adıyla 'onun sayısı' denirdi?",
+  "cevap": "Ludolph van Ceulen",
+  "sahte": [
+   "Johann Lambert",
+   "Adriaan Metius",
+   "Christiaan Huygens",
+   "Willebrord Snell"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "'Amatörlerin prensi' denen Pierre de Fermat'nın asıl mesleği neydi?",
+  "cevap": "Hukukçu",
+  "sahte": [
+   "Doktor",
+   "Rahip",
+   "Vergi memuru",
+   "Asker"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Descartes'ın koordinat sistemini yatarken tavanda hangi canlıyı izlerken düşündüğü anlatılır?",
+  "cevap": "Sinek",
+  "sahte": [
+   "Örümcek",
+   "Kelebek",
+   "Arı",
+   "Kertenkele"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Leibniz ikili sayı sistemini hangi eski Çin kitabıyla ilişkilendirmiştir?",
+  "cevap": "I Ching",
+  "sahte": [
+   "Tao Te Ching",
+   "Savaş Sanatı",
+   "Konfüçyüs'ün Söyleşileri",
+   "Dokuz Bölüm"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Jakob Bernoulli mezar taşına logaritmik spiral istemişti; taş ustası yanlışlıkla hangi eğriyi kazıdı?",
+  "cevap": "Arşimet spirali",
+  "sahte": [
+   "Fermat spirali",
+   "Altın spiral",
+   "Hiperbolik spiral",
+   "Euler spirali"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "1/1² + 1/2² + 1/3² + ... toplamının π²/6 olduğunu bulan Euler hangi ünlü problemi çözmüştü?",
+  "cevap": "Basel problemi",
+  "sahte": [
+   "Bern problemi",
+   "Zürih problemi",
+   "Leiden problemi",
+   "Göttingen problemi"
+  ],
+  "konu": "sanılar ve teoremler"
+ },
+ {
+  "soru": "Laplace, Napolyon'a 'O hipoteze ihtiyaç duymadım' derken neyi kastediyordu?",
+  "cevap": "Tanrı",
+  "sahte": [
+   "Eter",
+   "Sonsuzluk",
+   "Kütle çekimi",
+   "Atom"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Gauss'un 19 yaşında pergel ve cetvelle çizilebileceğini gösterdiği düzgün çokgen kaç kenarlıdır?",
+  "cevap": "17",
+  "sahte": [
+   "13",
+   "19",
+   "23",
+   "15"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Gauss'a verilen Latince lakap neydi?",
+  "cevap": "Matematikçilerin Prensi",
+  "sahte": [
+   "Sayıların Kralı",
+   "Göttingen Devi",
+   "Hesap Sihirbazı",
+   "Geometrinin Babası"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Sophie Germain, Gauss ile mektuplaşırken hangi erkek takma adını kullandı?",
+  "cevap": "Monsieur LeBlanc",
+  "sahte": [
+   "Monsieur Dubois",
+   "Monsieur Moreau",
+   "Monsieur Durand",
+   "Monsieur Lefèvre"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Einstein'ın 'matematiğin en önemli yaratıcı dehası' dediği kadın matematikçi kimdir?",
+  "cevap": "Emmy Noether",
+  "sahte": [
+   "Sofia Kovalevskaya",
+   "Sophie Germain",
+   "Olga Taussky",
+   "Mary Somerville"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Bir grup Fransız matematikçinin ortak takma adı olan hayali matematikçinin adı nedir?",
+  "cevap": "Nicolas Bourbaki",
+  "sahte": [
+   "Pierre Delaroche",
+   "Henri Lemaire",
+   "Gaston Fournier",
+   "Antoine Duval"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Zehirlenme korkusuyla yalnızca eşinin yemeklerini yiyen ve açlıktan ölen ünlü mantıkçı kimdir?",
+  "cevap": "Kurt Gödel",
+  "sahte": [
+   "Alan Turing",
+   "Georg Cantor",
+   "John von Neumann",
+   "Ludwig Wittgenstein"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Sayıları spiral biçiminde yazıp asalları işaretleyince çıkan çapraz çizgileri sıkıcı bir toplantıda fark eden matematikçi kimdir?",
+  "cevap": "Stanisław Ulam",
+  "sahte": [
+   "John von Neumann",
+   "Paul Erdős",
+   "Martin Gardner",
+   "Edward Teller"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Hücrelerin basit kurallarla doğup öldüğü 'Hayat Oyunu'nu 1970'te tasarlayan matematikçi kimdir?",
+  "cevap": "John Conway",
+  "sahte": [
+   "Stephen Wolfram",
+   "Martin Gardner",
+   "Edsger Dijkstra",
+   "Marvin Minsky"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Bill Gates'in yazdığı tek akademik matematik makalesi hangi yiyeceğin sıralanmasıyla ilgilidir?",
+  "cevap": "Pankek",
+  "sahte": [
+   "Pizza",
+   "Kurabiye",
+   "Waffle",
+   "Hamburger"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Pisagor teoreminin özgün bir ispatını yayımlayan ABD başkanı kimdir?",
+  "cevap": "James Garfield",
+  "sahte": [
+   "Thomas Jefferson",
+   "Abraham Lincoln",
+   "John Quincy Adams",
+   "Herbert Hoover"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Üçgenin kenarlarına kurulan eşkenar üçgenlerin merkezleriyle ilgili teorem hangi ünlü komutanın adını taşır?",
+  "cevap": "Napolyon Bonapart",
+  "sahte": [
+   "Büyük İskender",
+   "Jül Sezar",
+   "Wellington Dükü",
+   "Büyük Frederik"
+  ],
+  "konu": "sanılar ve teoremler"
+ },
+ {
+  "soru": "Fields Madalyası'nın ön yüzünde kimin portresi vardır?",
+  "cevap": "Arşimet",
+  "sahte": [
+   "Öklid",
+   "Pisagor",
+   "John Charles Fields",
+   "Carl Friedrich Gauss"
+  ],
+  "konu": "ödüller"
+ },
+ {
+  "soru": "İlk Abel Ödülü'nü 2003'te kazanan Fransız matematikçi kimdir?",
+  "cevap": "Jean-Pierre Serre",
+  "sahte": [
+   "Alexander Grothendieck",
+   "Jacques Tits",
+   "Pierre Deligne",
+   "Laurent Schwartz"
+  ],
+  "konu": "ödüller"
+ },
+ {
+  "soru": "Fields Madalyası'nı kazanan ikinci kadın matematikçi kimdir?",
+  "cevap": "Maryna Viazovska",
+  "sahte": [
+   "Karen Uhlenbeck",
+   "Ingrid Daubechies",
+   "Sun-Yung Alice Chang",
+   "Claire Voisin"
+  ],
+  "konu": "ödüller"
+ },
+ {
+  "soru": "2018'de Fields Madalyası'nı aldıktan dakikalar sonra madalyası çalınan matematikçi kimdir?",
+  "cevap": "Caucher Birkar",
+  "sahte": [
+   "Akshay Venkatesh",
+   "Peter Scholze",
+   "Alessio Figalli",
+   "Artur Avila"
+  ],
+  "konu": "ödüller"
+ },
+ {
+  "soru": "Uluslararası Matematik Olimpiyatı'nda 13 yaşında altın madalya kazanan, bu rekoru hâlâ elinde tutan matematikçi kimdir?",
+  "cevap": "Terence Tao",
+  "sahte": [
+   "Peter Scholze",
+   "Grigori Perelman",
+   "Manjul Bhargava",
+   "Akshay Venkatesh"
+  ],
+  "konu": "ödüller"
+ },
+ {
+  "soru": "Milenyum Problemleri'nden bugüne kadar çözülen tek problem hangisidir?",
+  "cevap": "Poincaré sanısı",
+  "sahte": [
+   "Riemann hipotezi",
+   "P-NP problemi",
+   "Hodge sanısı",
+   "Navier-Stokes problemi"
+  ],
+  "konu": "sanılar ve teoremler"
+ },
+ {
+  "soru": "John Nash'in hayatını anlatan 2001 yapımı Oscar'lı filmin Türkçe adı nedir?",
+  "cevap": "Akıl Oyunları",
+  "sahte": [
+   "Dahi Adam",
+   "Sonsuz Zihin",
+   "Güzel Denklem",
+   "Sayıların Efendisi"
+  ],
+  "konu": "popüler kültür"
+ },
+ {
+  "soru": "'Gizli Sayılar' filminde Taraji P. Henson'ın canlandırdığı NASA matematikçisi kimdir?",
+  "cevap": "Katherine Johnson",
+  "sahte": [
+   "Dorothy Vaughan",
+   "Mary Jackson",
+   "Grace Hopper",
+   "Annie Easley"
+  ],
+  "konu": "popüler kültür"
+ },
+ {
+  "soru": "'The Big Bang Theory'de Sheldon'ın 'en iyi sayı' ilan ettiği sayı hangisidir?",
+  "cevap": "73",
+  "sahte": [
+   "37",
+   "71",
+   "79",
+   "89"
+  ],
+  "konu": "popüler kültür"
+ },
+ {
+  "soru": "'Zebrayı kim besliyor?' sorusuyla biten ünlü mantık bulmacası genellikle kime atfedilir?",
+  "cevap": "Albert Einstein",
+  "sahte": [
+   "Agatha Christie",
+   "Arthur Conan Doyle",
+   "Nikola Tesla",
+   "Isaac Newton"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "1897'de π'nin değerini yasayla belirlemeye çalışan ABD eyaleti hangisidir?",
+  "cevap": "Indiana",
+  "sahte": [
+   "Ohio",
+   "Kansas",
+   "Kentucky",
+   "Iowa"
+  ],
+  "konu": "popüler kültür"
+ },
+ {
+  "soru": "2, 3, 4, 5 ve 6 ile çarpıldığında aynı rakamların döngüsel yer değiştirdiği altı basamaklı ünlü sayı hangisidir?",
+  "cevap": "142857",
+  "sahte": [
+   "153846",
+   "123456",
+   "137174",
+   "238095"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "Rakamlarının küpleri toplamı kendisine eşit olan ve İncil'de yakalanan balık sayısı olarak geçen sayı hangisidir?",
+  "cevap": "153",
+  "sahte": [
+   "144",
+   "120",
+   "365",
+   "318"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "İlk ve son rakamı farklı üç basamaklı bir sayıyı tersinden çıkarıp sonucu kendi tersiyle topladığınızda hep hangi sayı çıkar?",
+  "cevap": "1089",
+  "sahte": [
+   "1098",
+   "999",
+   "1111",
+   "1188"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "1260 = 21 × 60 gibi, rakamlarını paylaşan iki çarpana ayrılabilen sayılara ne ad verilir?",
+  "cevap": "Vampir sayı",
+  "sahte": [
+   "Hayalet sayı",
+   "Ayna sayı",
+   "Zombi sayı",
+   "İkiz sayı"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "Aralarındaki fark 6 olan 5 ve 11 gibi asal sayı çiftlerine ne ad verilir?",
+  "cevap": "Seksi asallar",
+  "sahte": [
+   "Kuzen asallar",
+   "Komşu asallar",
+   "Dost asallar",
+   "Altılı asallar"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "100'den küçük kaç asal sayı vardır?",
+  "cevap": "25",
+  "sahte": [
+   "21",
+   "24",
+   "27",
+   "30"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "Bir dönem ciddi bir matematik ispatında kullanılan en büyük sayı olarak Guinness'e giren sayı hangisidir?",
+  "cevap": "Graham sayısı",
+  "sahte": [
+   "Moser sayısı",
+   "Googolplex",
+   "Ackermann sayısı",
+   "Conway sayısı"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "Yaklaşık 8×10^53 elemanı olan en büyük sporadik basit gruba ne ad verilir?",
+  "cevap": "Canavar grup",
+  "sahte": [
+   "Dev grup",
+   "Titan grubu",
+   "Ejderha grubu",
+   "Golem grubu"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "Satrançtaki olası oyun sayısının alt sınırı olarak verilen 10^120 değerine ne ad verilir?",
+  "cevap": "Shannon sayısı",
+  "sahte": [
+   "Turing sayısı",
+   "Kasparov sayısı",
+   "Elo sayısı",
+   "Fischer sayısı"
+  ],
+  "konu": "ilginç sayılar"
+ },
+ {
+  "soru": "İngilizcede 'fırıncı düzinesi' (baker's dozen) kaç adet anlamına gelir?",
+  "cevap": "13",
+  "sahte": [
+   "11",
+   "14",
+   "15",
+   "16"
+  ],
+  "konu": "günlük hayat"
+ },
+ {
+  "soru": "Monty Hall problemine adını veren Monty Hall'un mesleği neydi?",
+  "cevap": "Yarışma sunucusu",
+  "sahte": [
+   "Matematik profesörü",
+   "Sihirbaz",
+   "Kumarhane sahibi",
+   "Gazeteci"
+  ],
+  "konu": "olasılık"
+ },
+ {
+  "soru": "Monty Hall problemini 1990'da köşesinde yayımlayıp binlerce itiraz mektubu alan yazar kimdir?",
+  "cevap": "Marilyn vos Savant",
+  "sahte": [
+   "Martin Gardner",
+   "Ann Landers",
+   "Erma Bombeck",
+   "Abigail Van Buren"
+  ],
+  "konu": "olasılık"
+ },
+ {
+  "soru": "Yere rastgele iğne atarak π'yi tahmin etmeye yarayan olasılık problemi kimin adını taşır?",
+  "cevap": "Buffon",
+  "sahte": [
+   "Laplace",
+   "Bernoulli",
+   "Pascal",
+   "Poisson"
+  ],
+  "konu": "olasılık"
+ },
+ {
+  "soru": "Ruletin üst üste 26 kez siyah geldiği 1913 olayı yüzünden 'kumarbaz yanılgısı'na verilen diğer ad nedir?",
+  "cevap": "Monte Carlo yanılgısı",
+  "sahte": [
+   "Las Vegas yanılgısı",
+   "Baden-Baden yanılgısı",
+   "Makao yanılgısı",
+   "Atlantic City yanılgısı"
+  ],
+  "konu": "olasılık"
+ },
+ {
+  "soru": "Gerçek hayattaki veri setlerinde sayıların yaklaşık %30'unun 1 ile başladığını söyleyen yasa hangisidir?",
+  "cevap": "Benford yasası",
+  "sahte": [
+   "Zipf yasası",
+   "Pareto ilkesi",
+   "Murphy yasası",
+   "Moore yasası"
+  ],
+  "konu": "olasılık"
+ },
+ {
+  "soru": "Rastgele seçilen iki tam sayının aralarında asal olma olasılığı hangi ifadeye eşittir?",
+  "cevap": "6/π²",
+  "sahte": [
+   "1/2",
+   "π/4",
+   "2/π",
+   "1/3"
+  ],
+  "konu": "olasılık"
+ },
+ {
+  "soru": "Şapkalar rastgele geri dağıtılınca kimsenin kendi şapkasını almama olasılığı hangi değere yaklaşır?",
+  "cevap": "1/e",
+  "sahte": [
+   "1/2",
+   "1/π",
+   "2/3",
+   "1/4"
+  ],
+  "konu": "olasılık"
+ },
+ {
+  "soru": "'Sekreter problemi'ne göre en iyi adayı seçmek için adayların ilk yüzde kaçı görülüp geçilmelidir?",
+  "cevap": "37",
+  "sahte": [
+   "25",
+   "50",
+   "20",
+   "40"
+  ],
+  "konu": "olasılık"
+ },
+ {
+  "soru": "'n+1 güvercin n yuvaya girerse bir yuvada en az iki güvercin olur' ilkesini ilk açıkça ifade eden matematikçi kimdir?",
+  "cevap": "Dirichlet",
+  "sahte": [
+   "Gauss",
+   "Cauchy",
+   "Dedekind",
+   "Riemann"
+  ],
+  "konu": "olasılık"
+ },
+ {
+  "soru": "Dünya'nın ekvatoruna sıkıca sarılmış bir ip 1 metre uzatılıp her yerden eşit gerilirse yerden ne kadar yükselir?",
+  "cevap": "Yaklaşık 16 cm",
+  "sahte": [
+   "Yaklaşık 1 mm",
+   "Yaklaşık 1 mikron",
+   "Yaklaşık 3 cm",
+   "Yaklaşık 0,3 mm"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "%99'u su olan 100 kg patates, su oranı %98'e düşene kadar kurutulursa kaç kilo gelir?",
+  "cevap": "50",
+  "sahte": [
+   "99",
+   "98",
+   "90",
+   "75"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Bir milyar saniye yaklaşık kaç yıl eder?",
+  "cevap": "32",
+  "sahte": [
+   "3",
+   "11",
+   "95",
+   "317"
+  ],
+  "konu": "günlük hayat"
+ },
+ {
+  "soru": "0,1 mm kalınlığındaki bir kâğıt kaç kez ikiye katlanabilseydi kalınlığı Ay'a ulaşırdı?",
+  "cevap": "42",
+  "sahte": [
+   "103",
+   "64",
+   "1000",
+   "77"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Bir kâğıdı 12 kez ikiye katlayarak 'en fazla 7 kez katlanır' efsanesini çürüten lise öğrencisi kimdir?",
+  "cevap": "Britney Gallivan",
+  "sahte": [
+   "Jessica Moore",
+   "Ashley Turner",
+   "Rachel Hughes",
+   "Megan Brooks"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Bir sayı çiftse ikiye bölünür; Collatz sanısında tek sayıya hangi işlem uygulanır?",
+  "cevap": "3 ile çarpıp 1 ekleme",
+  "sahte": [
+   "2 ile çarpıp 1 ekleme",
+   "3 ekleme",
+   "5 ile çarpıp 1 çıkarma",
+   "Karesini alıp 1 çıkarma"
+  ],
+  "konu": "sanılar ve teoremler"
+ },
+ {
+  "soru": "Esther Klein ile George Szekeres'in evlenmesine yol açtığı için Erdős'ün özel bir ad verdiği geometri problemi hangisidir?",
+  "cevap": "Mutlu Son Problemi",
+  "sahte": [
+   "Aşk Problemi",
+   "Düğün Problemi",
+   "Kalpler Problemi",
+   "Nikâh Problemi"
+  ],
+  "konu": "sanılar ve teoremler"
+ },
+ {
+  "soru": "Üç cismi tek bir düzlemle her zaman eşit ikiye bölmenin mümkün olduğunu söyleyen teoremin adı hangi yiyecekten gelir?",
+  "cevap": "Sandviç",
+  "sahte": [
+   "Pizza",
+   "Pasta",
+   "Hamburger",
+   "Börek"
+  ],
+  "konu": "sanılar ve teoremler"
+ },
+ {
+  "soru": "Bir küreyi parçalayıp yeniden birleştirerek aynı boyutta iki küre elde edilebileceğini gösteren paradoks hangisidir?",
+  "cevap": "Banach-Tarski paradoksu",
+  "sahte": [
+   "Gödel-Cohen paradoksu",
+   "Cantor-Bernstein paradoksu",
+   "Zermelo-Fraenkel paradoksu",
+   "Tarski-Lindenbaum paradoksu"
+  ],
+  "konu": "paradokslar"
+ },
+ {
+  "soru": "Portakalları en sıkı istiflemenin manav yöntemi olduğunu söyleyen sanı kimin adını taşır?",
+  "cevap": "Kepler",
+  "sahte": [
+   "Newton",
+   "Gauss",
+   "Hilbert",
+   "Descartes"
+  ],
+  "konu": "sanılar ve teoremler"
+ },
+ {
+  "soru": "Tek çözümlü bir Sudoku bulmacasında olması gereken en az ipucu sayısı kaçtır?",
+  "cevap": "17",
+  "sahte": [
+   "21",
+   "15",
+   "19",
+   "24"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "'Sudoku' adı Japonca hangi ifadenin kısaltmasıdır?",
+  "cevap": "Rakamlar bekâr olmalı",
+  "sahte": [
+   "Dokuz kutu oyunu",
+   "Sayıların yeri",
+   "Tek sayı yolu",
+   "Kare bulmaca"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Sudoku 1979'da ABD'de ilk yayımlandığında hangi adı taşıyordu?",
+  "cevap": "Number Place",
+  "sahte": [
+   "Magic Grid",
+   "Nine Square",
+   "Digit Box",
+   "Number Cross"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Rubik küpünün mucidi Ernő Rubik'in mesleği neydi?",
+  "cevap": "Mimar (iç mimarlık hocası)",
+  "sahte": [
+   "Matematik profesörü",
+   "Saat ustası",
+   "Fizik öğretmeni",
+   "Makine mühendisi"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Rubik küpünün Macaristan'daki ilk adı neydi?",
+  "cevap": "Sihirli Küp",
+  "sahte": [
+   "Macar Küpü",
+   "Budapeşte Küpü",
+   "Renk Küpü",
+   "Zekâ Küpü"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Hanoi Kuleleri efsanesinde rahiplerin taşıdığı altın disk sayısı kaçtır?",
+  "cevap": "64",
+  "sahte": [
+   "49",
+   "100",
+   "72",
+   "108"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Hanoi Kuleleri bulmacasını 1883'te icat eden Fransız matematikçi kimdir?",
+  "cevap": "Édouard Lucas",
+  "sahte": [
+   "Henri Poincaré",
+   "Joseph Bertrand",
+   "Camille Jordan",
+   "Émile Borel"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "8 vezirin birbirini tehdit etmeden satranç tahtasına yerleştirilmesinin kaç farklı çözümü vardır?",
+  "cevap": "92",
+  "sahte": [
+   "64",
+   "88",
+   "96",
+   "120"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "1880'lerde 14 ile 15'in yerini değiştirene ödül vaat ederek çözümsüz bir bulmacayı ünlendiren Amerikalı bulmacacı kimdir?",
+  "cevap": "Sam Loyd",
+  "sahte": [
+   "Henry Dudeney",
+   "Martin Gardner",
+   "Lewis Carroll",
+   "Harry Houdini"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Daire şeklinde dizilen insanlardan her k'ncısının elendiği ünlü problem hangi antik tarihçinin adını taşır?",
+  "cevap": "Josephus",
+  "sahte": [
+   "Herodot",
+   "Tukididis",
+   "Plutarkhos",
+   "Tacitus"
+  ],
+  "konu": "bulmacalar"
+ },
+ {
+  "soru": "Bir küpün kaç farklı açınımı vardır?",
+  "cevap": "11",
+  "sahte": [
+   "8",
+   "12",
+   "16",
+   "20"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "1000 kenarlı çokgene ne ad verilir?",
+  "cevap": "Kiliagon",
+  "sahte": [
+   "Myriagon",
+   "Hektogon",
+   "Milagon",
+   "Teragon"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "Sonsuz sayıda kenarı olan 'çokgen'e ne ad verilir?",
+  "cevap": "Apeirogon",
+  "sahte": [
+   "Omnigon",
+   "İnfinigon",
+   "Pantagon",
+   "Holagon"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "İçi ve dışı olmayan, kendi içinden geçen ünlü kapalı yüzey hangi kaba benzetilerek adlandırılır?",
+  "cevap": "Şişe",
+  "sahte": [
+   "Kupa",
+   "Testi",
+   "Fincan",
+   "Kova"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "Wankel motorunun rotorunda kullanılan sabit genişlikli 'eğrisel üçgen' kimin adını taşır?",
+  "cevap": "Reuleaux",
+  "sahte": [
+   "Steiner",
+   "Bézier",
+   "Cassini",
+   "Bernoulli"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "İngiltere'nin 20 ve 50 penilik madeni paraları kaç kenarlı bir eğrisel çokgen biçimindedir?",
+  "cevap": "Yedi",
+  "sahte": [
+   "Altı",
+   "Sekiz",
+   "On iki",
+   "Dokuz"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "2023'te bulunan, düzlemi tek başına ama asla tekrarlamadan döşeyen şekle verilen takma ad nedir?",
+  "cevap": "Şapka",
+  "sahte": [
+   "Kalkan",
+   "Çizme",
+   "Bayrak",
+   "Uçurtma"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "Sonlu bir alanı çevreleyen ama çevresi sonsuz olan ünlü 'kar tanesi' eğrisi kimin adını taşır?",
+  "cevap": "Koch",
+  "sahte": [
+   "Peano",
+   "Hilbert",
+   "Sierpiński",
+   "Cantor"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "Bir kareyi tamamen dolduran ilk eğriyi 1890'da bulan İtalyan matematikçi kimdir?",
+  "cevap": "Giuseppe Peano",
+  "sahte": [
+   "Vito Volterra",
+   "Tullio Levi-Civita",
+   "Luigi Cremona",
+   "Federigo Enriques"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "Klasik futbol topunun geometrik şekline ne ad verilir?",
+  "cevap": "Kesik ikosahedron",
+  "sahte": [
+   "Dodekahedron",
+   "Rombik dodekahedron",
+   "Kesik oktahedron",
+   "Küpoktahedron"
+  ],
+  "konu": "geometri"
+ },
+ {
+  "soru": "A4 kâğıdının milimetre cinsinden boyutları nedir?",
+  "cevap": "210 × 297",
+  "sahte": [
+   "200 × 300",
+   "216 × 279",
+   "220 × 310",
+   "215 × 290"
+  ],
+  "konu": "günlük hayat"
+ },
+ {
+  "soru": "A serisi kâğıtların temeli olan A0 boyutunun alanı ne kadardır?",
+  "cevap": "1 metrekare",
+  "sahte": [
+   "2 metrekare",
+   "0,5 metrekare",
+   "1,5 metrekare",
+   "1,2 metrekare"
+  ],
+  "konu": "günlük hayat"
+ },
+ {
+  "soru": "A4 kâğıdının uzun kenarının kısa kenarına oranı hangi sayıya eşittir?",
+  "cevap": "√2",
+  "sahte": [
+   "Altın oran",
+   "1,5",
+   "√3",
+   "4/3"
+  ],
+  "konu": "günlük hayat"
+ },
+ {
+  "soru": "Kredi kartı numaralarının doğruluğunu kontrol eden algoritma kimin adını taşır?",
+  "cevap": "Luhn",
+  "sahte": [
+   "Hamming",
+   "Fletcher",
+   "Reed",
+   "Vernam"
+  ],
+  "konu": "günlük hayat"
+ },
+ {
+  "soru": "Standart Roma rakamlarıyla yazılabilecek en büyük sayı kaçtır?",
+  "cevap": "3999",
+  "sahte": [
+   "4999",
+   "9999",
+   "3000",
+   "1999"
+  ],
+  "konu": "günlük hayat"
+ },
+ {
+  "soru": "Gregoryen takvim, haftanın günleriyle birlikte kaç yılda bir aynen tekrarlanır?",
+  "cevap": "400",
+  "sahte": [
+   "100",
+   "128",
+   "336",
+   "600"
+  ],
+  "konu": "takvim ve saat"
+ },
+ {
+  "soru": "Tarihte 30 Şubat'ın resmen yaşandığı ilk ülke hangisidir?",
+  "cevap": "İsveç",
+  "sahte": [
+   "Danimarka",
+   "Norveç",
+   "Hollanda",
+   "İzlanda"
+  ],
+  "konu": "takvim ve saat"
+ },
+ {
+  "soru": "Bir günde akrep ile yelkovan kaç kez dik açı yapar?",
+  "cevap": "44",
+  "sahte": [
+   "48",
+   "24",
+   "22",
+   "46"
+  ],
+  "konu": "takvim ve saat"
+ }
+]
