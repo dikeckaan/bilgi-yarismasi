@@ -68,6 +68,14 @@ DEDUP_INDEX_MAX = int(os.getenv("DEDUP_INDEX_MAX", "1500"))
 QUIZ_LEN = int(os.getenv("QUIZ_LEN", "10"))
 QUESTION_SECONDS = int(os.getenv("QUESTION_SECONDS", "60"))
 
+# --- Zarta (blöf) modu ---
+ZARTA_ROUNDS = int(os.getenv("ZARTA_ROUNDS", "6"))          # tur sayısı (oda count'u ezer)
+ZARTA_WRITE_SECONDS = int(os.getenv("ZARTA_WRITE_SECONDS", "40"))   # sahte cevap yazma
+ZARTA_VOTE_SECONDS = int(os.getenv("ZARTA_VOTE_SECONDS", "28"))     # oylama
+ZARTA_PTS_TRUTH = int(os.getenv("ZARTA_PTS_TRUTH", "1000"))         # gerçeği bulmak
+ZARTA_PTS_FOOL = int(os.getenv("ZARTA_PTS_FOOL", "500"))            # kandırmak (kişi başı)
+ZARTA_PTS_MATCH = int(os.getenv("ZARTA_PTS_MATCH", "1000"))         # sahten gerçeğe denk gelirse
+
 CATEGORIES = [
     {"key": "genel-kultur", "name": "Genel Kültür", "icon": "🧠", "color": "#6366f1"},
     {"key": "tarih", "name": "Tarih", "icon": "🏛️", "color": "#b45309"},

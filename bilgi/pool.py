@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import hashlib
 import logging
+import random
 import re
 import struct
 import time
@@ -137,6 +138,89 @@ def _too_similar(category: str, vec: list[float]) -> bool:
         if _cos(vec, other) >= config.DEDUP_THRESHOLD:
             return True
     return False
+
+
+# ---------------- Zarta (blöf) soruları ----------------
+async def zarta_count() -> int:
+    row = await db.query_one("SELECT COUNT(*) n FROM zarta_q")
+    return int(row["n"]) if row else 0
+
+
+async def zarta_pick(n: int, exclude: set[int] | None = None,
+                     category: Optional[str] = None) -> list[dict]:
+    exclude = exclude or set()
+    where = "" if not category or category == "karisik" else "WHERE category=?"
+    params: tuple = () if not where else (category,)
+    rows = await db.query(
+        f"SELECT id, category, question, answer FROM zarta_q {where} "
+        f"ORDER BY times_served ASC, RANDOM() LIMIT 60", params,
+    )
+    out = [dict(r) for r in rows if r["id"] not in exclude]
+    random.shuffle(out)
+    return out[:n]
+
+
+async def zarta_bump(qid: int) -> None:
+    await db.execute("UPDATE zarta_q SET times_served=times_served+1 WHERE id=?", (qid,))
+
+
+async def zarta_seed(items: list[tuple]) -> int:
+    """items: (category, question, answer). Eklenen sayıyı döndürür."""
+    added = 0
+    for cat, q, a in items:
+        h = _hash(q)
+        if await db.query_one("SELECT 1 FROM zarta_q WHERE norm_hash=?", (h,)):
+            continue
+        qid = await db.execute(
+            "INSERT OR IGNORE INTO zarta_q(category,question,answer,norm_hash,created_at) "
+            "VALUES(?,?,?,?,?)", (cat, q, a, h, db.now()),
+        )
+        if qid:
+            added += 1
+    return added
+
+
+ZARTA_SCHEMA = {
+    "type": "object",
+    "properties": {"sorular": {"type": "array", "items": {"type": "object", "properties": {
+        "soru": {"type": "string"}, "cevap": {"type": "string"}, "konu": {"type": "string"}},
+        "required": ["soru", "cevap"]}}},
+    "required": ["sorular"],
+}
+
+
+async def generate_zarta(n: int = 6, category: Optional[str] = None) -> int:
+    """Açık uçlu, kısa cevaplı 'blöf' soruları üretir (EVREN uygunsa)."""
+    import random as _r
+    model = config.FALLBACK_MODEL if not _model_ok(config.MODEL_BY_DIFF["orta"]) else config.MODEL_BY_DIFF["orta"]
+    cat = category if category and category != "karisik" else _r.choice(config.CATEGORY_KEYS)
+    cname = config.CATEGORY_BY_KEY.get(cat, {}).get("name", cat)
+    system = (
+        "Sen eğlenceli bir 'blöf bilgi yarışması' editörüsün. Açık uçlu, KISA ve KESİN tek "
+        "cevabı olan sorular üretirsin; cevap 1-4 kelime olmalı (uydurulup taklit edilebilecek "
+        "kadar kısa). Çok zor/niş olmasın, eğlenceli olsun. SADECE JSON dön."
+    )
+    user = (
+        f"Kategori: {cname}. {n} adet açık uçlu kısa cevaplı soru üret. "
+        f'JSON: {{"sorular":[{{"soru":"...","cevap":"...","konu":"..."}}]}}'
+    )
+    try:
+        async with _gen_sem:
+            res, _ = await asyncio.wait_for(
+                evren.chat_json(model, system, user, ZARTA_SCHEMA, temperature=0.9,
+                                max_tokens=2048, schema_mode="json_object"),
+                timeout=60)
+    except Exception as e:  # noqa
+        log.warning("zarta üretim hata: %s", e)
+        _cool_model(model)
+        return 0
+    items = []
+    for it in _extract_items(res):
+        q = str(it.get("soru", "")).strip()
+        a = str(it.get("cevap", "")).strip()
+        if len(q) >= 8 and 1 <= len(a) <= 40:
+            items.append((cat, q, a))
+    return await zarta_seed(items)
 
 
 # ---------------- sayım ----------------

@@ -1,5 +1,6 @@
 """FastAPI uygulaması: kimlik, oyun, havuz, canlı oda, statik arayüz."""
 from __future__ import annotations
+import asyncio
 import json
 import logging
 from typing import Optional
@@ -108,6 +109,7 @@ class RoomIn(BaseModel):
     category: Optional[str] = None
     difficulty: Optional[str] = None
     count: Optional[int] = None
+    mode: Optional[str] = "klasik"
 
 
 # ----------------- kimlik uçları -----------------
@@ -265,8 +267,9 @@ async def profile(uid: int, _: dict = Depends(current_user)):
 # ----------------- canlı oda -----------------
 @app.post("/api/room/create")
 async def room_create(body: RoomIn, user: dict = Depends(current_user)):
-    room = manager.create(user["uid"], body.category, body.difficulty, body.count)
-    return {"ok": True, "code": room.code}
+    mode = body.mode if body.mode in ("klasik", "zarta") else "klasik"
+    room = manager.create(user["uid"], body.category, body.difficulty, body.count, mode=mode)
+    return {"ok": True, "code": room.code, "mode": mode}
 
 
 @app.get("/api/room/{code}")
@@ -275,6 +278,31 @@ async def room_info(code: str, _: dict = Depends(current_user)):
     if not room:
         raise HTTPException(status_code=404, detail="Oda yok")
     return manager.lobby_state(room)
+
+
+async def _zarta_joker(ws: WebSocket, room, uid: int) -> None:
+    """Oyuncuya ikna edici bir sahte (blöf) cevap önerir."""
+    if room.mode != "zarta" or room.z_phase != "write" or not room.z_question:
+        return
+    q = room.z_question
+    fake = ""
+    try:
+        res, _ = await asyncio.wait_for(evren.chat_json(
+            config.FALLBACK_MODEL,
+            "Bir blöf bilgi yarışmasındasın. Verilen soruya GERÇEKMİŞ gibi görünen ama "
+            "muhtemelen yanlış, KISA (1-4 kelime) inandırıcı bir cevap uydur. Sadece JSON.",
+            f"Soru: {q.get('question','')}\nİnandırıcı sahte bir cevap ver (gerçeği yazma).",
+            {"type": "object", "properties": {"cevap": {"type": "string"}}, "required": ["cevap"]},
+            temperature=1.0, max_tokens=80, schema_mode="json_object"), timeout=25)
+        fake = str(res.get("cevap", "")).strip()[:60]
+    except Exception:  # noqa
+        fake = ""
+    out = ({"type": "z_joker", "text": fake} if fake
+           else {"type": "z_joker", "error": "Joker şu an meşgul — kendi blöfünü yaz!"})
+    try:
+        await ws.send_text(json.dumps(out, ensure_ascii=False))
+    except Exception:  # noqa
+        pass
 
 
 @app.websocket("/ws/room/{code}")
@@ -309,6 +337,12 @@ async def room_ws(ws: WebSocket, code: str):
                 await manager.start(room)
             elif t == "answer":
                 await manager.submit(room, uid, int(msg.get("choice", -1)))
+            elif t == "z_fake":
+                await manager.submit_fake(room, uid, str(msg.get("text", "")))
+            elif t == "z_vote":
+                await manager.submit_vote(room, uid, int(msg.get("oid", -1)))
+            elif t == "z_joker":
+                await _zarta_joker(ws, room, uid)
             elif t == "ping":
                 await ws.send_text(json.dumps({"type": "pong"}))
     except WebSocketDisconnect:
