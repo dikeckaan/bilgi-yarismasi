@@ -435,3 +435,13 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:90}
   .modes{gap:10px}.room-code{font-size:38px;letter-spacing:9px}
   .hero{padding:22px}.stat .v{font-size:21px}.result .big{font-size:52px}
 }
+
+/* ===== Uygulama olarak kurma (PWA) ===== */
+/* iOS tam ekranda durum çubuğu içeriğin üstüne biner: üst çubuğu güvenli alana it */
+.topbar{padding-top:env(safe-area-inset-top)}
+.install-card{display:flex;align-items:center;gap:14px;margin-top:20px;padding:14px 16px;
+  border-radius:16px;background:linear-gradient(180deg,rgba(245,200,75,.10),rgba(245,200,75,.04));
+  border:1px solid rgba(245,200,75,.35)}
+.install-card>div{flex:1;min-width:0}
+.install-card b{color:var(--gold-2)}
+.install-card .muted{font-size:13px;margin-top:3px;line-height:1.45}
