@@ -1,7 +1,9 @@
 """EVREN router istemcisi (OpenAI uyumlu): sohbet + embedding."""
 from __future__ import annotations
+import asyncio
 import json
 import logging
+import os
 from typing import Any, Optional
 
 import httpx
@@ -11,6 +13,24 @@ from . import config
 log = logging.getLogger("bilgi.evren")
 
 _client: Optional[httpx.AsyncClient] = None
+# EVREN hesabının eşzamanlı istek sınırı (8, hesap genelinde paylaşımlı);
+# altında kal + kullanıcıya pay bırak.
+_sem = asyncio.Semaphore(int(os.getenv("EVREN_CONCURRENCY", "3")))
+
+
+async def _post(path: str, payload: dict, attempts: int = 4) -> httpx.Response:
+    """Eşzamanlılık sınırına takılırsa (429/503) geri çekilip tekrar dener."""
+    delay = 2.0
+    last: Optional[httpx.Response] = None
+    for i in range(attempts):
+        async with _sem:
+            r = await client().post(path, json=payload)
+        if r.status_code not in (429, 503):
+            return r
+        last = r
+        await asyncio.sleep(delay)
+        delay = min(delay * 1.6, 10.0)
+    return last  # type: ignore
 
 
 def client() -> httpx.AsyncClient:
@@ -42,26 +62,39 @@ async def chat_json(
     schema: dict,
     temperature: float = 0.8,
     max_tokens: int = 4096,
+    schema_mode: str = "json_schema",
 ) -> Any:
-    """response_format=json_schema ile yapılandırılmış JSON döndürür."""
+    """Yapılandırılmış JSON döndürür.
+
+    schema_mode='json_schema' → strict şema (bazı modeller desteklemez).
+    schema_mode='json_object' → sadece 'JSON dön' kısıtı; şekli prompt tarif eder
+    (ör. evren-refuseless json_schema'da takılıyor).
+    """
+    if schema_mode == "json_object":
+        rf: dict = {"type": "json_object"}
+    else:
+        rf = {"type": "json_schema", "json_schema": {"name": "schema", "schema": schema}}
     payload = {
         "model": model,
         "temperature": temperature,
         "max_tokens": max_tokens,
-        "response_format": {
-            "type": "json_schema",
-            "json_schema": {"name": "schema", "schema": schema},
-        },
+        "response_format": rf,
         "messages": [
             {"role": "system", "content": system},
             {"role": "user", "content": user},
         ],
     }
-    r = await client().post("/chat/completions", json=payload)
+    r = await _post("/chat/completions", payload)
     if r.status_code >= 400:
         raise EvrenError(f"{model} {r.status_code}: {r.text[:300]}")
     data = r.json()
-    content = data["choices"][0]["message"]["content"]
+    msg = data["choices"][0]["message"]
+    content = msg.get("content")
+    # bazı modeller içeriği 'content' yerine boş bırakıp başka alana koyabilir
+    if not content:
+        content = msg.get("reasoning_content") or ""
+    if not content or not content.strip():
+        raise EvrenError(f"{model}: boş yanıt")
     used = r.headers.get("X-Router-Model", model)
     return _loads_lenient(content), used
 
@@ -84,7 +117,7 @@ def _loads_lenient(text: str) -> Any:
 
 async def embed(texts: list[str]) -> list[list[float]]:
     payload = {"model": config.EMBED_MODEL, "input": texts}
-    r = await client().post("/embeddings", json=payload)
+    r = await _post("/embeddings", payload)
     if r.status_code >= 400:
         raise EvrenError(f"embeddings {r.status_code}: {r.text[:200]}")
     data = r.json()

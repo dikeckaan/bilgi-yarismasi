@@ -61,7 +61,7 @@ FLAG_QUARANTINE = int(os.getenv("FLAG_QUARANTINE", "3"))  # kaç şikayette kara
 
 # --- Oyun ---
 QUIZ_LEN = int(os.getenv("QUIZ_LEN", "10"))
-QUESTION_SECONDS = int(os.getenv("QUESTION_SECONDS", "20"))
+QUESTION_SECONDS = int(os.getenv("QUESTION_SECONDS", "60"))
 
 CATEGORIES = [
     {"key": "genel-kultur", "name": "Genel Kültür", "icon": "🧠", "color": "#6366f1"},
@@ -79,7 +79,12 @@ CATEGORIES = [
     {"key": "teknoloji", "name": "Teknoloji & Yazılım", "icon": "💻", "color": "#3b82f6"},
     {"key": "yemek", "name": "Yemek & Mutfak", "icon": "🍽️", "color": "#f97316"},
     {"key": "doga", "name": "Doğa & Hayvanlar", "icon": "🦁", "color": "#84cc16"},
+    {"key": "argo", "name": "Argo Deyimler & Atasözleri", "icon": "🤬", "color": "#f43f5e", "nsfw": True},
 ]
+# 18+ / küfürlü kategori: evren-refuseless ile üretilir, doğrulayıcı atlanır.
+NSFW_CATEGORIES = {"argo"}
+REFUSELESS_MODEL = os.getenv("REFUSELESS_MODEL", "evren-refuseless")
+NSFW_TARGET = int(os.getenv("NSFW_TARGET", "15"))   # argo yavaş; havuzu küçük tut
 CATEGORY_KEYS = [c["key"] for c in CATEGORIES]
 CATEGORY_BY_KEY = {c["key"]: c for c in CATEGORIES}
 DIFFICULTIES = ["kolay", "orta", "zor"]

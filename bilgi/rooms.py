@@ -16,7 +16,7 @@ from typing import Optional
 
 from fastapi import WebSocket
 
-from . import config, db, pool
+from . import config, db, pool, game
 
 log = logging.getLogger("bilgi.rooms")
 
@@ -32,6 +32,8 @@ class Player:
     answered: bool = False
     last_choice: int = -1
     last_correct: bool = False
+    last_time: float = 999.0
+    last_points: int = 0
     connected: bool = True
 
 
@@ -48,6 +50,8 @@ class Room:
     idx: int = -1
     q_started: float = 0.0
     task: Optional[asyncio.Task] = None
+    prev_ranks: dict = field(default_factory=dict)  # uid -> önceki sıra (delta için)
+    empty_since: float = 0.0  # herkesin düştüğü an (grace süresi için)
 
 
 class RoomManager:
@@ -103,8 +107,15 @@ class RoomManager:
 
     def standings(self, room: Room) -> list[dict]:
         ps = sorted(room.players.values(), key=lambda p: p.score, reverse=True)
-        return [{"uid": p.uid, "nickname": p.nickname, "avatar": p.avatar,
-                 "score": p.score, "rank": i + 1} for i, p in enumerate(ps)]
+        out = []
+        for i, p in enumerate(ps):
+            rank = i + 1
+            prev = room.prev_ranks.get(p.uid)
+            delta = (prev - rank) if prev is not None else 0  # + = yükseldi
+            out.append({"uid": p.uid, "nickname": p.nickname, "avatar": p.avatar,
+                        "score": p.score, "rank": rank, "delta": delta,
+                        "last_points": p.last_points})
+        return out
 
     async def _prepare_questions(self, room: Room) -> list[int]:
         cats = ([room.category] if room.category and room.category != "karisik"
@@ -133,6 +144,7 @@ class RoomManager:
             return
         room.state = "playing"
         room.idx = -1
+        room.prev_ranks = {}
         for p in room.players.values():
             p.score = 0
             p.streak = 0
@@ -144,16 +156,20 @@ class RoomManager:
             await asyncio.sleep(3)
             for i, qid in enumerate(room.qids):
                 room.idx = i
+                is_last = (i == len(room.qids) - 1)
                 q = await db.query_one("SELECT * FROM questions WHERE id=?", (qid,))
                 cat = config.CATEGORY_BY_KEY.get(q["category"], {})
                 for p in room.players.values():
                     p.answered = False
                     p.last_choice = -1
                     p.last_correct = False
+                    p.last_time = 999.0
+                    p.last_points = 0
                 room.q_started = time.time()
                 await self.broadcast(room, {
                     "type": "question", "index": i, "total": len(room.qids),
                     "seconds": config.QUESTION_SECONDS,
+                    "double": is_last and len(room.qids) > 1,
                     "question": {
                         "id": q["id"], "question": q["question"],
                         "options": json.loads(q["options"]),
@@ -169,21 +185,27 @@ class RoomManager:
                     active = [p for p in room.players.values() if p.connected]
                     if active and all(p.answered for p in active):
                         break
-                # günce
                 correct_index = q["correct_index"]
-                for p in room.players.values():
-                    if p.answered and p.last_correct:
-                        pass
                 await db.execute(
                     "UPDATE questions SET times_served=times_served+1 WHERE id=?", (qid,))
-                await self.broadcast(room, {
+                # en hızlı doğru cevaplayan
+                correct_players = [p for p in room.players.values() if p.answered and p.last_correct]
+                fastest = min(correct_players, key=lambda p: p.last_time, default=None)
+                reveal = {
                     "type": "reveal", "index": i,
                     "correct_index": correct_index,
                     "explanation": q["explanation"],
                     "standings": self.standings(room),
                     "answers": {str(p.uid): p.last_choice for p in room.players.values()},
-                })
-                await asyncio.sleep(4)
+                    "gained": {str(p.uid): p.last_points for p in room.players.values()},
+                }
+                if fastest is not None:
+                    reveal["fastest"] = {"uid": fastest.uid, "nickname": fastest.nickname,
+                                         "avatar": fastest.avatar, "secs": round(fastest.last_time, 1)}
+                await self.broadcast(room, reveal)
+                # sonraki tur için sıraları kaydet (delta hesaplansın)
+                room.prev_ranks = {s["uid"]: s["rank"] for s in self.standings(room)}
+                await asyncio.sleep(4.5)
             room.state = "ended"
             await self.broadcast(room, {"type": "end", "podium": self.standings(room)})
         except asyncio.CancelledError:
@@ -204,15 +226,16 @@ class RoomManager:
         p.answered = True
         p.last_choice = choice
         p.last_correct = is_correct
+        p.last_time = elapsed
+        mult = 2.0 if (room.idx == len(room.qids) - 1 and len(room.qids) > 1) else 1.0
         if is_correct:
             p.streak += 1
-            base = 100
-            tb = max(0, int((config.QUESTION_SECONDS - elapsed) / config.QUESTION_SECONDS * 100))
-            sb = min(p.streak - 1, 5) * 20
-            mult = config.DIFF_MULT.get(q["difficulty"], 1.0)
-            p.score += int((base + tb + sb) * mult)
+            sc = game.score_answer(True, elapsed, q["difficulty"], p.streak, mult)
+            p.last_points = sc["total"]
+            p.score += sc["total"]
         else:
             p.streak = 0
+            p.last_points = 0
         # kaç kişi cevapladı bilgisini yayınla
         active = [pp for pp in room.players.values() if pp.connected]
         await self.broadcast(room, {
@@ -221,12 +244,51 @@ class RoomManager:
             "total": len(active),
         })
 
+    async def send_resume(self, ws: WebSocket, room: Room, uid: int) -> None:
+        """Yeniden bağlanan oyuncuyu oyunun o anki durumuna geri koyar."""
+        try:
+            if room.state == "playing" and 0 <= room.idx < len(room.qids):
+                qid = room.qids[room.idx]
+                q = await db.query_one("SELECT * FROM questions WHERE id=?", (qid,))
+                cat = config.CATEGORY_BY_KEY.get(q["category"], {})
+                remaining = max(2, int(config.QUESTION_SECONDS - (time.time() - room.q_started)))
+                p = room.players.get(uid)
+                msg = {
+                    "type": "question", "index": room.idx, "total": len(room.qids),
+                    "seconds": remaining, "resume": True,
+                    "double": (room.idx == len(room.qids) - 1 and len(room.qids) > 1),
+                    "standings": self.standings(room),
+                    "question": {
+                        "id": q["id"], "question": q["question"],
+                        "options": json.loads(q["options"]),
+                        "category_name": cat.get("name", q["category"]),
+                        "category_icon": cat.get("icon", "❓"),
+                        "difficulty": q["difficulty"],
+                    },
+                }
+                if p and p.answered:
+                    msg["your_choice"] = p.last_choice
+                await ws.send_text(json.dumps(msg, ensure_ascii=False))
+            elif room.state == "ended":
+                await ws.send_text(json.dumps({"type": "end", "podium": self.standings(room)},
+                                              ensure_ascii=False))
+        except Exception as e:  # noqa
+            log.debug("resume hata: %s", e)
+
     def cleanup(self) -> None:
+        # Yeniden bağlanmaya izin vermek için oda boşalınca hemen silinmez;
+        # herkes GRACE saniye boyunca bağlı değilse silinir.
         now = time.time()
+        GRACE = 180
         for code in list(self.rooms):
             r = self.rooms[code]
             alive = any(p.connected for p in r.players.values())
-            if not alive and (now - r.q_started > 300 or r.state == "lobby"):
+            if alive:
+                r.empty_since = 0.0
+                continue
+            if r.empty_since == 0.0:
+                r.empty_since = now
+            if now - r.empty_since > GRACE:
                 if r.task:
                     r.task.cancel()
                 self.rooms.pop(code, None)

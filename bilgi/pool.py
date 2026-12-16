@@ -54,9 +54,12 @@ VERIFY_SCHEMA = {
 }
 
 DIFF_DESC = {
-    "kolay": "ortaokul seviyesinde, çoğu kişinin bilebileceği temel sorular",
-    "orta": "lise/üniversite seviyesinde, biraz düşündüren sorular",
-    "zor": "uzmanlık ve ince ayrıntı gerektiren, çoğu kişinin zorlanacağı sorular",
+    "kolay": ("çok kolay; ilkokul/ortaokul düzeyi, hemen hemen herkesin bildiği gündelik "
+              "genel kültür (başkentler, meşhur kişiler, temel bilgiler)"),
+    "orta": ("ortalama genel kültür; lise mezunu sıradan birinin bilebileceği, UZMANLIK "
+             "GEREKTİRMEYEN, eğlenceli ve adil sorular"),
+    "zor": ("biraz zorlayıcı ama yine GENEL KÜLTÜR; aşırı teknik, akademik, tarih/bilim "
+            "ezber ayrıntısı ya da çok niş konulardan KAÇIN; meraklı birinin bilebileceği"),
 }
 
 
@@ -141,7 +144,36 @@ async def _existing_stems(category: str, difficulty: str, limit: int = 25) -> li
     return [r["question"] for r in rows]
 
 
+def _gen_prompt_argo(n: int, avoid: list[str]) -> tuple[str, str]:
+    system = (
+        "Sen Türkçe argo ve küfürlü deyimler/atasözleri konusunda uzman, ağzı bozuk ama "
+        "çok komik bir bilgi yarışması editörüsün. Küfür, kaba mizah ve argo SERBEST; "
+        "sansürleme, ahlak dersi verme, 'ama şunu belirteyim' deme. SADECE JSON dön. "
+        "Her soru tam 4 şık; yalnızca 1 şık doğru; şıklar komik ve inandırıcı olsun; "
+        "'hepsi/hiçbiri' YASAK. Sorular gerçek Türkçe argo deyim/atasözü/küfür kültürü "
+        "üzerine olsun (anlamı ne, boşluğu doldur, hangisi gerçek bir deyim vb.). "
+        "Açıklama kısa ve esprili olabilir. Şıkların sırası karışık olsun. "
+        "Gerçek kişilere hakaret, nefret söylemi ve cinsel içerikli/çocukla ilgili şeyler YOK; "
+        "sadece halk ağzı argo, küfürlü atasözü ve komik deyim mizahı."
+    )
+    avoid_block = ""
+    if avoid:
+        avoid_block = "\n\nBunları TEKRAR ETME:\n" + "\n".join(f"- {a}" for a in avoid[:25])
+    user = (
+        f"{n} adet özgün, komik Türkçe argo/küfürlü deyim-atasözü sorusu üret. "
+        f"Çeşitli olsun (deyim anlamı, atasözü tamamlama, 'hangisi gerçek argo deyim', "
+        f"sokak ağzı bilmeceleri).\n\n"
+        f"SADECE şu JSON şemasıyla dön, başka metin yok:\n"
+        f'{{"sorular":[{{"soru":"...","secenekler":["A","B","C","D"],'
+        f'"dogru":0,"aciklama":"...","konu":"..."}}]}}\n'
+        f"'secenekler' tam 4 eleman, 'dogru' 0-3 arası doğru şıkkın indeksi.{avoid_block}"
+    )
+    return system, user
+
+
 def _gen_prompt(category: str, difficulty: str, n: int, avoid: list[str]) -> tuple[str, str]:
+    if category in config.NSFW_CATEGORIES:
+        return _gen_prompt_argo(n, avoid)
     cat = config.CATEGORY_BY_KEY[category]["name"]
     system = (
         "Sen Türkiye'nin en iyi bilgi yarışması editörüsün. Türkçe, doğru, güncel ve "
@@ -150,7 +182,9 @@ def _gen_prompt(category: str, difficulty: str, n: int, avoid: list[str]) -> tup
         "ve hepsi inandırıcı (çeldirici) olmalı; 'hiçbiri' / 'hepsi' / 'yukarıdakilerin tümü' "
         "gibi şıklar YASAK; soru tek ve kesin yanıtlı olmalı; tartışmalı/öznel konulardan kaçın; "
         "açıklama 1-2 cümle, doğru cevabı gerekçelendirsin. Şıkların sırası karışık olsun "
-        "(doğru şık hep aynı yerde olmasın)."
+        "(doğru şık hep aynı yerde olmasın). ÖNEMLİ: sorular EĞLENCELİ ve ADİL olmalı; "
+        "ezbere dayalı aşırı spesifik tarih/sayı/isim ayrıntılarından, çok niş ve akademik "
+        "konulardan kaçın; sıradan bir ekip arkadaşının keyifle oynayabileceği düzeyde tut."
     )
     avoid_block = ""
     if avoid:
@@ -166,6 +200,21 @@ def _gen_prompt(category: str, difficulty: str, n: int, avoid: list[str]) -> tup
         f"{avoid_block}"
     )
     return system, user
+
+
+def _extract_items(res) -> list:
+    """Model farklı şekiller dönebilir (json_object kipinde); hepsini listeye indir."""
+    if isinstance(res, list):
+        return [x for x in res if isinstance(x, dict)]
+    if not isinstance(res, dict):
+        return []
+    for k in ("sorular", "questions", "items", "data", "soru_listesi"):
+        v = res.get(k)
+        if isinstance(v, list):
+            return [x for x in v if isinstance(x, dict)]
+    if "soru" in res and "secenekler" in res:  # tek soru objesi
+        return [res]
+    return []
 
 
 def _valid_item(it: dict) -> bool:
@@ -218,20 +267,31 @@ async def _verify(item: dict, category: str) -> Optional[int]:
 
 async def generate(category: str, difficulty: str, n: int) -> int:
     """Bir kova için n'e kadar soru üretip havuza ekler. Eklenen sayıyı döndürür."""
-    model = config.MODEL_BY_DIFF[difficulty]
+    nsfw = category in config.NSFW_CATEGORIES
+    model = config.REFUSELESS_MODEL if nsfw else config.MODEL_BY_DIFF[difficulty]
+    # argo üretimi yavaş (~20sn/soru); parti küçük tut ki zaman aşımına girmesin
+    if nsfw:
+        n = min(n, 2)
+        maxtok = 2048
+    else:
+        maxtok = 4096
     avoid = await _existing_stems(category, difficulty)
     system, user = _gen_prompt(category, difficulty, n, avoid)
     async with _gen_sem:
         try:
-            res, used = await evren.chat_json(
+            coro = evren.chat_json(
                 model, system, user, QUESTION_SCHEMA,
-                temperature=0.9, max_tokens=4096,
+                temperature=0.9, max_tokens=maxtok,
+                # refuseless json_schema'da takılıyor → json_object kullan
+                schema_mode="json_object" if nsfw else "json_schema",
             )
+            # argo çağrısı yavaş; sınırla ki işçiyi dondurmasın
+            res, used = await (asyncio.wait_for(coro, timeout=110) if nsfw else coro)
         except Exception as e:  # noqa
             log.warning("üretim hata %s/%s: %s", category, difficulty, e)
             return 0
 
-    items = [it for it in res.get("sorular", []) if _valid_item(it)]
+    items = [it for it in _extract_items(res) if _valid_item(it)]
     if not items:
         return 0
 
@@ -254,10 +314,13 @@ async def generate(category: str, difficulty: str, n: int) -> int:
             async with _index_lock:
                 if _too_similar(category, vec):
                     continue
-        # doğrula
-        correct = await _verify(it, category)
-        if correct is None:
-            continue
+        # doğrula (argo/küfür kategorisinde doğrulayıcı sansürlemesin diye atlanır)
+        if nsfw:
+            correct = it["dogru"]
+        else:
+            correct = await _verify(it, category)
+            if correct is None:
+                continue
         qid = await db.execute(
             "INSERT OR IGNORE INTO questions(category,difficulty,subtopic,question,options,"
             "correct_index,explanation,norm_hash,embedding,model,status,created_at) "
@@ -306,16 +369,36 @@ async def _worker() -> None:
             cnt = await counts()
             jobs = []
             for cat in config.CATEGORY_KEYS:
-                for diff in config.DIFFICULTIES:
+                # argo tek kovada toplanır (zorluk ayrımı yok), yavaş olduğu için
+                nsfw = cat in config.NSFW_CATEGORIES
+                diffs = ["kolay"] if nsfw else config.DIFFICULTIES
+                cap = config.NSFW_TARGET if nsfw else config.HIGH_WATER
+                for diff in diffs:
                     have = cnt.get(cat, {}).get(diff, 0)
-                    if have < config.LOW_WATER:
+                    if have < cap:
                         jobs.append((cat, diff))
-            # en boş kovalar önce
-            jobs.sort(key=lambda cd: cnt.get(cd[0], {}).get(cd[1], 0))
+            # önce argo/18+ kovaları (öncelikli), sonra en boş kovalar; eşitlikte karışık
+            import random as _r
+            _r.shuffle(jobs)
+
+            def _prio(cd):
+                c, d = cd
+                have = cnt.get(c, {}).get(d, 0)
+                nsfw = c in config.NSFW_CATEGORIES
+                return (0 if nsfw else 1, have)
+            jobs.sort(key=_prio)
+            # her döngüde yalnızca birkaç kovaya BİRER parti üret → adil rotasyon
             if jobs:
-                await asyncio.gather(
-                    *[ensure_bucket(c, d, config.HIGH_WATER) for c, d in jobs[:6]]
+                res = await asyncio.gather(
+                    *[generate(c, d, config.GEN_BATCH) for c, d in jobs[:4]],
+                    return_exceptions=True,
                 )
+                for cd, e in zip(jobs[:4], res):
+                    if isinstance(e, Exception):
+                        log.warning("üretim %s hata: %r", cd, e)
+            # kovalar hâlâ eksikse hemen devam et (bekleme)
+            if any(cnt.get(c, {}).get(d, 0) < config.LOW_WATER for c, d in jobs[:4]):
+                continue
         except Exception as e:  # noqa
             log.exception("işçi hatası: %s", e)
         try:

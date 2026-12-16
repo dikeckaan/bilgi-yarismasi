@@ -1,6 +1,7 @@
 "use strict";
 /* ===== durum & yardımcılar ===== */
-const S = { user:null, cats:[], diffs:[], game:null, timer:null, ws:null, room:null, setup:{cat:null,diff:'orta'} };
+const S = { user:null, cats:[], diffs:[], game:null, timer:null, ws:null, room:null, setup:{cat:null,diff:'kolay'} };
+S.joinCode = (new URLSearchParams(location.search).get('oda')||'').toUpperCase().replace(/[^A-Z]/g,'').slice(0,4) || null;
 const $ = (s,el=document)=>el.querySelector(s);
 const el = (t,c,h)=>{const e=document.createElement(t); if(c)e.className=c; if(h!=null)e.innerHTML=h; return e;};
 const esc = s=> (s==null?'':String(s)).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
@@ -84,13 +85,18 @@ async function boot(){
 async function enterApp(haveProfile){
   $('#login').classList.add('hidden'); $('#app').classList.remove('hidden');
   const cd=await api('/api/categories'); S.cats=cd.categories; S.diffs=cd.difficulties;
-  await refreshMe(); go('home');
+  await refreshMe();
+  if(S.joinCode){ const code=S.joinCode; S.joinCode=null; history.replaceState({}, '', location.pathname); go('room',{code}); }
+  else if(localStorage.getItem('bilgi_room')){ go('room',{code:localStorage.getItem('bilgi_room')}); }
+  else go('home');
 }
 async function refreshMe(){ const me=await api('/api/me'); S.me=me; $('#pts-val').textContent=(me.points||0).toLocaleString('tr-TR'); $('#me-btn').textContent=me.avatar||'🙂'; }
 $('#me-btn').onclick=()=>go('profile');
 
 /* ===== router ===== */
-function go(view,arg){ stopTimer(); if(S.ws && view!=='room'){try{S.ws.close()}catch(e){} S.ws=null;} const v=$('#view'); v.innerHTML=''; v.classList.remove('fade'); void v.offsetWidth; v.classList.add('fade');
+function go(view,arg){ stopTimer(); if(S.ws && view!=='room'){try{S.ws.close()}catch(e){} S.ws=null;}
+  if(view==='home'||view==='rooms'){ localStorage.removeItem('bilgi_room'); }
+  const v=$('#view'); v.innerHTML=''; v.classList.remove('fade'); void v.offsetWidth; v.classList.add('fade');
   ({home:renderHome,setup:renderSetup,quiz:renderQuiz,result:renderResult,leaderboard:renderLeaderboard,profile:renderProfile,rooms:renderRooms,room:renderRoom}[view]||renderHome)(arg); }
 
 /* ===== HOME ===== */
@@ -108,7 +114,7 @@ async function renderHome(){
   v.appendChild(hero);
   hero.querySelectorAll('.mode').forEach(m=>m.onclick=()=>{
     const mode=m.dataset.m;
-    if(mode==='solo'){ S.setup={cat:null,diff:'orta',mode:'solo'}; go('setup'); }
+    if(mode==='solo'){ S.setup={cat:null,diff:'kolay',mode:'solo'}; go('setup'); }
     else if(mode==='adaptif'){ startGame({mode:'adaptif',category:null,difficulty:'adaptif'}); }
     else if(mode==='gunluk'){ startDaily(); }
     else if(mode==='rooms'){ go('rooms'); }
@@ -121,9 +127,10 @@ async function renderHome(){
   const grid=el('div','grid-cat');
   S.cats.forEach(c=>{
     const card=el('div','cat');
-    card.innerHTML=`<i class="bar" style="background:${c.color}"></i><div class="ic">${c.icon}</div>
+    const nsfw=c.nsfw?'<span class="nsfw-tag">18+</span>':'';
+    card.innerHTML=`<i class="bar" style="background:${c.color}"></i>${nsfw}<div class="ic">${c.icon}</div>
       <div class="n">${esc(c.name)}</div><div class="c">${c.available} soru</div>`;
-    card.onclick=()=>{ S.setup={cat:c.key,diff:'orta',mode:'solo'}; go('setup'); };
+    card.onclick=()=>{ S.setup={cat:c.key,diff:'kolay',mode:'solo'}; go('setup'); };
     grid.appendChild(card);
   });
   left.appendChild(grid); two.appendChild(left);
@@ -148,10 +155,13 @@ async function renderHome(){
   lb.leaderboard.slice(0,8).forEach(r=>lbc.appendChild(lbRow(r)));
 }
 function lbRow(r){
-  const row=el('div','lb-row');
-  row.innerHTML=`<div class="lb-rank r${r.rank}">${r.rank<=3?['🥇','🥈','🥉'][r.rank-1]:r.rank}</div>
-    <div class="lb-av">${r.avatar}</div><div class="lb-name">${esc(r.nickname)}</div>
-    <div class="lb-pts">${(r.points||0).toLocaleString('tr-TR')}</div>`;
+  const row=el('div','lb-row'+(r.me?' me':''));
+  const medal=r.rank<=3?['🥇','🥈','🥉'][r.rank-1]:r.rank;
+  let d='';
+  if(typeof r.delta==='number'&&r.delta!==0) d=`<span class="delta ${r.delta>0?'up':'down'}">${r.delta>0?'▲':'▼'}${Math.abs(r.delta)}</span>`;
+  row.innerHTML=`<div class="lb-rank r${r.rank}">${medal}</div>
+    <div class="lb-av">${r.avatar}</div><div class="lb-name">${esc(r.nickname)}${r.me?' <span class="you">sen</span>':''}</div>
+    ${d}<div class="lb-pts">${(r.points||0).toLocaleString('tr-TR')}</div>`;
   return row;
 }
 
@@ -261,7 +271,9 @@ async function submitAnswer(choice,btn){
   // açıklama + ileri
   const foot=$('#qfoot'); foot.classList.remove('hidden');
   const streakHtml=d.correct&&d.streak>1?`<span class="streak">🔥 ${d.streak} seri</span>`:'';
-  foot.innerHTML=`<div class="scorefx ${d.correct?'good':''}">${d.correct?'+'+d.score_delta:'+0'}</div>${streakHtml}
+  const spd=(d.breakdown&&d.breakdown.speed)||0;
+  const spdHtml=d.correct&&spd>0?`<span class="spd">⚡ +${spd} hız</span>`:'';
+  foot.innerHTML=`<div class="scorefx ${d.correct?'good':''}">${d.correct?'+'+d.score_delta:'+0'}</div>${spdHtml}${streakHtml}
     <span class="spacer"></span>
     <button class="btn ghost sm" id="flag-btn" title="Hatalı soru bildir">⚠︎</button>
     <button class="btn primary" id="next-btn">${d.finished?'Bitir ✓':'Devam →'}</button>`;
@@ -372,7 +384,7 @@ function renderRooms(){
       <button class="btn block" id="r-join" style="flex:0 0 120px">Katıl</button></div>`;
   v.appendChild(c);
   const sc=$('#r-cat'); sc.innerHTML='<option value="karisik">🎲 Karışık</option>'+S.cats.map(c=>`<option value="${c.key}">${c.icon} ${c.name}</option>`).join('');
-  $('#r-diff').innerHTML='<option value="orta">Orta</option><option value="kolay">Kolay</option><option value="zor">Zor</option><option value="karisik">Karışık</option>';
+  $('#r-diff').innerHTML='<option value="kolay">Kolay</option><option value="orta">Orta</option><option value="zor">Zor</option><option value="karisik">Karışık</option>';
   $('#r-create').onclick=async()=>{ const d=await api('/api/room/create',{category:$('#r-cat').value,difficulty:$('#r-diff').value,count:10});
     if(d.ok) go('room',{code:d.code}); else toast('Oda kurulamadı'); };
   $('#r-join').onclick=()=>{ const code=$('#r-code').value.trim().toUpperCase(); if(code.length>=3) go('room',{code}); };
@@ -380,18 +392,20 @@ function renderRooms(){
 
 /* ===== ROOM (live) ===== */
 function renderRoom(arg){
-  const code=(arg&&arg.code)||''; S.room={code,state:'lobby',me:S.me,self:null};
-  const v=$('#view'); v.innerHTML=`<div id="room" style="max-width:720px;margin:22px auto"></div>`;
+  const code=((arg&&arg.code)||'').toUpperCase(); S.room={code,state:'lobby',me:S.me,self:null};
+  localStorage.setItem('bilgi_room',code);
+  const v=$('#view'); v.innerHTML=`<div id="room" style="max-width:720px;margin:22px auto"><div class="card center" style="height:40vh;flex-direction:column;gap:12px"><span class="loading"></span><span class="muted small">Odaya bağlanılıyor…</span></div></div>`;
   connectRoom(code);
 }
 function connectRoom(code){
   const proto=location.protocol==='https:'?'wss':'ws';
   const ws=new WebSocket(`${proto}://${location.host}/ws/room/${code}?token=${encodeURIComponent(tok())}`);
-  S.ws=ws;
+  S.ws=ws; S.room.code=code;
   ws.onopen=()=>{ S._ping=setInterval(()=>{try{ws.send(JSON.stringify({type:'ping'}))}catch(e){}},15000); };
-  ws.onclose=()=>{ clearInterval(S._ping); };
+  ws.onclose=(ev)=>{ clearInterval(S._ping);
+    if(ev && (ev.code===4004||ev.code===4001)){ localStorage.removeItem('bilgi_room'); if($('#room')){ toast('Oda bulunamadı ya da süresi doldu'); go('rooms'); } } };
   ws.onmessage=(e)=>{ const m=JSON.parse(e.data); handleRoom(m); };
-  ws.onerror=()=>toast('Oda bağlantısı kurulamadı');
+  ws.onerror=()=>{};
 }
 function roomSend(m){ try{S.ws.send(JSON.stringify(m));}catch(e){} }
 function handleRoom(m){
@@ -410,14 +424,24 @@ function paintLobby(m){
     <button class="btn ghost sm" style="float:left" onclick="go('rooms')">← çık</button>
     <div class="muted" style="margin-top:4px">Oda kodu</div>
     <div class="room-code">${m.code}</div>
-    <div class="muted small">Bu kodu paylaş: arkadaşların “Odaya katıl” ile girsin</div>
-    <button class="btn sm" id="copy-code" style="margin-top:8px">🔗 Kodu kopyala</button>
+    <div class="muted small">Linki paylaş; tıklayan direkt bu odaya katılır</div>
+    <div class="row" style="gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap">
+      <button class="btn sm primary" id="share-link">📨 Davet linkini paylaş</button>
+      <button class="btn sm" id="copy-code">🔗 Kodu kopyala</button>
+    </div>
     <div class="players" id="players"></div>
     <div style="margin-top:18px" id="host-ctrl"></div>
   </div>`;
   const pl=$('#players'); m.players.forEach(p=>{ const d=el('div','player');
     d.innerHTML=`<div class="pa">${p.avatar}</div><div class="pn">${esc(p.nickname)}</div>${p.uid===m.host?'<div class="ps">👑 kurucu</div>':'<div class="ps small">hazır</div>'}`; pl.appendChild(d); });
-  $('#copy-code').onclick=()=>{ navigator.clipboard?.writeText(m.code); toast('Kopyalandı ✓'); };
+  const inviteUrl=`${location.origin}/?oda=${m.code}`;
+  $('#copy-code').onclick=()=>{ navigator.clipboard?.writeText(m.code); toast('Kod kopyalandı ✓'); };
+  $('#share-link').onclick=async()=>{
+    const text=`EVREN Bilgi Yarışması odama katıl! Kod: ${m.code}\n${inviteUrl}`;
+    try{ if(navigator.share){ await navigator.share({title:'Bilgi Yarışması', text:'Odama katıl!', url:inviteUrl}); return; } }catch(e){}
+    try{ await navigator.clipboard.writeText(inviteUrl); toast('Davet linki kopyalandı ✓'); }
+    catch(e){ prompt('Davet linki:', inviteUrl); }
+  };
   const hc=$('#host-ctrl');
   if(amHost){ hc.innerHTML=`<button class="btn primary block" id="start-room">${m.players.length<2?'Tek başına başlat':'Oyunu başlat ('+m.players.length+' kişi)'}</button>`;
     $('#start-room').onclick=()=>roomSend({type:'start'}); }
@@ -425,34 +449,45 @@ function paintLobby(m){
 }
 function paintRoomQuestion(m){
   const r=$('#room'); const q=m.question;
-  r.innerHTML=`
+  const dbl=m.double?`<div class="dbl-banner">🔥 SON SORU — ÇİFT PUAN!</div>`:'';
+  const myScore=(m.standings||[]).find(s=>s.uid===S.meUid);
+  r.innerHTML=`${dbl}
     <div class="q-top"><div class="ring" id="ring"><svg width="62" height="62"><circle cx="31" cy="31" r="27" stroke="var(--line2)" stroke-width="6" fill="none"/>
       <circle id="ring-p" cx="31" cy="31" r="27" stroke="url(#g1)" stroke-width="6" fill="none" stroke-linecap="round"/>
       <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
       <div class="num" id="ring-num">${m.seconds}</div></div>
-      <div style="flex:1"><div class="row small muted"><span>Soru ${m.index+1}/${m.total}</span><span class="spacer"></span><span id="ans-count">0/0 cevapladı</span></div>
+      <div style="flex:1"><div class="row small muted"><span>Soru ${m.index+1}/${m.total}</span>${myScore?`<span class="spacer"></span><span class="scorefx">${myScore.score.toLocaleString('tr-TR')}</span>`:'<span class="spacer"></span>'}<span id="ans-count" class="muted" style="margin-left:10px">0/0</span></div>
       <div class="q-cat" style="margin-top:8px">${q.category_icon} ${esc(q.category_name)} · ${q.difficulty}</div></div></div>
     <div class="card q-card"><div class="q-text">${esc(q.question)}</div><div class="opts" id="opts"></div>
       <div class="q-foot hidden" id="rfoot"></div></div>`;
-  const opts=$('#opts'); S.room.answered=false;
+  const opts=$('#opts'); S.room.answered=false; S.room.choice=-1;
   q.options.forEach((o,i)=>{ const b=el('button','opt'); b.innerHTML=`<span class="key">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span>`;
-    b.onclick=()=>{ if(S.room.answered)return; S.room.answered=true; S.room.choice=i; [...opts.children].forEach(x=>x.disabled=true); b.style.borderColor='var(--brand)'; roomSend({type:'answer',choice:i}); };
+    b.onclick=()=>{ if(S.room.answered)return; S.room.answered=true; S.room.choice=i; [...opts.children].forEach(x=>x.disabled=true); b.classList.add('chosen'); roomSend({type:'answer',choice:i}); toast('Cevabın alındı ✓',1200); };
     opts.appendChild(b); });
   startTimer(m.seconds);
+  // yeniden bağlanıldıysa ve zaten cevaplamışsa kilitle
+  if(m.resume && typeof m.your_choice==='number' && m.your_choice>=0){
+    S.room.answered=true; S.room.choice=m.your_choice;
+    [...opts.children].forEach((x,i)=>{ x.disabled=true; if(i===m.your_choice)x.classList.add('chosen'); });
+  }
+  if(m.resume) toast('Oyuna geri döndün 👋',1800);
 }
 function paintRoomReveal(m){
   stopTimer();
-  const opts=$('#opts'); if(opts){ [...opts.children].forEach((b,i)=>{ b.disabled=true; if(i===m.correct_index)b.classList.add('correct'); else if(i===S.room.choice)b.classList.add('wrong'); else b.classList.add('dim'); }); }
+  const opts=$('#opts'); if(opts){ [...opts.children].forEach((b,i)=>{ b.disabled=true; b.classList.remove('chosen'); if(i===m.correct_index)b.classList.add('correct'); else if(i===S.room.choice)b.classList.add('wrong'); else b.classList.add('dim'); }); }
+  const gained=(m.gained&&m.gained[String(S.meUid)])||0;
   const foot=$('#rfoot'); if(foot){ foot.classList.remove('hidden');
-    foot.innerHTML=`<div class="expl" style="margin:0;flex:1"><b>Doğru: ${String.fromCharCode(65+m.correct_index)}.</b> ${esc(m.explanation||'')}</div>`; }
-  // mini standings
-  const r=$('#room'); const sb=el('div','card'); sb.style.marginTop='12px';
-  sb.innerHTML='<div class="sec-h" style="margin-top:0"><h3>Sıralama</h3></div>';
-  m.standings.slice(0,8).forEach(s=>sb.appendChild(lbRow({rank:s.rank,avatar:s.avatar,nickname:s.nickname,points:s.score})));
+    const fast=m.fastest?`<div class="fast-chip">⚡ En hızlı: ${m.fastest.avatar} ${esc(m.fastest.nickname)} <span class="muted">(${m.fastest.secs}sn)</span></div>`:'';
+    const got=gained>0?`<div class="gain-chip">+${gained.toLocaleString('tr-TR')}</div>`:(S.room.choice>=0?`<div class="gain-chip zero">+0</div>`:'');
+    foot.innerHTML=`<div style="flex:1"><div class="expl" style="margin:0"><b>Doğru: ${String.fromCharCode(65+m.correct_index)}.</b> ${esc(m.explanation||'')}</div>${fast}</div>${got}`; }
+  const r=$('#room'); const sb=el('div','card lb-live'); sb.style.marginTop='12px';
+  sb.innerHTML='<div class="sec-h" style="margin-top:0"><h3>🏁 Sıralama</h3></div>';
+  m.standings.slice(0,8).forEach(s=>sb.appendChild(lbRow({rank:s.rank,avatar:s.avatar,nickname:s.nickname,points:s.score,delta:s.delta,me:s.uid===S.meUid})));
   r.appendChild(sb);
   if(S.room.choice===m.correct_index) burst();
 }
 function paintPodium(podium){
+  localStorage.removeItem('bilgi_room');
   const r=$('#room'); const top=podium.slice(0,3); const order=[1,0,2]; // 2nd,1st,3rd
   r.innerHTML=`<div class="card" style="text-align:center">
     <div class="emoji" style="font-size:50px">🏆</div><h2>Oyun bitti!</h2>

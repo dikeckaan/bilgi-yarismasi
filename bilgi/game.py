@@ -18,7 +18,11 @@ async def pick_questions(user_id: int, category: Optional[str], difficulty: Opti
     """Kullanıcının görmediği, az servis edilmiş sorulardan seçer."""
     exclude = exclude or set()
     cats = [category] if category and category != "karisik" else config.CATEGORY_KEYS
-    diffs = [difficulty] if difficulty and difficulty in config.DIFFICULTIES else config.DIFFICULTIES
+    # argo/18+ tek kovada (kolay) tutulur → zorluk filtresi uygulama
+    if category and category in config.NSFW_CATEGORIES:
+        diffs = config.DIFFICULTIES
+    else:
+        diffs = [difficulty] if difficulty and difficulty in config.DIFFICULTIES else config.DIFFICULTIES
     placeholders_c = ",".join("?" * len(cats))
     placeholders_d = ",".join("?" * len(diffs))
     rows = await db.query(
@@ -101,14 +105,21 @@ async def _question_public(qid: int) -> dict:
     }
 
 
-def _score(correct: bool, elapsed: float, difficulty: str, streak: int) -> int:
+def score_answer(correct: bool, elapsed: float, difficulty: str,
+                 streak_now: int, mult: float = 1.0) -> dict:
+    """Puan dökümü. Hız bonusu baskın: anında doğru ~3x, son saniye ~1x.
+    streak_now: bu doğru dahil üst üste doğru sayısı (1,2,3...).
+    mult: ekstra çarpan (ör. odada son soru 2x)."""
     if not correct:
-        return 0
+        return {"total": 0, "base": 0, "speed": 0, "streak": 0}
+    frac = max(0.0, 1.0 - min(elapsed, config.QUESTION_SECONDS) / config.QUESTION_SECONDS)
     base = 100
-    time_bonus = max(0, int((config.QUESTION_SECONDS - elapsed) / config.QUESTION_SECONDS * 100))
-    streak_bonus = min(streak, 5) * 20
-    mult = config.DIFF_MULT.get(difficulty, 1.0)
-    return int((base + time_bonus + streak_bonus) * mult)
+    speed = round(200 * frac)                     # 0..200 (erken bilene daha çok)
+    streak_bonus = min(max(streak_now - 1, 0), 6) * 30
+    dm = config.DIFF_MULT.get(difficulty, 1.0)
+    total = int(round((base + speed) * dm * mult)) + streak_bonus
+    return {"total": total, "base": int(round(base * dm * mult)),
+            "speed": int(round(speed * dm * mult)), "streak": streak_bonus}
 
 
 async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> dict:
@@ -128,7 +139,8 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
     elapsed = db.now() - (g["issued_at"] or db.now())
     difficulty = q["difficulty"]
     streak = g["streak"] + 1 if is_correct else 0
-    delta = _score(is_correct, elapsed, difficulty, streak - 1 if is_correct else 0)
+    sc = score_answer(is_correct, elapsed, difficulty, streak)
+    delta = sc["total"]
 
     new_score = g["score"] + delta
     new_correct = g["correct"] + (1 if is_correct else 0)
@@ -194,6 +206,7 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
         "correct_index": correct_index,
         "explanation": q["explanation"],
         "score_delta": delta,
+        "breakdown": sc,
         "total_score": new_score,
         "streak": streak,
         "index": next_index,
