@@ -160,7 +160,13 @@ async def zarta_pick(n: int, exclude: set[int] | None = None,
     )
     out = [dict(r) for r in rows if r["id"] not in exclude]
     random.shuffle(out)
-    return out[:n]
+    out = out[:n]
+    if len(out) < n and where:
+        # kategoride yeterli zarta sorusu yoksa karışıktan tamamla
+        have = exclude | {r["id"] for r in out}
+        more = await zarta_pick(n - len(out) + len(have), exclude=None, category=None)
+        out += [r for r in more if r["id"] not in have][: n - len(out)]
+    return out
 
 
 async def zarta_bump(qid: int) -> None:
@@ -642,10 +648,75 @@ async def ingest_scan() -> int:
             log.info("İçe alındı: %s  (+%d soru)", os.path.basename(path), added)
         total += added
     await _ingest_zarta_fakes()
+    await _ingest_zarta_dir()
     return total
 
 
 ZARTA_FAKES_FILE = os.path.join(INGEST_DIR, "zarta", "fakes.json")
+
+
+def _zarta_item_ok(it) -> bool:
+    if not isinstance(it, dict):
+        return False
+    q, a, f = it.get("soru"), it.get("cevap"), it.get("sahte")
+    return (isinstance(q, str) and len(q.strip()) >= 8 and isinstance(a, str)
+            and 0 < len(a.strip()) <= 40 and isinstance(f, list) and len(f) >= 3)
+
+
+async def _ingest_zarta_file(path: str) -> int:
+    """gen/zarta/<kategori>__x.json: [{soru, cevap, sahte:[..], konu}] -> zarta_q."""
+    cat = os.path.basename(path).split("__")[0].split(".")[0]
+    if cat not in config.CATEGORY_BY_KEY:
+        log.warning("zarta dosyası bilinmeyen kategori: %s", path)
+        return 0
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception as e:  # noqa
+        log.warning("zarta dosyası okunamadı %s: %s", path, e)
+        return 0
+    added = 0
+    for it in (data if isinstance(data, list) else []):
+        if not _zarta_item_ok(it):
+            continue
+        q, a = it["soru"].strip(), it["cevap"].strip()
+        h = _hash(q)
+        if await db.query_one("SELECT 1 FROM zarta_q WHERE norm_hash=?", (h,)):
+            continue
+        realn, seen, fakes = _norm(a), set(), []
+        for x in it["sahte"]:
+            s = str(x).strip()[:40]
+            k = _norm(s)
+            if s and k and k != realn and k not in seen:
+                seen.add(k); fakes.append(s)
+        if len(fakes) < 3:
+            continue
+        qid = await db.execute(
+            "INSERT OR IGNORE INTO zarta_q(category,question,answer,norm_hash,created_at,fakes) "
+            "VALUES(?,?,?,?,?,?)",
+            (cat, q, a, h, db.now(), json.dumps(fakes, ensure_ascii=False)))
+        if qid:
+            added += 1
+    return added
+
+
+async def _ingest_zarta_dir() -> None:
+    for path in sorted(glob.glob(os.path.join(INGEST_DIR, "zarta", "*.json"))):
+        if os.path.basename(path) == "fakes.json":
+            continue
+        try:
+            st = os.stat(path)
+        except OSError:
+            continue
+        row = await db.query_one("SELECT mtime, size FROM ingested_files WHERE path=?", (path,))
+        if row and abs(float(row["mtime"]) - st.st_mtime) < 0.5 and int(row["size"]) == st.st_size:
+            continue
+        added = await _ingest_zarta_file(path)
+        await db.execute(
+            "INSERT OR REPLACE INTO ingested_files(path,mtime,size,added,at) VALUES(?,?,?,?,?)",
+            (path, st.st_mtime, st.st_size, added, db.now()))
+        if added:
+            log.info("Zarta içe alındı: %s (+%d soru)", os.path.basename(path), added)
 
 
 async def _ingest_zarta_fakes() -> None:
