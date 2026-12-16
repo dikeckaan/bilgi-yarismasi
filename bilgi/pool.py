@@ -7,10 +7,22 @@ import hashlib
 import logging
 import re
 import struct
+import time
 import unicodedata
 from typing import Optional
 
 from . import config, db, evren
+
+# Yoğun/asılı model başına geçici soğutma: tekrar tekrar 50sn beklemeyelim
+_model_cool: dict[str, float] = {}
+
+
+def _model_ok(m: str) -> bool:
+    return _model_cool.get(m, 0) < time.time()
+
+
+def _cool_model(m: str, secs: int = 120) -> None:
+    _model_cool[m] = time.time() + secs
 
 log = logging.getLogger("bilgi.pool")
 
@@ -95,8 +107,14 @@ def _cos(a: list[float], b: list[float]) -> float:
 
 # ---------------- bellek indeksi ----------------
 async def load_index() -> None:
+    # Bellek için kategori başına yalnızca en yeni DEDUP_INDEX_MAX vektörü yükle.
     rows = await db.query(
-        "SELECT id, category, embedding FROM questions WHERE embedding IS NOT NULL"
+        "SELECT id, category, embedding FROM ("
+        "  SELECT id, category, embedding, "
+        "    ROW_NUMBER() OVER (PARTITION BY category ORDER BY id DESC) rn "
+        "  FROM questions WHERE embedding IS NOT NULL"
+        ") WHERE rn <= ?",
+        (config.DEDUP_INDEX_MAX,),
     )
     idx: dict[str, list[tuple[int, list[float]]]] = {}
     for r in rows:
@@ -105,6 +123,13 @@ async def load_index() -> None:
         _emb_index.clear()
         _emb_index.update(idx)
     log.info("Dedup indeksi yüklendi: %d soru", sum(len(v) for v in idx.values()))
+
+
+async def produced_last_24h() -> int:
+    row = await db.query_one(
+        "SELECT COUNT(*) n FROM questions WHERE created_at >= ?", (db.now() - 86400,)
+    )
+    return int(row["n"]) if row else 0
 
 
 def _too_similar(category: str, vec: list[float]) -> bool:
@@ -184,7 +209,9 @@ def _gen_prompt(category: str, difficulty: str, n: int, avoid: list[str]) -> tup
         "açıklama 1-2 cümle, doğru cevabı gerekçelendirsin. Şıkların sırası karışık olsun "
         "(doğru şık hep aynı yerde olmasın). ÖNEMLİ: sorular EĞLENCELİ ve ADİL olmalı; "
         "ezbere dayalı aşırı spesifik tarih/sayı/isim ayrıntılarından, çok niş ve akademik "
-        "konulardan kaçın; sıradan bir ekip arkadaşının keyifle oynayabileceği düzeyde tut."
+        "konulardan kaçın; sıradan bir ekip arkadaşının keyifle oynayabileceği düzeyde tut. "
+        "ÖNCELİK EĞLENCE: 'zor' bile olsa bunaltıcı değil, merak uyandıran ve keyifli olsun; "
+        "insanların 'aa bunu biliyorum' ya da 'ha evet mantıklı' diyeceği türden sorular hedefle."
     )
     avoid_block = ""
     if avoid:
@@ -249,14 +276,14 @@ async def _verify(item: dict, category: str) -> Optional[int]:
         "net: soru belirsizlik içermiyor mu?"
     )
     try:
-        res, _ = await evren.chat_json(
+        res, _ = await asyncio.wait_for(evren.chat_json(
             config.VERIFY_MODEL,
             "Sen titiz bir bilgi yarışması denetçisisin. Sadece JSON dön.",
             user, VERIFY_SCHEMA, temperature=0.0, max_tokens=512,
-        )
+        ), timeout=40)
     except Exception as e:  # noqa
         log.debug("verify hata: %s", e)
-        return item["dogru"]  # doğrulayıcı çökerse orijinali kabul et
+        return item["dogru"]  # doğrulayıcı çökerse/yoğunsa orijinali kabul et
     if not (res.get("dogru_mu") and res.get("tek_cevap") and res.get("net")):
         return None
     di = res.get("dogru_indeks")
@@ -277,19 +304,31 @@ async def generate(category: str, difficulty: str, n: int) -> int:
         maxtok = 4096
     avoid = await _existing_stems(category, difficulty)
     system, user = _gen_prompt(category, difficulty, n, avoid)
+    # birincil model yoğunsa (429/zaman aşımı) çalışan hızlı modele düş
+    models = [model]
+    if not nsfw and config.FALLBACK_MODEL not in models:
+        models.append(config.FALLBACK_MODEL)
+    # soğutmadaki modelleri atla (hepsi soğutmadaysa yine de yedeği dene)
+    usable = [m for m in models if _model_ok(m)] or [models[-1]]
+    res = used = None
     async with _gen_sem:
-        try:
-            coro = evren.chat_json(
-                model, system, user, QUESTION_SCHEMA,
-                temperature=0.9, max_tokens=maxtok,
-                # refuseless json_schema'da takılıyor → json_object kullan
-                schema_mode="json_object" if nsfw else "json_schema",
-            )
-            # argo çağrısı yavaş; sınırla ki işçiyi dondurmasın
-            res, used = await (asyncio.wait_for(coro, timeout=110) if nsfw else coro)
-        except Exception as e:  # noqa
-            log.warning("üretim hata %s/%s: %s", category, difficulty, e)
-            return 0
+        for m in usable:
+            try:
+                coro = evren.chat_json(
+                    m, system, user, QUESTION_SCHEMA,
+                    temperature=0.9, max_tokens=maxtok,
+                    # refuseless json_schema'da takılıyor → json_object kullan
+                    schema_mode="json_object" if nsfw else "json_schema",
+                )
+                # hiçbir model işçiyi dondurmasın: her çağrıya sert zaman sınırı
+                res, used = await asyncio.wait_for(coro, timeout=110 if nsfw else 70)
+                break
+            except Exception as e:  # noqa
+                log.warning("üretim hata %s/%s (%s): %s", category, difficulty, m, e)
+                _cool_model(m)  # bu modeli bir süre atla
+                res = None
+    if res is None:
+        return 0
 
     items = [it for it in _extract_items(res) if _valid_item(it)]
     if not items:
@@ -331,7 +370,10 @@ async def generate(category: str, difficulty: str, n: int) -> int:
         )
         if qid and vec is not None:
             async with _index_lock:
-                _emb_index.setdefault(category, []).append((qid, vec))
+                lst = _emb_index.setdefault(category, [])
+                lst.append((qid, vec))
+                if len(lst) > config.DEDUP_INDEX_MAX:  # belleği sınırla
+                    del lst[: len(lst) - config.DEDUP_INDEX_MAX]
         if qid:
             added += 1
     if added:
@@ -362,56 +404,77 @@ def wake() -> None:
     _wake.set()
 
 
+async def _gen_cycle(nsfw_only: bool, k: int) -> int:
+    """Bir üretim turu: eksik kovalara birer parti üretir.
+    Dönüş: eklenen soru sayısı; -1 = iş yok / günlük bütçe dolu.
+    nsfw_only argo'yu normal kategorilerden ayırır (argo yavaş)."""
+    import random as _r
+    produced = await produced_last_24h()
+    if produced >= config.DAILY_BUDGET:
+        return -1
+    cnt = await counts()
+    jobs = []
+    n_diffs = len(config.DIFFICULTIES)
+    for cat in config.CATEGORY_KEYS:
+        is_nsfw = cat in config.NSFW_CATEGORIES
+        if is_nsfw != nsfw_only:
+            continue
+        if sum(cnt.get(cat, {}).values()) >= config.CATEGORY_TARGET:
+            continue
+        diffs = ["kolay"] if is_nsfw else config.DIFFICULTIES
+        cap = config.CATEGORY_TARGET if is_nsfw else (config.CATEGORY_TARGET // n_diffs)
+        for diff in diffs:
+            if cnt.get(cat, {}).get(diff, 0) < cap:
+                jobs.append((cat, diff))
+    if not jobs:
+        return -1
+    _r.shuffle(jobs)
+    jobs.sort(key=lambda cd: cnt.get(cd[0], {}).get(cd[1], 0))  # en boş önce
+    sel = jobs[:k]
+    res = await asyncio.gather(
+        *[generate(c, d, config.GEN_BATCH) for c, d in sel],
+        return_exceptions=True,
+    )
+    added = 0
+    for cd, e in zip(sel, res):
+        if isinstance(e, Exception):
+            log.warning("üretim %s hata: %r", cd, e)
+        elif isinstance(e, int):
+            added += e
+    return added
+
+
 async def _worker() -> None:
-    log.info("Havuz işçisi başladı")
+    """Normal kategoriler: hızlı ama hesap yoğunsa geri çekilir."""
+    log.info("Havuz işçisi başladı (hedef %d/kategori, günlük %d)",
+             config.CATEGORY_TARGET, config.DAILY_BUDGET)
     while True:
         try:
-            cnt = await counts()
-            jobs = []
-            for cat in config.CATEGORY_KEYS:
-                # argo tek kovada toplanır (zorluk ayrımı yok), yavaş olduğu için
-                nsfw = cat in config.NSFW_CATEGORIES
-                diffs = ["kolay"] if nsfw else config.DIFFICULTIES
-                cap = config.NSFW_TARGET if nsfw else config.HIGH_WATER
-                for diff in diffs:
-                    have = cnt.get(cat, {}).get(diff, 0)
-                    if have < cap:
-                        jobs.append((cat, diff))
-            # önce argo/18+ kovaları (öncelikli), sonra en boş kovalar; eşitlikte karışık
-            import random as _r
-            _r.shuffle(jobs)
-
-            def _prio(cd):
-                c, d = cd
-                have = cnt.get(c, {}).get(d, 0)
-                nsfw = c in config.NSFW_CATEGORIES
-                return (0 if nsfw else 1, have)
-            jobs.sort(key=_prio)
-            # her döngüde yalnızca birkaç kovaya BİRER parti üret → adil rotasyon
-            if jobs:
-                res = await asyncio.gather(
-                    *[generate(c, d, config.GEN_BATCH) for c, d in jobs[:4]],
-                    return_exceptions=True,
-                )
-                for cd, e in zip(jobs[:4], res):
-                    if isinstance(e, Exception):
-                        log.warning("üretim %s hata: %r", cd, e)
-            # kovalar hâlâ eksikse hemen devam et (bekleme)
-            if any(cnt.get(c, {}).get(d, 0) < config.LOW_WATER for c, d in jobs[:4]):
-                continue
+            added = await _gen_cycle(nsfw_only=False, k=4)
         except Exception as e:  # noqa
             log.exception("işçi hatası: %s", e)
+            added = 0
+        # üretim: hızlı dön; 0 (yoğunluk): nazikçe bekle; -1 (iş yok/bütçe): uzun bekle
+        await asyncio.sleep(10 if added > 0 else (60 if added == 0 else 300))
+
+
+async def _nsfw_worker() -> None:
+    """Argo: ayrı, yavaş; tek tek üretir, ana işçiyi etkilemez."""
+    log.info("Argo işçisi başladı")
+    while True:
         try:
-            await asyncio.wait_for(_wake.wait(), timeout=30)
-        except asyncio.TimeoutError:
-            pass
-        _wake.clear()
+            added = await _gen_cycle(nsfw_only=True, k=1)
+        except Exception as e:  # noqa
+            log.exception("argo işçi hatası: %s", e)
+            added = 0
+        await asyncio.sleep(20 if added > 0 else (90 if added == 0 else 600))
 
 
 async def start_worker() -> None:
     global _worker_task
     await load_index()
     _worker_task = asyncio.create_task(_worker())
+    asyncio.create_task(_nsfw_worker())
 
 
 async def seed_initial() -> None:

@@ -58,6 +58,11 @@ GEN_BATCH = int(os.getenv("GEN_BATCH", "6"))     # tek çağrıda istenen soru s
 GEN_CONCURRENCY = int(os.getenv("GEN_CONCURRENCY", "2"))
 DEDUP_THRESHOLD = float(os.getenv("DEDUP_THRESHOLD", "0.86"))
 FLAG_QUARANTINE = int(os.getenv("FLAG_QUARANTINE", "3"))  # kaç şikayette karantina
+# Büyük hedef: her kategoride CATEGORY_TARGET soru; günde DAILY_BUDGET üretim.
+CATEGORY_TARGET = int(os.getenv("CATEGORY_TARGET", "10000"))
+DAILY_BUDGET = int(os.getenv("DAILY_BUDGET", "500"))
+# Bellek sınırı: dedup için kategori başına en fazla bu kadar vektör tutulur.
+DEDUP_INDEX_MAX = int(os.getenv("DEDUP_INDEX_MAX", "1500"))
 
 # --- Oyun ---
 QUIZ_LEN = int(os.getenv("QUIZ_LEN", "10"))
@@ -84,6 +89,8 @@ CATEGORIES = [
 # 18+ / küfürlü kategori: evren-refuseless ile üretilir, doğrulayıcı atlanır.
 NSFW_CATEGORIES = {"argo"}
 REFUSELESS_MODEL = os.getenv("REFUSELESS_MODEL", "evren-refuseless")
+# Premium model yoğunsa (429/zaman aşımı) düşülecek hızlı/çalışan model
+FALLBACK_MODEL = os.getenv("FALLBACK_MODEL", "qwen3.8-flash-next")
 NSFW_TARGET = int(os.getenv("NSFW_TARGET", "15"))   # argo yavaş; havuzu küçük tut
 CATEGORY_KEYS = [c["key"] for c in CATEGORIES]
 CATEGORY_BY_KEY = {c["key"]: c for c in CATEGORIES}

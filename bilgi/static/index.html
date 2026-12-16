@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b1020">
+<meta name="theme-color" content="#0c1322">
 <title>EVREN Bilgi Yarışması</title>
 <meta name="description" content="Ekip arkadaşlarınla oynayabileceğin, yapay zekâ destekli bilgi yarışması.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
 <link rel="stylesheet" href="/styles.css?v=__V__">
 </head>
@@ -22,7 +23,7 @@
     <div id="login-step-username" class="col hidden" style="gap:12px">
       <input id="login-username" class="field" type="text" autocomplete="nickname" placeholder="kullanıcı adın" maxlength="24">
       <input id="login-pin" class="field hidden" inputmode="numeric" maxlength="8" placeholder="PIN (isteğe bağlı)" style="letter-spacing:6px;font-weight:700;text-align:center">
-      <button id="login-username-btn" class="btn primary block">Gir →</button>
+      <button id="login-username-btn" class="btn primary block">Oyuna gir</button>
       <button id="login-pin-toggle" class="btn ghost sm">🔒 İsmimi PIN ile koru</button>
     </div>
     <div id="login-step-email" class="col hidden" style="gap:12px">
@@ -33,7 +34,7 @@
       <p class="small muted" style="margin:0">Kodu <b id="login-email-echo"></b> adresine gönderdik.</p>
       <input id="login-code" class="field code-field" inputmode="numeric" maxlength="6" placeholder="••••••">
       <button id="login-verify" class="btn primary block">Giriş yap</button>
-      <button id="login-back" class="btn ghost sm">← e-postayı değiştir</button>
+      <button id="login-back" class="btn ghost sm">E-postayı değiştir</button>
     </div>
     <div id="login-err" class="err hidden"></div>
   </div>

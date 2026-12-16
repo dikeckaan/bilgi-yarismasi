@@ -64,7 +64,7 @@ async function doUsername(){
     if(d.ok){ localStorage.setItem('bilgi_token',d.token); S.user=d.user; S.meUid=d.user.id; showLoginErr(''); enterApp(); }
     else { showLoginErr(d.error||'Hata'); if(d.need_pin){ $('#login-pin').classList.remove('hidden'); $('#login-pin').focus(); $('#login-pin-toggle').textContent='🔓 PIN olmadan gir'; } }
   }catch(e){ showLoginErr('Sunucuya ulaşılamadı.'); }
-  b.disabled=false; b.textContent='Gir →';
+  b.disabled=false; b.textContent='Oyuna gir';
 }
 $('#login-username-btn').onclick=doUsername;
 $('#login-username').addEventListener('keyup',e=>{ if(e.key==='Enter') doUsername(); });
@@ -123,7 +123,7 @@ async function renderHome(){
   const two=el('div','two');
   // kategoriler
   const left=el('div');
-  left.innerHTML=`<div class="sec-h"><h3>Kategoriler</h3><span class="muted small">bir kategoriye dokun → hızlı oyun</span></div>`;
+  left.innerHTML=`<div class="sec-h"><h3>Kategoriler</h3><span class="muted small">bir kategoriye dokun, hemen başla</span></div>`;
   const grid=el('div','grid-cat');
   S.cats.forEach(c=>{
     const card=el('div','cat');
@@ -170,7 +170,7 @@ function renderSetup(){
   const v=$('#view');
   const cat=S.cats.find(c=>c.key===S.setup.cat);
   const card=el('div','card'); card.style.maxWidth='640px'; card.style.margin='26px auto';
-  card.innerHTML=`<button class="btn ghost sm" onclick="go('home')">← geri</button>
+  card.innerHTML=`<button class="btn ghost sm" onclick="go('home')">Geri</button>
     <h2 style="margin:12px 0 2px">${cat?cat.icon+' '+esc(cat.name):'🎲 Karışık'}</h2>
     <div class="muted">Zorluk seç ve başla.</div>
     <div class="diffs" id="diffs">
@@ -179,7 +179,7 @@ function renderSetup(){
       <div class="diff" data-d="zor">🔴 Zor<small>uzman</small></div>
       <div class="diff" data-d="adaptif">🎯 Adaptif<small>uyarlanır</small></div>
     </div>
-    <button class="btn primary block" id="start-btn" style="margin-top:18px">Başla →</button>`;
+    <button class="btn primary block" id="start-btn" style="margin-top:18px">Başla</button>`;
   v.appendChild(card);
   const set=()=>card.querySelectorAll('.diff').forEach(d=>d.classList.toggle('active',d.dataset.d===S.setup.diff));
   card.querySelectorAll('.diff').forEach(d=>d.onclick=()=>{S.setup.diff=d.dataset.d;set();});
@@ -212,9 +212,9 @@ function renderQuiz(){
   const dots=Array.from({length:total},(_,i)=>`<span class="dot" data-i="${i}"></span>`).join('');
   wrap.innerHTML=`
     <div class="q-top">
-      <div class="ring" id="ring"><svg width="62" height="62"><circle cx="31" cy="31" r="27" stroke="var(--line2)" stroke-width="6" fill="none"/>
+      <div class="ring" id="ring"><svg width="62" height="62"><circle cx="31" cy="31" r="27" stroke="#273458" stroke-width="6" fill="none"/>
         <circle id="ring-p" cx="31" cy="31" r="27" stroke="url(#g1)" stroke-width="6" fill="none" stroke-linecap="round"/>
-        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffcf4a"/><stop offset="1" stop-color="#ff9d2e"/></linearGradient></defs></svg>
         <div class="num" id="ring-num">${g.question.seconds}</div></div>
       <div style="flex:1"><div class="dots" id="dots">${dots}</div>
         <div class="row small muted" style="margin-top:8px"><span id="q-idx">Soru ${(g.index||0)+1}/${total}</span>
@@ -276,7 +276,7 @@ async function submitAnswer(choice,btn){
   foot.innerHTML=`<div class="scorefx ${d.correct?'good':''}">${d.correct?'+'+d.score_delta:'+0'}</div>${spdHtml}${streakHtml}
     <span class="spacer"></span>
     <button class="btn ghost sm" id="flag-btn" title="Hatalı soru bildir">⚠︎</button>
-    <button class="btn primary" id="next-btn">${d.finished?'Bitir ✓':'Devam →'}</button>`;
+    <button class="btn primary" id="next-btn">${d.finished?'Bitir':'Devam'}</button>`;
   const ex=el('div','expl'); ex.innerHTML=`<b>${d.correct?'Doğru! ':'Doğru cevap: '+String.fromCharCode(65+d.correct_index)+'. '}</b>${esc(d.explanation||'')}`;
   $('#qcard').appendChild(ex);
   $('#flag-btn').onclick=async(e)=>{ e.target.disabled=true; await api('/api/quiz/flag',{question_id:g.question.id}); toast('Bildirildi, teşekkürler 🙏'); };
@@ -314,7 +314,7 @@ function renderResult(){
 async function renderLeaderboard(which){
   const v=$('#view');
   const c=el('div','card'); c.style.maxWidth='640px'; c.style.margin='24px auto';
-  c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">← geri</button>
+  c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">Geri</button>
     <h2 style="margin:12px 0 14px">🏆 Lider Tablosu</h2>
     <div class="tabs" id="tabs"><div class="tab" data-t="all">Tüm zamanlar</div><div class="tab" data-t="week">Bu hafta</div><div class="tab" data-t="daily">Günün</div></div>
     <div id="lb-list" style="margin-top:14px"></div>`;
@@ -339,7 +339,7 @@ async function renderProfile(){
   const me=await api('/api/me'); S.me=me;
   const v=$('#view'); const c=el('div','card'); c.style.maxWidth='640px'; c.style.margin='24px auto';
   const cats=Object.values(me.categories||{}).sort((a,b)=>b.accuracy-a.accuracy);
-  c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">← geri</button>
+  c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">Geri</button>
     <div class="row" style="margin-top:14px;gap:14px">
       <div class="avatar-btn" id="pf-av" style="width:64px;height:64px;font-size:34px;border-radius:18px">${me.avatar}</div>
       <div style="flex:1"><input class="field" id="pf-nick" value="${esc(me.nickname)}" style="text-align:left;font-weight:700"></div>
@@ -370,7 +370,7 @@ async function renderProfile(){
 /* ===== ROOMS (lobby / join) ===== */
 function renderRooms(){
   const v=$('#view'); const c=el('div','card'); c.style.maxWidth='560px'; c.style.margin='26px auto';
-  c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">← geri</button>
+  c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">Geri</button>
     <h2 style="margin:12px 0 4px">👥 Çok Oyunculu</h2>
     <div class="muted">Bir oda kur ve kodu ekip arkadaşlarınla paylaş ya da koda katıl.</div>
     <div class="sec-h"><h3>Oda kur</h3></div>
@@ -378,7 +378,7 @@ function renderRooms(){
       <select class="field" id="r-cat" style="flex:1;text-align:left"></select>
       <select class="field" id="r-diff" style="width:130px;text-align:left"></select>
     </div>
-    <button class="btn primary block" id="r-create" style="margin-top:12px">Oda Kur →</button>
+    <button class="btn primary block" id="r-create" style="margin-top:12px">Oda kur</button>
     <div class="sec-h"><h3>Odaya katıl</h3></div>
     <div class="row" style="gap:10px"><input class="field" id="r-code" placeholder="ODA KODU" maxlength="4" style="text-transform:uppercase;letter-spacing:6px;font-weight:800">
       <button class="btn block" id="r-join" style="flex:0 0 120px">Katıl</button></div>`;
@@ -421,7 +421,7 @@ function handleRoom(m){
 function paintLobby(m){
   const r=$('#room'); const amHost=(m.host===S.meUid);
   r.innerHTML=`<div class="card" style="text-align:center">
-    <button class="btn ghost sm" style="float:left" onclick="go('rooms')">← çık</button>
+    <button class="btn ghost sm" style="float:left" onclick="go('rooms')">Çık</button>
     <div class="muted" style="margin-top:4px">Oda kodu</div>
     <div class="room-code">${m.code}</div>
     <div class="muted small">Linki paylaş; tıklayan direkt bu odaya katılır</div>
@@ -452,9 +452,9 @@ function paintRoomQuestion(m){
   const dbl=m.double?`<div class="dbl-banner">🔥 SON SORU — ÇİFT PUAN!</div>`:'';
   const myScore=(m.standings||[]).find(s=>s.uid===S.meUid);
   r.innerHTML=`${dbl}
-    <div class="q-top"><div class="ring" id="ring"><svg width="62" height="62"><circle cx="31" cy="31" r="27" stroke="var(--line2)" stroke-width="6" fill="none"/>
+    <div class="q-top"><div class="ring" id="ring"><svg width="62" height="62"><circle cx="31" cy="31" r="27" stroke="#273458" stroke-width="6" fill="none"/>
       <circle id="ring-p" cx="31" cy="31" r="27" stroke="url(#g1)" stroke-width="6" fill="none" stroke-linecap="round"/>
-      <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+      <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffcf4a"/><stop offset="1" stop-color="#ff9d2e"/></linearGradient></defs></svg>
       <div class="num" id="ring-num">${m.seconds}</div></div>
       <div style="flex:1"><div class="row small muted"><span>Soru ${m.index+1}/${m.total}</span>${myScore?`<span class="spacer"></span><span class="scorefx">${myScore.score.toLocaleString('tr-TR')}</span>`:'<span class="spacer"></span>'}<span id="ans-count" class="muted" style="margin-left:10px">0/0</span></div>
       <div class="q-cat" style="margin-top:8px">${q.category_icon} ${esc(q.category_name)} · ${q.difficulty}</div></div></div>

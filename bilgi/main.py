@@ -181,7 +181,16 @@ async def categories():
 async def pool_stats():
     cnt = await pool.counts()
     total = sum(sum(d.values()) for d in cnt.values())
-    return {"total": total, "by_bucket": cnt}
+    produced = await pool.produced_last_24h()
+    per_cat = {c["key"]: sum(cnt.get(c["key"], {}).values()) for c in config.CATEGORIES}
+    return {
+        "total": total,
+        "by_bucket": cnt,
+        "per_category": per_cat,
+        "category_target": config.CATEGORY_TARGET,
+        "daily_budget": config.DAILY_BUDGET,
+        "produced_24h": produced,
+    }
 
 
 # ----------------- solo oyun -----------------
