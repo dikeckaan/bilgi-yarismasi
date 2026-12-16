@@ -311,7 +311,7 @@ class RoomManager:
 
     async def _prepare_questions(self, room: Room) -> list[int]:
         cats = ([room.category] if room.category and room.category != "karisik"
-                else config.CATEGORY_KEYS)
+                else config.SAFE_CATEGORY_KEYS)
         diffs = ([room.difficulty] if room.difficulty in config.DIFFICULTIES
                  else config.DIFFICULTIES)
         pc = ",".join("?" * len(cats))

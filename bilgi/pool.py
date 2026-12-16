@@ -152,8 +152,12 @@ async def zarta_count() -> int:
 async def zarta_pick(n: int, exclude: set[int] | None = None,
                      category: Optional[str] = None) -> list[dict]:
     exclude = exclude or set()
-    where = "" if not category or category == "karisik" else "WHERE category=?"
-    params: tuple = () if not where else (category,)
+    if not category or category == "karisik":
+        safe = config.SAFE_CATEGORY_KEYS
+        where, params = f"WHERE category IN ({','.join('?' * len(safe))})", tuple(safe)
+        category = None
+    else:
+        where, params = "WHERE category=?", (category,)
     rows = await db.query(
         f"SELECT id, category, question, answer, fakes FROM zarta_q {where} "
         f"ORDER BY times_served ASC, RANDOM() LIMIT 60", params,
@@ -161,7 +165,7 @@ async def zarta_pick(n: int, exclude: set[int] | None = None,
     out = [dict(r) for r in rows if r["id"] not in exclude]
     random.shuffle(out)
     out = out[:n]
-    if len(out) < n and where:
+    if len(out) < n and category:
         # kategoride yeterli zarta sorusu yoksa karışıktan tamamla
         have = exclude | {r["id"] for r in out}
         more = await zarta_pick(n - len(out) + len(have), exclude=None, category=None)

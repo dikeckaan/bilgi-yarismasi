@@ -109,6 +109,8 @@ REFUSELESS_MODEL = os.getenv("REFUSELESS_MODEL", "evren-refuseless")
 FALLBACK_MODEL = os.getenv("FALLBACK_MODEL", "qwen3.8-flash-next")
 NSFW_TARGET = int(os.getenv("NSFW_TARGET", "15"))   # argo yavaş; havuzu küçük tut
 CATEGORY_KEYS = [c["key"] for c in CATEGORIES]
+# "karışık" modlar yalnız bunlardan seçer: 18+ kategori sadece açıkça seçilince gelir
+SAFE_CATEGORY_KEYS = [k for k in CATEGORY_KEYS if k not in NSFW_CATEGORIES]
 CATEGORY_BY_KEY = {c["key"]: c for c in CATEGORIES}
 DIFFICULTIES = ["kolay", "orta", "zor"]
 DIFF_MULT = {"kolay": 1.0, "orta": 1.5, "zor": 2.0}
