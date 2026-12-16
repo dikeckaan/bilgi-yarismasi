@@ -117,7 +117,7 @@ class RoomManager:
     def create(self, host_uid: int, category, difficulty, count, mode="klasik") -> Room:
         code = self._new_code()
         room = Room(code=code, host_uid=host_uid, category=category,
-                    difficulty=difficulty, count=count or config.QUIZ_LEN, mode=mode)
+                    difficulty=difficulty, count=config.pick_count(count), mode=mode)
         self.rooms[code] = room
         pool.wake()
         return room
@@ -454,7 +454,7 @@ class RoomManager:
         try:
             await self.broadcast(room, {"type": "starting", "in": 3})
             await asyncio.sleep(3)
-            picks = await pool.zarta_pick(config.ZARTA_ROUNDS, category=room.category)
+            picks = await pool.zarta_pick(room.count, category=room.category)
             if not picks:
                 room.state = "lobby"
                 await self.broadcast(room, {"type": "error",

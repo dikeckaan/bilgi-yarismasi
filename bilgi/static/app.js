@@ -170,6 +170,17 @@ function lbRow(r){
 }
 
 /* ===== SETUP ===== */
+/* soru/tur sayısı seçici (sunucu da yalnız bu değerleri kabul eder) */
+const COUNTS=[1,5,7,14,21], COUNT_DEF=7;
+function countPicker(id,sel,label){
+  return `<div class="count-pick" id="${id}"><div class="cp-l">${label}</div><div class="cp-row">${
+    COUNTS.map(n=>`<button type="button" class="cp${n===sel?' active':''}" data-n="${n}">${n}</button>`).join('')}</div></div>`;
+}
+function bindCount(id,onPick){
+  const box=$('#'+id); box.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{
+    box.querySelectorAll('.cp').forEach(x=>x.classList.toggle('active',x===b)); onPick(+b.dataset.n); });
+}
+
 function renderSetup(){
   const v=$('#view');
   const cat=S.cats.find(c=>c.key===S.setup.cat);
@@ -183,14 +194,16 @@ function renderSetup(){
       <div class="diff" data-d="zor">🔴 Zor<small>uzman</small></div>
       <div class="diff" data-d="adaptif">🎯 Adaptif<small>uyarlanır</small></div>
     </div>
+    ${countPicker('s-count',S.setup.count||S.lastCount||COUNT_DEF,'Kaç soru?')}
     <button class="btn primary block" id="start-btn" style="margin-top:18px">Başla</button>`;
   v.appendChild(card);
+  S.setup.count=S.setup.count||S.lastCount||COUNT_DEF; bindCount('s-count',n=>{S.setup.count=n;S.lastCount=n;});
   const set=()=>card.querySelectorAll('.diff').forEach(d=>d.classList.toggle('active',d.dataset.d===S.setup.diff));
   card.querySelectorAll('.diff').forEach(d=>d.onclick=()=>{S.setup.diff=d.dataset.d;set();});
   set();
   $('#start-btn').onclick=()=>{
     const diff=S.setup.diff;
-    startGame({mode: diff==='adaptif'?'adaptif':'solo', category:S.setup.cat, difficulty:diff});
+    startGame({mode: diff==='adaptif'?'adaptif':'solo', category:S.setup.cat, difficulty:diff, count:S.setup.count});
   };
 }
 
@@ -407,6 +420,7 @@ function renderRooms(){
       <select class="field" id="r-cat" style="flex:1;text-align:left"></select>
       <select class="field" id="r-diff" style="width:130px;text-align:left"></select>
     </div>
+    ${countPicker('r-count',S._roomCount||COUNT_DEF,'Kaç soru?')}
     <button class="btn primary block" id="r-create" style="margin-top:12px">Oda kur</button>
     <div class="sec-h"><h3>Odaya katıl</h3></div>
     <div class="row" style="gap:10px"><input class="field" id="r-code" placeholder="ODA KODU" maxlength="10" autocapitalize="characters" style="text-transform:uppercase;letter-spacing:3px;font-weight:800">
@@ -416,9 +430,11 @@ function renderRooms(){
   $('#r-diff').innerHTML='<option value="kolay">Kolay</option><option value="orta">Orta</option><option value="zor">Zor</option><option value="karisik">Karışık</option>';
   let roomMode=S._roomMode||'klasik';
   const applyMode=()=>{ c.querySelectorAll('.z-mode').forEach(b=>b.classList.toggle('active',b.dataset.mode===roomMode));
-    $('#r-diff').style.display=roomMode==='zarta'?'none':''; };
+    $('#r-diff').style.display=roomMode==='zarta'?'none':'';
+    $('#r-count .cp-l').textContent=roomMode==='zarta'?'Kaç tur?':'Kaç soru?'; };
+  S._roomCount=S._roomCount||COUNT_DEF; bindCount('r-count',n=>S._roomCount=n);
   c.querySelectorAll('.z-mode').forEach(b=>b.onclick=()=>{ roomMode=b.dataset.mode; applyMode(); }); applyMode();
-  $('#r-create').onclick=async()=>{ const d=await api('/api/room/create',{category:$('#r-cat').value,difficulty:$('#r-diff').value,count:10,mode:roomMode});
+  $('#r-create').onclick=async()=>{ const d=await api('/api/room/create',{category:$('#r-cat').value,difficulty:$('#r-diff').value,count:S._roomCount,mode:roomMode});
     if(d.ok) go('room',{code:d.code}); else toast('Oda kurulamadı'); };
   $('#r-join').onclick=()=>{ const code=$('#r-code').value.trim().toUpperCase(); if(code.length>=3) go('room',{code}); };
 }
@@ -583,7 +599,7 @@ function paintLobby(m){
   const r=$('#room'); const amHost=(m.host===S.meUid);
   r.innerHTML=`<div class="card" style="text-align:center">
     <button class="btn ghost sm" style="float:left" onclick="go('rooms')">Çık</button>
-    <div class="z-modebadge">${m.mode==='zarta'?'🤡 Zarta — Blöf Modu':'🎯 Klasik Yarışma'}</div>
+    <div class="z-modebadge">${m.mode==='zarta'?'🤡 Zarta — Blöf Modu':'🎯 Klasik Yarışma'} · ${m.count} ${m.mode==='zarta'?'tur':'soru'}</div>
     <div class="muted" style="margin-top:4px">Oda kodu</div>
     <div class="room-code">${m.code}</div>
     <div class="muted small">${m.mode==='zarta'?'Blöf için en az 2-3 kişi daha eğlenceli':'Linki paylaş; tıklayan direkt bu odaya katılır'}</div>

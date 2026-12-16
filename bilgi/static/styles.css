@@ -445,3 +445,12 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:90}
 .install-card>div{flex:1;min-width:0}
 .install-card b{color:var(--gold-2)}
 .install-card .muted{font-size:13px;margin-top:3px;line-height:1.45}
+
+/* ===== Soru/tur sayısı seçici ===== */
+.count-pick{margin-top:16px}
+.count-pick .cp-l{font-size:13px;font-weight:700;color:var(--dim);margin-bottom:8px}
+.cp-row{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.cp{font:800 18px/1 'Space Grotesk',system-ui,sans-serif;color:var(--tx);padding:12px 0;border-radius:12px;
+  background:rgba(10,37,80,.6);border:1px solid var(--line);cursor:pointer;transition:.14s;min-width:0}
+.cp:hover{border-color:var(--line-2)}
+.cp.active{color:#1a1200;background:var(--goldgrad);border-color:var(--gold);box-shadow:0 0 0 3px rgba(245,200,75,.22)}

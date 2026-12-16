@@ -67,11 +67,25 @@ DAILY_BUDGET = int(os.getenv("DAILY_BUDGET", "8000"))
 DEDUP_INDEX_MAX = int(os.getenv("DEDUP_INDEX_MAX", "1500"))
 
 # --- Oyun ---
-QUIZ_LEN = int(os.getenv("QUIZ_LEN", "10"))
+QUIZ_LEN = int(os.getenv("QUIZ_LEN", "10"))   # günlük yarışma (herkese aynı set)
+# Oyuncunun seçebileceği soru/tur sayıları (tek kişilik, klasik oda, Zarta)
+COUNT_CHOICES = [1, 5, 7, 14, 21]
+COUNT_DEFAULT = 7
+
+
+def pick_count(n) -> int:
+    """İstemciden gelen sayıyı izinli seçeneklere sabitler."""
+    try:
+        n = int(n)
+    except (TypeError, ValueError):
+        return COUNT_DEFAULT
+    return n if n in COUNT_CHOICES else COUNT_DEFAULT
+
+
 QUESTION_SECONDS = int(os.getenv("QUESTION_SECONDS", "60"))
 
 # --- Zarta (blöf) modu ---
-ZARTA_ROUNDS = int(os.getenv("ZARTA_ROUNDS", "6"))          # tur sayısı (oda count'u ezer)
+ZARTA_ROUNDS = int(os.getenv("ZARTA_ROUNDS", "6"))          # eski sabit; artık oda count'u kullanılır
 ZARTA_WRITE_SECONDS = int(os.getenv("ZARTA_WRITE_SECONDS", "40"))   # sahte cevap yazma
 ZARTA_VOTE_SECONDS = int(os.getenv("ZARTA_VOTE_SECONDS", "28"))     # oylama
 ZARTA_PTS_TRUTH = int(os.getenv("ZARTA_PTS_TRUTH", "1000"))         # gerçeği bulmak

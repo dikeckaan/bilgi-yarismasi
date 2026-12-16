@@ -117,6 +117,11 @@ def _connect() -> sqlite3.Connection:
     if "fakes" not in zcols:
         conn.execute("ALTER TABLE zarta_q ADD COLUMN fakes TEXT")
         conn.commit()
+    # göç: oyuncunun seçtiği soru sayısı (adaptif modda sabit dizi olmadığı için gerekli)
+    gcols = {r[1] for r in conn.execute("PRAGMA table_info(games)").fetchall()}
+    if "total" not in gcols:
+        conn.execute("ALTER TABLE games ADD COLUMN total INTEGER")
+        conn.commit()
     return conn
 
 
