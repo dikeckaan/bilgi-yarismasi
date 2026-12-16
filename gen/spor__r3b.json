@@ -1,0 +1,2667 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "1970'lerin başında Avrupa Şampiyon Kulüpler Kupası'nı art arda üç kez kazanan Hollanda kulübü hangisidir?",
+  "secenekler": [
+   "Ajax",
+   "PSV",
+   "AZ Alkmaar",
+   "Feyenoord"
+  ],
+  "dogru": 0,
+  "aciklama": "Cruyff'lu Ajax 1971, 1972 ve 1973'te üst üste Avrupa şampiyonu oldu.",
+  "konu": "Avrupa kupaları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Şehir sokaklarında yapılan, F1'in en prestijli yarışlarından biri sayılan Grand Prix hangisidir?",
+  "secenekler": [
+   "Monako Grand Prix'si",
+   "İtalya Grand Prix'si",
+   "Japonya Grand Prix'si",
+   "Belçika Grand Prix'si"
+  ],
+  "dogru": 0,
+  "aciklama": "Monte Carlo sokaklarında yapılan Monako GP, takvimin en prestijli yarışlarındandır.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Futbolda oyun durdurulduğunda hakemin topu yere bırakarak oyunu başlatmasına ne denir?",
+  "secenekler": [
+   "Santra",
+   "Endirekt vuruş",
+   "Hakem atışı (top bırakma)",
+   "Taç"
+  ],
+  "dogru": 2,
+  "aciklama": "Hakem atışında top, oyunun durduğu yerde yere bırakılır.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dart tahtasının tam merkezindeki kırmızı noktaya (bullseye) isabet kaç puandır?",
+  "secenekler": [
+   "50",
+   "100",
+   "60",
+   "25"
+  ],
+  "dogru": 0,
+  "aciklama": "Tam merkez 50 puan, onu çevreleyen yeşil halka ise 25 puandır.",
+  "konu": "Dart"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Voleybolda belirleyici beşinci set kaç sayıya oynanır?",
+  "secenekler": [
+   "11",
+   "21",
+   "25",
+   "15"
+  ],
+  "dogru": 3,
+  "aciklama": "Tie-break olarak oynanan beşinci set 15 sayıya kadar sürer.",
+  "konu": "Voleybol kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yağlı güreşte pehlivanların giydiği deri pantolona ne ad verilir?",
+  "secenekler": [
+   "Kispet",
+   "Kuşak",
+   "Peştamal",
+   "Şalvar"
+  ],
+  "dogru": 0,
+  "aciklama": "Kispet, manda ya da dana derisinden yapılan, yağlı güreşe özgü pantolondur.",
+  "konu": "Yağlı güreş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Formula 1'de yarışın durdurulduğunu gösteren bayrak hangi renktir?",
+  "secenekler": [
+   "Sarı",
+   "Kırmızı",
+   "Yeşil",
+   "Siyah"
+  ],
+  "dogru": 1,
+  "aciklama": "Kırmızı bayrak, kaza veya tehlike nedeniyle seansın durdurulduğunu bildirir.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atlı iki takımın birbirine tahta değnek fırlattığı geleneksel Türk sporu hangisidir?",
+  "secenekler": [
+   "Gökbörü",
+   "Polo",
+   "Cirit",
+   "Kökbörü"
+  ],
+  "dogru": 2,
+  "aciklama": "Cirit, atlı oyuncuların rakibe değnek attığı Orta Asya kökenli bir Türk sporudur.",
+  "konu": "Türk spor tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Judonun kurucusu kabul edilen Japon kimdir?",
+  "secenekler": [
+   "Gichin Funakoshi",
+   "Jigoro Kano",
+   "Morihei Ueshiba",
+   "Masutatsu Oyama"
+  ],
+  "dogru": 1,
+  "aciklama": "Jigoro Kano, judoyu 1882'de Kodokan'da kurdu.",
+  "konu": "Uzak Doğu sporları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Real Madrid'e art arda beş Avrupa Şampiyon Kulüpler Kupası kazandıran Arjantin doğumlu efsane kimdir?",
+  "secenekler": [
+   "Raymond Kopa",
+   "Ferenc Puskás",
+   "Alfredo Di Stéfano",
+   "Francisco Gento"
+  ],
+  "dogru": 2,
+  "aciklama": "Di Stéfano, Real Madrid'in 1956-1960 arasındaki beş Avrupa şampiyonluğunun yıldızıdır.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Erkekler artistik jimnastiğinde kaç alet bulunur?",
+  "secenekler": [
+   "6",
+   "5",
+   "8",
+   "4"
+  ],
+  "dogru": 0,
+  "aciklama": "Yer, kulplu beygir, halka, atlama masası, paralel bar ve barfiks olmak üzere altı alet vardır.",
+  "konu": "Jimnastik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1896'daki ilk modern olimpiyatın maraton koşusunu kazanan Yunan atlet kimdir?",
+  "secenekler": [
+   "Ioannis Persakis",
+   "Spiridon Louis",
+   "Pheidippides",
+   "Konstantinos Paspatis"
+  ],
+  "dogru": 1,
+  "aciklama": "Su taşıyıcısı Spiridon Louis'in maratonu kazanması Yunanistan'da büyük coşku yarattı.",
+  "konu": "Olimpiyat tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD ve birçok Batılı ülkenin boykot ettiği 1980 Yaz Olimpiyatları hangi şehirde yapıldı?",
+  "secenekler": [
+   "Los Angeles",
+   "Montreal",
+   "Moskova",
+   "Seul"
+  ],
+  "dogru": 2,
+  "aciklama": "Sovyetlerin Afganistan'ı işgali nedeniyle ABD öncülüğünde 1980 Moskova Oyunları boykot edildi.",
+  "konu": "Olimpiyat tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "FIBA kurallarında hücum eden takım topu kaç saniye içinde ön sahaya geçirmelidir?",
+  "secenekler": [
+   "8 saniye",
+   "5 saniye",
+   "24 saniye",
+   "10 saniye"
+  ],
+  "dogru": 0,
+  "aciklama": "FIBA'da top 8 saniye içinde orta çizgiyi geçmelidir.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1976'da Nürburgring'de ağır yanık geçirip kısa sürede yarışlara dönen Avusturyalı pilot kimdir?",
+  "secenekler": [
+   "Gerhard Berger",
+   "Alexander Wurz",
+   "Jochen Rindt",
+   "Niki Lauda"
+  ],
+  "dogru": 3,
+  "aciklama": "Niki Lauda, ölümden döndüğü kazadan yalnızca altı hafta sonra yeniden yarıştı.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Rüyalar Tiyatrosu' lakaplı stadyum hangi kulübündür?",
+  "secenekler": [
+   "Chelsea",
+   "Manchester United",
+   "Liverpool",
+   "Arsenal"
+  ],
+  "dogru": 1,
+  "aciklama": "Old Trafford, Bobby Charlton'ın verdiği 'Theatre of Dreams' lakabıyla anılır.",
+  "konu": "Stadyumlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Grand Slam turnuvalarından sert kortta oynanan ve New York'ta düzenleneni hangisidir?",
+  "secenekler": [
+   "ABD Açık",
+   "Avustralya Açık",
+   "Wimbledon",
+   "Fransa Açık"
+  ],
+  "dogru": 0,
+  "aciklama": "ABD Açık, New York'taki Flushing Meadows'ta sert kortta oynanır.",
+  "konu": "Tenis"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Teniste bir sette 6-6 eşitlik olduğunda seti genellikle ne belirler?",
+  "secenekler": [
+   "Servis sayısı",
+   "Tie-break",
+   "Yazı tura",
+   "Ek oyun yok, set berabere"
+  ],
+  "dogru": 1,
+  "aciklama": "6-6'da oynanan tie-break (eşitlik bozma) oyunuyla set sonuçlandırılır.",
+  "konu": "Tenis kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Teniste topun çizgiye değip değmediğini belirlemek için kullanılan kamera tabanlı sistem hangisidir?",
+  "secenekler": [
+   "VAR",
+   "Photo finish",
+   "Hawk-Eye (Şahin Göz)",
+   "Goal-line"
+  ],
+  "dogru": 2,
+  "aciklama": "Hawk-Eye, topun yörüngesini kameralarla hesaplayarak çizgi kararlarına yardım eder.",
+  "konu": "Tenis"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1997'de IBM'in Deep Blue bilgisayarına bir maçta yenilen dünya satranç şampiyonu kimdir?",
+  "secenekler": [
+   "Viswanathan Anand",
+   "Vladimir Kramnik",
+   "Garri Kasparov",
+   "Anatoli Karpov"
+  ],
+  "dogru": 2,
+  "aciklama": "Kasparov'un Deep Blue'ya yenilmesi, yapay zekâ tarihinin dönüm noktalarından biri sayılır.",
+  "konu": "Satranç"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski adı Fed Cup olan kadınlar milli takım tenis turnuvası bugün hangi efsanenin adını taşır?",
+  "secenekler": [
+   "Martina Navratilova",
+   "Billie Jean King",
+   "Chris Evert",
+   "Margaret Court"
+  ],
+  "dogru": 1,
+  "aciklama": "Turnuva 2020'de Billie Jean King Kupası adını aldı.",
+  "konu": "Tenis"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Galatasaray'ın eski stadyumuna adını veren, kulübün kurucusu kimdir?",
+  "secenekler": [
+   "Şükrü Saracoğlu",
+   "Hasan Polat",
+   "Ali Sami Yen",
+   "İnönü"
+  ],
+  "dogru": 2,
+  "aciklama": "Galatasaray'ın kurucusu Ali Sami Yen'in adı uzun yıllar kulübün stadyumunda yaşadı.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Boksta rakibin yere düşüp hakemin saymasına rağmen kalkamamasıyla gelen galibiyete ne denir?",
+  "secenekler": [
+   "Puanla galibiyet",
+   "Hükmen galibiyet",
+   "Beraberlik",
+   "Nakavt"
+  ],
+  "dogru": 3,
+  "aciklama": "Nakavtta (KO) yere düşen boksör hakem ona kadar sayana dek ayağa kalkamaz.",
+  "konu": "Boks"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir takvim yılında dört Grand Slam'i kazanmayı iki kez (1962 ve 1969) başaran Avustralyalı kimdir?",
+  "secenekler": [
+   "Rod Laver",
+   "Roy Emerson",
+   "John Newcombe",
+   "Ken Rosewall"
+  ],
+  "dogru": 0,
+  "aciklama": "Rod Laver, 1962 ve 1969'da takvim yılı Grand Slam'ini tamamladı.",
+  "konu": "Tenis efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye, Cumhuriyet döneminde ilk kez hangi Yaz Olimpiyatları'na katıldı?",
+  "secenekler": [
+   "1948 Londra",
+   "1928 Amsterdam",
+   "1936 Berlin",
+   "1924 Paris"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkiye, Cumhuriyet'in ilanından sonra ilk kez 1924 Paris Oyunları'nda yer aldı.",
+  "konu": "Türk olimpiyat tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Brezilya ile 1958, 1962 ve 1970'te üç kez Dünya Kupası kazanan efsane futbolcu kimdir?",
+  "secenekler": [
+   "Zico",
+   "Garrincha",
+   "Pelé",
+   "Romário"
+  ],
+  "dogru": 2,
+  "aciklama": "Pelé, kariyerinde üç Dünya Kupası kazanmış efsane bir futbolcudur.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Golfte bir deliği par'ın bir vuruş üzerinde tamamlamaya ne ad verilir?",
+  "secenekler": [
+   "Par",
+   "Eagle",
+   "Bogey",
+   "Birdie"
+  ],
+  "dogru": 2,
+  "aciklama": "Bogey, delik için belirlenen par değerinin bir fazlası vuruşla bitirmektir.",
+  "konu": "Golf"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "2004'te Detroit Pistons ile NBA şampiyonluğu yaşayarak bunu başaran ilk Türk oyuncu kimdir?",
+  "secenekler": [
+   "Mehmet Okur",
+   "Hedo Türkoğlu",
+   "Ömer Aşık",
+   "Ersan İlyasova"
+  ],
+  "dogru": 0,
+  "aciklama": "Mehmet Okur, 2004'te Pistons'la NBA şampiyonu oldu.",
+  "konu": "Türk basketbolu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hangi yılın Yaz Olimpiyatları Birinci Dünya Savaşı nedeniyle iptal edildi?",
+  "secenekler": [
+   "1940",
+   "1916",
+   "1920",
+   "1912"
+  ],
+  "dogru": 1,
+  "aciklama": "Berlin'de yapılması planlanan 1916 Oyunları savaş yüzünden düzenlenemedi.",
+  "konu": "Olimpiyat tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "FIBA kurallarına göre bir basketbol maçında çeyrekler kaç dakikadır?",
+  "secenekler": [
+   "12 dakika",
+   "8 dakika",
+   "10 dakika",
+   "15 dakika"
+  ],
+  "dogru": 2,
+  "aciklama": "FIBA maçları 10'ar dakikalık dört çeyrekten oluşur.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Basketbolda topu sektirmeyi bitirdikten sonra yeniden sektirmeye başlamaya ne denir?",
+  "secenekler": [
+   "Geri top",
+   "Çift dripling",
+   "Adım",
+   "Üç saniye"
+  ],
+  "dogru": 1,
+  "aciklama": "Dribling sona erdikten sonra yeniden sektirmek çift dripling ihlalidir.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Olimpiyatta hem beşli hem onlu atletizm yarışmalarını kazanan, 1912 Stockholm'ün yıldızı Amerikalı kimdir?",
+  "secenekler": [
+   "Bob Mathias",
+   "Daley Thompson",
+   "Jim Thorpe",
+   "Rafer Johnson"
+  ],
+  "dogru": 2,
+  "aciklama": "Jim Thorpe, 1912'de pentatlon ve dekatlonda altın madalya kazandı.",
+  "konu": "Atletizm efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Haltercilikte barı tek hareketle yerden baş üstüne kaldırma tekniğine ne denir?",
+  "secenekler": [
+   "Bench press",
+   "Silkme",
+   "Koparma",
+   "Deadlift"
+  ],
+  "dogru": 2,
+  "aciklama": "Koparmada bar tek hamlede baş üstüne çıkarılır; silkme ise iki aşamalıdır.",
+  "konu": "Halter"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'ye ilk olimpiyat altın madalyasını kazandıran sporcu kimdir?",
+  "secenekler": [
+   "Naim Süleymanoğlu",
+   "Yaşar Erkan",
+   "Hamit Kaplan",
+   "Yaşar Doğu"
+  ],
+  "dogru": 1,
+  "aciklama": "Güreşçi Yaşar Erkan, 1936 Berlin Olimpiyatları'nda grekoromen stilde altın kazandı.",
+  "konu": "Türk olimpiyat tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin ev sahipliği yaptığı EuroBasket 2001'de Türkiye hangi madalyayı kazandı?",
+  "secenekler": [
+   "Bronz",
+   "Gümüş",
+   "Altın",
+   "Madalya kazanamadı"
+  ],
+  "dogru": 1,
+  "aciklama": "Türkiye, İstanbul'daki EuroBasket 2001 finalinde Yugoslavya'ya yenilerek ikinci oldu.",
+  "konu": "Türk basketbolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "FIFA'nın merkezi hangi şehirdedir?",
+  "secenekler": [
+   "Cenevre",
+   "Zürih",
+   "Londra",
+   "Paris"
+  ],
+  "dogru": 1,
+  "aciklama": "FIFA'nın genel merkezi İsviçre'nin Zürih kentindedir.",
+  "konu": "Futbol tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Badmintonda bir oyun kaç sayıya oynanır?",
+  "secenekler": [
+   "25",
+   "21",
+   "11",
+   "15"
+  ],
+  "dogru": 1,
+  "aciklama": "Badmintonda her oyun 21 sayıya ve en az iki sayı farkla oynanır.",
+  "konu": "Badminton"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yılın ilk Grand Slam turnuvası hangisidir?",
+  "secenekler": [
+   "Avustralya Açık",
+   "ABD Açık",
+   "Wimbledon",
+   "Fransa Açık"
+  ],
+  "dogru": 0,
+  "aciklama": "Avustralya Açık, her yıl ocak ayında Melbourne'de oynanır.",
+  "konu": "Tenis"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1987-88 sezonunda attığı 39 golle Avrupa Altın Ayakkabı ödülünü kazanan Galatasaraylı golcü kimdir?",
+  "secenekler": [
+   "Aykut Kocaman",
+   "Tanju Çolak",
+   "Hami Mandıralı",
+   "Hakan Şükür"
+  ],
+  "dogru": 1,
+  "aciklama": "Tanju Çolak, 1987-88 sezonunda Galatasaray'da attığı 39 golle Avrupa Altın Ayakkabı'yı kazandı.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2012 Londra Olimpiyatları'nda taekwondoda altın madalya kazanan Türk sporcu kimdir?",
+  "secenekler": [
+   "Servet Tazegül",
+   "Rıdvan Baygut",
+   "Bahri Tanrıkulu",
+   "Nur Tatar"
+  ],
+  "dogru": 0,
+  "aciklama": "Servet Tazegül, 68 kiloda olimpiyat şampiyonu oldu.",
+  "konu": "Türk olimpiyat tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Basketbolda topu taşıyan oyuncunun önünde yerini almış savunmacıya çarpmasına ne denir?",
+  "secenekler": [
+   "Blok faulü",
+   "Adım",
+   "Teknik faul",
+   "Hücum faulü (şarj)"
+  ],
+  "dogru": 3,
+  "aciklama": "Hücumcunun yerleşmiş savunmacıya çarpması hücum faulü (charging) olarak değerlendirilir.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1930'daki ilk Dünya Kupası'nın şampiyonu hangi ülkedir?",
+  "secenekler": [
+   "Arjantin",
+   "İtalya",
+   "Brezilya",
+   "Uruguay"
+  ],
+  "dogru": 3,
+  "aciklama": "Uruguay finalde Arjantin'i 4-2 yenerek ilk Dünya Kupası'nı kazandı.",
+  "konu": "Dünya Kupası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yüzmede startın sudan yapıldığı tek stil hangisidir?",
+  "secenekler": [
+   "Kelebek",
+   "Sırtüstü",
+   "Serbest",
+   "Kurbağalama"
+  ],
+  "dogru": 1,
+  "aciklama": "Sırtüstü yarışlarda yüzücüler start için suyun içinde, duvara tutunarak beklerler.",
+  "konu": "Yüzme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Formula 1'de ıslak zeminde kullanılan, mavi işaretli lastik türü hangisidir?",
+  "secenekler": [
+   "Yumuşak lastik",
+   "Sert lastik",
+   "Yağmur lastiği (full wet)",
+   "Orta lastik"
+  ],
+  "dogru": 2,
+  "aciklama": "Yoğun yağmurda mavi işaretli full wet lastikler kullanılır.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İsviçreli efsane tenisçi Roger Federer kariyerini hangi yıl noktaladı?",
+  "secenekler": [
+   "2019",
+   "2018",
+   "2024",
+   "2022"
+  ],
+  "dogru": 3,
+  "aciklama": "Federer, 2022'de Londra'daki Laver Cup'ta Nadal'la çift oynayarak veda etti.",
+  "konu": "Tenis efsaneleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Formula 1'de yarışa en önden başlama hakkına ne denir?",
+  "secenekler": [
+   "Safety car",
+   "Fastest lap",
+   "Pole pozisyonu",
+   "Pit stop"
+  ],
+  "dogru": 2,
+  "aciklama": "Sıralama turlarında en hızlı olan pilot yarışa 'pole pozisyonundan' başlar.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Baba' lakabıyla anılan, Galatasaray'ın 1950'ler-60'larda efsane teknik direktörü ve eski oyuncusu kimdir?",
+  "secenekler": [
+   "Coşkun Özarı",
+   "Turgay Şeren",
+   "Gündüz Kılıç",
+   "Metin Oktay"
+  ],
+  "dogru": 2,
+  "aciklama": "Gündüz Kılıç, Galatasaray'da 'Baba Gündüz' olarak anılır.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye 2002 Dünya Kupası yarı finalinde hangi takıma 1-0 yenildi?",
+  "secenekler": [
+   "Senegal",
+   "Güney Kore",
+   "Brezilya",
+   "Almanya"
+  ],
+  "dogru": 2,
+  "aciklama": "Türkiye, yarı finalde turnuvanın şampiyonu olacak Brezilya'ya Ronaldo'nun golüyle yenildi.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fenerbahçe hangi yıl kurulmuştur?",
+  "secenekler": [
+   "1903",
+   "1914",
+   "1907",
+   "1905"
+  ],
+  "dogru": 2,
+  "aciklama": "Fenerbahçe Spor Kulübü 1907'de Kadıköy'de kuruldu.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Standart bir futbol kalesinin genişliği yaklaşık kaç metredir?",
+  "secenekler": [
+   "6,40 m",
+   "7,32 m",
+   "5,50 m",
+   "9,15 m"
+  ],
+  "dogru": 1,
+  "aciklama": "Futbol kalesi 8 yarda (7,32 m) genişliğinde ve 8 fit (2,44 m) yüksekliğindedir.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yaz Olimpiyatları'na üç kez ev sahipliği yapan ilk şehir hangisidir?",
+  "secenekler": [
+   "Paris",
+   "Londra",
+   "Atina",
+   "Los Angeles"
+  ],
+  "dogru": 1,
+  "aciklama": "Londra 1908, 1948 ve 2012'de Yaz Olimpiyatları'na ev sahipliği yaptı.",
+  "konu": "Olimpiyat tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye Euro 2008'de hangi aşamaya kadar yükseldi?",
+  "secenekler": [
+   "Final",
+   "Çeyrek final",
+   "Son 16",
+   "Yarı final"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkiye, yarı finalde Almanya'ya 3-2 yenilerek elendi.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Euro 2008'de Türkiye'yi yarı finale taşıyan teknik direktör kimdir?",
+  "secenekler": [
+   "Abdullah Avcı",
+   "Guus Hiddink",
+   "Fatih Terim",
+   "Şenol Güneş"
+  ],
+  "dogru": 2,
+  "aciklama": "Fatih Terim yönetimindeki Türkiye, Euro 2008'de son dakika dönüşleriyle yarı finale çıktı.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kıtalararası olmasıyla ünlü, Avrupa ve Asya arasında köprüden geçen maraton hangisidir?",
+  "secenekler": [
+   "İstanbul Maratonu",
+   "Antalya Maratonu",
+   "Berlin Maratonu",
+   "Boston Maratonu"
+  ],
+  "dogru": 0,
+  "aciklama": "İstanbul Maratonu, iki kıta arasında koşulan dünyadaki ender maratonlardan biridir.",
+  "konu": "Türk sporu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Brezilya 1970'te üçüncü kez şampiyon olunca hangi kupayı kalıcı olarak almaya hak kazandı?",
+  "secenekler": [
+   "Jules Rimet Kupası",
+   "Konfederasyonlar Kupası",
+   "Henri Delaunay Kupası",
+   "Copa América Kupası"
+  ],
+  "dogru": 0,
+  "aciklama": "Kurallar gereği üç kez kazanan Brezilya, Jules Rimet Kupası'nı kalıcı olarak aldı.",
+  "konu": "Dünya Kupası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kriket topunu atan oyuncuya ne denir?",
+  "secenekler": [
+   "Bowler",
+   "Wicket-keeper",
+   "Batsman",
+   "Pitcher"
+  ],
+  "dogru": 0,
+  "aciklama": "Kriket'te topu atan oyuncuya bowler, sopayla karşılayana batsman denir.",
+  "konu": "Kriket"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin uluslararası arenadaki en eski spor organizasyonlarından biri sayılan ve her yıl Edirne'de düzenlenen etkinlik hangisidir?",
+  "secenekler": [
+   "Ege Rallisi",
+   "Kırkpınar Yağlı Güreşleri",
+   "İstanbul Maratonu",
+   "Cumhurbaşkanlığı Bisiklet Turu"
+  ],
+  "dogru": 1,
+  "aciklama": "Kırkpınar, yüzyıllardır sürdüğü kabul edilen geleneksel bir yağlı güreş festivalidir.",
+  "konu": "Türk sporu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Futbolda topa vuran ayağın, destek bacağının arkasından dolanarak yaptığı vuruşa ne denir?",
+  "secenekler": [
+   "Röveşata",
+   "Topuk pası",
+   "Vole",
+   "Rabona"
+  ],
+  "dogru": 3,
+  "aciklama": "Rabona, vuruş yapan bacağın destek bacağının arkasından çaprazlanarak yapılan vuruştur.",
+  "konu": "Futbol terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Voleybolda topu rakip sahaya sert bir şekilde vurarak yapılan hücum hareketine ne denir?",
+  "secenekler": [
+   "Blok",
+   "Pas",
+   "Manşet",
+   "Smaç"
+  ],
+  "dogru": 3,
+  "aciklama": "Smaç, sıçrayarak topa yukarıdan sert vurulan hücum hareketidir.",
+  "konu": "Voleybol terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kelebek gibi uçar, arı gibi sokarım' sözüyle tanınan efsane boksör kimdir?",
+  "secenekler": [
+   "Mike Tyson",
+   "George Foreman",
+   "Joe Frazier",
+   "Muhammad Ali"
+  ],
+  "dogru": 3,
+  "aciklama": "Muhammad Ali'nin bu sözü onun hızlı ayak oyunu ve sert yumruklarını anlatır.",
+  "konu": "Boks"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İlk Formula 1 Dünya Şampiyonası yarışı 1950'de hangi pistte yapıldı?",
+  "secenekler": [
+   "Monaco",
+   "Monza",
+   "Spa-Francorchamps",
+   "Silverstone"
+  ],
+  "dogru": 3,
+  "aciklama": "1950 İngiltere Grand Prix'si, Silverstone'da düzenlenen ilk resmî F1 şampiyona yarışıdır.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD ile Avrupa arasında iki yılda bir oynanan takım golf turnuvası hangisidir?",
+  "secenekler": [
+   "Solheim Kupası",
+   "Walker Kupası",
+   "Ryder Kupası",
+   "Davis Kupası"
+  ],
+  "dogru": 2,
+  "aciklama": "Ryder Kupası, ABD ve Avrupa'nın erkek golf takımları arasında oynanır.",
+  "konu": "Golf"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Duvarla çevrili kapalı bir kortta, topun ön duvara vurularak oynandığı raket sporu hangisidir?",
+  "secenekler": [
+   "Squash",
+   "Badminton",
+   "Padel",
+   "Tenis"
+  ],
+  "dogru": 0,
+  "aciklama": "Squash, dört duvarlı bir kortta küçük ve lastik bir topla oynanır.",
+  "konu": "Raket sporları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Voleybolda servis hakkını yeniden kazanan takım oyuncuları hangi yönde yer değiştirir?",
+  "secenekler": [
+   "Değiştirmez",
+   "Saat yönünün tersine",
+   "Saat yönünde",
+   "Çapraz"
+  ],
+  "dogru": 2,
+  "aciklama": "Servisi geri kazanan takım rotasyonu saat yönünde yapar.",
+  "konu": "Voleybol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Usain Bolt'un yarış sonrası kolunu yay gibi gerdiği ünlü pozu hangi adla anılır?",
+  "secenekler": [
+   "Uçak",
+   "Şimşek (Lightning Bolt)",
+   "Rüzgâr",
+   "Okçu"
+  ],
+  "dogru": 1,
+  "aciklama": "Bolt'un 'Lightning Bolt' pozu, soyadıyla 'şimşek' kelimesi arasındaki oyundan doğdu.",
+  "konu": "Atletizm efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Haltercilikte barın önce omuza, ardından baş üstüne kaldırıldığı iki aşamalı harekete ne denir?",
+  "secenekler": [
+   "Squat",
+   "Silkme",
+   "Press",
+   "Koparma"
+  ],
+  "dogru": 1,
+  "aciklama": "Silkmede bar önce göğüs hizasına alınır, ardından baş üstüne itilir.",
+  "konu": "Halter"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'de ulusal ligin başladığı 1959 yılındaki ilk 'Millî Lig' şampiyonu hangi kulüptür?",
+  "secenekler": [
+   "Fenerbahçe",
+   "Ankaragücü",
+   "Beşiktaş",
+   "Galatasaray"
+  ],
+  "dogru": 0,
+  "aciklama": "1959'daki ilk Millî Lig'de Fenerbahçe, finalde Galatasaray'ı yenerek şampiyon oldu.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Voleybolda aynı oyuncunun topa art arda iki kez dokunmasına ne denir?",
+  "secenekler": [
+   "Dört vuruş",
+   "Çift vuruş",
+   "Tutma",
+   "Ayak hatası"
+  ],
+  "dogru": 1,
+  "aciklama": "Blok dışında bir oyuncunun topa iki kez ardışık dokunması çift vuruş hatasıdır.",
+  "konu": "Voleybol kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Der Bomber' lakabıyla bilinen, gol makinesi Alman forvet kimdir?",
+  "secenekler": [
+   "Rudi Völler",
+   "Jürgen Klinsmann",
+   "Gerd Müller",
+   "Uwe Seeler"
+  ],
+  "dogru": 2,
+  "aciklama": "Gerd Müller, Bayern Münih ve Batı Almanya'da attığı sayısız golle 'Der Bomber' diye anıldı.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "2004 Atina Olimpiyatları'nda halterde altın madalya kazanarak Türkiye'nin ilk kadın olimpiyat şampiyonu olan sporcu kimdir?",
+  "secenekler": [
+   "Nurcan Taylan",
+   "Busenaz Sürmeneli",
+   "Aylin Daşdelen",
+   "Sibel Özkan"
+  ],
+  "dogru": 0,
+  "aciklama": "Nurcan Taylan, 48 kiloda kazandığı altınla Türkiye'nin ilk kadın olimpiyat şampiyonu oldu.",
+  "konu": "Türk olimpiyat tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Buz Adam' (Iceman) lakaplı, 2007'de Ferrari ile dünya şampiyonu olan Finli pilot kimdir?",
+  "secenekler": [
+   "Kimi Räikkönen",
+   "Heikki Kovalainen",
+   "Valtteri Bottas",
+   "Mika Häkkinen"
+  ],
+  "dogru": 0,
+  "aciklama": "Kimi Räikkönen, soğukkanlılığıyla 'Iceman' lakabını aldı ve 2007'de şampiyon oldu.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "2010 Dünya Kupası finalinde İspanya'ya şampiyonluğu getiren golü atan oyuncu kimdir?",
+  "secenekler": [
+   "Fernando Torres",
+   "Xavi Hernández",
+   "Andrés Iniesta",
+   "David Villa"
+  ],
+  "dogru": 2,
+  "aciklama": "Iniesta, Hollanda'ya karşı uzatmada attığı golle İspanya'ya ilk Dünya Kupası'nı kazandırdı.",
+  "konu": "Dünya Kupası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Basketbolda rakip oyuncuyla temas olmadan yapılan sportmenlik dışı davranışa verilen faule ne denir?",
+  "secenekler": [
+   "Teknik faul",
+   "Hücum faulü",
+   "Kişisel faul",
+   "Çift faul"
+  ],
+  "dogru": 0,
+  "aciklama": "Teknik faul; itiraz, kötü davranış gibi temassız ihlallerde verilir.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Formula 1'de pilota arkadan gelen daha hızlı araca yol vermesi gerektiğini bildiren bayrak hangi renktir?",
+  "secenekler": [
+   "Sarı",
+   "Beyaz",
+   "Yeşil",
+   "Mavi"
+  ],
+  "dogru": 3,
+  "aciklama": "Mavi bayrak, tur bindirecek araca yol verilmesi gerektiğini gösterir.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2002 Dünya Kupası'nda all-star takımına seçilen Türk kaleci kimdir?",
+  "secenekler": [
+   "Engin İpekoğlu",
+   "Rüştü Reçber",
+   "Ömer Çatkıç",
+   "Volkan Demirel"
+  ],
+  "dogru": 1,
+  "aciklama": "Rüştü Reçber, 2002 Dünya Kupası'nın en iyi kalecilerinden biri olarak turnuva karmasına girdi.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Buz üzerinde ağır granit taşların kaydırılıp süpürgeyle yönlendirildiği spor hangisidir?",
+  "secenekler": [
+   "Buz hokeyi",
+   "Bobsleigh",
+   "Kızak",
+   "Curling"
+  ],
+  "dogru": 3,
+  "aciklama": "Curling'de takımlar taşı hedef alana (house) en yakın yerleştirmeye çalışır.",
+  "konu": "Kış sporları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Afrika kıtasında düzenlenen ilk Dünya Kupası hangisidir?",
+  "secenekler": [
+   "2002 Kore-Japonya",
+   "1998 Fransa",
+   "2010 Güney Afrika",
+   "2014 Brezilya"
+  ],
+  "dogru": 2,
+  "aciklama": "2010 Dünya Kupası, Afrika'da düzenlenen ilk Dünya Kupası oldu.",
+  "konu": "Dünya Kupası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "2008 Pekin Olimpiyatları'nda tek oyunda sekiz altın madalya kazanan yüzücü kimdir?",
+  "secenekler": [
+   "Michael Phelps",
+   "Ryan Lochte",
+   "Mark Spitz",
+   "Ian Thorpe"
+  ],
+  "dogru": 0,
+  "aciklama": "Michael Phelps, Pekin'de girdiği sekiz yarışın hepsini kazandı.",
+  "konu": "Olimpiyat efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1973'teki 'Cinsiyetler Savaşı' maçında Bobby Riggs'i yenen kadın tenisçi kimdir?",
+  "secenekler": [
+   "Billie Jean King",
+   "Chris Evert",
+   "Evonne Goolagong",
+   "Margaret Court"
+  ],
+  "dogru": 0,
+  "aciklama": "Billie Jean King'in bu zaferi kadın sporundaki eşitlik mücadelesinin simgesi oldu.",
+  "konu": "Tenis efsaneleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fenerbahçe ile Galatasaray arasında oynanan derbiye Avrupa ile Asya yakaları arasında oynandığı için ne ad verilir?",
+  "secenekler": [
+   "Kıtalararası derbi",
+   "Ezeli rekabet kupası",
+   "Marmara derbisi",
+   "Boğaz derbisi"
+  ],
+  "dogru": 0,
+  "aciklama": "Takımlardan biri Avrupa, diğeri Asya yakasında olduğu için bu maç 'kıtalararası derbi' olarak anılır.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1992 Barselona Olimpiyatları'nda NBA yıldızlarından oluşan ABD basketbol takımına ne ad verildi?",
+  "secenekler": [
+   "Dream Team",
+   "Big Three",
+   "Showtime",
+   "Redeem Team"
+  ],
+  "dogru": 0,
+  "aciklama": "Jordan, Magic ve Bird'ün yer aldığı kadro 'Dream Team' olarak tarihe geçti.",
+  "konu": "Basketbol tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1980'lerde Los Angeles Lakers ile Boston Celtics rekabetini simgeleyen iki efsane kimdir?",
+  "secenekler": [
+   "Magic Johnson ve Larry Bird",
+   "Michael Jordan ve Isiah Thomas",
+   "Shaquille O'Neal ve Kobe Bryant",
+   "Kareem ve Bill Russell"
+  ],
+  "dogru": 0,
+  "aciklama": "Magic Johnson (Lakers) ile Larry Bird (Celtics) rekabeti 1980'lerde NBA'in popülerliğini artırdı.",
+  "konu": "Basketbol efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Eskrimde vücudun her yerine yapılan dokunuşun geçerli olduğu silah hangisidir?",
+  "secenekler": [
+   "Epe",
+   "Kılıç",
+   "Flöre",
+   "Kama"
+  ],
+  "dogru": 0,
+  "aciklama": "Epede baştan ayağa tüm vücut geçerli hedef alanıdır.",
+  "konu": "Dövüş sporları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Teniste servisin fileye değip doğru alana düşmesi durumunda ne olur?",
+  "secenekler": [
+   "Sayı servis atana yazılır",
+   "Oyun biter",
+   "Sayı rakibe yazılır",
+   "Servis tekrarlanır (let)"
+  ],
+  "dogru": 3,
+  "aciklama": "Fileye değip doğru alana düşen servise 'let' denir ve servis tekrarlanır.",
+  "konu": "Tenis kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Taekwondo hangi ülke kökenli bir dövüş sporudur?",
+  "secenekler": [
+   "Çin",
+   "Güney Kore",
+   "Tayland",
+   "Japonya"
+  ],
+  "dogru": 1,
+  "aciklama": "Taekwondo, tekmelerin ön planda olduğu Kore kökenli bir dövüş sanatıdır.",
+  "konu": "Dövüş sporları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Olimpik okçulukta (olimpik yay) hedefe atış mesafesi kaç metredir?",
+  "secenekler": [
+   "90 m",
+   "70 m",
+   "30 m",
+   "50 m"
+  ],
+  "dogru": 1,
+  "aciklama": "Olimpiyatlarda olimpik yay atışları 70 metre mesafeden yapılır.",
+  "konu": "Okçuluk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Euro 2004'te ev sahibi Portekiz'i finalde yenerek sürpriz şampiyon olan ülke hangisidir?",
+  "secenekler": [
+   "Danimarka",
+   "Hollanda",
+   "Yunanistan",
+   "Çekya"
+  ],
+  "dogru": 2,
+  "aciklama": "Otto Rehhagel'in çalıştırdığı Yunanistan, finalde Portekiz'i 1-0 yendi.",
+  "konu": "Avrupa Şampiyonası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sırıkla atlamada sporcunun aşmaya çalıştığı yatay çubuğa ne denir?",
+  "secenekler": [
+   "Direk",
+   "Çıta",
+   "Engel",
+   "Sırık"
+  ],
+  "dogru": 1,
+  "aciklama": "Yüksek atlama ve sırıkla atlamada aşılan yatay çubuğa çıta denir.",
+  "konu": "Spor ekipmanı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Galatasaray'ı 1989'da Şampiyon Kulüpler Kupası yarı finaline taşıyan teknik direktör kimdir?",
+  "secenekler": [
+   "Mustafa Denizli",
+   "Gündüz Kılıç",
+   "Jupp Derwall",
+   "Fatih Terim"
+  ],
+  "dogru": 0,
+  "aciklama": "Mustafa Denizli yönetimindeki Galatasaray 1988-89'da Avrupa'nın en büyük kupasında yarı final oynadı.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ferrari'nin logosunda yer alan hayvan hangisidir?",
+  "secenekler": [
+   "Kartal",
+   "Aslan",
+   "Şaha kalkmış at",
+   "Boğa"
+  ],
+  "dogru": 2,
+  "aciklama": "Ferrari'nin amblemi 'Cavallino Rampante' yani şaha kalkmış attır.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1954 Dünya Kupası finalinde Batı Almanya'nın favori Macaristan'ı yenmesi hangi adla anılır?",
+  "secenekler": [
+   "Bern Mucizesi",
+   "Maracanazo",
+   "Wembley Golü",
+   "Gijón Ayıbı"
+  ],
+  "dogru": 0,
+  "aciklama": "Batı Almanya'nın Bern'deki finalde Macaristan'ı 3-2 yenmesi 'Bern Mucizesi' olarak bilinir.",
+  "konu": "Dünya Kupası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Teniste servis sırasında oyuncunun çizgiye basmasına ne denir?",
+  "secenekler": [
+   "Let",
+   "Ace",
+   "Ayak hatası",
+   "Çift hata"
+  ],
+  "dogru": 2,
+  "aciklama": "Servis atarken dip çizgiye veya sahaya basmak ayak hatasıdır.",
+  "konu": "Tenis kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Galatasaray hangi yıl kurulmuştur?",
+  "secenekler": [
+   "1907",
+   "1905",
+   "1923",
+   "1903"
+  ],
+  "dogru": 1,
+  "aciklama": "Galatasaray Spor Kulübü 1905'te Ali Sami Yen ve arkadaşları tarafından kuruldu.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Futbolda oyuncunun sırtı kaleye dönükken havada ters dönerek yaptığı vuruşa ne ad verilir?",
+  "secenekler": [
+   "Plase",
+   "Vole",
+   "Röveşata (makas)",
+   "Rabona"
+  ],
+  "dogru": 2,
+  "aciklama": "Röveşata, oyuncunun havada geriye doğru dönerek topa başının üzerinden vurduğu akrobatik vuruştur.",
+  "konu": "Futbol terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Trabzonspor hangi yıl kurulmuştur?",
+  "secenekler": [
+   "1923",
+   "1980",
+   "1967",
+   "1950"
+  ],
+  "dogru": 2,
+  "aciklama": "Trabzonspor, şehirdeki birkaç kulübün birleşmesiyle 1967'de kuruldu.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1966 Dünya Kupası finalinde hat-trick yapan İngiliz futbolcu kimdir?",
+  "secenekler": [
+   "Bobby Moore",
+   "Geoff Hurst",
+   "Gary Lineker",
+   "Bobby Charlton"
+  ],
+  "dogru": 1,
+  "aciklama": "Geoff Hurst, Dünya Kupası finalinde hat-trick yapan ilk oyuncu oldu.",
+  "konu": "Dünya Kupası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Formula 1'de yarışın bittiğini gösteren bayrak hangisidir?",
+  "secenekler": [
+   "Mavi bayrak",
+   "Damalı bayrak",
+   "Kırmızı bayrak",
+   "Sarı bayrak"
+  ],
+  "dogru": 1,
+  "aciklama": "Siyah-beyaz damalı bayrak yarışın sonunu gösterir.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1986 Dünya Kupası'nda İngiltere'ye karşı attığı 'Tanrı'nın Eli' golüyle bilinen futbolcu kimdir?",
+  "secenekler": [
+   "Gabriel Batistuta",
+   "Pelé",
+   "Mario Kempes",
+   "Diego Maradona"
+  ],
+  "dogru": 3,
+  "aciklama": "Maradona, 1986 çeyrek finalinde İngiltere'ye eliyle attığı golü 'Tanrı'nın eli' diye anlatmıştı.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hollandalı efsane Johan Cruyff'un adını verdiği, topu destek ayağının arkasından çevirerek yön değiştirdiği hareket hangisidir?",
+  "secenekler": [
+   "Elastico",
+   "Cruyff dönüşü",
+   "Marsilya dönüşü",
+   "Rabona"
+  ],
+  "dogru": 1,
+  "aciklama": "Cruyff, 1974 Dünya Kupası'nda İsveç'e karşı bu dönüşü yaparak hareketi ünlü yaptı.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İtalyan futboluyla özdeşleşen, güçlü savunmaya dayalı taktik sistemin adı nedir?",
+  "secenekler": [
+   "Catenaccio",
+   "Tiki-taka",
+   "Total futbol",
+   "Gegenpressing"
+  ],
+  "dogru": 0,
+  "aciklama": "Catenaccio, İtalyanca 'kapı sürgüsü' anlamına gelen savunma odaklı bir taktik anlayışıdır.",
+  "konu": "Futbol taktiği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türk Kadın Voleybol Milli Takımı hangi lakapla anılır?",
+  "secenekler": [
+   "Filenin Sultanları",
+   "Smaç Kraliçeleri",
+   "Filenin Efeleri",
+   "Altın Kızlar"
+  ],
+  "dogru": 0,
+  "aciklama": "Kadın voleybol milli takımı 'Filenin Sultanları' olarak bilinir.",
+  "konu": "Türk voleybolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Haltercilerin ve jimnastikçilerin ellerinin kaymaması için kullandığı beyaz toz nedir?",
+  "secenekler": [
+   "Kabartma tozu",
+   "Un",
+   "Talk pudrası",
+   "Magnezyum karbonat"
+  ],
+  "dogru": 3,
+  "aciklama": "Sporcular kavrama gücünü artırmak için magnezyum karbonat tozu kullanır.",
+  "konu": "Spor ekipmanı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Muhammad Ali'nin doğumdaki adı nedir?",
+  "secenekler": [
+   "Cassius Clay",
+   "Joe Louis",
+   "Floyd Patterson",
+   "Sonny Liston"
+  ],
+  "dogru": 0,
+  "aciklama": "Ali, 1964'te adını Cassius Clay'den Muhammad Ali olarak değiştirdi.",
+  "konu": "Boks"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sovyetler Birliği ve Doğu Bloku ülkelerinin boykot ettiği 1984 Olimpiyatları nerede yapıldı?",
+  "secenekler": [
+   "Montreal",
+   "Moskova",
+   "Seul",
+   "Los Angeles"
+  ],
+  "dogru": 3,
+  "aciklama": "Doğu Bloku, 1980 boykotuna karşılık olarak 1984 Los Angeles Oyunları'na katılmadı.",
+  "konu": "Olimpiyat tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yağlı güreşte pehlivanların güreş öncesi yaptığı, dua ve selamlaşma içeren ritüel harekete ne denir?",
+  "secenekler": [
+   "Çapraz",
+   "Kement",
+   "Paça",
+   "Peşrev"
+  ],
+  "dogru": 3,
+  "aciklama": "Peşrev, güreş başlamadan önce yapılan geleneksel ısınma ve selamlaşma hareketleridir.",
+  "konu": "Yağlı güreş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Golfte topun ilk vuruş öncesinde yerleştirildiği küçük çiviye ne ad verilir?",
+  "secenekler": [
+   "Flag",
+   "Pin",
+   "Tee",
+   "Divot"
+  ],
+  "dogru": 2,
+  "aciklama": "Tee, topun yerden yükseltilerek ilk vuruşa hazırlandığı küçük destektir.",
+  "konu": "Spor ekipmanı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Futbolda bir oyuncunun gol atınca formasını çıkarması hakem tarafından nasıl değerlendirilir?",
+  "secenekler": [
+   "Gol iptal edilir",
+   "Serbesttir",
+   "Kırmızı kart gösterilir",
+   "Sarı kart gösterilir"
+  ],
+  "dogru": 3,
+  "aciklama": "Gol sevincinde forma çıkarmak kurallara göre sarı kartla cezalandırılır.",
+  "konu": "Futbol kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Basketbolda serbest atış isabet ederse kaç sayı yazılır?",
+  "secenekler": [
+   "1",
+   "2",
+   "3",
+   "Yarım"
+  ],
+  "dogru": 0,
+  "aciklama": "Her başarılı serbest atış 1 sayı değerindedir.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Modern futbolun kurallarının ilk kez yazıya geçirildiği ve Futbol Federasyonu'nun (FA) kurulduğu ülke hangisidir?",
+  "secenekler": [
+   "Fransa",
+   "İngiltere",
+   "Almanya",
+   "İskoçya"
+  ],
+  "dogru": 1,
+  "aciklama": "Football Association 1863'te Londra'da kuruldu ve ilk kuralları yazdı.",
+  "konu": "Futbol tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Basketbolda topu ön sahaya geçirdikten sonra tekrar geri sahaya götürmeye ne denir?",
+  "secenekler": [
+   "Adım",
+   "Çift dripling",
+   "Geri top (geri saha ihlali)",
+   "Topa vurma"
+  ],
+  "dogru": 2,
+  "aciklama": "Ön sahaya geçen top hücum takımınca geri sahaya götürülürse geri top ihlali olur.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye 2010 FIBA Dünya Şampiyonası'nı kaçıncı sırada tamamladı?",
+  "secenekler": [
+   "Üçüncü",
+   "Dördüncü",
+   "Birinci",
+   "İkinci"
+  ],
+  "dogru": 3,
+  "aciklama": "Ev sahibi Türkiye, finalde ABD'ye yenilerek gümüş madalya kazandı.",
+  "konu": "Türk basketbolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arjantin'de Boca Juniors ile River Plate arasındaki derbiye ne denir?",
+  "secenekler": [
+   "El Clásico",
+   "Derbi della Capitale",
+   "Old Firm",
+   "Superclásico"
+  ],
+  "dogru": 3,
+  "aciklama": "Buenos Aires'in iki devi arasındaki maç 'Superclásico' adıyla bilinir.",
+  "konu": "Futbol kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Golfün doğduğu yer olarak kabul edilen ünlü 'Old Course' hangi şehirdedir?",
+  "secenekler": [
+   "Augusta",
+   "St Andrews",
+   "Dublin",
+   "Edinburgh"
+  ],
+  "dogru": 1,
+  "aciklama": "İskoçya'daki St Andrews, 'golfün evi' olarak anılır.",
+  "konu": "Golf"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Amerikan futbolunda bir touchdown kaç puan değerindedir?",
+  "secenekler": [
+   "6",
+   "5",
+   "3",
+   "7"
+  ],
+  "dogru": 0,
+  "aciklama": "Touchdown 6 puan getirir; ardından yapılan ek vuruşla bir puan daha eklenebilir.",
+  "konu": "Amerikan futbolu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Profesyonel kariyerini 49 galibiyet ve hiç yenilgi almadan bitiren efsanevi ağır sıklet boksörü kimdir?",
+  "secenekler": [
+   "Joe Louis",
+   "Rocky Marciano",
+   "Larry Holmes",
+   "Jack Dempsey"
+  ],
+  "dogru": 1,
+  "aciklama": "Rocky Marciano, 49-0'lık yenilgisiz rekorla emekli olan tek ağır sıklet şampiyonudur.",
+  "konu": "Boks"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Judoda rakibi tek hamlede net biçimde sırt üstü atarak maçı anında kazandıran en yüksek puana ne denir?",
+  "secenekler": [
+   "Shido",
+   "Waza-ari",
+   "Yuko",
+   "Ippon"
+  ],
+  "dogru": 3,
+  "aciklama": "Ippon, judoda maçı hemen bitiren tam puandır.",
+  "konu": "Dövüş sporları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1960 Roma Olimpiyatları'nda maratonu yalınayak koşarak kazanan Etiyopyalı atlet kimdir?",
+  "secenekler": [
+   "Haile Gebrselassie",
+   "Kenenisa Bekele",
+   "Mamo Wolde",
+   "Abebe Bikila"
+  ],
+  "dogru": 3,
+  "aciklama": "Abebe Bikila, Roma'da yalınayak koşarak Afrikalı ilk olimpiyat maraton şampiyonu oldu.",
+  "konu": "Olimpiyat efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ordinaryüs' lakaplı Fenerbahçeli efsane futbolcu kimdir?",
+  "secenekler": [
+   "Lefter Küçükandonyadis",
+   "Metin Oktay",
+   "Can Bartu",
+   "Cemil Turan"
+  ],
+  "dogru": 0,
+  "aciklama": "Lefter, oyun zekası nedeniyle 'Ordinaryüs' lakabıyla anılır.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Euro 1984'te 9 gol atarak Fransa'yı şampiyonluğa taşıyan efsane futbolcu kimdir?",
+  "secenekler": [
+   "Just Fontaine",
+   "Michel Platini",
+   "Alain Giresse",
+   "Jean Tigana"
+  ],
+  "dogru": 1,
+  "aciklama": "Platini, 1984'te ev sahibi Fransa'yı tek başına sırtlayıp şampiyon yaptı.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "FIBA kurallarında üç sayı çizgisinin potaya uzaklığı yaklaşık kaç metredir?",
+  "secenekler": [
+   "6,75 m",
+   "5,80 m",
+   "7,24 m",
+   "6,25 m"
+  ],
+  "dogru": 0,
+  "aciklama": "FIBA, 2010'dan itibaren üç sayı çizgisini 6,75 metreye uzattı.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Wimbledon kadınlar tekler şampiyonluğunu dokuz kez kazanan efsane kimdir?",
+  "secenekler": [
+   "Steffi Graf",
+   "Chris Evert",
+   "Serena Williams",
+   "Martina Navratilova"
+  ],
+  "dogru": 3,
+  "aciklama": "Martina Navratilova, Wimbledon'da dokuz tekler şampiyonluğu kazandı.",
+  "konu": "Tenis efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1950'ler ve 60'larda Boston Celtics'le 11 NBA şampiyonluğu kazanan efsane pivot kimdir?",
+  "secenekler": [
+   "Bob Cousy",
+   "John Havlicek",
+   "Wilt Chamberlain",
+   "Bill Russell"
+  ],
+  "dogru": 3,
+  "aciklama": "Bill Russell, 13 sezonluk kariyerinde Celtics'le 11 şampiyonluk yaşadı.",
+  "konu": "Basketbol efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1958 Dünya Kupası'nda tek turnuvada 13 gol atan Fransız forvet kimdir?",
+  "secenekler": [
+   "Just Fontaine",
+   "Michel Platini",
+   "Jean-Pierre Papin",
+   "Raymond Kopa"
+  ],
+  "dogru": 0,
+  "aciklama": "Just Fontaine, 1958 İsveç'teki turnuvada 6 maçta 13 gol attı.",
+  "konu": "Dünya Kupası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Masters turnuvasının galibine geleneksel olarak hangi renk ceket giydirilir?",
+  "secenekler": [
+   "Yeşil",
+   "Mavi",
+   "Beyaz",
+   "Kırmızı"
+  ],
+  "dogru": 0,
+  "aciklama": "Augusta'daki Masters'ın galibine ünlü yeşil ceket giydirilir.",
+  "konu": "Golf"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Usain Bolt hangi ülkenin atletidir?",
+  "secenekler": [
+   "Jamaika",
+   "Bahamalar",
+   "Trinidad ve Tobago",
+   "ABD"
+  ],
+  "dogru": 0,
+  "aciklama": "Usain Bolt, Jamaika adına yarışan efsane bir kısa mesafe koşucusudur.",
+  "konu": "Atletizm efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2020 Tokyo Olimpiyatları'nda boksta altın madalya kazanarak bu dalda Türkiye'nin ilk kadın olimpiyat şampiyonu olan sporcu kimdir?",
+  "secenekler": [
+   "Nurcan Taylan",
+   "Buse Naz Çakıroğlu",
+   "Busenaz Sürmeneli",
+   "Esra Yıldız"
+  ],
+  "dogru": 2,
+  "aciklama": "Busenaz Sürmeneli, 69 kiloda altın madalya kazandı.",
+  "konu": "Türk olimpiyat tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türk Erkek Basketbol Milli Takımı hangi lakapla anılır?",
+  "secenekler": [
+   "Potanın Kartalları",
+   "Ay-Yıldızlılar",
+   "12 Dev Adam",
+   "Filenin Efeleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Erkek basketbol milli takımı '12 Dev Adam' lakabıyla bilinir.",
+  "konu": "Türk basketbolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Euro 1988 finalinde Sovyetler Birliği'ne karşı dar açıdan unutulmaz bir vole golü atan Hollandalı kimdir?",
+  "secenekler": [
+   "Marco van Basten",
+   "Ruud Gullit",
+   "Frank Rijkaard",
+   "Ronald Koeman"
+  ],
+  "dogru": 0,
+  "aciklama": "Van Basten'in bu vole golü Hollanda'ya ilk büyük turnuva şampiyonluğunu getirdi.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Uçan Fin' lakabıyla anılan, 1920'lerde dokuz olimpiyat altını kazanan uzun mesafe koşucusu kimdir?",
+  "secenekler": [
+   "Lasse Virén",
+   "Hannes Kolehmainen",
+   "Emil Zátopek",
+   "Paavo Nurmi"
+  ],
+  "dogru": 3,
+  "aciklama": "Paavo Nurmi, 1920, 1924 ve 1928 oyunlarında toplam dokuz altın madalya kazandı.",
+  "konu": "Olimpiyat efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Wimbledon turnuvası ilk kez hangi yıl düzenlendi?",
+  "secenekler": [
+   "1925",
+   "1877",
+   "1900",
+   "1851"
+  ],
+  "dogru": 1,
+  "aciklama": "Wimbledon 1877'de başlamış olup dünyanın en eski tenis turnuvasıdır.",
+  "konu": "Tenis"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Teniste 6-0 biten bir sete halk arasında ne ad verilir?",
+  "secenekler": [
+   "Sıfırlama",
+   "Pasta",
+   "Simit (bagel)",
+   "Ekmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Rakibe hiç oyun vermeden 6-0 kazanılan sete sıfırın şekli nedeniyle 'bagel' denir.",
+  "konu": "Tenis terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Futbolda eleme maçlarında uzatmalar sonunda eşitlik bozulmazsa ne yapılır?",
+  "secenekler": [
+   "Korner sayısına bakılır",
+   "Kura çekilir",
+   "Penaltı atışları",
+   "Maç tekrar oynanır"
+  ],
+  "dogru": 2,
+  "aciklama": "Eleme maçlarında uzatmada da eşitlik sürerse kazanan penaltı atışlarıyla belirlenir.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sebastian Vettel dört dünya şampiyonluğunu hangi takımla kazandı?",
+  "secenekler": [
+   "Red Bull",
+   "Mercedes",
+   "Ferrari",
+   "McLaren"
+  ],
+  "dogru": 0,
+  "aciklama": "Vettel, 2010-2013 yılları arasında Red Bull ile dört kez üst üste şampiyon oldu.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Amerikan futbolunda topu rakip son bölgeye taşımaya ne ad verilir?",
+  "secenekler": [
+   "Home run",
+   "Try",
+   "Touchdown",
+   "Field goal"
+  ],
+  "dogru": 2,
+  "aciklama": "Touchdown, Amerikan futbolunda 6 puan getiren sayı türüdür.",
+  "konu": "Amerikan futbolu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Motor sporlarındaki 'Triple Crown' hangi üç yarıştan oluşur?",
+  "secenekler": [
+   "Monako GP, Daytona 500, Dakar",
+   "Le Mans, Dakar, Indianapolis 500",
+   "Monako GP, Indianapolis 500, Le Mans 24 Saat",
+   "Monza, Silverstone, Spa"
+  ],
+  "dogru": 2,
+  "aciklama": "Triple Crown; Monako Grand Prix'si, Indianapolis 500 ve Le Mans 24 Saat yarışlarını kazanmayı ifade eder.",
+  "konu": "Motor sporları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Golfte tek vuruşla topu deliğe sokmaya ne denir?",
+  "secenekler": [
+   "Bogey",
+   "Albatros",
+   "Hole-in-one",
+   "Birdie"
+  ],
+  "dogru": 2,
+  "aciklama": "Topun tee'den tek vuruşta deliğe girmesine hole-in-one denir.",
+  "konu": "Golf"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Güreşte rakibin iki omzunu aynı anda mindere değdirerek maçı kazanmaya ne denir?",
+  "secenekler": [
+   "Hükmen",
+   "Tuş",
+   "Puan",
+   "Diskalifiye"
+  ],
+  "dogru": 1,
+  "aciklama": "Tuş, iki omzun mindere yapıştırılmasıyla kazanılan kesin galibiyettir.",
+  "konu": "Güreş"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "2002 Dünya Kupası çeyrek finalinde Türkiye'ye altın golle galibiyet getiren oyuncu kimdir?",
+  "secenekler": [
+   "Hakan Şükür",
+   "Hasan Şaş",
+   "İlhan Mansız",
+   "Yıldıray Baştürk"
+  ],
+  "dogru": 2,
+  "aciklama": "İlhan Mansız, Senegal'e karşı uzatmada attığı altın golle Türkiye'yi yarı finale taşıdı.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tour de France geleneksel olarak hangi şehirde sona erer?",
+  "secenekler": [
+   "Marsilya",
+   "Paris",
+   "Lyon",
+   "Nice"
+  ],
+  "dogru": 1,
+  "aciklama": "Yarış genellikle Paris'teki Champs-Élysées caddesinde biter.",
+  "konu": "Bisiklet"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Standart bir atletizm pistinin iç kulvarda bir turu kaç metredir?",
+  "secenekler": [
+   "500 m",
+   "200 m",
+   "400 m",
+   "800 m"
+  ],
+  "dogru": 2,
+  "aciklama": "Standart açık hava atletizm pisti bir turda 400 metredir.",
+  "konu": "Atletizm"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1962'de bir NBA maçında tek başına 100 sayı atan oyuncu kimdir?",
+  "secenekler": [
+   "Bill Russell",
+   "Wilt Chamberlain",
+   "Elgin Baylor",
+   "Jerry West"
+  ],
+  "dogru": 1,
+  "aciklama": "Wilt Chamberlain, 2 Mart 1962'de New York Knicks'e karşı 100 sayı attı.",
+  "konu": "Basketbol efsaneleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sarı Kanaryalar' lakabıyla bilinen kulüp hangisidir?",
+  "secenekler": [
+   "Galatasaray",
+   "Ankaragücü",
+   "Kayserispor",
+   "Fenerbahçe"
+  ],
+  "dogru": 3,
+  "aciklama": "Fenerbahçe, sarı-lacivert renkleri nedeniyle 'Kanaryalar' diye anılır.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1976 Montreal Olimpiyatları'nda jimnastikte ilk 'mükemmel 10' puanını alan sporcu kimdir?",
+  "secenekler": [
+   "Olga Korbut",
+   "Nadia Comăneci",
+   "Mary Lou Retton",
+   "Larisa Latınina"
+  ],
+  "dogru": 1,
+  "aciklama": "14 yaşındaki Rumen Nadia Comăneci'nin puanı skor tabelasında 1.00 olarak görünmüştü.",
+  "konu": "Olimpiyat efsaneleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kayakta direkler arasında zikzak çizerek yapılan teknik yarışa ne denir?",
+  "secenekler": [
+   "İniş (downhill)",
+   "Biatlon",
+   "Kayakla atlama",
+   "Slalom"
+  ],
+  "dogru": 3,
+  "aciklama": "Slalomda kayakçılar sık yerleştirilmiş kapılardan geçerek iner.",
+  "konu": "Kış sporları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "2009 UEFA Kupası finali İstanbul'da Şükrü Saracoğlu Stadı'nda oynandı; kupayı hangi takım kazandı?",
+  "secenekler": [
+   "Şahtar Donetsk",
+   "Dinamo Kiev",
+   "Zenit",
+   "Werder Bremen"
+  ],
+  "dogru": 0,
+  "aciklama": "Şahtar Donetsk, finalde Werder Bremen'i uzatmalarda 2-1 yendi.",
+  "konu": "Avrupa kupaları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Uluslararası Olimpiyat Komitesi'nin (IOC) merkezi hangi şehirdedir?",
+  "secenekler": [
+   "Cenevre",
+   "Paris",
+   "Lozan",
+   "Atina"
+  ],
+  "dogru": 2,
+  "aciklama": "IOC'nin merkezi İsviçre'nin Lozan şehrindedir.",
+  "konu": "Olimpiyat tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1996 Atlanta'da 200 m ve 400 m'yi birlikte kazanan, altın ayakkabılarıyla ünlü atlet kimdir?",
+  "secenekler": [
+   "Maurice Greene",
+   "Carl Lewis",
+   "Donovan Bailey",
+   "Michael Johnson"
+  ],
+  "dogru": 3,
+  "aciklama": "Michael Johnson, aynı oyunlarda 200 m ve 400 m'yi kazanan ilk erkek atlet oldu.",
+  "konu": "Olimpiyat efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eskrimde vücudun yalnızca gövde bölümüne yapılan dokunuşların geçerli olduğu silah hangisidir?",
+  "secenekler": [
+   "Epe",
+   "Flöre",
+   "Kama",
+   "Kılıç"
+  ],
+  "dogru": 1,
+  "aciklama": "Flörede yalnızca gövdeye yapılan batma dokunuşları puan getirir.",
+  "konu": "Dövüş sporları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2023 Şampiyonlar Ligi finali İstanbul'da hangi iki takım arasında oynandı?",
+  "secenekler": [
+   "Manchester City - Inter",
+   "Real Madrid - Liverpool",
+   "Chelsea - Manchester City",
+   "Bayern Münih - PSG"
+  ],
+  "dogru": 0,
+  "aciklama": "Manchester City, Atatürk Olimpiyat Stadı'ndaki finalde Inter'i 1-0 yenerek ilk Şampiyonlar Ligi kupasını kazandı.",
+  "konu": "Şampiyonlar Ligi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tenis raketlerindeki ağ kısmını oluşturan iplere ne denir?",
+  "secenekler": [
+   "File",
+   "Kordaj",
+   "Sap",
+   "Grip"
+  ],
+  "dogru": 1,
+  "aciklama": "Raketin ağ yüzeyini oluşturan gergin ipler kordaj olarak adlandırılır.",
+  "konu": "Spor ekipmanı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Galatasaray 2000 yılında UEFA Kupası finalinde hangi takımı yendi?",
+  "secenekler": [
+   "Borussia Dortmund",
+   "Leeds United",
+   "Arsenal",
+   "Real Madrid"
+  ],
+  "dogru": 2,
+  "aciklama": "Galatasaray, Kopenhag'daki finalde Arsenal'i penaltılarla yenerek UEFA Kupası'nı kazandı.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "2002 Dünya Kupası'nda Türkiye'yi üçüncülüğe taşıyan teknik direktör kimdir?",
+  "secenekler": [
+   "Ersun Yanal",
+   "Fatih Terim",
+   "Şenol Güneş",
+   "Mustafa Denizli"
+  ],
+  "dogru": 2,
+  "aciklama": "Şenol Güneş yönetimindeki Türkiye, 2002'de dünya üçüncüsü oldu.",
+  "konu": "Türk futbolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "NFL'in şampiyonluk maçının adı nedir?",
+  "secenekler": [
+   "Super Bowl",
+   "Stanley Cup",
+   "NBA Finals",
+   "World Series"
+  ],
+  "dogru": 0,
+  "aciklama": "Super Bowl, NFL sezonunun final maçıdır.",
+  "konu": "Amerikan futbolu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İskoçya'da Celtic ile Rangers arasındaki derbiye ne ad verilir?",
+  "secenekler": [
+   "Merseyside Derbisi",
+   "Superclásico",
+   "Old Firm",
+   "El Clásico"
+  ],
+  "dogru": 2,
+  "aciklama": "Glasgow'un iki kulübü arasındaki köklü rekabet 'Old Firm' olarak anılır.",
+  "konu": "Futbol kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kadınlar heptatlonundaki branşlardan biri olmayan hangisidir?",
+  "secenekler": [
+   "Sırıkla atlama",
+   "Yüksek atlama",
+   "Cirit atma",
+   "800 m"
+  ],
+  "dogru": 0,
+  "aciklama": "Heptatlon; 100 m engelli, yüksek atlama, gülle, 200 m, uzun atlama, cirit ve 800 m'den oluşur.",
+  "konu": "Atletizm"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Futbolda taç atışı nasıl kullanılır?",
+  "secenekler": [
+   "İki elle, baş üzerinden",
+   "Kafayla",
+   "Tek elle, yandan",
+   "Ayakla, yerden"
+  ],
+  "dogru": 0,
+  "aciklama": "Taç atışında oyuncu topu iki eliyle baş üzerinden geçirerek atar ve ayakları yerde olmalıdır.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Michael Schumacher kariyerinde kaç Formula 1 dünya şampiyonluğu kazandı?",
+  "secenekler": [
+   "5",
+   "7",
+   "4",
+   "6"
+  ],
+  "dogru": 1,
+  "aciklama": "Schumacher, Benetton ile 2, Ferrari ile 5 olmak üzere 7 kez şampiyon oldu.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Futbolda kale çizgisini geçen topa son dokunan savunma oyuncusuysa hücum eden takım hangi vuruşu kullanır?",
+  "secenekler": [
+   "Taç atışı",
+   "Penaltı",
+   "Kale vuruşu",
+   "Köşe vuruşu (korner)"
+  ],
+  "dogru": 3,
+  "aciklama": "Topu kendi kale çizgisinin dışına son çıkaran savunma oyuncusuysa rakip takım köşe vuruşu kullanır.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Golfte oyuncunun sopalarını taşıyan ve ona tavsiye veren kişiye ne denir?",
+  "secenekler": [
+   "Starter",
+   "Marker",
+   "Greenkeeper",
+   "Caddie"
+  ],
+  "dogru": 3,
+  "aciklama": "Caddie, golfçünün çantasını taşır ve saha hakkında tavsiyelerde bulunur.",
+  "konu": "Golf"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avrupa kupalarında şampiyon olan ilk Türk basketbol takımı hangisidir?",
+  "secenekler": [
+   "Galatasaray",
+   "Efes Pilsen",
+   "Beşiktaş",
+   "Fenerbahçe"
+  ],
+  "dogru": 1,
+  "aciklama": "Efes Pilsen 1996'da Koraç Kupası'nı kazanarak bu başarıyı elde eden ilk Türk takımı oldu.",
+  "konu": "Türk basketbolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hentbolda kaleci dışındaki oyuncuların giremediği alan kaleden kaç metrelik çizgiyle belirlenir?",
+  "secenekler": [
+   "7 metre",
+   "11 metre",
+   "9 metre",
+   "6 metre"
+  ],
+  "dogru": 3,
+  "aciklama": "Hentbolda 6 metre çizgisinin içi yalnızca kaleciye aittir.",
+  "konu": "Hentbol"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Voleybolu 1895'te icat eden kişi kimdir?",
+  "secenekler": [
+   "William G. Morgan",
+   "James Naismith",
+   "Pierre de Coubertin",
+   "Walter Wingfield"
+  ],
+  "dogru": 0,
+  "aciklama": "William G. Morgan, voleybolu ABD'nin Holyoke kentinde icat etti.",
+  "konu": "Voleybol tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Beyzbolda topu sahanın dışına (tribüne) göndermeye ne denir?",
+  "secenekler": [
+   "Strike",
+   "Bunt",
+   "Walk",
+   "Home run"
+  ],
+  "dogru": 3,
+  "aciklama": "Home run, topa vuran oyuncunun tüm üsleri dolaşmasını sağlayan vuruştur.",
+  "konu": "Beyzbol"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yüksek atlamada sırtüstü atlama tekniğini popüler hale getiren ve 1968'de altın kazanan atlet kimdir?",
+  "secenekler": [
+   "Bob Beamon",
+   "Javier Sotomayor",
+   "Valeriy Brumel",
+   "Dick Fosbury"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu tekniğe onun adına 'Fosbury Flop' denir.",
+  "konu": "Olimpiyat efsaneleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sporda dürüstlüğü ve rakibe saygıyı ifade eden terim hangisidir?",
+  "secenekler": [
+   "Pressing",
+   "Fair play",
+   "Doping",
+   "Hat-trick"
+  ],
+  "dogru": 1,
+  "aciklama": "Fair play, kurallara ve rakibe saygı çerçevesinde centilmence oynamayı ifade eder.",
+  "konu": "Spor terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Naim Süleymanoğlu ilk olimpiyat altınını hangi oyunlarda kazandı?",
+  "secenekler": [
+   "1984 Los Angeles",
+   "1988 Seul",
+   "1996 Atlanta",
+   "1992 Barselona"
+  ],
+  "dogru": 1,
+  "aciklama": "Naim'in üç olimpiyat altınından ilki 1988 Seul Oyunları'nda geldi.",
+  "konu": "Türk olimpiyat tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atletizmde sıçrama, adım ve atlama hareketlerinin ardışık yapıldığı branşa ne denir?",
+  "secenekler": [
+   "Yüksek atlama",
+   "Sırıkla atlama",
+   "Uzun atlama",
+   "Üç adım atlama"
+  ],
+  "dogru": 3,
+  "aciklama": "Üç adım atlamada sporcu sek, adım ve atlama evrelerini sırayla yapar.",
+  "konu": "Atletizm"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik Olimpiyat Oyunları'nın geleneksel başlangıç tarihi olarak kabul edilen yıl hangisidir?",
+  "secenekler": [
+   "MÖ 776",
+   "MÖ 1200",
+   "MS 100",
+   "MÖ 490"
+  ],
+  "dogru": 0,
+  "aciklama": "Kayıtlı ilk antik olimpiyatların MÖ 776'da yapıldığı kabul edilir.",
+  "konu": "Antik olimpiyatlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Avrupa Şampiyon Kulüpler Kupası hangi yıl 'Şampiyonlar Ligi' adını aldı?",
+  "secenekler": [
+   "1992",
+   "2000",
+   "1975",
+   "1980"
+  ],
+  "dogru": 0,
+  "aciklama": "Turnuva 1992-93 sezonundan itibaren UEFA Şampiyonlar Ligi adıyla oynanmaya başladı.",
+  "konu": "Şampiyonlar Ligi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dans ve müzik eşliğinde yapılan, Brezilya kökenli dövüş sanatı hangisidir?",
+  "secenekler": [
+   "Silat",
+   "Kung fu",
+   "Krav Maga",
+   "Capoeira"
+  ],
+  "dogru": 3,
+  "aciklama": "Capoeira, Brezilya'da köleler tarafından geliştirilen dans benzeri bir dövüş sanatıdır.",
+  "konu": "Dövüş sporları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Siyah-beyaz formalarıyla İtalya'da 'Yaşlı Hanım' lakabıyla anılan kulüp hangisidir?",
+  "secenekler": [
+   "Juventus",
+   "Lazio",
+   "Napoli",
+   "Milan"
+  ],
+  "dogru": 0,
+  "aciklama": "Juventus, İtalyanca 'La Vecchia Signora' yani 'Yaşlı Hanım' lakabıyla bilinir.",
+  "konu": "Futbol kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gösteri maçlarıyla ünlü, basketbolu eğlenceyle birleştiren Amerikan takımı hangisidir?",
+  "secenekler": [
+   "Boston Celtics",
+   "Detroit Pistons",
+   "Washington Generals",
+   "Harlem Globetrotters"
+  ],
+  "dogru": 3,
+  "aciklama": "Harlem Globetrotters, akrobatik ve komik gösteri maçlarıyla dünyaca tanınır.",
+  "konu": "Basketbol tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Beyzbolda vurucu kaç 'strike' alınca oyun dışı (out) kalır?",
+  "secenekler": [
+   "5",
+   "2",
+   "4",
+   "3"
+  ],
+  "dogru": 3,
+  "aciklama": "Üç strike alan vurucu 'strikeout' ile oyun dışı olur.",
+  "konu": "Beyzbol"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atletizmde yerden bir metal küreyi tek elle omuzdan iterek uzağa atma branşına ne denir?",
+  "secenekler": [
+   "Disk atma",
+   "Çekiç atma",
+   "Cirit atma",
+   "Gülle atma"
+  ],
+  "dogru": 3,
+  "aciklama": "Gülle atma, ağır metal topun boyun hizasından itilerek atıldığı branştır.",
+  "konu": "Atletizm"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Formula 1'de pistte tehlike olduğunu ve sollama yasağını bildiren bayrak hangi renktir?",
+  "secenekler": [
+   "Sarı",
+   "Mavi",
+   "Yeşil",
+   "Kırmızı"
+  ],
+  "dogru": 0,
+  "aciklama": "Sarı bayrak bölgesinde pilotlar yavaşlamalı ve sollama yapmamalıdır.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Cep Herkülü' lakaplı efsane Türk halterci kimdir?",
+  "secenekler": [
+   "Taner Sağır",
+   "Naim Süleymanoğlu",
+   "Hafız Süleymanoğlu",
+   "Halil Mutlu"
+  ],
+  "dogru": 1,
+  "aciklama": "Naim Süleymanoğlu, kısa boyuna rağmen kaldırdığı ağırlıklarla 'Cep Herkülü' olarak anıldı.",
+  "konu": "Türk olimpiyat tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "UEFA'nın merkezi hangi ülkededir?",
+  "secenekler": [
+   "Almanya",
+   "Belçika",
+   "İsviçre",
+   "Fransa"
+  ],
+  "dogru": 2,
+  "aciklama": "UEFA'nın merkezi İsviçre'nin Nyon kentindedir.",
+  "konu": "Futbol tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bisiklet yarışlarının yapıldığı eğimli virajlara sahip kapalı ya da açık pist nedir?",
+  "secenekler": [
+   "Velodrom",
+   "Stadyum",
+   "Hipodrom",
+   "Parkur"
+  ],
+  "dogru": 0,
+  "aciklama": "Velodrom, pist bisikleti yarışları için yapılmış eğimli bir pisttir.",
+  "konu": "Bisiklet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kara Panter' lakaplı, Benfica'nın efsanevi Portekizli golcüsü kimdir?",
+  "secenekler": [
+   "Rui Costa",
+   "Paulo Futre",
+   "Eusébio",
+   "Luís Figo"
+  ],
+  "dogru": 2,
+  "aciklama": "Mozambik doğumlu Eusébio, Benfica ve Portekiz'in efsane golcüsüdür.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Oyuncuların neredeyse tamamen beyaz kıyafet giymesi zorunlu olan Grand Slam hangisidir?",
+  "secenekler": [
+   "Wimbledon",
+   "Fransa Açık",
+   "ABD Açık",
+   "Avustralya Açık"
+  ],
+  "dogru": 0,
+  "aciklama": "Wimbledon, geleneksel beyaz kıyafet kuralını korumaktadır.",
+  "konu": "Tenis"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kaleciye kasıtlı olarak ayakla yapılan geri pası eliyle tutmasını yasaklayan kural hangi yıl yürürlüğe girmiştir?",
+  "secenekler": [
+   "2002",
+   "1992",
+   "1986",
+   "1974"
+  ],
+  "dogru": 1,
+  "aciklama": "Geri pas kuralı 1990 Dünya Kupası'ndaki zaman kazanma taktiklerinin ardından 1992'de getirildi.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Satrançta karşı tarafın son sırasına ulaşan piyonun başka bir taşa dönüşmesine ne denir?",
+  "secenekler": [
+   "Geçerken alma",
+   "Terfi",
+   "Rok",
+   "Pat"
+  ],
+  "dogru": 1,
+  "aciklama": "Son sıraya ulaşan piyon vezir, kale, fil veya ata terfi eder.",
+  "konu": "Satranç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Naim Süleymanoğlu dışında üç olimpiyat altını kazanan Türk halterci kimdir?",
+  "secenekler": [
+   "Sedat Artuç",
+   "Taner Sağır",
+   "Naim Süleymanoğlu",
+   "Halil Mutlu"
+  ],
+  "dogru": 3,
+  "aciklama": "Halil Mutlu, 1996, 2000 ve 2004 olimpiyatlarında altın madalya kazandı.",
+  "konu": "Türk olimpiyat tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1950'lerde beş kez Formula 1 dünya şampiyonu olan Arjantinli efsane kimdir?",
+  "secenekler": [
+   "Carlos Reutemann",
+   "Juan Manuel Fangio",
+   "José Froilán González",
+   "Ayrton Senna"
+  ],
+  "dogru": 1,
+  "aciklama": "Fangio, 1951 ve 1954-57 arasında toplam beş dünya şampiyonluğu kazandı.",
+  "konu": "Formula 1"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1972 Münih Olimpiyatları'nda yüzmede yedi altın madalya kazanan sporcu kimdir?",
+  "secenekler": [
+   "Matt Biondi",
+   "Mark Spitz",
+   "Ian Thorpe",
+   "Michael Phelps"
+  ],
+  "dogru": 1,
+  "aciklama": "Mark Spitz, Münih'te yedi altın kazanarak dönemin rekorunu kırdı.",
+  "konu": "Olimpiyat efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1898'de ABD'den dönüşte bindiği gemi batınca hayatını kaybeden efsanevi Osmanlı pehlivanı kimdir?",
+  "secenekler": [
+   "Kel Aliço",
+   "Kurtdereli Mehmet",
+   "Koca Yusuf",
+   "Adalı Halil"
+  ],
+  "dogru": 2,
+  "aciklama": "Koca Yusuf, La Bourgogne gemisinin batmasıyla 1898'de hayatını kaybetti.",
+  "konu": "Türk spor tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Olimpiyatlarda 9 altın madalya kazanan, 100 m ve uzun atlamayla ünlü ABD'li atlet kimdir?",
+  "secenekler": [
+   "Michael Johnson",
+   "Jesse Owens",
+   "Maurice Greene",
+   "Carl Lewis"
+  ],
+  "dogru": 3,
+  "aciklama": "Carl Lewis, 1984-1996 arasında dört oyunda toplam dokuz altın kazandı.",
+  "konu": "Olimpiyat efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1985'te 17 yaşında Wimbledon'ı kazanan Alman tenisçi kimdir?",
+  "secenekler": [
+   "Steffi Graf",
+   "Tommy Haas",
+   "Michael Stich",
+   "Boris Becker"
+  ],
+  "dogru": 3,
+  "aciklama": "Boris Becker, 1985'te Wimbledon'ı kazanan en genç erkek oyuncu oldu.",
+  "konu": "Tenis efsaneleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dalga üzerinde bir tahta ile kayılan spor hangisidir?",
+  "secenekler": [
+   "Sörf",
+   "Kano",
+   "Rafting",
+   "Su topu"
+  ],
+  "dogru": 0,
+  "aciklama": "Sörf, dalgaların üzerinde tahta ile dengede durarak yapılan bir spordur.",
+  "konu": "Su sporları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Golfte deliğin bulunduğu, çimleri çok kısa kesilmiş alana ne denir?",
+  "secenekler": [
+   "Rough",
+   "Green",
+   "Fairway",
+   "Bunker"
+  ],
+  "dogru": 1,
+  "aciklama": "Green, deliğin etrafındaki kısa ve düzgün çimli bölgedir.",
+  "konu": "Golf"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Penaltıda topu kalenin ortasına yumuşak bir aşırtmayla atma tarzı hangi futbolcunun adıyla anılır?",
+  "secenekler": [
+   "Johan Cruyff",
+   "Roberto Baggio",
+   "Diego Maradona",
+   "Antonín Panenka"
+  ],
+  "dogru": 3,
+  "aciklama": "Çek futbolcu Antonín Panenka 1976 Avrupa Şampiyonası finalinde bu penaltıyı atarak tekniğe adını verdi.",
+  "konu": "Futbol terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İsrailli sporcuların rehin alınıp öldürüldüğü trajik olay hangi olimpiyatta yaşandı?",
+  "secenekler": [
+   "1976 Montreal",
+   "1936 Berlin",
+   "1968 Meksiko",
+   "1972 Münih"
+  ],
+  "dogru": 3,
+  "aciklama": "1972 Münih Olimpiyatları'nda İsrail takımına yönelik saldırıda 11 sporcu ve antrenör hayatını kaybetti.",
+  "konu": "Olimpiyat tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ballon d'Or ödülünü kazanan kaleci olarak tarihe geçen Sovyet efsane kimdir?",
+  "secenekler": [
+   "Oleg Blokhin",
+   "İgor Belanov",
+   "Rinat Dasayev",
+   "Lev Yaşin"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kara Örümcek' Lev Yaşin, 1963'te Ballon d'Or'u kazandı.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yağlı güreşte pehlivanları tanıtan, dualar ve manilerle sahneyi yöneten kişiye ne denir?",
+  "secenekler": [
+   "Hakem",
+   "Başpehlivan",
+   "Cazgır",
+   "Ağa"
+  ],
+  "dogru": 2,
+  "aciklama": "Cazgır, pehlivanları seyirciye tanıtan ve güreşi başlatan geleneksel sunucudur.",
+  "konu": "Yağlı güreş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Basketbolda hücum oyuncusunun rakip boyalı alanda kesintisiz kaç saniyeden fazla kalması ihlaldir?",
+  "secenekler": [
+   "5 saniye",
+   "10 saniye",
+   "3 saniye",
+   "8 saniye"
+  ],
+  "dogru": 2,
+  "aciklama": "Hücum oyuncusu rakip boyalı alanda 3 saniyeden fazla kalamaz.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir sporcunun kariyerini sonlandırdığını açıklamasına ne denir?",
+  "secenekler": [
+   "Ceza",
+   "Rövanş",
+   "Transfer",
+   "Jübile"
+  ],
+  "dogru": 3,
+  "aciklama": "Jübile, sporcunun kariyerini resmî ya da törenle bitirmesidir.",
+  "konu": "Spor terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Der Kaiser' lakaplı Alman futbol efsanesi kimdir?",
+  "secenekler": [
+   "Gerd Müller",
+   "Karl-Heinz Rummenigge",
+   "Lothar Matthäus",
+   "Franz Beckenbauer"
+  ],
+  "dogru": 3,
+  "aciklama": "Franz Beckenbauer, Almanya ile 1974'te oyuncu, 1990'da teknik direktör olarak Dünya Kupası kazandı.",
+  "konu": "Futbol efsaneleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Filenin Sultanları 2023'te hangi iki büyük turnuvayı kazandı?",
+  "secenekler": [
+   "Akdeniz Oyunları ve Olimpiyat",
+   "Avrupa Ligi ve Dünya Kupası",
+   "Dünya Şampiyonası ve Olimpiyat",
+   "Milletler Ligi ve Avrupa Şampiyonası"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkiye 2023'te hem FIVB Milletler Ligi'ni hem de Avrupa Şampiyonası'nı kazandı.",
+  "konu": "Türk voleybolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Teniste art arda iki servis hatası yapmaya ne denir?",
+  "secenekler": [
+   "Break",
+   "Let",
+   "Çift hata",
+   "Ace"
+  ],
+  "dogru": 2,
+  "aciklama": "İki servisini de kaçıran oyuncu çift hata yapmış olur ve sayıyı kaybeder.",
+  "konu": "Tenis kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Michael Jordan'ın Chicago Bulls'taki ikonik forma numarası kaçtır?",
+  "secenekler": [
+   "32",
+   "33",
+   "8",
+   "23"
+  ],
+  "dogru": 3,
+  "aciklama": "Jordan, kariyeriyle özdeşleşen 23 numaralı formayı giydi.",
+  "konu": "Basketbol efsaneleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İlk Ballon d'Or ödülünü 1956'da kim kazandı?",
+  "secenekler": [
+   "Raymond Kopa",
+   "Stanley Matthews",
+   "Alfredo Di Stéfano",
+   "Ferenc Puskás"
+  ],
+  "dogru": 1,
+  "aciklama": "İngiliz kanat oyuncusu Stanley Matthews, 1956'da verilen ilk Ballon d'Or'un sahibidir.",
+  "konu": "Futbol tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Teniste puanlama sırası nasıldır?",
+  "secenekler": [
+   "1, 2, 3, oyun",
+   "15, 30, 45, oyun",
+   "15, 30, 40, oyun",
+   "10, 20, 30, oyun"
+  ],
+  "dogru": 2,
+  "aciklama": "Tenis oyunlarında puanlar 15, 30, 40 ve oyun şeklinde sayılır.",
+  "konu": "Tenis kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yeni Zelanda ragbi milli takımının lakabı nedir?",
+  "secenekler": [
+   "Pumas",
+   "Springboks",
+   "Wallabies",
+   "All Blacks"
+  ],
+  "dogru": 3,
+  "aciklama": "Siyah formaları nedeniyle Yeni Zelanda takımı 'All Blacks' olarak bilinir.",
+  "konu": "Ragbi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uzun yıllar zorlu çöl etaplarıyla bilinen, otomobil ve motosikletlerin katıldığı ralli hangisidir?",
+  "secenekler": [
+   "Monte Carlo Rallisi",
+   "Dakar Rallisi",
+   "Safari Rallisi",
+   "Le Mans"
+  ],
+  "dogru": 1,
+  "aciklama": "Dakar Rallisi, adını ilk varış noktası olan Senegal'in başkentinden alır.",
+  "konu": "Motor sporları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuzey Amerika'daki profesyonel buz hokeyi liginin (NHL) şampiyonluk kupası hangisidir?",
+  "secenekler": [
+   "Larry O'Brien Kupası",
+   "Vince Lombardi Kupası",
+   "Stanley Kupası",
+   "Grey Kupası"
+  ],
+  "dogru": 2,
+  "aciklama": "Stanley Kupası, 1893'ten kalma ve dünyanın en eski profesyonel spor kupalarından biridir.",
+  "konu": "Buz hokeyi"
+ }
+]

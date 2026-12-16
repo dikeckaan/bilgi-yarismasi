@@ -1,0 +1,1952 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "'Maçta bizi resmen siktiler' cümlesinde 'sikmek' ne anlamda kullanılmıştır?",
+  "secenekler": [
+   "Tezahürat yapmak",
+   "Hakemle anlaşmak",
+   "Penaltı kazanmak",
+   "Ağır biçimde yenmek, ezmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Argoda 'sikmek' ezici üstünlük kurmayı da anlatır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Ebesinin örekesi' sözündeki 'öreke' nedir?",
+  "secenekler": [
+   "Yazma başörtüsü",
+   "Ebe kadının doğum çantası",
+   "Bir tür hamur tatlısı",
+   "Yün, keten eğirmede kullanılan çatallı değnek"
+  ],
+  "dogru": 3,
+  "aciklama": "Öreke, eğrilecek yünün sarıldığı ucu çatallı değnektir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Meymenetsiz' sözü ne anlama gelir?",
+  "secenekler": [
+   "Para sevmeyen",
+   "Sevimsiz, uğursuz",
+   "Çok bereketli",
+   "Maymun gibi"
+  ],
+  "dogru": 1,
+  "aciklama": "Meymenet uğur, bereket demektir; 'meymenetsiz' bunun yokluğudur.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sövüp saymak' deyimi ne anlatır?",
+  "secenekler": [
+   "Para saymak",
+   "Teşekkür etmek",
+   "Övgüler dizmek",
+   "Ağır sözler ve küfürlerle hakaret etmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Söverek ve kusurları sayarak hakaret etmektir.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ağzını bozmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Susmak",
+   "Diş çektirmek",
+   "Yemekten zevk almamak",
+   "Kaba konuşmaya, küfretmeye başlamak"
+  ],
+  "dogru": 3,
+  "aciklama": "Sabrı taşan birinin küfre başlamasını anlatır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hayrını görmeyesice' bedduası ne diler?",
+  "secenekler": [
+   "Uzun ömür sürmesini",
+   "Hiçbir iyilik, mutluluk görmemesini",
+   "Hacca gitmesini",
+   "Hayırsever olmasını"
+  ],
+  "dogru": 1,
+  "aciklama": "Sahip olduklarından fayda görmemesini diler.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kendinden önce gelenleri aratmak' anlamındaki deyim hangisidir?",
+  "secenekler": [
+   "Yedi sülalesine sövmek",
+   "Ocağına incir ağacı dikmek",
+   "Anasını bellemek",
+   "Yedi ceddine rahmet okutmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Öncekilerin anılıp rahmetle aranmasına yol açmaktır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Siktiri boktan bir iş' ne tür bir iştir?",
+  "secenekler": [
+   "Gizli bir iş",
+   "Acil bir iş",
+   "Önemsiz, değersiz, berbat bir iş",
+   "Çok kazançlı bir iş"
+  ],
+  "dogru": 2,
+  "aciklama": "Hem değersizliği hem berbatlığı vurgular.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ağzına geleni söylemek' ne anlama gelir?",
+  "secenekler": [
+   "Şarkı söylemek",
+   "Her zaman doğruyu söylemek",
+   "Düşünmeden ağır, kaba sözler ve küfürler etmek",
+   "Yemeği tatmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Öfkeyle ölçüsüzce sövüp saymayı anlatır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gavat' argoda kime denir?",
+  "secenekler": [
+   "Kasaba",
+   "Bekçiye",
+   "Pezevenge",
+   "Gardiyana"
+  ],
+  "dogru": 2,
+  "aciklama": "Genel olarak alçak, kaba adam için de sövgü olarak kullanılır.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Lanet okumak' ne demektir?",
+  "secenekler": [
+   "Şiir okumak",
+   "Kitap okumak",
+   "Birine ya da bir şeye beddua edip lanetlemek",
+   "Dua etmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Lanet, beddua ve kargış demektir.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Beni hiç sikmiyor' cümlesindeki 'sikmemek' ne anlama gelir?",
+  "secenekler": [
+   "Sıkıştırmamak",
+   "Aramamak",
+   "Umursamamak, önemsememek",
+   "Rahatsız etmemek"
+  ],
+  "dogru": 2,
+  "aciklama": "Birinin seni adam yerine koymadığını anlatır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Küfürlerde geçen 'ebe' kelimesi halk ağzında kimi anlatır?",
+  "secenekler": [
+   "Nine, büyükanne",
+   "Hala",
+   "Komşu kadın",
+   "Kayınpeder"
+  ],
+  "dogru": 0,
+  "aciklama": "Ebe halk ağzında büyükanne, ayrıca doğum yaptıran kadın demektir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Mendebur' sözü kime söylenir?",
+  "secenekler": [
+   "Sevimsiz, itici, işe yaramaz kimseye",
+   "Bilge kişiye",
+   "Çok çalışkan kişiye",
+   "Zengin kişiye"
+  ],
+  "dogru": 0,
+  "aciklama": "Kaba bir aşağılama sözüdür.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Küfürde 'ölmüşünü...' diye başlayan kalıp kimi hedef alır?",
+  "secenekler": [
+   "Konuşanın kendi ölülerini",
+   "Karşıdakinin ölmüş yakınlarını",
+   "Ölmüş hayvanları",
+   "Mezarlık bekçisini"
+  ],
+  "dogru": 1,
+  "aciklama": "Ölmüş yakınlara sövmek en ağır küfürlerden sayılır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zıbarmak' fiili kaba dilde ne anlama gelir?",
+  "secenekler": [
+   "Koşmak",
+   "Bağırmak",
+   "Uyumak, yatmak (ya da ölmek)",
+   "Çalışmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Uyumanın ya da ölmenin kaba, aşağılayıcı söylenişidir.",
+  "konu": "kaba ölüm argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mesajlaşmada çok kullanılan 'amk' kısaltmasının açılımı nedir?",
+  "secenekler": [
+   "Allah müstahakını kahretsin",
+   "Anlamadım kardeşim",
+   "Amına koyayım",
+   "Ağzına kurban"
+  ],
+  "dogru": 2,
+  "aciklama": "Öfke ya da vurgu için yazılan en yaygın küfür kısaltmasıdır.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ana kuzusu' kime denir?",
+  "secenekler": [
+   "Annesinin eteğinden ayrılmayan, nazlı kişiye",
+   "Kuzu çobanına",
+   "Çok yaşlı kişiye",
+   "Kavgacı kişiye"
+  ],
+  "dogru": 0,
+  "aciklama": "Anneye aşırı bağlı, şımarık kişiyi anlatır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gün yüzü görmesin!' bedduası ne diler?",
+  "secenekler": [
+   "Hiç mutluluk, rahat yüzü görmemesini",
+   "Güneşe çıkmamasını",
+   "Erken uyanmasını",
+   "Gece çalışmasını"
+  ],
+  "dogru": 0,
+  "aciklama": "Ömür boyu sıkıntı içinde kalmasını diler.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sürekli küfreden kişiye ne denir?",
+  "secenekler": [
+   "Dili tatlı",
+   "Küfürbaz",
+   "Ağzı sıkı",
+   "Sözü eri"
+  ],
+  "dogru": 1,
+  "aciklama": "Küfürbaz, ağzı bozuk kişidir.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangisi bir beddua DEĞİLDİR?",
+  "secenekler": [
+   "Allah razı olsun",
+   "Gün yüzü görmesin",
+   "Boyu devrilsin",
+   "Ocağın sönsün"
+  ],
+  "dogru": 0,
+  "aciklama": "'Allah razı olsun' teşekkür ve hayır duasıdır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sikko' sözü argoda ne anlama gelir?",
+  "secenekler": [
+   "Çok zengin",
+   "Bir İtalyan yemeği",
+   "Çok güçlü",
+   "Değersiz, ciddiye alınmayan, önemsiz"
+  ],
+  "dogru": 3,
+  "aciklama": "'Sikko bir adam' önemsiz, adam yerine konmayan kişidir.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Adam oç gibi oynadı' cümlesinde 'oç gibi' ne anlatır?",
+  "secenekler": [
+   "Sakatlanarak",
+   "Çok kurnaz, uyanık ve başarılı biçimde",
+   "Çok kötü",
+   "Çok yavaş"
+  ],
+  "dogru": 1,
+  "aciklama": "Argoda bu küfür bazen hayranlıkla 'çok uyanık' anlamında da kullanılır.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'kalaylamak' ne demektir?",
+  "secenekler": [
+   "Sövmek, sert biçimde azarlamak",
+   "Parlatmak",
+   "Yemek pişirmek",
+   "Tamir etmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Bakır kaba kalay basmaktan mecaz olarak sövmeye geçmiştir.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'İlenç' kelimesinin anlamı nedir?",
+  "secenekler": [
+   "Ödül",
+   "Beddua, lanet",
+   "İnanç",
+   "İlaç"
+  ],
+  "dogru": 1,
+  "aciklama": "İlenmek fiilinden türemiştir.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Anasını satayım!' sözü hangi duyguyu anlatır?",
+  "secenekler": [
+   "Pişmanlık",
+   "Korku",
+   "Derin sevgi",
+   "Umursamazlık, aldırmazlık"
+  ],
+  "dogru": 3,
+  "aciklama": "'Anasını satayım, bana ne' gibi, önemsemediğini anlatan kaba sözdür.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ocağın sönsün!' bedduası ne diler?",
+  "secenekler": [
+   "Soğukta kalmasını",
+   "Yemek yapamamasını",
+   "Soyunun kurumasını, ailesinin dağılmasını",
+   "Mutfağının yanmasını"
+  ],
+  "dogru": 2,
+  "aciklama": "Ocak burada aileyi, soyu temsil eder.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ananın amı!' kaba ünlemi günlük konuşmada çoğu zaman hangi anlamda kullanılır?",
+  "secenekler": [
+   "Hoş geldin",
+   "Hadi oradan, yok öyle bir şey (inanmama, ret)",
+   "Çok teşekkürler",
+   "Geçmiş olsun"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir iddiaya inanmadığını kaba biçimde bildirir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kötü söz ___ aittir' sözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "sahibine",
+   "herkese",
+   "sözlüğe",
+   "ağza"
+  ],
+  "dogru": 0,
+  "aciklama": "Sövgü, söyleyeni küçük düşürür anlamındadır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ahı tutmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Nefesini tutmak",
+   "Ağlamak",
+   "Çok üzülmek",
+   "Birinin bedduasının gerçekleşmesi"
+  ],
+  "dogru": 3,
+  "aciklama": "Haksızlığa uğrayanın bedduası yerini bulur.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Anasından ___ süt burnundan fitil fitil geldi.' Eksik kelime nedir?",
+  "secenekler": [
+   "emdiği",
+   "içtiği",
+   "aldığı",
+   "döktüğü"
+  ],
+  "dogru": 0,
+  "aciklama": "Deyim 'anasından emdiği süt burnundan gelmek' biçimindedir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ani şaşkınlık bildiren kaba ünlem hangisidir?",
+  "secenekler": [
+   "Hassiktir!",
+   "Sike sike!",
+   "Sikimde değil!",
+   "Siktir et!"
+  ],
+  "dogru": 0,
+  "aciklama": "'Hassiktir' şok anında söylenir.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Siktir git!' ne anlama gelir?",
+  "secenekler": [
+   "Dikkatli git",
+   "Defol git (kaba kovma)",
+   "Geç kaldın",
+   "Yavaş ol"
+  ],
+  "dogru": 1,
+  "aciklama": "Birini kaba biçimde başından savmaktır.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Hınzır' kelimesinin asıl anlamı nedir?",
+  "secenekler": [
+   "Domuz",
+   "Kurt",
+   "Tilki",
+   "Akrep"
+  ],
+  "dogru": 0,
+  "aciklama": "Arapça kökenlidir; argoda kurnaz, muzip kişi için de denir.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sikimde değil' ne demektir?",
+  "secenekler": [
+   "Yanımda değil",
+   "Umurumda değil",
+   "Elimde değil",
+   "Aklımda değil"
+  ],
+  "dogru": 1,
+  "aciklama": "Hiç önemsemediğini kaba biçimde söyler.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Melanet' kelimesi ne anlama gelir?",
+  "secenekler": [
+   "Tuzak kuran avcı",
+   "Kötülük, şeytanlık",
+   "Uzun yolculuk",
+   "Hüzün"
+  ],
+  "dogru": 1,
+  "aciklama": "Lanet kökünden gelir; 'melanet peşinde' kötülük peşinde demektir.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ana baba günü' ne demektir?",
+  "secenekler": [
+   "Aile toplantısı",
+   "Büyük kalabalık ve karmaşa",
+   "Anneler ve Babalar Günü",
+   "Bayram sabahı"
+  ],
+  "dogru": 1,
+  "aciklama": "Herkesin birbirine karıştığı kalabalık, curcuna anlamındadır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Piç kurusu' kime denir?",
+  "secenekler": [
+   "Yaramaz, sinsi, şımarık (genç) kimseye",
+   "Kuru üzüm satıcısına",
+   "Uslu çocuğa",
+   "Zayıf, hasta kişiye"
+  ],
+  "dogru": 0,
+  "aciklama": "Haylaz ve hınzır velet için kaba bir sövgüdür.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Allah'ın sopası yoktur' sözü ne anlatır?",
+  "secenekler": [
+   "Dayak cennetten çıkmadır",
+   "Sopa kullanılmamalı",
+   "Tanrı her şeyi affeder",
+   "Kötülük yapan er geç cezasını bulur"
+  ],
+  "dogru": 3,
+  "aciklama": "Cezanın beklenmedik yollardan geleceğini anlatır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Siktir çekmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Sigara içmek",
+   "Birini aşağılayarak kovmak, hiç umursamamak",
+   "Halat çekmek",
+   "Fotoğraf çekmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Birine 'siktir' deyip savmayı anlatır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Allah müstahakını versin' bedduası ne diler?",
+  "secenekler": [
+   "Hak ettiği cezayı bulmasını",
+   "Uzun yaşamasını",
+   "Zengin olmasını",
+   "Bol çocuğu olmasını"
+  ],
+  "dogru": 0,
+  "aciklama": "Müstahak, layık olunan, hak edilen demektir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Anasından doğduğuna pişman etmek' ne demektir?",
+  "secenekler": [
+   "Doğum gününü kutlamak",
+   "Annesiyle barıştırmak",
+   "Birine çok ağır ceza verip perişan etmek",
+   "Birini çok sevindirmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Kişiyi doğduğuna pişman olacak kadar kötü duruma sokmayı anlatır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ağzımı bozdurma!' sözüyle ne anlatılmak istenir?",
+  "secenekler": [
+   "Beni kızdırma, yoksa küfredeceğim",
+   "Diş hekimine gitmem",
+   "Yemek istemiyorum",
+   "Sırrı söylemem"
+  ],
+  "dogru": 0,
+  "aciklama": "Karşıdakini küfre varmadan uyarmaktır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ölmek' anlamına GELMEYEN argo deyim hangisidir?",
+  "secenekler": [
+   "Tahtalıköyü boylamak",
+   "Ağzını bozmak",
+   "Kuyruğu titretmek",
+   "Nalları dikmek"
+  ],
+  "dogru": 1,
+  "aciklama": "'Ağzını bozmak' küfretmeye başlamaktır.",
+  "konu": "kaba ölüm argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir işi bozmak, berbat etmek anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Ananın nikâhı demek",
+   "Siktir çekmek",
+   "Piç kurusu olmak",
+   "Piç etmek"
+  ],
+  "dogru": 3,
+  "aciklama": "'Piç etmek' işi bozup berbat etmektir.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Allah'tan bulsun!' bedduası ne diler?",
+  "secenekler": [
+   "Kayıp eşyasını bulmasını",
+   "Yaptığının cezasını Tanrı'dan görmesini",
+   "İş bulmasını",
+   "Hacca gitmesini"
+  ],
+  "dogru": 1,
+  "aciklama": "Cezayı ilahi adalete havale eden bir bedduadır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sövgü' kelimesi hangi fiilden türemiştir?",
+  "secenekler": [
+   "Sevmek",
+   "Söylemek",
+   "Sökmek",
+   "Sövmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Sövmek + -gü ile oluşmuştur.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Sikimsonik' sözü ne anlama gelir?",
+  "secenekler": [
+   "Ses hızından hızlı",
+   "Değersiz, saçma, önemsiz",
+   "Çok heyecanlı",
+   "Çok pahalı"
+  ],
+  "dogru": 1,
+  "aciklama": "Ciddiye alınmayacak, saçma sapan şey için söylenir.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hay ağzına tükürdüğüm!' ünlemi neyi anlatır?",
+  "secenekler": [
+   "Tövbe",
+   "Hayranlık",
+   "Birine ya da bir şeye öfke, kızgınlık",
+   "Sevgi"
+  ],
+  "dogru": 2,
+  "aciklama": "Sinir bozan kişi ya da şey için söylenir.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Köpoğlu' sövgüsü hangi sözden kısalmıştır?",
+  "secenekler": [
+   "Köprü oğlu",
+   "Köylü oğlu",
+   "Köpek oğlu",
+   "Köroğlu"
+  ],
+  "dogru": 2,
+  "aciklama": "'Köpoğlu köpek' biçimiyle de kullanılır.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Akla gelebilecek en ağır küfürleri art arda sıralamak anlamındaki deyim hangisidir?",
+  "secenekler": [
+   "Ana baba günü",
+   "Anasının gözü olmak",
+   "Anan yahşi baban yahşi",
+   "Ana avrat dümdüz gitmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Ana ve avradı katarak sövmek bu deyimle anlatılır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Mazlumun ahı yerde ___' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "yatar",
+   "kalır",
+   "kalmaz",
+   "çürür"
+  ],
+  "dogru": 2,
+  "aciklama": "Ezilenin bedduası mutlaka tutar anlamındadır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sürüm sürüm sürünsün!' bedduası ne diler?",
+  "secenekler": [
+   "Sürü sahibi olmasını",
+   "Uzun yürüyüşe çıkmasını",
+   "Perişan, sefil bir hayat yaşamasını",
+   "Spor yapmasını"
+  ],
+  "dogru": 2,
+  "aciklama": "Sürünmek, sefalet içinde yaşamaktır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Konser çıkışı tam bir ___ günüydü, iğne atsan yere düşmezdi.' Boşluğa ne gelir?",
+  "secenekler": [
+   "doğum",
+   "anneler",
+   "ana baba",
+   "pazar"
+  ],
+  "dogru": 2,
+  "aciklama": "Büyük kalabalık için 'ana baba günü' denir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dalyarak' sözü kime söylenir?",
+  "secenekler": [
+   "Aptal, ahmak kişiye",
+   "Uzun boylu kişiye",
+   "Ormancıya",
+   "Kavgacı kişiye"
+  ],
+  "dogru": 0,
+  "aciklama": "Akılsız, beceriksiz kişi için kaba bir sövgüdür.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sik kadar' ifadesi bir şey için söylenirse ne anlatır?",
+  "secenekler": [
+   "Çok eski",
+   "Çok büyük",
+   "Çok pahalı",
+   "Çok küçük, ufacık"
+  ],
+  "dogru": 3,
+  "aciklama": "Küçüklüğü kaba biçimde vurgular.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Umurumda değil' anlamına gelen kaba söz hangisidir?",
+  "secenekler": [
+   "Siktiri boktan",
+   "Sik kadar",
+   "Sikimde değil",
+   "Sike sike"
+  ],
+  "dogru": 2,
+  "aciklama": "Diğerleri zorlama, küçüklük ve değersizlik anlatır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'sikildim' ne demektir?",
+  "secenekler": [
+   "Acıktım",
+   "Canım çok sıkıldı",
+   "Kaybettim",
+   "Çok sevindim"
+  ],
+  "dogru": 1,
+  "aciklama": "'Sıkılmak'ın kaba ve abartılı söylenişidir.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Anadan doğma' ifadesi ne anlama gelir?",
+  "secenekler": [
+   "Aynı anneden doğmuş",
+   "Doğuştan zengin",
+   "Yetim kalmış",
+   "Çırılçıplak"
+  ],
+  "dogru": 3,
+  "aciklama": "Doğduğu gibi, üzerinde hiçbir şey olmadan demektir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Deyyus' kime denir?",
+  "secenekler": [
+   "Zalim hükümdara",
+   "Ailesindeki kadınların namusunu kıskanmayan erkeğe",
+   "Dindar kişiye",
+   "Yalancıya"
+  ],
+  "dogru": 1,
+  "aciklama": "Arapça kökenli ağır bir sövgüdür.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kahpe felek' sözü neye karşı söylenen bir yakınmadır?",
+  "secenekler": [
+   "Bir kadına",
+   "Bir şarkıya",
+   "Talihe, kadere, kötü giden hayata",
+   "Hava durumuna"
+  ],
+  "dogru": 2,
+  "aciklama": "Felek kader, talih demektir; 'kahpe' ise hainliğini vurgular.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Lanet olsun!' ünlemi ne zaman söylenir?",
+  "secenekler": [
+   "Yemekten önce",
+   "Selam verilirken",
+   "Bir başarı kutlanırken",
+   "Bir şeye öfkelenip hayıflanıldığında"
+  ],
+  "dogru": 3,
+  "aciklama": "Öfke ve bıkkınlık bildiren bir ünlemdir.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Halk ağzında 'avrat' kelimesi ne anlama gelir?",
+  "secenekler": [
+   "Hala",
+   "Kız kardeş",
+   "Kaynana",
+   "Kadın, eş"
+  ],
+  "dogru": 3,
+  "aciklama": "'Ana avrat' kalıbında karşıdakinin karısı kastedilir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ölünü göreyim' sözü çoğunlukla nasıl söylenir?",
+  "secenekler": [
+   "Doktor teşhisi olarak",
+   "Düşmana ciddi tehdit olarak",
+   "Cenaze duası olarak",
+   "Annelerin çocuklarına kızgın ama sevecen sitemi olarak"
+  ],
+  "dogru": 3,
+  "aciklama": "Ağızdan çıkan ama içten dilenmeyen bir anne bedduasıdır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İlenmek' fiili ne anlama gelir?",
+  "secenekler": [
+   "Beddua etmek",
+   "Çağırmak",
+   "İplik eğirmek",
+   "İlerlemek"
+  ],
+  "dogru": 0,
+  "aciklama": "İlenmek, birine kötülük dileyerek söylenmektir.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ananın nikâhı!' sözü bir teklife karşılık söylenirse ne anlama gelir?",
+  "secenekler": [
+   "Asla olmaz, kabul etmiyorum",
+   "Çok mantıklı bir fikir",
+   "Hemen evlenelim",
+   "Biraz düşüneyim"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir şeyi kesinlikle reddettiğini bildiren kaba bir sözdür.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kara toprağa girsin' bedduası ne diler?",
+  "secenekler": [
+   "Üstünün kirlenmesini",
+   "Ölüp gömülmesini",
+   "Tarlada çalışmasını",
+   "Fakir kalmasını"
+  ],
+  "dogru": 1,
+  "aciklama": "Kara toprağa girmek ölmek demektir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Anasını sattığımın dünyası' gibi kullanımlarda 'anasını sattığımın' sözü ne işlev görür?",
+  "secenekler": [
+   "Satılık bir şeyi anlatır",
+   "Öfkeyle küçümseyen bir pekiştirme",
+   "Övgü bildirir",
+   "Saygı bildirir"
+  ],
+  "dogru": 1,
+  "aciklama": "Sinir bozan şeyi aşağılayarak vurgulayan kaba bir kalıptır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dilin kurusun!' bedduası genellikle kime söylenir?",
+  "secenekler": [
+   "Yabancı dil konuşana",
+   "Şarkıcıya",
+   "Çok susamış olana",
+   "Kötü, uğursuz ya da kırıcı söz söyleyene"
+  ],
+  "dogru": 3,
+  "aciklama": "Kötü sözü bir daha söyleyemesin diye edilir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Argoda 'cortlamak' ne demektir?",
+  "secenekler": [
+   "Ölmek",
+   "Yemek yemek",
+   "Gürültü yapmak",
+   "Kaçmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Ölmeyi kaba ve alaycı biçimde söyler.",
+  "konu": "kaba ölüm argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kancık' sözü insanlar için argoda ne anlama gelir?",
+  "secenekler": [
+   "Sinsi, hain, arkadan vuran",
+   "Çok çalışkan",
+   "Çok cesur",
+   "Çok güzel"
+  ],
+  "dogru": 0,
+  "aciklama": "Asıl anlamı dişi köpektir.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Boyu devrilsin!' bedduası ne diler?",
+  "secenekler": [
+   "Ölmesini",
+   "Düşüp utanmasını",
+   "Kısalmasını",
+   "Kambur olmasını"
+  ],
+  "dogru": 0,
+  "aciklama": "Boyu devrilmek, ölüp yere serilmek demektir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski bir sövgü olan 'kevaşe' kime denir?",
+  "secenekler": [
+   "Tüccara",
+   "Yaşlı adama",
+   "Askere",
+   "Fahişeye"
+  ],
+  "dogru": 3,
+  "aciklama": "Eski dilden kalma ağır bir kadın sövgüsüdür.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski Türkçede 'beddua, lanet' anlamına gelen kelime hangisidir?",
+  "secenekler": [
+   "Yarlık",
+   "Ögüt",
+   "Kargış",
+   "Alkış"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kargış' beddua, 'alkış' ise dua, övgü demektir.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kahrolası' sözü ne anlatır?",
+  "secenekler": [
+   "Çok sevilen",
+   "Kahraman",
+   "Kahrolsun diye lanetlenen, nefret edilen",
+   "Kahve tutkunu"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kahrolası trafik' gibi öfkeyle lanetlenen şey için söylenir.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Vay anasını!' ünlemi genellikle neyi anlatır?",
+  "secenekler": [
+   "Şaşkınlık ya da hayranlık",
+   "Tehdit",
+   "Özür",
+   "Yas"
+  ],
+  "dogru": 0,
+  "aciklama": "Beklenmedik ya da etkileyici bir durum karşısında söylenir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mesajlarda 'sg' kısaltması çoğu zaman ne anlama gelir?",
+  "secenekler": [
+   "Selam gençler",
+   "Saygılar",
+   "Siktir git",
+   "Sağ ol gardaş"
+  ],
+  "dogru": 2,
+  "aciklama": "Kaba kovmanın kısaltılmış yazımıdır.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Anasının gözü' deyimi kimi anlatır?",
+  "secenekler": [
+   "Kurnaz, açıkgöz, işini bilen kimseyi",
+   "Gözleri annesine benzeyen kişiyi",
+   "Annesine çok düşkün kişiyi",
+   "Çok saf, kandırılması kolay kişiyi"
+  ],
+  "dogru": 0,
+  "aciklama": "Göz açtırmayan, hileyi iyi bilen uyanık kimse için söylenir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ananın ___!' (olmaz, kabul etmiyorum anlamında kaba ret) sözündeki eksik kelime nedir?",
+  "secenekler": [
+   "düğünü",
+   "nikâhı",
+   "kınası",
+   "çeyizi"
+  ],
+  "dogru": 1,
+  "aciklama": "Kalıp 'Ananın nikâhı!' biçimindedir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kodumun dünyası' sözündeki 'kodumun' neyin kısalmış biçimidir?",
+  "secenekler": [
+   "Kod numaramın",
+   "Kodamanın",
+   "Konduğumun",
+   "Koyduğumun"
+  ],
+  "dogru": 3,
+  "aciklama": "'Amına koyduğumun'dan kısalarak 'kodumun' olmuştur.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Belasını bulmak' ne demektir?",
+  "secenekler": [
+   "Sevgili bulmak",
+   "İş bulmak",
+   "Hak ettiği cezaya, kötülüğe uğramak",
+   "Kaybettiğini bulmak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Belasını buldu' hak ettiğini yaşadı demektir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Anasından emdiği süt burnundan fitil fitil gelmek' deyimi neyi anlatır?",
+  "secenekler": [
+   "Anne özlemi çekmek",
+   "Nezle olmak",
+   "Çok iyi beslenmek",
+   "Çok büyük sıkıntı ve eziyet çekmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Başa gelen zorluğun çok ağır olduğunu anlatır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Anasını bellemek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Bir şeyi ezberlemek",
+   "Bahçeyi bellemek, toprağı kazmak",
+   "Birini çok kötü duruma sokmak, cezalandırmak; bir şeyi bozmak",
+   "Annesini sık sık ziyaret etmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Hem kişiyi perişan etmek hem de bir şeyi kullanılmaz hale getirmek için söylenir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Amına koymak' bir iş ya da kişi için kullanıldığında mecazen ne demektir?",
+  "secenekler": [
+   "Mahvetmek, alt etmek, darmadağın etmek",
+   "Bir yere yerleştirmek",
+   "Yardım etmek",
+   "Kutlamak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Rakibin amına koyduk' gibi, ezici biçimde yenmeyi de anlatır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yedi ceddine rahmet okutmak' ne demektir?",
+  "secenekler": [
+   "Atalarını anmak",
+   "Soy ağacı çıkarmak",
+   "Kendinden öncekileri arattıracak kadar kötü olmak",
+   "Mevlit okutmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Yeni gelen o kadar kötüdür ki eskiler iyi görünür.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yedi sülalesine sövmek' ne demektir?",
+  "secenekler": [
+   "Bütün akrabalarını katarak ağır küfretmek",
+   "Soy araştırması yapmak",
+   "Bayramda akraba gezmek",
+   "Miras paylaşmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Sövgünün kişinin tüm soyuna uzatılmasıdır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zehir zıkkım olsun!' sözü ne diler?",
+  "secenekler": [
+   "Aldığı ya da yediği şeyin ona hayır getirmemesini",
+   "Zehirli mantar toplamasını",
+   "Afiyet olmasını",
+   "İlaç almasını"
+  ],
+  "dogru": 0,
+  "aciklama": "Haksız kazanılan ya da esirgenen şey için söylenir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Küfür kıyamet' ikilemesi neyi anlatır?",
+  "secenekler": [
+   "Kutlama",
+   "Ağız dolusu küfürle kopan kavga, gürültü",
+   "Derin sessizlik",
+   "Dinî bir tören"
+  ],
+  "dogru": 1,
+  "aciklama": "'Küfür kıyamet bağırdı' çok küfrederek bağırmaktır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Allah kahretsin!' sözü günlük dilde çoğu zaman ne anlatır?",
+  "secenekler": [
+   "Dua isteği",
+   "Tebrik",
+   "Şükür",
+   "Bir aksilik karşısında kızgınlık, hayıflanma"
+  ],
+  "dogru": 3,
+  "aciklama": "Ciddi bir beddua olmaktan çok sinir ünlemi olarak kullanılır.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hay Allah'ın cezası!' ünlemi hangi durumda söylenir?",
+  "secenekler": [
+   "Bayramlaşırken",
+   "Dua ederken",
+   "İyi haber alınca",
+   "Aksilik, sinir bozucu bir olay olduğunda"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir şey ters gidince söylenen kızgınlık ünlemidir.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Siktir et' sözü günlük argoda ne demektir?",
+  "secenekler": [
+   "Yeniden dene",
+   "Çağır gelsin",
+   "Hemen yap",
+   "Boşver, takma"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir şeyi önemsemeyip geçmeyi anlatır.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Avrat' kelimesi hangi Arapça kelimeden gelir?",
+  "secenekler": [
+   "Ahret",
+   "Evrak",
+   "Avret",
+   "Hatun"
+  ],
+  "dogru": 2,
+  "aciklama": "Arapça 'avret'ten gelir; halk ağzında kadın, eş anlamını kazanmıştır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Galiz küfür' ifadesindeki 'galiz' ne anlama gelir?",
+  "secenekler": [
+   "Yeni",
+   "Çok kaba, iğrenç, ağır",
+   "Gizli",
+   "İnce, zarif"
+  ],
+  "dogru": 1,
+  "aciklama": "Galiz, kaba ve iğrenç demektir.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Şeytan görsün yüzünü!' sözü ne anlatır?",
+  "secenekler": [
+   "Korkunç bir rüya gördüm",
+   "Şeytan çıkarmak gerek",
+   "Onu bir daha hiç görmek istemiyorum",
+   "Çok güzel biri"
+  ],
+  "dogru": 2,
+  "aciklama": "Birinden tiksinip uzak durma isteğini anlatır.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Amına koduğumun işi' sözündeki 'amına koduğumun' kalıbı ne işlev görür?",
+  "secenekler": [
+   "Saygı hitabı",
+   "Övgü",
+   "Öfkeyle küçümseyen bir pekiştirme",
+   "Soru eki"
+  ],
+  "dogru": 2,
+  "aciklama": "Sinir bozan şeyi aşağılayarak vurgulayan sıfat gibi kullanılır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Analar neler doğuruyor!' sözü hangi durumda söylenir?",
+  "secenekler": [
+   "Bir bebek ağladığında",
+   "Anneler Günü'nde",
+   "Doğumhane önünde beklerken",
+   "Birinin olağanüstü ya da tuhaf bir işine şaşırınca"
+  ],
+  "dogru": 3,
+  "aciklama": "Çoğu zaman alaycı bir hayret bildirir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'nalları dikmek' ne demektir?",
+  "secenekler": [
+   "Kaçmak",
+   "Ölmek",
+   "Dans etmek",
+   "At nalı satmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Ölen hayvanın ayaklarının havaya kalkmasından gelir.",
+  "konu": "kaba ölüm argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Ocağına incir ağacı dikmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Eve hediye götürmek",
+   "Komşuya meyve göndermek",
+   "Bahçe düzenlemek",
+   "Bir ailenin yıkımına, dağılmasına sebep olmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Yıkılan evlerin yerinde incir bittiği inanışından gelir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Canı cehenneme!' sözü ne anlatır?",
+  "secenekler": [
+   "Cennetlik bir insan",
+   "Hemen yardım edin",
+   "Ne olursa olsun, umurumda değil",
+   "Çok üzüldüm"
+  ],
+  "dogru": 2,
+  "aciklama": "Birinin başına geleceği önemsemediğini söyler.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ana avrat dümdüz gitmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Ailece düz yolda yürümek",
+   "Dürüst davranmak",
+   "En ağır küfürleri sıra sıra etmek",
+   "Sessizce uzaklaşmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Karşıdakinin anasına, karısına kadar ağız dolusu sövmeyi anlatır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Verdiğim ekmek haram olsun!' sözü hangi durumda söylenir?",
+  "secenekler": [
+   "Sofraya davet ederken",
+   "Diyete girerken",
+   "Oruca başlarken",
+   "Nankörlük gören kişinin sitemli bedduası olarak"
+  ],
+  "dogru": 3,
+  "aciklama": "İyilik görmüş birinin nankörlüğüne karşı söylenir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Vay ___!' (şaşkınlık, hayranlık ünlemi) kalıbındaki boşluğa ne gelir?",
+  "secenekler": [
+   "dedesini",
+   "anasını",
+   "babasını",
+   "teyzesini"
+  ],
+  "dogru": 1,
+  "aciklama": "Yaygın ünlem 'Vay anasını!'dır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Anasının ak sütü gibi helal' sözü ne anlatır?",
+  "secenekler": [
+   "Haram olduğu belli",
+   "Tamamen hak edilmiş, alın teriyle kazanılmış",
+   "Süt ürünleriyle ilgili",
+   "Çok beyaz ve temiz"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir kazancın ya da hakkın sonuna kadar meşru olduğunu vurgular.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Allah belanı versin' sözü nedir?",
+  "secenekler": [
+   "Bir beddua",
+   "Bir selam",
+   "Bir dua",
+   "Bir yemin"
+  ],
+  "dogru": 0,
+  "aciklama": "Karşıdakinin başına bela gelmesini diler.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Haksızlık ettiği birinin bedduasını üzerine çekmek anlamındaki deyim hangisidir?",
+  "secenekler": [
+   "Ah vah etmek",
+   "Ah almak",
+   "Ah çekmek",
+   "Aha demek"
+  ],
+  "dogru": 1,
+  "aciklama": "'Ah çekmek' iç geçirmek, 'ah vah etmek' hayıflanmaktır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ağır, sağlam bir küfür için kullanılan sıfat hangisidir?",
+  "secenekler": [
+   "Yavan",
+   "Hafif",
+   "Okkalı",
+   "Tatlı"
+  ],
+  "dogru": 2,
+  "aciklama": "'Okkalı küfür' kalıplaşmış bir sözdür.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Geberesice' sözündeki 'gebermek' neyin kaba söylenişidir?",
+  "secenekler": [
+   "Ölmek",
+   "Uyumak",
+   "Gitmek",
+   "Yemek"
+  ],
+  "dogru": 0,
+  "aciklama": "Gebermek, ölmenin aşağılayıcı ve kaba söylenişidir.",
+  "konu": "kaba ölüm argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mesajlarda 'ABV' kısaltması neyin yerine kullanılır?",
+  "secenekler": [
+   "Abi bak valla",
+   "Allah belanı versin",
+   "Ağzına bal versin",
+   "Ana baba vasiyeti"
+  ],
+  "dogru": 1,
+  "aciklama": "Kısaltılmış bir beddua olarak, çoğu zaman şakayla yazılır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kurnaz, açıkgöz, hilekâr kimse için söylenen 'ana'lı deyim hangisidir?",
+  "secenekler": [
+   "Anasının ak sütü",
+   "Anasının gözü",
+   "Ana baba günü",
+   "Ana kuzusu"
+  ],
+  "dogru": 1,
+  "aciklama": "'Anasının gözü' tam olarak kurnaz, uyanık kişiyi anlatır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gözünü toprak doyursun' sözü kimin için söylenir?",
+  "secenekler": [
+   "Hiç doymayan açgözlü kişi için",
+   "Tarlada çalışan için",
+   "Çok zayıf kişi için",
+   "Uykucu için"
+  ],
+  "dogru": 0,
+  "aciklama": "Ancak ölünce doyacak kadar açgözlü olduğunu anlatır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ulan' ve 'lan' nasıl bir hitaptır?",
+  "secenekler": [
+   "Saygılı selam",
+   "Dinî hitap",
+   "Resmî hitap",
+   "Kaba, laubali ya da öfkeli seslenme"
+  ],
+  "dogru": 3,
+  "aciklama": "'Ula/ulan' kaba ya da senli benli seslenmedir.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Cehenneme kadar yolu var' ne demektir?",
+  "secenekler": [
+   "Kötü bir yolda",
+   "Yolculuğa çıktı",
+   "Çok uzaklarda yaşıyor",
+   "Gidiyorsa gitsin, umurumda değil"
+  ],
+  "dogru": 3,
+  "aciklama": "Gidenin ardından umursamazlıkla söylenir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Küfür' kelimesinin kökenindeki Arapça 'küfr'ün asıl anlamı nedir?",
+  "secenekler": [
+   "Kavga",
+   "Pislik",
+   "İnançsızlık, inkâr",
+   "Bağırmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Türkçede 'sövgü' anlamı sonradan kazanılmıştır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Piç etmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Birine iftira atmak",
+   "Evlat edinmek",
+   "Bir işi bozmak, berbat etmek",
+   "Kısaltmak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Tatilimizi piç etti' denince tatilin berbat olduğu anlatılır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Allah'ın belası' sözü kim ya da ne için söylenir?",
+  "secenekler": [
+   "Şanslı kişi",
+   "Güzel bir hediye",
+   "Sürekli başa dert açan, çok sıkıntı veren kişi ya da şey",
+   "Çok dindar kişi"
+  ],
+  "dogru": 2,
+  "aciklama": "Bela kaynağı kişi ya da şey için söylenir.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Okkalı bir küfür' ne demektir?",
+  "secenekler": [
+   "Yazılı bir uyarı",
+   "Ağır, etkili, sağlam bir küfür",
+   "Tartılmış bir söz",
+   "Hafif bir şaka"
+  ],
+  "dogru": 1,
+  "aciklama": "Okka eski ağırlık ölçüsüdür; 'okkalı' ağır, etkili demektir.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Tahtalıköyü boylamak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Köye taşınmak",
+   "Marangoz olmak",
+   "Ölmek",
+   "Hapse girmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Tahtalıköy, tabut ve mezarlığı anıştıran argo bir yer adıdır.",
+  "konu": "kaba ölüm argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok küçük, ufacık anlamındaki kaba benzetme hangisidir?",
+  "secenekler": [
+   "Sik kadar",
+   "Ev kadar",
+   "Dağ kadar",
+   "Eşek kadar"
+  ],
+  "dogru": 0,
+  "aciklama": "Diğerleri büyüklük anlatır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Anan yahşi, baban yahşi' deyimi neyi anlatır?",
+  "secenekler": [
+   "Tatlı dil ve dalkavuklukla birini idare edip işini görmek",
+   "Anne babayı övmek",
+   "Evlilik teklif etmek",
+   "Ailesine küfretmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Yağ çekerek, gönül eğleyerek birini kandırmayı anlatır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Oç' kısaltması neyin kısaltmasıdır?",
+  "secenekler": [
+   "Orospu çocuğu",
+   "Oğlum çabuk",
+   "Ortaokul çocuğu",
+   "Olmaz çünkü"
+  ],
+  "dogru": 0,
+  "aciklama": "Ağır bir küfrün baş harfleridir.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hassiktir!' ünlemi en çok ne anlatır?",
+  "secenekler": [
+   "Övgü",
+   "Teşekkür",
+   "Vedalaşma",
+   "Ani şaşkınlık ya da şok"
+  ],
+  "dogru": 3,
+  "aciklama": "Beklenmedik bir şey karşısında ağızdan kaçan ünlemdir.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnternet argosunda 'aq' yazımı neyin yerine kullanılır?",
+  "secenekler": [
+   "ağzına kadar",
+   "acil kod",
+   "abartma kanka",
+   "amk (amına koyayım)"
+  ],
+  "dogru": 3,
+  "aciklama": "'aq', 'amk'nın okunuşa dayalı yazımıdır.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Melun' kelimesi ne anlama gelir?",
+  "secenekler": [
+   "Lanetlenmiş",
+   "Renkli",
+   "Hüzünlü",
+   "Ünlü"
+  ],
+  "dogru": 0,
+  "aciklama": "Arapça 'lanet' kökünden gelir; 'melun şeytan' gibi kullanılır.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'___ satayım, ben bu işi bırakıyorum!' cümlesindeki boşluğa hangi kelime gelir?",
+  "secenekler": [
+   "Anasını",
+   "Evini",
+   "Canını",
+   "Babasını"
+  ],
+  "dogru": 0,
+  "aciklama": "Umursamazlık bildiren kalıp 'anasını satayım'dır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ah almak' ne demektir?",
+  "secenekler": [
+   "Haksızlık ettiği birinin bedduasını almak",
+   "Nefes almak",
+   "Hastalanmak",
+   "Hediye almak"
+  ],
+  "dogru": 0,
+  "aciklama": "Ezilenin 'ah'ı, ileride başa gelecek kötülük sayılır.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Boşver, takma kafana' anlamındaki kaba söz hangisidir?",
+  "secenekler": [
+   "Siktir et",
+   "Sike sike",
+   "Hassiktir",
+   "Siktir git"
+  ],
+  "dogru": 0,
+  "aciklama": "'Siktir git' kovma, 'hassiktir' şaşkınlıktır.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski Türkçede 'kargış'ın (beddua) karşıtı olan, 'dua, övgü' anlamındaki kelime hangisidir?",
+  "secenekler": [
+   "Sögüş",
+   "Bitig",
+   "Tamga",
+   "Alkış"
+  ],
+  "dogru": 3,
+  "aciklama": "Alkış önce 'dua, hayır dilek' anlamındaydı.",
+  "konu": "lanet argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşşoğlueşek' sövgüsü nasıl oluşmuştur?",
+  "secenekler": [
+   "Bir oyun adından",
+   "Fransızcadan",
+   "Arapça bir kelimeden",
+   "'Eşek oğlu eşek' sözünün kaynaşmasından"
+  ],
+  "dogru": 3,
+  "aciklama": "Söyleyişte sesler kaynaşıp tek kelime gibi olmuştur.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Godoş' argoda kime denir?",
+  "secenekler": [
+   "Kumarbaza",
+   "Karısının ilişkilerine göz yuman, pezevenk erkeğe",
+   "Çok şişman adama",
+   "Tefeciye"
+  ],
+  "dogru": 1,
+  "aciklama": "Ağır bir sövgüdür.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yerin dibine bat!' bedduası ne diler?",
+  "secenekler": [
+   "Kuyu kazmasını",
+   "Ortadan kaybolmasını, yok olmasını",
+   "Zenginleşmesini",
+   "Madenci olmasını"
+  ],
+  "dogru": 1,
+  "aciklama": "Kızgınlıkla birinin yok olmasını dilemektir.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sike sike yapacaksın' cümlesinde 'sike sike' ne anlatır?",
+  "secenekler": [
+   "Hızlı hızlı",
+   "Sık sık",
+   "Zorla, istemeye istemeye de olsa",
+   "Severek"
+  ],
+  "dogru": 2,
+  "aciklama": "İstese de istemese de yapmak zorunda olduğunu anlatır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kahpe' kelimesi mecazen kimler için de kullanılır?",
+  "secenekler": [
+   "Çok cömert kişiler için",
+   "Çocuklar için",
+   "Kahveciler için",
+   "Dönek, hain, arkadan vuran kişiler için"
+  ],
+  "dogru": 3,
+  "aciklama": "Asıl anlamı ahlaksız kadındır, mecazen hainlik bildirir.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Anasını ağlatmak' deyimi bir eşya için kullanıldığında ne anlatır?",
+  "secenekler": [
+   "Bakımını yaptırmak",
+   "Hor kullanıp iyice eskitmek, yıpratmak",
+   "Hemen satmak",
+   "Çalmak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Arabanın anasını ağlattı' denince aracın hırpalandığı anlatılır.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İt oğlu it' sövgüsü kime söylenir?",
+  "secenekler": [
+   "Hayvanseverlere",
+   "Alçak, aşağılık kişiye",
+   "Çobanlara",
+   "Köpek sahibine"
+  ],
+  "dogru": 1,
+  "aciklama": "İt (köpek) benzetmesiyle alçaklığı pekiştirir.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ebesinin örekesi!' sözü hangi anlamda söylenir?",
+  "secenekler": [
+   "Ninesini çok özledim",
+   "Hemen yapılsın!",
+   "Olmaz, hiç olur mu! (alaycı ret)",
+   "Çok güzel, harika!"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir şeyin olamayacağını, kabul edilmeyeceğini kaba ve alaycı biçimde bildirir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hay anasını!' ünlemi en çok hangi durumda söylenir?",
+  "secenekler": [
+   "Teşekkür ederken",
+   "Dua ederken",
+   "Bir aksilik, hayıflanma ya da sinir anında",
+   "Selamlaşırken"
+  ],
+  "dogru": 2,
+  "aciklama": "İşler ters gidince söylenen hayıflanma ünlemidir.",
+  "konu": "ana-avrat deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bugün 'yaramaz, haşarı' anlamında sevgiyle de söylenen 'kerata' kelimesinin eski kaba anlamı nedir?",
+  "secenekler": [
+   "Dilenci",
+   "Sarhoş",
+   "Hırsız",
+   "Karısının ilişkisine göz yuman erkek"
+  ],
+  "dogru": 3,
+  "aciklama": "Kerata 'ayakkabı çekeceği' ve 'boynuzlu, pezevenk' anlamlarını da taşır.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sövgülere aldırmamayı anlatan 'İt ürür, ___ yürür' sözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "sürü",
+   "kervan",
+   "araba",
+   "çoban"
+  ],
+  "dogru": 1,
+  "aciklama": "Laf edenlere aldırmadan yola devam etmeyi anlatır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Veryansın etmek' ne demektir?",
+  "secenekler": [
+   "Öfkeyle ağır sözler sarf etmek, saldırmak",
+   "Ses vermek",
+   "Yardım dağıtmak",
+   "Bağış yapmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Birine ya da bir şeye ağır dille yüklenmektir.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir şeyi mahvetmek, darmadağın etmek anlamında en kaba haliyle kullanılan kalıp hangisidir?",
+  "secenekler": [
+   "Anasının gözü olmak",
+   "Amına koymak",
+   "Kalayı basmak",
+   "Ağzını bozmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Diğerleri sövmek ya da kurnazlıkla ilgilidir.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Burnundan fitil fitil gelsin!' bedduası ne diler?",
+  "secenekler": [
+   "Burun estetiği yaptırmasını",
+   "Aldığı ya da yaptığının sıkıntısını fazlasıyla çekmesini",
+   "Mum yakmasını",
+   "Nezle olmasını"
+  ],
+  "dogru": 1,
+  "aciklama": "Hak etmediği kazancın ona dert olmasını diler.",
+  "konu": "beddua"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kalayı basmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Tencereyi kalaylatmak",
+   "Para basmak",
+   "Ayağa kalkmak",
+   "Ağır sözlerle sövüp azarlamak"
+  ],
+  "dogru": 3,
+  "aciklama": "Birine giydirip sövmeyi anlatır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Yarağı yemek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Ödül almak",
+   "Başı belaya girmek, işi kötü bitmek",
+   "Çok yemek yemek",
+   "Şanslı olmak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Sınavda yarağı yedik' işlerin kötü gittiğini anlatır.",
+  "konu": "küfürlü kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaltak' kelimesinin hakaret dışındaki asıl anlamı nedir?",
+  "secenekler": [
+   "Kapı tokmağı",
+   "Bir tür ekmek",
+   "Eyerin tahta iskeleti",
+   "Balık ağı"
+  ],
+  "dogru": 2,
+  "aciklama": "Argoda ise hafifmeşrep kadın için sövgüdür.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sikindirik' sıfatı neyi niteler?",
+  "secenekler": [
+   "Önemsiz, değersiz, ıvır zıvır şeyi",
+   "Çok sinirli kişiyi",
+   "Değerli bir antikayı",
+   "Sık sık tekrarlanan olayı"
+  ],
+  "dogru": 0,
+  "aciklama": "'Sikindirik bir hediye' değersiz, ufak bir hediyedir.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Küfrü basmak' deyimi ne demektir?",
+  "secenekler": [
+   "Yemin etmek",
+   "Küfürden vazgeçmek",
+   "Ağza geleni söylemeye, sövmeye başlamak",
+   "Sessiz kalmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Birden ağır küfürlere girişmeyi anlatır.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dil uzatmak' deyimi ne demektir?",
+  "secenekler": [
+   "Hakaret etmek, ileri geri konuşmak",
+   "Uzun konuşmak",
+   "Dil çıkarmak",
+   "Yabancı dil öğrenmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Birine ya da kutsal saydığı şeye kötü söz söylemektir.",
+  "konu": "küfür kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yuh olsun!' ünlemi ne anlatır?",
+  "secenekler": [
+   "Övgü",
+   "Ayıplama, kınama",
+   "Selam",
+   "Sevinç"
+  ],
+  "dogru": 1,
+  "aciklama": "Birinin davranışını utanç verici bulmayı anlatır.",
+  "konu": "küfürlü ünlem"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'boynuzlu' kime denir?",
+  "secenekler": [
+   "Karısı tarafından aldatılan erkeğe",
+   "İnatçı kişiye",
+   "Keçi çobanına",
+   "Kasaba"
+  ],
+  "dogru": 0,
+  "aciklama": "Aldatılan kocaya 'boynuz takmak' deyiminden gelir.",
+  "konu": "sövgü sözcüğü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'kuyruğu titretmek' ne demektir?",
+  "secenekler": [
+   "Dans etmek",
+   "Sevinmek",
+   "Korkmak",
+   "Ölmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Ölümü alaycı biçimde anlatır.",
+  "konu": "kaba ölüm argosu"
+ }
+]

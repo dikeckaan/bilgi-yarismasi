@@ -1,0 +1,2732 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'yi 2008 Eurovision'unda 'Deli' şarkısıyla temsil eden rock grubu hangisidir?",
+  "secenekler": [
+   "Athena",
+   "maNga",
+   "Mor ve Ötesi",
+   "Duman"
+  ],
+  "dogru": 2,
+  "aciklama": "Mor ve Ötesi, Belgrad'daki yarışmada 'Deli' şarkısını seslendirip yedinci oldu.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aslan Kral', 'Gladyatör' ve 'Inception' film müzikleriyle tanınan Alman besteci kimdir?",
+  "secenekler": [
+   "Hans Zimmer",
+   "John Williams",
+   "Howard Shore",
+   "James Horner"
+  ],
+  "dogru": 0,
+  "aciklama": "Hans Zimmer, 'Aslan Kral' müziğiyle Oscar kazanmıştır.",
+  "konu": "Film müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "maNga, 2010 Eurovision'unda 'We Could Be the Same' şarkısıyla kaçıncı olmuştur?",
+  "secenekler": [
+   "Birinci",
+   "İkinci",
+   "Dördüncü",
+   "Üçüncü"
+  ],
+  "dogru": 1,
+  "aciklama": "maNga, Oslo'daki yarışmada Almanya'nın ardından ikinci oldu.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1948'de çıkarılan özel bir kanunla küçük yaşta Avrupa'ya eğitime gönderilen Türk piyanist kimdir?",
+  "secenekler": [
+   "Fazıl Say",
+   "Leyla Gencer",
+   "Gülsin Onay",
+   "İdil Biret"
+  ],
+  "dogru": 3,
+  "aciklama": "'Harika Çocuklar Kanunu' ile İdil Biret ve kemancı Suna Kan, devlet desteğiyle Paris'te eğitim aldı.",
+  "konu": "Klasik Türk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Light My Fire' şarkısıyla ünlü, solisti Jim Morrison olan grup hangisidir?",
+  "secenekler": [
+   "The Velvet Underground",
+   "The Byrds",
+   "Jefferson Airplane",
+   "The Doors"
+  ],
+  "dogru": 3,
+  "aciklama": "Los Angeles'ta kurulan The Doors, Jim Morrison'ın karizmasıyla 1960'ların simge gruplarındandır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ağza dayanıp üflenerek ve çekilerek çalınan küçük cep çalgısı 'mızıka'nın diğer adı nedir?",
+  "secenekler": [
+   "Armonika",
+   "Akordeon",
+   "Kazu",
+   "Melodika"
+  ],
+  "dogru": 0,
+  "aciklama": "Ağız mızıkası olarak da bilinen armonika, blues ve folk müziğinde sık kullanılır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sahnede önceden kaydedilmiş sese dudak hareketleriyle eşlik etmeye ne denir?",
+  "secenekler": [
+   "Remix",
+   "Playback",
+   "Akustik",
+   "Cover"
+  ],
+  "dogru": 1,
+  "aciklama": "Playback'te şarkıcı canlı söylemez, önceden kaydedilmiş sese dudak hareketleriyle eşlik eder.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Purple Haze' şarkısıyla tanınan, gitarı dişleriyle çalmasıyla da ünlü efsanevi gitarist kimdir?",
+  "secenekler": [
+   "Eric Clapton",
+   "Jimmy Page",
+   "Jimi Hendrix",
+   "Chuck Berry"
+  ],
+  "dogru": 2,
+  "aciklama": "Jimi Hendrix, sahne şovları ve yenilikçi gitar tekniğiyle rock tarihinin en etkili gitaristlerinden sayılır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Godfather of Soul' olarak anılan ve funk müziğin babası sayılan sanatçı kimdir?",
+  "secenekler": [
+   "Marvin Gaye",
+   "Otis Redding",
+   "Ray Charles",
+   "James Brown"
+  ],
+  "dogru": 3,
+  "aciklama": "James Brown, 'I Got You (I Feel Good)' gibi şarkıları ve enerjik sahne şovlarıyla funk'ın öncüsüdür.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Für Elise' adlı ünlü piyano parçasının bestecisi kimdir?",
+  "secenekler": [
+   "Beethoven",
+   "Mozart",
+   "Chopin",
+   "Schubert"
+  ],
+  "dogru": 0,
+  "aciklama": "'Für Elise', Beethoven'ın 1810 civarında bestelediği ve en çok çalınan piyano parçalarından biridir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Üçgen gövdeli, genellikle üç telli Rus halk çalgısı hangisidir?",
+  "secenekler": [
+   "Banjo",
+   "Balalayka",
+   "Ukulele",
+   "Mandolin"
+  ],
+  "dogru": 1,
+  "aciklama": "Balalayka, üçgen gövdesiyle tanınan geleneksel Rus telli çalgısıdır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dört partili korodaki erkek seslerinden ince olanına ne ad verilir?",
+  "secenekler": [
+   "Bas",
+   "Bariton",
+   "Tenor",
+   "Alto"
+  ],
+  "dogru": 2,
+  "aciklama": "Tenor, koroda erkek seslerinin tiz partisidir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Adagio' tempo terimi ne anlama gelir?",
+  "secenekler": [
+   "Yavaş",
+   "Neşeli ve hızlı",
+   "Canlı",
+   "Çok hızlı"
+  ],
+  "dogru": 0,
+  "aciklama": "Adagio, 'rahat, yavaş' anlamına gelen bir tempo terimidir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Benim sadık yârim kara topraktır' dizesiyle bilinen deyişin sahibi kimdir?",
+  "secenekler": [
+   "Yunus Emre",
+   "Pir Sultan Abdal",
+   "Aşık Veysel",
+   "Karacaoğlan"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kara Toprak', Aşık Veysel'in en tanınmış deyişlerindendir.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de 1960'lardan itibaren yaygınlaşan arabesk müziğin oluşumunda özellikle hangi ülkenin film müziklerinin etkisi vardır?",
+  "secenekler": [
+   "Hindistan",
+   "Mısır",
+   "Yunanistan",
+   "İran"
+  ],
+  "dogru": 1,
+  "aciklama": "1940'lardan itibaren Türkiye'de gösterilen Mısır filmlerinin şarkıları arabeskin doğuşunda etkili olmuştur.",
+  "konu": "Arabesk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2014 Eurovision'unu 'Rise Like a Phoenix' şarkısıyla kazanan sakallı sahne karakteri hangisidir?",
+  "secenekler": [
+   "Verka Serduchka",
+   "Dana International",
+   "Lordi",
+   "Conchita Wurst"
+  ],
+  "dogru": 3,
+  "aciklama": "Conchita Wurst, Avusturya'ya 1966'dan sonraki ilk Eurovision zaferini getirdi.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kenan Doğulu 2007 Eurovision'unda hangi şarkıyı seslendirmiştir?",
+  "secenekler": [
+   "For Real",
+   "Shake It Up Şekerim",
+   "Düm Tek Tek",
+   "Everyway That I Can"
+  ],
+  "dogru": 1,
+  "aciklama": "Kenan Doğulu, Helsinki'deki yarışmada 'Shake It Up Şekerim' ile dördüncü oldu.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gezegenler' süitinin bestecisi olan İngiliz besteci kimdir?",
+  "secenekler": [
+   "Gustav Holst",
+   "Ralph Vaughan Williams",
+   "Edward Elgar",
+   "Benjamin Britten"
+  ],
+  "dogru": 0,
+  "aciklama": "Holst'un yedi bölümlük süitinde her bölüm bir gezegene ayrılmıştır.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1934'te sahnelenen ve ilk Türk operası sayılan 'Özsoy'un bestecisi kimdir?",
+  "secenekler": [
+   "Ulvi Cemal Erkin",
+   "Necil Kazım Akses",
+   "Ahmed Adnan Saygun",
+   "Cemal Reşit Rey"
+  ],
+  "dogru": 2,
+  "aciklama": "'Özsoy', İran Şahı'nın Türkiye ziyareti için Atatürk'ün isteğiyle bestelendi.",
+  "konu": "Klasik Türk"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "19. yüzyılda Osmanlı'da yaygınlaşan ve adını Ermeni asıllı mucidinden alan nota sistemi hangisidir?",
+  "secenekler": [
+   "Ebced notası",
+   "Kantemir notası",
+   "Bizans notası",
+   "Hamparsum notası"
+  ],
+  "dogru": 3,
+  "aciklama": "Hamparsum Limonciyan'ın geliştirdiği bu sistem, Batı notası yaygınlaşana kadar kullanıldı.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zombie' şarkısıyla tanınan, solisti Dolores O'Riordan olan İrlandalı grup hangisidir?",
+  "secenekler": [
+   "The Corrs",
+   "Westlife",
+   "The Pogues",
+   "The Cranberries"
+  ],
+  "dogru": 3,
+  "aciklama": "The Cranberries, 1994 tarihli 'Zombie' ile dünya çapında ün kazandı.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Leo Fender ve Les Paul gibi isimler hangi çalgının gelişimiyle anılır?",
+  "secenekler": [
+   "Elektro gitar",
+   "Piyano",
+   "Saksofon",
+   "Synthesizer"
+  ],
+  "dogru": 0,
+  "aciklama": "Leo Fender ve Les Paul, gövdesi dolu (solid body) elektro gitarın gelişiminde öncü rol oynamıştır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atlantic Records plak şirketinin kurucularından olan ve Rock and Roll Onur Listesi'nin kuruluşunda rol oynayan Türk kimdir?",
+  "secenekler": [
+   "Arif Mardin",
+   "Barış Manço",
+   "Ahmet Ertegün",
+   "Cem Karaca"
+  ],
+  "dogru": 2,
+  "aciklama": "Ahmet Ertegün, 1947'de Atlantic Records'u kurarak Ray Charles'tan Led Zeppelin'e birçok efsaneyle çalıştı.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABBA 1974 Eurovision'unu hangi şarkıyla kazanmıştır?",
+  "secenekler": [
+   "Mamma Mia",
+   "Waterloo",
+   "Fernando",
+   "Dancing Queen"
+  ],
+  "dogru": 1,
+  "aciklama": "ABBA, 'Waterloo' ile İsveç'e ilk Eurovision zaferini kazandırdı ve dünyaca ünlendi.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ölüm ayini 'Requiem'i tamamlayamadan hayatını kaybeden, eseri öğrencisinin bitirdiği besteci kimdir?",
+  "secenekler": [
+   "Wolfgang Amadeus Mozart",
+   "Giuseppe Verdi",
+   "Johannes Brahms",
+   "Gabriel Fauré"
+  ],
+  "dogru": 0,
+  "aciklama": "Mozart 1791'de öldüğünde 'Requiem' yarım kalmış, eseri öğrencisi Süssmayr tamamlamıştır.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Harmandalı' hangi tür halk oyununun en bilinen örneklerindendir?",
+  "secenekler": [
+   "Halay",
+   "Zeybek",
+   "Bar",
+   "Horon"
+  ],
+  "dogru": 1,
+  "aciklama": "Harmandalı, Ege yöresinin en tanınmış zeybek oyunlarından biridir.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kuzu Kuzu' ve 'Dudu' şarkıları hangi sanatçıya aittir?",
+  "secenekler": [
+   "Kenan Doğulu",
+   "Murat Boz",
+   "Mustafa Sandal",
+   "Tarkan"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kuzu Kuzu' (2001) ve 'Dudu' (2003), Tarkan'ın en sevilen şarkıları arasındadır.",
+  "konu": "Türk pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Roman havalarında ve fasıl müziğinde öne çıkan, Mustafa Kandıralı ile özdeşleşen üflemeli çalgı hangisidir?",
+  "secenekler": [
+   "Saksofon",
+   "Obua",
+   "Klarnet",
+   "Trompet"
+  ],
+  "dogru": 2,
+  "aciklama": "Mustafa Kandıralı, Türk müziğinde klarnetin en büyük ustalarından kabul edilir.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kilise ve konser salonlarında bulunan, borulardan geçen havayla ses üreten büyük tuşlu çalgı hangisidir?",
+  "secenekler": [
+   "Klavsen",
+   "Piyano",
+   "Akordeon",
+   "Org"
+  ],
+  "dogru": 3,
+  "aciklama": "Org (kilise orgu), farklı boydaki borulara hava gönderilerek çalınır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Anadolu'nun farklı dillerdeki türkülerini seslendirmesiyle tanınan, Boğaziçi Üniversitesi'nde kurulan topluluk hangisidir?",
+  "secenekler": [
+   "Kardeş Türküler",
+   "Ezginin Günlüğü",
+   "Yeni Türkü",
+   "Kurtalan Ekspres"
+  ],
+  "dogru": 0,
+  "aciklama": "Kardeş Türküler, Türkçe, Kürtçe, Ermenice, Lazca gibi dillerde türküler seslendiren bir topluluktur.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Wind of Change' şarkısıyla tanınan Alman rock grubu hangisidir?",
+  "secenekler": [
+   "Rammstein",
+   "Scorpions",
+   "Kraftwerk",
+   "Accept"
+  ],
+  "dogru": 1,
+  "aciklama": "Scorpions'un 1990 tarihli ıslıklı baladı, Soğuk Savaş'ın sonunu simgeleyen şarkılardan sayılır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Alevi-Bektaşi geleneğinde cem törenlerinde müzik eşliğinde yapılan dinsel dansa ne ad verilir?",
+  "secenekler": [
+   "Hora",
+   "Sema",
+   "Semah",
+   "Horon"
+  ],
+  "dogru": 2,
+  "aciklama": "Semah, bağlama eşliğinde kadın ve erkeklerin birlikte döndüğü bir ritüeldir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk sanat müziğinde sahnede ayakta şarkı söyleme geleneğini başlatan sanatçı olarak bilinen kimdir?",
+  "secenekler": [
+   "Hafız Burhan",
+   "Münir Nurettin Selçuk",
+   "Zeki Müren",
+   "Safiye Ayla"
+  ],
+  "dogru": 1,
+  "aciklama": "Münir Nurettin Selçuk, okuyucunun ayakta ve sahnenin önünde şarkı söylemesini Türk sanat müziğine getirdi.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Teke Zortlatması' oyunu hangi yöreye özgüdür?",
+  "secenekler": [
+   "Trakya",
+   "Doğu Karadeniz",
+   "Burdur-Isparta-Antalya çevresi",
+   "Erzurum çevresi"
+  ],
+  "dogru": 2,
+  "aciklama": "Teke Zortlatması, Teke yöresi olarak bilinen Göller Bölgesi ve Antalya çevresinin oyunudur.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir akorun notalarının aynı anda değil, art arda tek tek çalınmasına ne ad verilir?",
+  "secenekler": [
+   "Arpej",
+   "Tril",
+   "Tremolo",
+   "Glissando"
+  ],
+  "dogru": 0,
+  "aciklama": "Arpej, İtalyanca 'arp gibi' anlamına gelir; akor notaları sırayla çalınır.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1960'larda yabancı şarkılara Türkçe söz yazılarak oluşturulan şarkılara ne ad verilir?",
+  "secenekler": [
+   "Fasıl",
+   "Arabesk",
+   "Fantezi",
+   "Aranjman"
+  ],
+  "dogru": 3,
+  "aciklama": "Aranjman akımı, Türk hafif müziğinin gelişiminde önemli bir dönem olmuştur.",
+  "konu": "Türk pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Erkek seslerinin en kalın türüne ne ad verilir?",
+  "secenekler": [
+   "Tenor",
+   "Bariton",
+   "Bas",
+   "Alto"
+  ],
+  "dogru": 2,
+  "aciklama": "Bas, insan sesinin en pes türüdür; bariton ise tenor ile bas arasında yer alır.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Wish You Were Here' ve 'The Dark Side of the Moon' albümleri hangi gruba aittir?",
+  "secenekler": [
+   "The Doors",
+   "Pink Floyd",
+   "Yes",
+   "Deep Purple"
+  ],
+  "dogru": 1,
+  "aciklama": "Her iki albüm de İngiliz progresif rock grubu Pink Floyd'un en ünlü eserleri arasındadır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Standart bir piyanoda kaç tuş bulunur?",
+  "secenekler": [
+   "88",
+   "96",
+   "64",
+   "76"
+  ],
+  "dogru": 0,
+  "aciklama": "Standart piyanoda 52 beyaz ve 36 siyah olmak üzere 88 tuş bulunur.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ravi Shankar'ın dünyaya tanıttığı, uzun saplı Hint telli çalgısı hangisidir?",
+  "secenekler": [
+   "Tabla",
+   "Balalayka",
+   "Koto",
+   "Sitar"
+  ],
+  "dogru": 3,
+  "aciklama": "Ravi Shankar, sitarı Batı'da tanıtmış ve Beatles'tan George Harrison'ı da etkilemiştir.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Canavar kostümleriyle sahneye çıkıp 2006 Eurovision'unu kazanan Fin grubu hangisidir?",
+  "secenekler": [
+   "Lordi",
+   "The Rasmus",
+   "HIM",
+   "Nightwish"
+  ],
+  "dogru": 0,
+  "aciklama": "Lordi, 'Hard Rock Hallelujah' ile Finlandiya'ya ilk Eurovision birinciliğini getirdi.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nâzım Hikmet'in 'Karlı Kayın Ormanında' şiirini besteleyen, aynı zamanda romancı olan müzisyen kimdir?",
+  "secenekler": [
+   "Cem Karaca",
+   "Zülfü Livaneli",
+   "Ruhi Su",
+   "Fikret Kızılok"
+  ],
+  "dogru": 1,
+  "aciklama": "Zülfü Livaneli, besteleri kadar romanlarıyla da tanınan çok yönlü bir sanatçıdır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Moğolistan ve Tuva'da bir kişinin aynı anda birden fazla ses ürettiği geleneksel şarkı söyleme tekniğine ne ad verilir?",
+  "secenekler": [
+   "Scat",
+   "Beatbox",
+   "Yodel",
+   "Gırtlak şarkısı"
+  ],
+  "dogru": 3,
+  "aciklama": "Gırtlak şarkısında (khöömei) şarkıcı bir temel sesle birlikte ıslık benzeri üst sesler üretir.",
+  "konu": "Dünya müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1970'lerde New York'un Bronx semtinde doğan müzik türü hangisidir?",
+  "secenekler": [
+   "Funk",
+   "Disko",
+   "Hip-hop",
+   "Punk"
+  ],
+  "dogru": 2,
+  "aciklama": "Hip-hop, 1970'lerde Bronx'taki blok partilerinde DJ'lerin ritimleri tekrarlamasıyla doğmuştur.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Metronom ne işe yarar?",
+  "secenekler": [
+   "Notaları kaydeder",
+   "Sesi yükseltir",
+   "Tempoyu düzenli vuruşlarla gösterir",
+   "Çalgıları akort eder"
+  ],
+  "dogru": 2,
+  "aciklama": "Metronom, belirlenen hızda düzenli tıklamalar yaparak müzisyenin tempoyu korumasına yardım eder.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ölen birinin ardından yakılan, acıyı dile getiren halk ezgisine ne ad verilir?",
+  "secenekler": [
+   "Ağıt",
+   "Mani",
+   "Tekerleme",
+   "Ninni"
+  ],
+  "dogru": 0,
+  "aciklama": "Ağıtlar, ölümün ardından duyulan acıyı anlatan halk ezgileridir.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İskoçya ile özdeşleşen, deri torbalı geleneksel üflemeli çalgıya ne ad verilir?",
+  "secenekler": [
+   "Okarina",
+   "Gayda",
+   "Didgeridoo",
+   "Panflüt"
+  ],
+  "dogru": 1,
+  "aciklama": "İskoç gaydası, torbada biriktirilen havanın borulara verilmesiyle sürekli ses üretir.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Nikah Masası' şarkısıyla tanınan arabesk-pop sanatçısı kimdir?",
+  "secenekler": [
+   "Hakkı Bulut",
+   "Coşkun Sabah",
+   "Ferdi Tayfur",
+   "Ümit Besen"
+  ],
+  "dogru": 3,
+  "aciklama": "Ümit Besen'in 'Nikah Masası', onun en bilinen şarkısıdır.",
+  "konu": "Arabesk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gitarın sapına takılarak tüm tellerin sesini aynı anda yükselten aparata ne ad verilir?",
+  "secenekler": [
+   "Köprü",
+   "Burgu",
+   "Pena",
+   "Kapo"
+  ],
+  "dogru": 3,
+  "aciklama": "Kapo, sapın belirli bir perdesine takılarak tüm telleri aynı anda kısaltır ve sesi yükseltir.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Celine Dion'un seslendirdiği 'My Heart Will Go On' hangi filmin şarkısıdır?",
+  "secenekler": [
+   "Avatar",
+   "Pearl Harbor",
+   "Titanic",
+   "Ghost"
+  ],
+  "dogru": 2,
+  "aciklama": "Şarkı, James Cameron'ın 1997 yapımı Titanic filminin tema şarkısıdır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Polonya kökenli, 3/4 ölçülü ve Chopin'in de çok sayıda eser yazdığı dans türü hangisidir?",
+  "secenekler": [
+   "Mazurka",
+   "Tango",
+   "Polka",
+   "Bolero"
+  ],
+  "dogru": 0,
+  "aciklama": "Mazurka, Polonya'nın Mazovya bölgesinden adını alan bir halk dansıdır.",
+  "konu": "Dünya müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'With or Without You' ve 'One' şarkıları hangi İrlandalı gruba aittir?",
+  "secenekler": [
+   "Thin Lizzy",
+   "U2",
+   "The Cranberries",
+   "The Corrs"
+  ],
+  "dogru": 1,
+  "aciklama": "Dublin'de kurulan U2, solisti Bono ile dünyanın en ünlü rock gruplarındandır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Onuncu Yıl Marşı'nın bestecisi kimdir?",
+  "secenekler": [
+   "Osman Zeki Üngör",
+   "Ahmed Adnan Saygun",
+   "Ulvi Cemal Erkin",
+   "Cemal Reşit Rey"
+  ],
+  "dogru": 3,
+  "aciklama": "Cemal Reşit Rey, marşı Cumhuriyet'in 10. yılı için 1933'te bestelemiştir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Man in Black' lakaplı, 'Ring of Fire' ve 'Hurt' yorumlarıyla tanınan country efsanesi kimdir?",
+  "secenekler": [
+   "Johnny Cash",
+   "Hank Williams",
+   "Willie Nelson",
+   "Kenny Rogers"
+  ],
+  "dogru": 0,
+  "aciklama": "Sahnede hep siyah giyen Johnny Cash, 'Man in Black' lakabıyla anılır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ses yüksekliği sürgülü borusuyla değiştirilen bakır üflemeli çalgı hangisidir?",
+  "secenekler": [
+   "Korno",
+   "Trombon",
+   "Tuba",
+   "Trompet"
+  ],
+  "dogru": 1,
+  "aciklama": "Trombonda ses, borunun uzunluğunu değiştiren sürgü ileri geri itilerek ayarlanır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Blinding Lights' şarkısıyla tanınan Kanadalı sanatçı kimdir?",
+  "secenekler": [
+   "Justin Bieber",
+   "Shawn Mendes",
+   "The Weeknd",
+   "Drake"
+  ],
+  "dogru": 2,
+  "aciklama": "Torontolu The Weeknd, 2019 tarihli 'Blinding Lights' ile dünya çapında büyük başarı yakaladı.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir eser boyunca ısrarla tekrarlanan kısa ezgi ya da ritim kalıbına ne ad verilir?",
+  "secenekler": [
+   "Koda",
+   "Ostinato",
+   "Arpej",
+   "Kadans"
+  ],
+  "dogru": 1,
+  "aciklama": "İtalyanca 'inatçı' anlamına gelen ostinato, sürekli yinelenen bir motiftir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "The Beatles'ın 1967'de yayımladığı, renkli kapağı ve konsept yapısıyla ünlü albüm hangisidir?",
+  "secenekler": [
+   "Sgt. Pepper's Lonely Hearts Club Band",
+   "Tommy",
+   "Pet Sounds",
+   "Exile on Main St."
+  ],
+  "dogru": 0,
+  "aciklama": "'Sgt. Pepper's Lonely Hearts Club Band', rock tarihinin en etkili konsept albümlerinden sayılır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Livin' la Vida Loca' şarkısıyla tanınan Porto Rikolu sanatçı kimdir?",
+  "secenekler": [
+   "Marc Anthony",
+   "Luis Fonsi",
+   "Enrique Iglesias",
+   "Ricky Martin"
+  ],
+  "dogru": 3,
+  "aciklama": "Ricky Martin, 1999'da bu şarkıyla Latin pop dalgasının öncülerinden oldu.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hallelujah' şarkısının bestecisi olan Kanadalı şair-şarkıcı kimdir?",
+  "secenekler": [
+   "Neil Young",
+   "Joni Mitchell",
+   "Leonard Cohen",
+   "Bob Dylan"
+  ],
+  "dogru": 2,
+  "aciklama": "'Hallelujah'ı 1984'te Leonard Cohen yazmış, şarkı sonradan pek çok sanatçı tarafından yorumlanmıştır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'My Way' şarkısıyla özdeşleşen, 'Ol' Blue Eyes' lakaplı şarkıcı kimdir?",
+  "secenekler": [
+   "Dean Martin",
+   "Frank Sinatra",
+   "Tony Bennett",
+   "Bing Crosby"
+  ],
+  "dogru": 1,
+  "aciklama": "Mavi gözleri nedeniyle 'Ol' Blue Eyes' diye anılan Frank Sinatra, 'My Way'i 1969'da seslendirdi.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Diva' lakabıyla anılan Türk sanat müziği sanatçısı kimdir?",
+  "secenekler": [
+   "Emel Sayın",
+   "Muazzez Ersoy",
+   "Zeki Müren",
+   "Bülent Ersoy"
+  ],
+  "dogru": 3,
+  "aciklama": "Bülent Ersoy, güçlü sesi ve sahne duruşuyla 'Diva' olarak anılır.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Beethoven'ın 'Eroica' adıyla bilinen 3. senfonisini başlangıçta kime ithaf ettiği bilinir?",
+  "secenekler": [
+   "II. Joseph",
+   "Haydn",
+   "Napolyon Bonapart",
+   "Goethe"
+  ],
+  "dogru": 2,
+  "aciklama": "Beethoven, Napolyon'un kendini imparator ilan ettiğini öğrenince ithafı öfkeyle sildiği rivayet edilir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "19. yüzyılda 'şarkı' formunun en verimli bestecilerinden olan ve 'Olmaz ilaç sine-i sad pareme' eserinin sahibi kimdir?",
+  "secenekler": [
+   "Hacı Arif Bey",
+   "Itri",
+   "Tanburi Cemil Bey",
+   "Dede Efendi"
+  ],
+  "dogru": 0,
+  "aciklama": "Hacı Arif Bey, yüzlerce şarkısıyla bu formun en sevilen bestecilerindendir.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tempo belirtilirken kullanılan 'BPM' kısaltması neyi ifade eder?",
+  "secenekler": [
+   "Saniyedeki nota sayısı",
+   "Bir şarkıdaki ölçü sayısı",
+   "Dakikadaki vuruş sayısı",
+   "Ses basıncı düzeyi"
+  ],
+  "dogru": 2,
+  "aciklama": "BPM, 'beats per minute' yani dakikadaki vuruş sayısı anlamına gelir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tanbur, kemençe ve viyolonseldeki virtüözlüğüyle tanınan, 20. yüzyıl başının büyük Türk müzisyeni kimdir?",
+  "secenekler": [
+   "Dede Efendi",
+   "Tanburi Cemil Bey",
+   "Buhurizade Itri",
+   "Hacı Arif Bey"
+  ],
+  "dogru": 1,
+  "aciklama": "Tanburi Cemil Bey'in taş plak kayıtları Türk müziğinin en değerli belgelerindendir.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Senfoninin babası' olarak anılan ve 100'ü aşkın senfoni besteleyen Avusturyalı besteci kimdir?",
+  "secenekler": [
+   "Ludwig van Beethoven",
+   "Franz Schubert",
+   "Wolfgang Amadeus Mozart",
+   "Joseph Haydn"
+  ],
+  "dogru": 3,
+  "aciklama": "Joseph Haydn 104 senfoni bestelemiş ve türün klasik biçimini oturtmuştur.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İstanbul'da Sonbahar' ve 'Papatya' şarkıları hangi sanatçıya aittir?",
+  "secenekler": [
+   "Teoman",
+   "Haluk Levent",
+   "Şebnem Ferah",
+   "Kenan Doğulu"
+  ],
+  "dogru": 0,
+  "aciklama": "Teoman, melankolik şarkı sözleri ve rock-pop tarzıyla tanınır.",
+  "konu": "Türk rock"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Yıldızların Altında' şarkısıyla tanınan Türk rock grubu hangisidir?",
+  "secenekler": [
+   "Duman",
+   "Athena",
+   "Bulutsuzluk Özlemi",
+   "Kargo"
+  ],
+  "dogru": 3,
+  "aciklama": "Kargo, 1990'ların ikinci yarısında 'Yıldızların Altında' ile geniş kitlelere ulaştı.",
+  "konu": "Türk rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Küba kökenli olup New York'ta gelişen ve Celia Cruz'un 'Kraliçesi' sayıldığı dans müziği türü hangisidir?",
+  "secenekler": [
+   "Tango",
+   "Flamenko",
+   "Salsa",
+   "Bossa nova"
+  ],
+  "dogru": 2,
+  "aciklama": "Salsa, Küba müziğinin New York'taki Latin topluluklarında yeniden yorumlanmasıyla gelişmiştir.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Perdesiz klasik gitarı geliştirerek Türk müziğine uyarlayan müzisyen kimdir?",
+  "secenekler": [
+   "Erkan Oğur",
+   "Arif Sağ",
+   "Yavuz Bingöl",
+   "Okay Temiz"
+  ],
+  "dogru": 0,
+  "aciklama": "Erkan Oğur, 1970'lerin sonunda perdesiz gitarı geliştirerek makam müziğine uygun hale getirdi.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Lüküs Hayat' operetinin bestecisi kimdir?",
+  "secenekler": [
+   "Hasan Ferit Alnar",
+   "Cemal Reşit Rey",
+   "Ulvi Cemal Erkin",
+   "Necil Kazım Akses"
+  ],
+  "dogru": 1,
+  "aciklama": "Librettosunu kardeşi Ekrem Reşit'in yazdığı 'Lüküs Hayat', Türk operet tarihinin en sevilen eserlerindendir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1990'larda Seattle kaynaklı, Nirvana ve Pearl Jam gibi grupların temsil ettiği rock akımı hangisidir?",
+  "secenekler": [
+   "Punk",
+   "Grunge",
+   "Britpop",
+   "Glam rock"
+  ],
+  "dogru": 1,
+  "aciklama": "Grunge, Seattle'da doğan, ham gitar sesi ve karamsar sözlerle tanınan bir alternatif rock akımıdır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sil Baştan' ve 'Vazgeçtim Dünyadan' şarkılarıyla tanınan rock sanatçısı kimdir?",
+  "secenekler": [
+   "Şebnem Ferah",
+   "Sertab Erener",
+   "Aylin Aslım",
+   "Özlem Tekin"
+  ],
+  "dogru": 0,
+  "aciklama": "Şebnem Ferah, 1990'lardan bu yana Türk rock'ının en güçlü kadın seslerindendir.",
+  "konu": "Türk rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Peer Gynt' süitindeki 'Dağ Kralının Sarayında' bölümünü besteleyen Norveçli besteci kimdir?",
+  "secenekler": [
+   "Ole Bull",
+   "Jean Sibelius",
+   "Carl Nielsen",
+   "Edvard Grieg"
+  ],
+  "dogru": 3,
+  "aciklama": "Grieg, Ibsen'in oyunu 'Peer Gynt' için sahne müziği bestelemiştir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Geniş bir kamış dili olan, Doğu Anadolu'da hüzünlü ezgileriyle bilinen ve Ermeni duduğuna benzeyen nefesli çalgı hangisidir?",
+  "secenekler": [
+   "Sipsi",
+   "Zurna",
+   "Mey",
+   "Kaval"
+  ],
+  "dogru": 2,
+  "aciklama": "Mey, yumuşak ve yanık tınısıyla Doğu Anadolu ve Kafkasya müziğinde kullanılır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'The Bodyguard' filminde 'I Will Always Love You' şarkısını seslendiren sanatçı kimdir?",
+  "secenekler": [
+   "Celine Dion",
+   "Whitney Houston",
+   "Mariah Carey",
+   "Tina Turner"
+  ],
+  "dogru": 1,
+  "aciklama": "Whitney Houston, 1992 yapımı 'The Bodyguard' filminde hem rol aldı hem de bu şarkıyı seslendirdi.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bye Bye Bye' şarkısıyla tanınan, Justin Timberlake'in de üyesi olduğu erkek grubu hangisidir?",
+  "secenekler": [
+   "Backstreet Boys",
+   "Boyzone",
+   "NSYNC",
+   "Westlife"
+  ],
+  "dogru": 2,
+  "aciklama": "Justin Timberlake solo kariyerinden önce NSYNC grubunun üyesiydi.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'What's Love Got to Do with It' şarkısıyla tanınan, 'Rock'n Roll'un Kraliçesi' sayılan sanatçı kimdir?",
+  "secenekler": [
+   "Aretha Franklin",
+   "Donna Summer",
+   "Diana Ross",
+   "Tina Turner"
+  ],
+  "dogru": 3,
+  "aciklama": "Tina Turner, enerjik sahne performanslarıyla 'Queen of Rock 'n' Roll' olarak anılır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hazırım' ve 'Halkalı Şeker' şarkılarıyla tanınan sanatçı kimdir?",
+  "secenekler": [
+   "Candan Erçetin",
+   "Sertab Erener",
+   "Yıldız Tilbe",
+   "Nil Karaibrahimgil"
+  ],
+  "dogru": 0,
+  "aciklama": "Candan Erçetin, 1990'ların ortasında 'Hazırım' ile çıkış yapmıştır.",
+  "konu": "Türk pop"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mevlevi müziğinde kullanılan, bakır gövdeli küçük çift davula ne ad verilir?",
+  "secenekler": [
+   "Kudüm",
+   "Bendir",
+   "Kös",
+   "Nakkare"
+  ],
+  "dogru": 0,
+  "aciklama": "Kudüm, Mevlevi ayinlerinde usulü tutan, deri gerili bir çift küçük davuldur.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Umbrella' ve 'Diamonds' şarkılarıyla tanınan Barbadoslu şarkıcı kimdir?",
+  "secenekler": [
+   "Nicki Minaj",
+   "Shakira",
+   "Beyoncé",
+   "Rihanna"
+  ],
+  "dogru": 3,
+  "aciklama": "Rihanna, Karayipler'deki Barbados adasında doğmuştur.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'yi 2004 Eurovision'unda 'For Real' şarkısıyla temsil eden grup hangisidir?",
+  "secenekler": [
+   "Mor ve Ötesi",
+   "Duman",
+   "Athena",
+   "maNga"
+  ],
+  "dogru": 2,
+  "aciklama": "Athena, ev sahibi Türkiye adına 'For Real' ile yarışıp dördüncü oldu.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Oynak ritimli, Batı Anadolu ve Trakya'da yaygın olan, tek başına ya da karşılıklı oynanan oyun havası hangisidir?",
+  "secenekler": [
+   "Horon",
+   "Çiftetelli",
+   "Bar",
+   "Halay"
+  ],
+  "dogru": 1,
+  "aciklama": "Çiftetelli, adını iki telli çalgılarla çalınmasından aldığı düşünülen hareketli bir oyun havasıdır.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Selvi Boylum Al Yazmalım' filminin müziğini yapan ve Moğollar grubunun kurucularından olan müzisyen kimdir?",
+  "secenekler": [
+   "Attila Özdemiroğlu",
+   "Cahit Berkay",
+   "Fikret Kızılok",
+   "Kerem Görsev"
+  ],
+  "dogru": 1,
+  "aciklama": "Cahit Berkay'ın bu film için bestelediği tema Türk sinemasının en tanınmış müziklerindendir.",
+  "konu": "Türk rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İstanbul İstanbul Olalı' şarkısıyla tanınan, Türk hafif müziğinin usta seslerinden sanatçı kimdir?",
+  "secenekler": [
+   "Ajda Pekkan",
+   "Özdemir Erdoğan",
+   "Erol Büyükburç",
+   "Erol Evgin"
+  ],
+  "dogru": 3,
+  "aciklama": "Erol Evgin, 'İstanbul İstanbul Olalı' gibi şarkılarıyla kuşaklar boyu sevilmiştir.",
+  "konu": "Türk pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gesi Bağları' türküsü hangi ile aittir?",
+  "secenekler": [
+   "Kayseri",
+   "Niğde",
+   "Sivas",
+   "Konya"
+  ],
+  "dogru": 0,
+  "aciklama": "Gesi, Kayseri'ye bağlı bir yerleşim yeridir ve türkü bu yöreye aittir.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "2021 Eurovision'unu 'Zitti e buoni' şarkısıyla kazanan İtalyan rock grubu hangisidir?",
+  "secenekler": [
+   "Lordi",
+   "Il Volo",
+   "Måneskin",
+   "Negramaro"
+  ],
+  "dogru": 2,
+  "aciklama": "Måneskin, Rotterdam'daki yarışmayı kazandıktan sonra uluslararası üne kavuştu.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Galiba' şarkısıyla tanınan, melankolik tarzıyla bilinen Türk rapçi kimdir?",
+  "secenekler": [
+   "Ezhel",
+   "Sagopa Kajmer",
+   "Server Uraz",
+   "Ceza"
+  ],
+  "dogru": 1,
+  "aciklama": "Sagopa Kajmer, karamsar ve şiirsel sözleriyle Türkçe rap'te kendine özgü bir yer edinmiştir.",
+  "konu": "Türk rap"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1974 tarihli 'Benimle Oynar mısın' albümüyle Türk sözlü müziğinde bir dönüm noktası sayılan sanatçı kimdir?",
+  "secenekler": [
+   "Bülent Ortaçgil",
+   "Timur Selçuk",
+   "Fikret Kızılok",
+   "Zülfü Livaneli"
+  ],
+  "dogru": 0,
+  "aciklama": "Bülent Ortaçgil'in bu albümü Türkçe şarkı yazarlığında kült statüsündedir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'La Vie en Rose' ve 'Non, je ne regrette rien' şarkılarıyla özdeşleşen Fransız şarkıcı kimdir?",
+  "secenekler": [
+   "Dalida",
+   "Juliette Gréco",
+   "Mireille Mathieu",
+   "Édith Piaf"
+  ],
+  "dogru": 3,
+  "aciklama": "'Serçe' lakaplı Édith Piaf, Fransız şansonunun simgesidir.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ağızla davul ve ritim seslerini taklit etme sanatına ne ad verilir?",
+  "secenekler": [
+   "Falsetto",
+   "Yodel",
+   "Beatbox",
+   "Scratch"
+  ],
+  "dogru": 2,
+  "aciklama": "Beatbox, ağız, dudak ve dil kullanılarak davul ve ritim seslerinin taklit edilmesidir.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Star Wars' ve 'Jaws' filmlerinin müziklerini besteleyen Amerikalı besteci kimdir?",
+  "secenekler": [
+   "Howard Shore",
+   "Ennio Morricone",
+   "Hans Zimmer",
+   "John Williams"
+  ],
+  "dogru": 3,
+  "aciklama": "John Williams, Spielberg ve Lucas filmleri için yazdığı unutulmaz temalarla tanınır.",
+  "konu": "Film müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Batsın Bu Dünya' ve 'Hatasız Kul Olmaz' şarkılarıyla tanınan arabesk ustası kimdir?",
+  "secenekler": [
+   "Ferdi Tayfur",
+   "Orhan Gencebay",
+   "Hakkı Bulut",
+   "Müslüm Gürses"
+  ],
+  "dogru": 1,
+  "aciklama": "Orhan Gencebay, arabesk müziğin kurucu isimlerinden kabul edilir.",
+  "konu": "Arabesk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Güney Kore kökenli, dünyaya yayılan popüler müzik akımına ne ad verilir?",
+  "secenekler": [
+   "K-pop",
+   "C-pop",
+   "J-pop",
+   "Mandopop"
+  ],
+  "dogru": 0,
+  "aciklama": "K-pop, 'Korean pop' ifadesinin kısaltmasıdır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yunan müziğinin simgesi olan, armut biçimli gövdeli uzun saplı telli çalgı hangisidir?",
+  "secenekler": [
+   "Mandolin",
+   "Sitar",
+   "Buzuki",
+   "Balalayka"
+  ],
+  "dogru": 2,
+  "aciklama": "Buzuki, rebetiko ve sirtaki müziğinin vazgeçilmez çalgısıdır.",
+  "konu": "Dünya müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Klasik Türk müziğinde fasılların başında çalınan, sözsüz saz eserine ne ad verilir?",
+  "secenekler": [
+   "Gazel",
+   "Türkü",
+   "Şarkı",
+   "Peşrev"
+  ],
+  "dogru": 3,
+  "aciklama": "Peşrev, fasılın açılışında sazlarla çalınan büyük usullü bir çalgı eseridir.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Rasputin' ve 'Daddy Cool' şarkılarıyla tanınan disko grubu hangisidir?",
+  "secenekler": [
+   "Bee Gees",
+   "Village People",
+   "Boney M.",
+   "ABBA"
+  ],
+  "dogru": 2,
+  "aciklama": "Yapımcı Frank Farian'ın kurduğu Boney M., 1970'lerin disko furyasının en ünlü gruplarındandır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elektronik müziğin öncüsü sayılan, 'Autobahn' ve 'The Model' parçalarıyla tanınan Alman grup hangisidir?",
+  "secenekler": [
+   "Tangerine Dream",
+   "Kraftwerk",
+   "Rammstein",
+   "Daft Punk"
+  ],
+  "dogru": 1,
+  "aciklama": "Düsseldorf'ta kurulan Kraftwerk, synthesizer tabanlı pop müziğin temellerini atmıştır.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'I Will Survive' şarkısıyla disko döneminin marşlarından birini seslendiren sanatçı kimdir?",
+  "secenekler": [
+   "Gloria Gaynor",
+   "Chaka Khan",
+   "Cher",
+   "Donna Summer"
+  ],
+  "dogru": 0,
+  "aciklama": "Gloria Gaynor'ın 1978 tarihli 'I Will Survive' şarkısı bir güç ve dayanıklılık marşı olarak bilinir.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Cumhuriyetin Divası' olarak anılan Türk sanat müziği sanatçısı kimdir?",
+  "secenekler": [
+   "Safiye Ayla",
+   "Emel Sayın",
+   "Müzeyyen Senar",
+   "Bülent Ersoy"
+  ],
+  "dogru": 2,
+  "aciklama": "Müzeyyen Senar, Cumhuriyet'in ilk yıllarından itibaren sesiyle Türk sanat müziğinin simgelerinden oldu.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Neşet Ertaş'ın babası olan ve bozlak geleneğinin büyük ustalarından sayılan ozan kimdir?",
+  "secenekler": [
+   "Muharrem Ertaş",
+   "Aşık Veysel",
+   "Çekiç Ali",
+   "Hacı Taşan"
+  ],
+  "dogru": 0,
+  "aciklama": "Muharrem Ertaş, oğlu Neşet Ertaş'ın ilk ustası olmuştur.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir sesin saniyedeki titreşim sayısı (frekansı) hangi birimle ölçülür?",
+  "secenekler": [
+   "Desibel",
+   "Hertz",
+   "Bar",
+   "Watt"
+  ],
+  "dogru": 1,
+  "aciklama": "Frekans birimi hertz, saniyedeki titreşim sayısını gösterir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Abdurrahim Karakoç'un şiiri 'Mihriban'ı besteleyen ve seslendiren halk müziği sanatçısı kimdir?",
+  "secenekler": [
+   "Arif Sağ",
+   "Neşet Ertaş",
+   "Belkıs Akkale",
+   "Musa Eroğlu"
+  ],
+  "dogru": 3,
+  "aciklama": "Musa Eroğlu'nun bestelediği 'Mihriban', en sevilen türkülerden biri haline geldi.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ney hangi malzemeden yapılır?",
+  "secenekler": [
+   "Kamış",
+   "Kemik",
+   "Bakır",
+   "Abanoz ağacı"
+  ],
+  "dogru": 0,
+  "aciklama": "Ney, boğumlu kamıştan yapılan ve tasavvuf müziğiyle özdeşleşen bir nefesli çalgıdır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mozart'ın son senfonisi olan 41. senfoni hangi adla bilinir?",
+  "secenekler": [
+   "Haffner",
+   "Linz",
+   "Jüpiter",
+   "Prag"
+  ],
+  "dogru": 2,
+  "aciklama": "Mozart'ın 1788'de bestelediği 41. senfonisi görkemli yapısı nedeniyle sonradan 'Jüpiter' adını aldı.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1936'da Türkiye'ye gelip Adana ve çevresinde halk ezgileri derleyen Macar besteci kimdir?",
+  "secenekler": [
+   "Zoltán Kodály",
+   "Béla Bartók",
+   "Franz Liszt",
+   "Paul Hindemith"
+  ],
+  "dogru": 1,
+  "aciklama": "Bartók, Ahmed Adnan Saygun ile birlikte Osmaniye ve Adana yörelerinde derleme yaptı.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk müziğinde 'rast' perdesi Batı müziğindeki hangi notaya karşılık gelir?",
+  "secenekler": [
+   "La",
+   "Do",
+   "Re",
+   "Sol"
+  ],
+  "dogru": 3,
+  "aciklama": "Türk müziğinde rast perdesi sol notasına karşılık gelir ve rast makamının durağıdır.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Beethoven'ın kır yaşamını anlatan 6. senfonisi hangi adla bilinir?",
+  "secenekler": [
+   "Patetik",
+   "Jüpiter",
+   "Pastoral",
+   "Eroica"
+  ],
+  "dogru": 2,
+  "aciklama": "6. Senfoni, kuş sesleri ve fırtına gibi doğa tasvirleri içerdiği için 'Pastoral' adıyla bilinir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdakilerden hangisi Eurovision'da finale doğrudan katılma hakkı olan 'Büyük Beşli' ülkelerinden biri değildir?",
+  "secenekler": [
+   "Hollanda",
+   "Almanya",
+   "İspanya",
+   "İtalya"
+  ],
+  "dogru": 0,
+  "aciklama": "Büyük Beşli; Almanya, Fransa, İtalya, İspanya ve Birleşik Krallık'tan oluşur.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Suspus' şarkısıyla tanınan, hızlı rap tekniğiyle bilinen Türk rapçi kimdir?",
+  "secenekler": [
+   "Sagopa Kajmer",
+   "Ezhel",
+   "Killa Hakan",
+   "Ceza"
+  ],
+  "dogru": 3,
+  "aciklama": "Ceza, hızlı söyleyişi ve 'Suspus' gibi şarkılarıyla Türkçe rap'in en tanınan isimlerindendir.",
+  "konu": "Türk rap"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Shake It Off' ve 'Love Story' şarkılarıyla tanınan Amerikalı şarkıcı kimdir?",
+  "secenekler": [
+   "Selena Gomez",
+   "Taylor Swift",
+   "Ariana Grande",
+   "Miley Cyrus"
+  ],
+  "dogru": 1,
+  "aciklama": "Taylor Swift country ile başlayıp pop müziğe geçen kariyerinde bu şarkılarla tanınmıştır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Poker Face' ve 'Bad Romance' şarkılarıyla ünlü sanatçı kimdir?",
+  "secenekler": [
+   "Kesha",
+   "Lady Gaga",
+   "Pink",
+   "Katy Perry"
+  ],
+  "dogru": 1,
+  "aciklama": "Lady Gaga, bu şarkılarla 2000'lerin sonunda pop müziğin zirvesine yerleşti.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Metal gövdeli olmasına rağmen saksofon, tek kamışla ses ürettiği için hangi çalgı grubunda sınıflandırılır?",
+  "secenekler": [
+   "Vurmalılar",
+   "Telli çalgılar",
+   "Tahta üflemeliler",
+   "Bakır üflemeliler"
+  ],
+  "dogru": 2,
+  "aciklama": "Çalgılar malzemeye göre değil ses üretme biçimine göre sınıflanır; kamışlı saksofon bu yüzden tahta üflemelidir.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Fear of the Dark' ve 'The Trooper' şarkıları hangi İngiliz heavy metal grubuna aittir?",
+  "secenekler": [
+   "Whitesnake",
+   "Saxon",
+   "Def Leppard",
+   "Iron Maiden"
+  ],
+  "dogru": 3,
+  "aciklama": "Her iki şarkı da maskotu Eddie ile tanınan Iron Maiden'ın klasikleridir.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir müzik eserinin sonuna eklenen kapanış bölümüne ne ad verilir?",
+  "secenekler": [
+   "Koda",
+   "Prelüd",
+   "Uvertür",
+   "İntermezzo"
+  ],
+  "dogru": 0,
+  "aciklama": "Koda, İtalyanca 'kuyruk' anlamına gelir ve eseri sonlandıran bölümdür.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Michael Jackson'ın 1983'te bir televizyon gösterisinde 'Billie Jean' sırasında ünlendirdiği geri kayma dans figürü hangisidir?",
+  "secenekler": [
+   "Robot",
+   "Breakdance",
+   "Moonwalk",
+   "Twist"
+  ],
+  "dogru": 2,
+  "aciklama": "Michael Jackson, Motown'un 25. yıl gösterisinde moonwalk figürünü sergileyerek onu dünyaca ünlü yaptı.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İlk Eurovision Şarkı Yarışması 1956'da hangi ülkede yapılmıştır?",
+  "secenekler": [
+   "İtalya",
+   "İsviçre",
+   "Fransa",
+   "Belçika"
+  ],
+  "dogru": 1,
+  "aciklama": "İlk yarışma 1956'da İsviçre'nin Lugano kentinde düzenlenmiş ve ev sahibi İsviçre kazanmıştır.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ajda Pekkan 1980 Eurovision'unda Türkiye'yi hangi şarkıyla temsil etmiştir?",
+  "secenekler": [
+   "Petr'oil",
+   "Halley",
+   "Opera",
+   "Dönme Dolap"
+  ],
+  "dogru": 0,
+  "aciklama": "Ajda Pekkan, 1980'de Lahey'deki yarışmada 'Petr'oil' şarkısını seslendirdi.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dinî konulu olup dekor ve kostüm olmadan koro, solist ve orkestrayla seslendirilen büyük vokal eser türü hangisidir?",
+  "secenekler": [
+   "Opera",
+   "Bale",
+   "Operet",
+   "Oratoryo"
+  ],
+  "dogru": 3,
+  "aciklama": "Oratoryo, operaya benzer ama sahnelenmeden, konser biçiminde seslendirilir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk sanat müziğinde 'şarkı' formunun, ezginin farklı bir seyre girdiği bölümüne ne ad verilir?",
+  "secenekler": [
+   "Teslim",
+   "Nakarat",
+   "Zemin",
+   "Meyan"
+  ],
+  "dogru": 3,
+  "aciklama": "Şarkı formunda zemin ve nakarattan sonra gelen meyan, ezgiye yeni bir renk katar.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Karabiberim' şarkısıyla tanınan pop sanatçısı kimdir?",
+  "secenekler": [
+   "Serdar Ortaç",
+   "Kenan Doğulu",
+   "Mustafa Sandal",
+   "Tarkan"
+  ],
+  "dogru": 0,
+  "aciklama": "'Karabiberim', Serdar Ortaç'ın 2000'lerin başındaki en büyük hitlerindendir.",
+  "konu": "Türk pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Flütün yaklaşık yarı boyutunda olan ve orkestranın en tiz sesli üflemeli çalgısı hangisidir?",
+  "secenekler": [
+   "Blok flüt",
+   "Obua",
+   "Pikolo",
+   "Klarnet"
+  ],
+  "dogru": 2,
+  "aciklama": "Pikolo, flütten bir oktav daha tiz ses verir.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Madama Butterfly', 'Tosca' ve 'La Bohème' operalarının bestecisi kimdir?",
+  "secenekler": [
+   "Vincenzo Bellini",
+   "Giacomo Puccini",
+   "Pietro Mascagni",
+   "Giuseppe Verdi"
+  ],
+  "dogru": 1,
+  "aciklama": "Giacomo Puccini, 19. yüzyıl sonu ve 20. yüzyıl başının en sevilen İtalyan opera bestecisidir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Türkü' sözcüğünün kökeni hangi anlama dayanır?",
+  "secenekler": [
+   "Yol göstermek",
+   "Dönmek",
+   "Türk'e özgü olan",
+   "Ağlamak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Türkü' sözcüğü Arapça-Farsça 'Türkî', yani 'Türk'e ait' anlamından gelir.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dört dizeden oluşan, genellikle 7 heceli ve ezgiyle de söylenen kısa halk şiiri türüne ne ad verilir?",
+  "secenekler": [
+   "Koşma",
+   "Gazel",
+   "Destan",
+   "Mani"
+  ],
+  "dogru": 3,
+  "aciklama": "Maniler çoğunlukla aaxa uyak düzeniyle kurulur ve ezgili olarak da okunur.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'She' ve 'La Bohème' şarkılarıyla tanınan Ermeni asıllı Fransız şarkıcı kimdir?",
+  "secenekler": [
+   "Charles Aznavour",
+   "Yves Montand",
+   "Jacques Brel",
+   "Serge Gainsbourg"
+  ],
+  "dogru": 0,
+  "aciklama": "Charles Aznavour, Fransız şansonunun en uzun soluklu ve en çok tanınan isimlerinden biridir.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Paul McCartney'nin Beatles sonrası kurduğu grup hangisidir?",
+  "secenekler": [
+   "Traveling Wilburys",
+   "Wings",
+   "Plastic Ono Band",
+   "Cream"
+  ],
+  "dogru": 1,
+  "aciklama": "Paul McCartney, 1971'de eşi Linda ile birlikte Wings'i kurdu; Plastic Ono Band ise John Lennon'ın projesidir.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'de müzik endüstrisinin en prestijli ödülü olarak bilinen, gramofon biçimli heykelciği olan ödül hangisidir?",
+  "secenekler": [
+   "Tony",
+   "Emmy",
+   "Grammy",
+   "Oscar"
+  ],
+  "dogru": 2,
+  "aciklama": "Grammy ödülünün heykelciği eski bir gramofonu temsil eder.",
+  "konu": "Müzik dünyası"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bağlamada 'kara düzen' olarak da anılan akort biçimi hangisidir?",
+  "secenekler": [
+   "Misket düzeni",
+   "Abdal düzeni",
+   "Müstezat düzeni",
+   "Bozuk düzen"
+  ],
+  "dogru": 3,
+  "aciklama": "Bozuk düzen, özellikle Alevi deyişleri ve türkülerde en yaygın kullanılan bağlama akortlarından biridir.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Meksika'da geniş şapkalı müzisyenlerden oluşan geleneksel müzik topluluklarına ne ad verilir?",
+  "secenekler": [
+   "Kalipso",
+   "Mariachi",
+   "Flamenko",
+   "Fado"
+  ],
+  "dogru": 1,
+  "aciklama": "Mariachi grupları keman, trompet ve gitarlarla Meksika halk müziği çalar.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "The Beatles hangi İngiliz şehrinde kurulmuştur?",
+  "secenekler": [
+   "Liverpool",
+   "Londra",
+   "Manchester",
+   "Birmingham"
+  ],
+  "dogru": 0,
+  "aciklama": "Beatles, 1960'ta liman kenti Liverpool'da kurulmuştur.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1981'de yayına başlayan MTV'de yayınlanan ilk müzik videosu hangi şarkıya aittir?",
+  "secenekler": [
+   "Take On Me",
+   "Thriller",
+   "Video Killed the Radio Star",
+   "Billie Jean"
+  ],
+  "dogru": 2,
+  "aciklama": "MTV, 1 Ağustos 1981'de The Buggles'ın 'Video Killed the Radio Star' klibiyle yayına başladı.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'All I Want for Christmas Is You' şarkısının sahibi kimdir?",
+  "secenekler": [
+   "Christina Aguilera",
+   "Whitney Houston",
+   "Celine Dion",
+   "Mariah Carey"
+  ],
+  "dogru": 3,
+  "aciklama": "Mariah Carey'nin 1994 tarihli şarkısı her yılbaşı döneminde yeniden popüler olur.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya'nın büyük geleneksel davulları ve bu davullarla yapılan gösteriler hangi adla bilinir?",
+  "secenekler": [
+   "Koto",
+   "Taiko",
+   "Tabla",
+   "Gamelan"
+  ],
+  "dogru": 1,
+  "aciklama": "Taiko, Japonca 'büyük davul' anlamına gelir ve güçlü toplu gösterileriyle bilinir.",
+  "konu": "Dünya müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Chandelier' şarkısıyla tanınan, yüzünü gizleyen peruğuyla bilinen Avustralyalı sanatçı kimdir?",
+  "secenekler": [
+   "Sia",
+   "Lorde",
+   "Kylie Minogue",
+   "Halsey"
+  ],
+  "dogru": 0,
+  "aciklama": "Sia, yüzünü çoğunlukla iki renkli bir peruk ile gizleyerek sahneye çıkmasıyla tanınır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kerkük, Urfa ve Elazığ çevresinde yaygın, mani biçimli sözlerle okunan uzun hava türü hangisidir?",
+  "secenekler": [
+   "Bozlak",
+   "Gazel",
+   "Ağıt",
+   "Hoyrat"
+  ],
+  "dogru": 3,
+  "aciklama": "Hoyrat, cinaslı mani sözleriyle okunan, özellikle Kerkük ve Urfa'da çok sevilen bir uzun havadır.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Con te partirò' şarkısıyla tanınan, görme engelli İtalyan tenor kimdir?",
+  "secenekler": [
+   "Plácido Domingo",
+   "Andrea Bocelli",
+   "Luciano Pavarotti",
+   "Eros Ramazzotti"
+  ],
+  "dogru": 1,
+  "aciklama": "Andrea Bocelli, opera ile popu birleştiren yorumlarıyla dünya çapında tanınır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elvis Presley'nin Memphis'teki ünlü malikânesinin adı nedir?",
+  "secenekler": [
+   "Graceland",
+   "Paisley Park",
+   "Xanadu",
+   "Neverland"
+  ],
+  "dogru": 0,
+  "aciklama": "Elvis'in Tennessee, Memphis'teki evi Graceland bugün müze olarak ziyaret edilmektedir.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Nota üzerindeki 'ff' (fortissimo) işareti ne anlama gelir?",
+  "secenekler": [
+   "Çok yavaş",
+   "Çok hafif",
+   "Çok kuvvetli",
+   "Çok hızlı"
+  ],
+  "dogru": 2,
+  "aciklama": "Fortissimo, 'forte'nin (kuvvetli) üstünlük derecesidir ve çok güçlü çalınması gerektiğini belirtir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tamirci Çırağı' ve 'Resimdeki Gözyaşları' şarkılarıyla tanınan Anadolu rock sanatçısı kimdir?",
+  "secenekler": [
+   "Barış Manço",
+   "Erkin Koray",
+   "Cem Karaca",
+   "Ersen"
+  ],
+  "dogru": 2,
+  "aciklama": "Cem Karaca, güçlü sesi ve toplumsal temalı şarkılarıyla Anadolu rock'ın önde gelen isimlerindendir.",
+  "konu": "Türk rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Crescendo' teriminin anlamı nedir?",
+  "secenekler": [
+   "Kesik kesik çalmak",
+   "Giderek yavaşlamak",
+   "Sesi aniden kesmek",
+   "Sesi giderek yükselterek çalmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Crescendo, ses gürlüğünün yavaş yavaş artırılması demektir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Doğu Karadeniz'de yaygın olan tulum nasıl bir çalgıdır?",
+  "secenekler": [
+   "Deri torbalı nefesli çalgı",
+   "Vurmalı çalgı",
+   "Tuşlu çalgı",
+   "Yaylı çalgı"
+  ],
+  "dogru": 0,
+  "aciklama": "Tulum, deri bir torbada biriktirilen havanın borulara verilmesiyle çalınan gayda türü bir çalgıdır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'yi 2012 Eurovision'unda 'Love Me Back' şarkısıyla temsil eden sanatçı kimdir?",
+  "secenekler": [
+   "Kenan Doğulu",
+   "Can Bonomo",
+   "Murat Boz",
+   "Gökhan Özoğuz"
+  ],
+  "dogru": 1,
+  "aciklama": "Can Bonomo, Bakü'deki yarışmada 'Love Me Back' ile yedinci oldu.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'You're My Heart, You're My Soul' şarkısıyla ünlü Alman pop ikilisi hangisidir?",
+  "secenekler": [
+   "Modern Talking",
+   "Boney M.",
+   "Milli Vanilli",
+   "Kraftwerk"
+  ],
+  "dogru": 0,
+  "aciklama": "Dieter Bohlen ve Thomas Anders'in ikilisi Modern Talking, 1984'te bu şarkıyla çıkış yaptı.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Arjantinli tango ustası Astor Piazzolla hangi çalgıyla özdeşleşmiştir?",
+  "secenekler": [
+   "Gitar",
+   "Bandoneon",
+   "Keman",
+   "Piyano"
+  ],
+  "dogru": 1,
+  "aciklama": "Bandoneon, akordeona benzeyen körüklü bir çalgıdır ve tango müziğinin ruhu sayılır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Staccato' ne anlama gelir?",
+  "secenekler": [
+   "Sesi titretmek",
+   "Notaları bağlı çalmak",
+   "Notaları kısa ve kesik çalmak",
+   "Giderek hızlanmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Staccato, her notanın birbirinden ayrık ve kısa çalınmasıdır.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yidiş kökenli bir ezgiye yazılan Türkçe sözlerle 'Memleketim' şarkısını ünlendiren sanatçı kimdir?",
+  "secenekler": [
+   "Gönül Yazar",
+   "Ajda Pekkan",
+   "Nilüfer",
+   "Ayten Alpman"
+  ],
+  "dogru": 3,
+  "aciklama": "Ayten Alpman'ın 1970'lerde seslendirdiği 'Memleketim', yurt sevgisini anlatan bir şarkı olarak hafızalara yerleşti.",
+  "konu": "Türk pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uluslararası standart akort sesi olarak kabul edilen 'la' notasının frekansı kaç hertzdir?",
+  "secenekler": [
+   "432",
+   "440",
+   "220",
+   "512"
+  ],
+  "dogru": 1,
+  "aciklama": "Orta oktavdaki la notası 440 Hz olarak standartlaştırılmıştır.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İçi tohum ya da boncukla dolu, sallanarak çalınan Latin Amerika ritim çalgısı hangisidir?",
+  "secenekler": [
+   "Marakas",
+   "Bongo",
+   "Kajon",
+   "Kastanyet"
+  ],
+  "dogru": 0,
+  "aciklama": "Marakaslar genellikle çift olarak sallanarak çalınır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sultans of Swing' şarkısıyla tanınan grup hangisidir?",
+  "secenekler": [
+   "The Police",
+   "Supertramp",
+   "Dire Straits",
+   "Toto"
+  ],
+  "dogru": 2,
+  "aciklama": "Mark Knopfler'in gitarıyla öne çıkan Dire Straits, 1978'de bu şarkıyla tanındı.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Gangnam Style' şarkısıyla 2012'de dünya çapında ün kazanan Güney Koreli sanatçı kimdir?",
+  "secenekler": [
+   "Big Bang",
+   "Rain",
+   "BTS",
+   "PSY"
+  ],
+  "dogru": 3,
+  "aciklama": "PSY'nin şarkısı ve 'at binme' dansı 2012'de küresel bir fenomene dönüştü.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Alev Alev' şarkısıyla tanınan şarkıcı-söz yazarı kimdir?",
+  "secenekler": [
+   "Feridun Düzağaç",
+   "Teoman",
+   "Kıraç",
+   "Haluk Levent"
+  ],
+  "dogru": 0,
+  "aciklama": "Feridun Düzağaç, kendi yazıp bestelediği şarkılarıyla alternatif rock sahnesinin sevilen isimlerindendir.",
+  "konu": "Türk rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Erzurum ve çevresinde topluca, omuz omuza oynanan halk oyunu türü hangisidir?",
+  "secenekler": [
+   "Teke zortlatması",
+   "Horon",
+   "Bar",
+   "Zeybek"
+  ],
+  "dogru": 2,
+  "aciklama": "Bar, özellikle Erzurum, Kars ve Artvin yörelerinde oynanan toplu bir halk oyunudur.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Osmanlı ordusunun askerî bandosuna ne ad verilir?",
+  "secenekler": [
+   "Enderun",
+   "Mehter",
+   "Sema",
+   "Fasıl"
+  ],
+  "dogru": 1,
+  "aciklama": "Mehter, dünyanın en eski askerî bandolarından kabul edilir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Osmanlı döneminde harflere dayalı bir nota yazım sistemi geliştiren Boğdan prensi kimdir?",
+  "secenekler": [
+   "Abdülbaki Nasır Dede",
+   "Ali Ufki",
+   "Hamparsum Limonciyan",
+   "Dimitri Kantemir"
+  ],
+  "dogru": 3,
+  "aciklama": "Kantemiroğlu, geliştirdiği nota sistemiyle pek çok eseri kayda geçirmiştir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sahnede kask takarak yüzlerini gizleyen, 'Get Lucky' şarkısıyla tanınan Fransız elektronik müzik ikilisi hangisidir?",
+  "secenekler": [
+   "The Chemical Brothers",
+   "Justice",
+   "Daft Punk",
+   "Air"
+  ],
+  "dogru": 2,
+  "aciklama": "Daft Punk, robot kaskları ve 'Get Lucky', 'One More Time' gibi şarkılarıyla tanınır.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dream On' ve 'I Don't Want to Miss a Thing' şarkıları hangi gruba aittir?",
+  "secenekler": [
+   "Journey",
+   "Aerosmith",
+   "Foreigner",
+   "Kiss"
+  ],
+  "dogru": 1,
+  "aciklama": "Steven Tyler'ın solistliğini yaptığı Aerosmith bu iki şarkıyla tanınır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Messiah' oratoryosu ve içindeki 'Hallelujah' korosuyla ünlü besteci kimdir?",
+  "secenekler": [
+   "Georg Friedrich Händel",
+   "Joseph Haydn",
+   "Henry Purcell",
+   "Johann Sebastian Bach"
+  ],
+  "dogru": 0,
+  "aciklama": "Händel, 'Messiah'ı 1741'de yalnızca birkaç haftada bestelemiştir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'I Will Always Love You' şarkısını ilk olarak yazıp seslendiren country sanatçısı kimdir?",
+  "secenekler": [
+   "Patsy Cline",
+   "Shania Twain",
+   "Loretta Lynn",
+   "Dolly Parton"
+  ],
+  "dogru": 3,
+  "aciklama": "Şarkıyı 1974'te Dolly Parton yazıp seslendirmiş, Whitney Houston'ın yorumu ise sonradan dünyaca ünlenmiştir.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1990'larda eski şarkıları yeniden yorumladığı 'Nostalji' albüm serisiyle tanınan sanatçı kimdir?",
+  "secenekler": [
+   "Emel Sayın",
+   "Gönül Yazar",
+   "Muazzez Ersoy",
+   "Bülent Ersoy"
+  ],
+  "dogru": 2,
+  "aciklama": "Muazzez Ersoy'un 'Nostalji' albümleri büyük satış başarısı elde etti.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Müslüm Gürses'in 2006'da yorumladığı 'Paramparça' şarkısı aslen hangi sanatçıya aittir?",
+  "secenekler": [
+   "Teoman",
+   "Şebnem Ferah",
+   "Haluk Levent",
+   "Kıraç"
+  ],
+  "dogru": 0,
+  "aciklama": "Müslüm Gürses, 'Aşk Tesadüfleri Sever' albümünde Teoman'ın 'Paramparça'sı gibi rock şarkılarını yorumladı.",
+  "konu": "Arabesk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Californication' ve 'Scar Tissue' şarkılarıyla tanınan grup hangisidir?",
+  "secenekler": [
+   "Pearl Jam",
+   "Incubus",
+   "Foo Fighters",
+   "Red Hot Chili Peppers"
+  ],
+  "dogru": 3,
+  "aciklama": "Her iki şarkı da Red Hot Chili Peppers'ın 1999 tarihli 'Californication' albümündendir.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Blues müziğinde en yaygın kullanılan akor kalıbı kaç ölçülüktür?",
+  "secenekler": [
+   "32",
+   "12",
+   "8",
+   "16"
+  ],
+  "dogru": 1,
+  "aciklama": "'12 ölçülük blues', blues ve erken rock and roll'un temel kalıbıdır.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gitar çalarken tellere vurmak için kullanılan küçük plastik parçaya ne ad verilir?",
+  "secenekler": [
+   "Perde",
+   "Kapo",
+   "Pena",
+   "Eşik"
+  ],
+  "dogru": 2,
+  "aciklama": "Pena, gitar tellerine vurmak için kullanılan genellikle üçgen biçimli küçük bir parçadır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yaylı çalgılarda tellerin yay yerine parmakla çekilerek çalınmasına ne denir?",
+  "secenekler": [
+   "Legato",
+   "Pizzicato",
+   "Glissando",
+   "Vibrato"
+  ],
+  "dogru": 1,
+  "aciklama": "Pizzicato, İtalyanca 'çimdiklenmiş' anlamına gelir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Theremin adlı elektronik çalgının en belirgin özelliği nedir?",
+  "secenekler": [
+   "Su dolu borularla ses üretir",
+   "Yalnızca tek bir nota çıkarabilir",
+   "Yalnızca ayakla çalınır",
+   "Dokunmadan, ellerin anten çevresindeki hareketiyle çalınır"
+  ],
+  "dogru": 3,
+  "aciklama": "Leon Theremin'in icat ettiği çalgıda sesin yüksekliği ve gürlüğü ellerin antenlere uzaklığıyla denetlenir.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "2009 Eurovision'unda 'Düm Tek Tek' şarkısıyla Türkiye'yi temsil eden sanatçı kimdir?",
+  "secenekler": [
+   "Hadise",
+   "Sertab Erener",
+   "Hande Yener",
+   "Gülşen"
+  ],
+  "dogru": 0,
+  "aciklama": "Hadise, Moskova'daki yarışmada 'Düm Tek Tek' ile dördüncü oldu.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Joseph Haydn'ın bestelediği bir melodi bugün hangi ülkenin milli marşında kullanılmaktadır?",
+  "secenekler": [
+   "Avusturya",
+   "Macaristan",
+   "Almanya",
+   "İsviçre"
+  ],
+  "dogru": 2,
+  "aciklama": "Haydn'ın 1797'de imparator için bestelediği ezgi, Almanya milli marşı 'Das Lied der Deutschen'in müziğidir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ağır ve gösterişli hareketleriyle bilinen, Ege yöresine özgü halk oyunu hangisidir?",
+  "secenekler": [
+   "Halay",
+   "Zeybek",
+   "Horon",
+   "Kaşık oyunu"
+  ],
+  "dogru": 1,
+  "aciklama": "Zeybek, Ege'nin efe geleneğini yansıtan ağır ve vakur bir oyundur.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'First Lady of Song' olarak anılan, geniş ses aralığıyla tanınan Amerikalı caz şarkıcısı kimdir?",
+  "secenekler": [
+   "Billie Holiday",
+   "Etta James",
+   "Aretha Franklin",
+   "Ella Fitzgerald"
+  ],
+  "dogru": 3,
+  "aciklama": "Ella Fitzgerald, kusursuz tonlaması ve doğaçlamalarıyla cazın en sevilen seslerinden biridir.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Haydar Haydar' deyişinin sahibi olan halk ozanı kimdir?",
+  "secenekler": [
+   "Ali Ekber Çiçek",
+   "Aşık Veysel",
+   "Mahzuni Şerif",
+   "Neşet Ertaş"
+  ],
+  "dogru": 0,
+  "aciklama": "Ali Ekber Çiçek, bağlama ustalığı ve 'Haydar Haydar' gibi deyişleriyle tanınır.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Jimi Hendrix, Janis Joplin, Jim Morrison, Kurt Cobain ve Amy Winehouse'un aynı yaşta ölmüş olması nedeniyle anıldıkları gruba ne ad verilir?",
+  "secenekler": [
+   "27 Kulübü",
+   "21 Kulübü",
+   "40 Kulübü",
+   "33 Kulübü"
+  ],
+  "dogru": 0,
+  "aciklama": "Bu ünlü müzisyenlerin hepsi 27 yaşında hayatını kaybettiği için '27 Kulübü' ifadesi kullanılır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Standart bir bas gitarda kaç tel bulunur?",
+  "secenekler": [
+   "6",
+   "5",
+   "8",
+   "4"
+  ],
+  "dogru": 3,
+  "aciklama": "Standart bas gitar dört tellidir; beş ve altı telli modeller daha sonra yaygınlaşmıştır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Norah Jones ve Aretha Franklin gibi sanatçıların yapımcılığını üstlenen, çok sayıda Grammy kazanmış Türk asıllı müzik yapımcısı kimdir?",
+  "secenekler": [
+   "İlhan Mimaroğlu",
+   "Arif Mardin",
+   "Ahmet Ertegün",
+   "Nesuhi Ertegün"
+  ],
+  "dogru": 1,
+  "aciklama": "İstanbul doğumlu Arif Mardin, Atlantic Records'ta uzun yıllar yapımcı ve aranjör olarak çalıştı.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "MFÖ, Eurovision'da Türkiye'yi 1985'te 'Didai Didai Dai' ile, 1988'de hangi şarkıyla temsil etmiştir?",
+  "secenekler": [
+   "Ele Güne Karşı",
+   "Peki Peki Anladık",
+   "Sufi",
+   "Bodrum Bodrum"
+  ],
+  "dogru": 2,
+  "aciklama": "MFÖ, 1988'de Dublin'deki yarışmada 'Sufi' şarkısını seslendirdi.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Zeki Müren hangi şehirde doğmuştur?",
+  "secenekler": [
+   "İzmir",
+   "Bursa",
+   "İstanbul",
+   "Ankara"
+  ],
+  "dogru": 1,
+  "aciklama": "Zeki Müren 1931'de Bursa'da doğmuştur ve kentte adına bir müze evi bulunur.",
+  "konu": "Türk sanat müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Reggae'den önce Jamaika'da ortaya çıkan, hızlı tempolu ve nefesli çalgıların öne çıktığı müzik türü hangisidir?",
+  "secenekler": [
+   "Kalipso",
+   "Salsa",
+   "Samba",
+   "Ska"
+  ],
+  "dogru": 3,
+  "aciklama": "Ska 1950'lerin sonunda Jamaika'da doğmuş, rocksteady ve reggae'nin öncüsü olmuştur.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir temanın farklı seslerde birbirini izleyerek işlendiği, Bach'ın ustalaştığı çok sesli form hangisidir?",
+  "secenekler": [
+   "Füg",
+   "Nokturn",
+   "Rondo",
+   "Menuet"
+  ],
+  "dogru": 0,
+  "aciklama": "Füg, kontrpuan tekniğiyle bir temanın farklı seslerde art arda girerek işlendiği formdur.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir notayı yarım ses tizleştiren (inceleten) işarete ne denir?",
+  "secenekler": [
+   "Natürel",
+   "Fermata",
+   "Diyez",
+   "Bemol"
+  ],
+  "dogru": 2,
+  "aciklama": "Diyez (♯) işareti, önüne konduğu notayı yarım ses yükseltir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Birbirinden bağımsız ezgilerin aynı anda uyumlu biçimde ilerlemesi tekniğine ne ad verilir?",
+  "secenekler": [
+   "Ostinato",
+   "Kontrpuan",
+   "Kadans",
+   "Monofoni"
+  ],
+  "dogru": 1,
+  "aciklama": "Kontrpuan, Latince 'nota karşısında nota' anlamına gelir ve çok sesli yazının temelidir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eric Clapton, Jack Bruce ve Ginger Baker'ın kurduğu 1960'ların ünlü 'süper grubu' hangisidir?",
+  "secenekler": [
+   "Cream",
+   "Derek and the Dominos",
+   "Blind Faith",
+   "Traffic"
+  ],
+  "dogru": 0,
+  "aciklama": "Cream, 1966-1968 arasında üç usta müzisyenin bir araya geldiği ilk büyük süper gruplardandır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Disko Kraliçesi' olarak anılan ve 'I Feel Love' şarkısıyla elektronik dans müziğine öncülük eden şarkıcı kimdir?",
+  "secenekler": [
+   "Gloria Gaynor",
+   "Cher",
+   "Donna Summer",
+   "Diana Ross"
+  ],
+  "dogru": 2,
+  "aciklama": "Donna Summer'ın Giorgio Moroder ile yaptığı 'I Feel Love' (1977), synthesizer tabanlı dans müziğinin öncüsü sayılır.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Beethoven'ın ünlü 'Türk Marşı' hangi sahne eserinin müziğinde yer alır?",
+  "secenekler": [
+   "Fidelio",
+   "Egmont",
+   "Prometheus'un Yaratıkları",
+   "Atina Harabeleri"
+  ],
+  "dogru": 3,
+  "aciklama": "Beethoven, 'Atina Harabeleri' için yazdığı sahne müziğinde mehterden esinlenen 'Türk Marşı'na yer vermiştir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Anarchy in the U.K.' şarkısıyla punk akımının simgelerinden olan İngiliz grup hangisidir?",
+  "secenekler": [
+   "The Damned",
+   "Sex Pistols",
+   "Ramones",
+   "The Clash"
+  ],
+  "dogru": 1,
+  "aciklama": "Sex Pistols, 1976'da 'Anarchy in the U.K.' ile İngiliz punk'ının sembolü haline geldi.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ünlü 'Nessun dorma' aryası hangi operada yer alır?",
+  "secenekler": [
+   "Turandot",
+   "Aida",
+   "La Bohème",
+   "Tosca"
+  ],
+  "dogru": 0,
+  "aciklama": "'Nessun dorma', Puccini'nin yarım kalan son operası 'Turandot'un üçüncü perdesinde yer alır.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yunus Emre Oratoryosu'nun bestecisi kimdir?",
+  "secenekler": [
+   "Ulvi Cemal Erkin",
+   "Hasan Ferit Alnar",
+   "Ahmed Adnan Saygun",
+   "Cemal Reşit Rey"
+  ],
+  "dogru": 2,
+  "aciklama": "Ahmed Adnan Saygun'un 1942 tarihli oratoryosu yurt dışında da seslendirilen önemli bir eserdir.",
+  "konu": "Klasik Türk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bitmemiş Senfoni' olarak bilinen eser hangi besteciye aittir?",
+  "secenekler": [
+   "Wolfgang Amadeus Mozart",
+   "Ludwig van Beethoven",
+   "Joseph Haydn",
+   "Franz Schubert"
+  ],
+  "dogru": 3,
+  "aciklama": "Schubert'in 1822'de başlayıp yalnızca iki bölümünü tamamladığı senfoni 'Bitmemiş' adıyla anılır.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Silifke ve Konya yörelerinde oyuncuların ellerindeki tahta araçlarla ritim tuttuğu oyunlar hangi adla bilinir?",
+  "secenekler": [
+   "Kılıç kalkan",
+   "Mendil oyunu",
+   "Kaşık oyunları",
+   "Bıçak oyunu"
+  ],
+  "dogru": 2,
+  "aciklama": "Kaşık oyunlarında oyuncular iki tahta kaşığı birbirine vurarak ritim tutar.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Oasis ve Blur gibi grupların temsil ettiği 1990'lar İngiliz rock akımına ne ad verilir?",
+  "secenekler": [
+   "Shoegaze",
+   "Britpop",
+   "New wave",
+   "Grunge"
+  ],
+  "dogru": 1,
+  "aciklama": "Britpop, 1990'ların ortasında İngiliz gitar müziğini yeniden popüler kılan akımdır.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ünlü 'Ceddin Deden' mehter marşının bestecisi kimdir?",
+  "secenekler": [
+   "Osman Zeki Üngör",
+   "Itri",
+   "Dede Efendi",
+   "Ali Rıza Şengel"
+  ],
+  "dogru": 3,
+  "aciklama": "'Ceddin Deden' marşını 20. yüzyıl başında Ali Rıza Şengel bestelemiştir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Nota üzerine konduğunda o notanın icracının isteğine göre uzatılacağını gösteren işaret hangisidir?",
+  "secenekler": [
+   "Fermata",
+   "Diyez",
+   "Natürel",
+   "Legato"
+  ],
+  "dogru": 0,
+  "aciklama": "Fermata, notanın ya da susun normal süresinden daha uzun tutulacağını belirtir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ksilofon hangi tür çalgıdır?",
+  "secenekler": [
+   "Üflemeli",
+   "Yaylı",
+   "Telli",
+   "Vurmalı"
+  ],
+  "dogru": 3,
+  "aciklama": "Ksilofon, tahta çubukların tokmaklarla vurulmasıyla çalınan ezgili bir vurmalı çalgıdır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'2001: Uzay Macerası' filmiyle ünlenen 'Böyle Buyurdu Zerdüşt' senfonik şiirinin bestecisi kimdir?",
+  "secenekler": [
+   "Richard Wagner",
+   "Gustav Mahler",
+   "Richard Strauss",
+   "Johann Strauss II"
+  ],
+  "dogru": 2,
+  "aciklama": "Richard Strauss, Nietzsche'nin eserinden esinlenen senfonik şiirini 1896'da bestelemiştir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kars ve Ardahan çevresinde de oynanan, hızlı ayak figürleriyle bilinen Kafkas dansı hangisidir?",
+  "secenekler": [
+   "Karşılama",
+   "Lezginka",
+   "Zeybek",
+   "Horon"
+  ],
+  "dogru": 1,
+  "aciklama": "Lezginka, Kafkas halklarına özgü hızlı ve atletik bir danstır.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bağlama çalarken kullanılan, tellere vurmaya yarayan küçük çalma aracına halk müziğinde ne ad verilir?",
+  "secenekler": [
+   "Tezene",
+   "Yay",
+   "Perde",
+   "Burgu"
+  ],
+  "dogru": 0,
+  "aciklama": "Tezene, kiraz ağacı kabuğu ya da plastikten yapılan bir mızraptır.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aya Benzer' ve 'Araba' şarkılarıyla tanınan pop sanatçısı kimdir?",
+  "secenekler": [
+   "Serdar Ortaç",
+   "Mustafa Sandal",
+   "Tarkan",
+   "Kenan Doğulu"
+  ],
+  "dogru": 1,
+  "aciklama": "Mustafa Sandal, 1990'ların sonundan itibaren 'Aya Benzer' ve 'Araba' gibi hitlerle tanındı.",
+  "konu": "Türk pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir sanatçının başka bir sanatçıya ait şarkıyı kendi yorumuyla yeniden seslendirmesine ne denir?",
+  "secenekler": [
+   "Playback",
+   "Remix",
+   "Düet",
+   "Cover"
+  ],
+  "dogru": 3,
+  "aciklama": "Cover, var olan bir şarkının başka bir sanatçı tarafından yeniden yorumlanmasıdır.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Caz şarkıcılarının anlamsız hecelerle doğaçlama yaptığı vokal tekniğe ne ad verilir?",
+  "secenekler": [
+   "Scat",
+   "Yodel",
+   "Falsetto",
+   "Rap"
+  ],
+  "dogru": 0,
+  "aciklama": "Scat şarkı söylemede ses bir çalgı gibi kullanılır; Louis Armstrong ve Ella Fitzgerald bu tekniğin ustalarıdır.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sertab Erener'in zaferinden sonra 2004 Eurovision Şarkı Yarışması hangi şehirde yapılmıştır?",
+  "secenekler": [
+   "İzmir",
+   "Ankara",
+   "İstanbul",
+   "Antalya"
+  ],
+  "dogru": 2,
+  "aciklama": "2004 Eurovision, İstanbul'daki Abdi İpekçi Spor Salonu'nda düzenlendi.",
+  "konu": "Eurovision"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Garota de Ipanema' şarkısıyla dünyaya yayılan, sakin ritimli Brezilya müzik türü hangisidir?",
+  "secenekler": [
+   "Bossa nova",
+   "Salsa",
+   "Rumba",
+   "Samba"
+  ],
+  "dogru": 0,
+  "aciklama": "Bossa nova, samba ile cazın birleşmesinden doğmuş ve 1960'larda dünya çapında popüler olmuştur.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Take On Me' şarkısı ve çizgi roman tarzı klibiyle ünlü Norveçli grup hangisidir?",
+  "secenekler": [
+   "Europe",
+   "a-ha",
+   "Ace of Base",
+   "Roxette"
+  ],
+  "dogru": 1,
+  "aciklama": "a-ha'nın 1985 tarihli şarkısı, karakalem çizimlerle canlı görüntüleri birleştiren klibiyle hafızalara kazındı.",
+  "konu": "Dünya pop"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Carmen' operasının bestecisi kimdir?",
+  "secenekler": [
+   "Charles Gounod",
+   "Jules Massenet",
+   "Georges Bizet",
+   "Jacques Offenbach"
+  ],
+  "dogru": 2,
+  "aciklama": "Fransız besteci Georges Bizet'nin 1875'te sahnelenen 'Carmen'i dünyada en çok sahnelenen operalardandır.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kanun çalarken perdelere ince ayar yapmak için kullanılan küçük metal parçalara ne ad verilir?",
+  "secenekler": [
+   "Eşik",
+   "Köprü",
+   "Burgu",
+   "Mandal"
+  ],
+  "dogru": 3,
+  "aciklama": "Kanundaki mandallar, telin sesini koma aralıklarıyla değiştirmeye yarar.",
+  "konu": "Çalgılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Alevi-Bektaşi geleneğinin büyük ozanlarından, Sivas'ta yaşamış 16. yüzyıl halk şairi kimdir?",
+  "secenekler": [
+   "Pir Sultan Abdal",
+   "Yunus Emre",
+   "Dadaloğlu",
+   "Karacaoğlan"
+  ],
+  "dogru": 0,
+  "aciklama": "Pir Sultan Abdal'ın deyişleri bugün de bağlama eşliğinde söylenmektedir.",
+  "konu": "Türk halk müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'4′33″' adlı, icracının tüm süre boyunca hiçbir nota çalmadığı eserin bestecisi kimdir?",
+  "secenekler": [
+   "Steve Reich",
+   "Erik Satie",
+   "John Cage",
+   "Philip Glass"
+  ],
+  "dogru": 2,
+  "aciklama": "John Cage'in 1952 tarihli bu eseri, dinleyicinin ortamdaki sesleri fark etmesini amaçlar.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'My Generation' şarkısı ve 'Tommy' rock operasıyla tanınan grup hangisidir?",
+  "secenekler": [
+   "The Kinks",
+   "The Yardbirds",
+   "Cream",
+   "The Who"
+  ],
+  "dogru": 3,
+  "aciklama": "The Who, 1969'da yayımladığı 'Tommy' ile rock operası türünün öncülerinden oldu.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Every Breath You Take' şarkısıyla ünlü The Police grubunun solisti kimdir?",
+  "secenekler": [
+   "Bono",
+   "Sting",
+   "Mark Knopfler",
+   "Phil Collins"
+  ],
+  "dogru": 1,
+  "aciklama": "Sting, The Police'in solisti ve basçısıdır; grup dağıldıktan sonra solo kariyerine devam etmiştir.",
+  "konu": "Dünya rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir müzik eserinin ana temasının farklı biçimlerde yeniden işlendiği forma ne ad verilir?",
+  "secenekler": [
+   "Uvertür",
+   "Nokturn",
+   "Rondo",
+   "Tema ve varyasyonlar"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu formda önce bir tema duyurulur, ardından ritim, armoni ya da ezgisi değiştirilerek tekrar tekrar işlenir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Alp dağlarında göğüs sesi ile falsetto arasında hızlı geçişlerle yapılan geleneksel şarkı söyleme tarzına ne denir?",
+  "secenekler": [
+   "Yodel",
+   "Gırtlak şarkısı",
+   "Beatbox",
+   "Scat"
+  ],
+  "dogru": 0,
+  "aciklama": "Yodel, İsviçre ve Avusturya Alplerinde dağlar arası iletişimden doğmuş bir şarkı söyleme biçimidir.",
+  "konu": "Müzik türleri"
+ }
+]

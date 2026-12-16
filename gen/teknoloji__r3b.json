@@ -1,0 +1,2732 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Klavyede tüm harfleri büyük yazmayı sabitleyen tuş hangisidir?",
+  "secenekler": [
+   "Alt",
+   "Esc",
+   "Tab",
+   "Caps Lock"
+  ],
+  "dogru": 3,
+  "aciklama": "Caps Lock açıkken harfler Shift'e basmadan büyük yazılır.",
+  "konu": "klavye"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Apple'ın 1998'de çıkardığı, renkli yarı saydam kasasıyla dikkat çeken bilgisayar hangisidir?",
+  "secenekler": [
+   "Apple II",
+   "iMac G3",
+   "MacBook Air",
+   "Macintosh 128K"
+  ],
+  "dogru": 1,
+  "aciklama": "iMac G3, Bondi mavisi şeffaf kasasıyla Apple'ın yeniden yükselişinin simgesi oldu.",
+  "konu": "ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyadaki neredeyse tüm yazı sistemlerini ve emojileri kapsayan karakter kodlama standardı hangisidir?",
+  "secenekler": [
+   "ASCII",
+   "Mors",
+   "Unicode",
+   "EBCDIC"
+  ],
+  "dogru": 2,
+  "aciklama": "Unicode, farklı dillerdeki karakterlere benzersiz kod noktaları atayan evrensel standarttır.",
+  "konu": "yazılım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1 bayt kaç bitten oluşur?",
+  "secenekler": [
+   "4",
+   "8",
+   "16",
+   "10"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir bayt sekiz bitten oluşur ve tek bir karakteri temsil edebilir.",
+  "konu": "veri birimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1983 video oyun çöküşüyle özdeşleşen ve satılmayan kartuşları çöle gömülen Atari oyunu hangisidir?",
+  "secenekler": [
+   "E.T. the Extra-Terrestrial",
+   "Pac-Man",
+   "Pitfall!",
+   "Pong"
+  ],
+  "dogru": 0,
+  "aciklama": "Kötü şöhretli E.T. oyununun kartuşları New Mexico'da bir çöplüğe gömülmüş, 2014'te kazılarak çıkarılmıştı.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Alternatif akım sistemleriyle tanınan ve Edison'la 'akımlar savaşı'na giren mucit kimdir?",
+  "secenekler": [
+   "James Maxwell",
+   "George Westinghouse",
+   "Michael Faraday",
+   "Nikola Tesla"
+  ],
+  "dogru": 3,
+  "aciklama": "Tesla'nın alternatif akım sistemi, uzun mesafeli elektrik iletimini mümkün kıldı.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dijital bir görüntüyü oluşturan en küçük renkli noktaya ne denir?",
+  "secenekler": [
+   "Volt",
+   "Hertz",
+   "Piksel",
+   "Bayt"
+  ],
+  "dogru": 2,
+  "aciklama": "Ekrandaki görüntüler piksel adı verilen küçük noktaların bir araya gelmesiyle oluşur.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkçedeki harf kullanım sıklığına göre tasarlanmış klavye düzeni hangisidir?",
+  "secenekler": [
+   "F klavye",
+   "AZERTY",
+   "Dvorak",
+   "Q klavye"
+  ],
+  "dogru": 0,
+  "aciklama": "F klavye, Türkçe harflerin kullanım sıklığına göre düzenlenmiş yerli bir klavye düzenidir.",
+  "konu": "klavye"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ev ve ofis ağlarında veri paketlerini doğru cihazlara yönlendiren aygıta ne denir?",
+  "secenekler": [
+   "Projektör",
+   "Tarayıcı",
+   "Router (yönlendirici)",
+   "Hoparlör"
+  ],
+  "dogru": 2,
+  "aciklama": "Router, ağdaki veri paketlerini hedeflerine yönlendiren cihazdır.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1990'larda Palm Pilot gibi cep bilgisayarları için kullanılan kısaltma hangisidir?",
+  "secenekler": [
+   "GPS",
+   "PDA",
+   "ATM",
+   "PSP"
+  ],
+  "dogru": 1,
+  "aciklama": "PDA (Personal Digital Assistant), takvim, not ve adres defteri sunan el bilgisayarlarıydı.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "League of Legends oyununu geliştiren şirket hangisidir?",
+  "secenekler": [
+   "Epic Games",
+   "Blizzard",
+   "Riot Games",
+   "Valve"
+  ],
+  "dogru": 2,
+  "aciklama": "League of Legends, 2009'da Riot Games tarafından yayımlandı.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Başlat' menüsünün ilk kez tanıtıldığı Windows sürümü hangisidir?",
+  "secenekler": [
+   "Windows 7",
+   "Windows 95",
+   "Windows 3.1",
+   "Windows XP"
+  ],
+  "dogru": 1,
+  "aciklama": "Windows 95, Başlat menüsü ve görev çubuğunu ilk kez getiren sürümdür.",
+  "konu": "yazılım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Zararlı yazılımla ele geçirilip uzaktan birlikte yönetilen bilgisayarlardan oluşan ağa ne denir?",
+  "secenekler": [
+   "Ethernet",
+   "Extranet",
+   "Botnet",
+   "İntranet"
+  ],
+  "dogru": 2,
+  "aciklama": "Botnetler genellikle DDoS saldırıları ve spam gönderimi için kullanılır.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "IBM'in kişisel bilgisayar pazarını şekillendiren ilk IBM PC'si hangi yıl tanıtılmıştır?",
+  "secenekler": [
+   "1971",
+   "1981",
+   "1977",
+   "1991"
+  ],
+  "dogru": 1,
+  "aciklama": "IBM PC (model 5150), 1981'de tanıtıldı ve 'PC uyumlu' standardını başlattı.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Apple'ın masaüstü ve dizüstü bilgisayarlarında kullanılan işletim sistemi hangisidir?",
+  "secenekler": [
+   "Windows",
+   "macOS",
+   "Android",
+   "Ubuntu"
+  ],
+  "dogru": 1,
+  "aciklama": "macOS, Apple'ın Mac bilgisayarları için geliştirdiği işletim sistemidir.",
+  "konu": "yazılım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "iPhone'larda kullanılan işletim sistemi hangisidir?",
+  "secenekler": [
+   "iOS",
+   "Android",
+   "Symbian",
+   "Windows Phone"
+  ],
+  "dogru": 0,
+  "aciklama": "iOS, Apple'ın iPhone için geliştirdiği mobil işletim sistemidir.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Oyun dünyasında 'easter egg' neyi ifade eder?",
+  "secenekler": [
+   "Oyunun deneme sürümünü",
+   "Yapımcıların oyuna gizlediği sürpriz içerik",
+   "Oyunda yumurta toplama görevini",
+   "Bahar temalı mini oyunu"
+  ],
+  "dogru": 1,
+  "aciklama": "Easter egg'ler, keşfedenleri ödüllendiren gizli mesaj, şaka veya göndermelerdir.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tarayıcıların 'gizli' (incognito) modu ne sağlar?",
+  "secenekler": [
+   "Oturum kapanınca geçmiş ve çerezleri cihazda saklamaz",
+   "Virüslere karşı tam koruma sağlar",
+   "İnterneti hızlandırır",
+   "İnternet sağlayıcısından tamamen gizler"
+  ],
+  "dogru": 0,
+  "aciklama": "Gizli mod yalnızca yerel geçmişi tutmaz; ağ üzerindeki görünürlüğü ortadan kaldırmaz.",
+  "konu": "web"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkçe F klavye düzenini geliştiren kişi kimdir?",
+  "secenekler": [
+   "Cahit Arf",
+   "Ali Kuşçu",
+   "Aziz Sancar",
+   "İhsan Sıtkı Yener"
+  ],
+  "dogru": 3,
+  "aciklama": "İhsan Sıtkı Yener, 1950'lerde Türkçe harf sıklığı araştırmasıyla F klavyeyi geliştirdi.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bilgisayar kasasında ısınan parçaları serinletmek için hava akımı sağlayan pervaneli parçaya ne denir?",
+  "secenekler": [
+   "Fan",
+   "Kart okuyucu",
+   "Modem",
+   "Hoparlör"
+  ],
+  "dogru": 0,
+  "aciklama": "Fanlar, kasadaki sıcak havayı dışarı atarak bileşenlerin aşırı ısınmasını önler.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Metin yazarken yazının nereye ekleneceğini gösteren, yanıp sönen dikey çizgiye ne denir?",
+  "secenekler": [
+   "Kaydırma çubuğu",
+   "İmleç",
+   "Piksel",
+   "Simge"
+  ],
+  "dogru": 1,
+  "aciklama": "İmleç, klavyeden girilen karakterin görüneceği konumu gösterir.",
+  "konu": "yazılım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnternet bağlantı hızı genellikle hangi birimle ifade edilir?",
+  "secenekler": [
+   "MB (megabayt)",
+   "dpi (inç başına nokta)",
+   "Mbps (saniyede megabit)",
+   "GHz (gigahertz)"
+  ],
+  "dogru": 2,
+  "aciklama": "İnternet hızı saniyede aktarılan bit miktarıyla, genellikle Mbps cinsinden ölçülür.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kullanıcıyı gizlice izleyip bilgilerini toplayan yazılıma ne denir?",
+  "secenekler": [
+   "Antivirüs",
+   "Casus yazılım (spyware)",
+   "Derleyici",
+   "Sürücü"
+  ],
+  "dogru": 1,
+  "aciklama": "Casus yazılımlar tarama alışkanlıklarından parolalara kadar pek çok bilgiyi gizlice toplar.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sezar şifresi' nasıl çalışır?",
+  "secenekler": [
+   "Sesli harfleri silerek",
+   "Harfleri sayılarla değiştirip toplayarak",
+   "Her harfi alfabede belirli sayıda kaydırarak",
+   "Kelimeleri tersten yazarak"
+  ],
+  "dogru": 2,
+  "aciklama": "Jül Sezar'ın kullandığı söylenen bu yöntemde örneğin her harf üç sonraki harfle değiştirilir.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir problemi çözmek için izlenen, adım adım tanımlanmış işlem sırasına ne denir?",
+  "secenekler": [
+   "Protokol",
+   "Algoritma",
+   "Bant genişliği",
+   "Piksel"
+  ],
+  "dogru": 1,
+  "aciklama": "Algoritma, bir sonuca ulaşmak için belirli sırayla uygulanan adımlar dizisidir.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Facebook'un 2014'te satın aldığı sanal gerçeklik şirketi hangisidir?",
+  "secenekler": [
+   "HTC Vive",
+   "Valve",
+   "Magic Leap",
+   "Oculus"
+  ],
+  "dogru": 3,
+  "aciklama": "Facebook, Oculus VR'ı 2014'te yaklaşık 2 milyar dolara satın aldı.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "The Sims oyunlarında karakterlerin konuştuğu uydurma dilin adı nedir?",
+  "secenekler": [
+   "Simtalk",
+   "Simlish",
+   "Simese",
+   "Simspeak"
+  ],
+  "dogru": 1,
+  "aciklama": "Simlish, oyunun evrensel olması için anlamsız seslerden oluşturulmuş bir dildir.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "TCP/IP protokollerini geliştirerek 'internetin babaları' olarak anılan ikili kimdir?",
+  "secenekler": [
+   "Vint Cerf ve Bob Kahn",
+   "Bill Gates ve Paul Allen",
+   "Larry Page ve Sergey Brin",
+   "Steve Jobs ve Steve Wozniak"
+  ],
+  "dogru": 0,
+  "aciklama": "Cerf ve Kahn, 1970'lerde ağları birbirine bağlayan TCP/IP protokollerini tasarladı.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Halk arasında 'drone' denen araçların Türkçe teknik karşılığı nedir?",
+  "secenekler": [
+   "Planör",
+   "İnsansız hava aracı (İHA)",
+   "Uzaktan kumandalı helikopter",
+   "Hava balonu"
+  ],
+  "dogru": 1,
+  "aciklama": "Drone, pilotsuz uçan ve uzaktan ya da otonom yönetilen hava araçlarının genel adıdır.",
+  "konu": "teknoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir ağdaki her cihaza atanan ve onu tanımlayan sayısal adrese ne denir?",
+  "secenekler": [
+   "PIN kodu",
+   "IP adresi",
+   "Posta kodu",
+   "Seri numarası"
+  ],
+  "dogru": 1,
+  "aciklama": "IP adresi, cihazların ağ üzerinde birbirini bulup veri alışverişi yapmasını sağlar.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2011'de ABD'nin bilgi yarışması Jeopardy!'de rakiplerini yenen IBM sistemi hangisidir?",
+  "secenekler": [
+   "Deep Blue",
+   "Watson",
+   "Siri",
+   "Cortana"
+  ],
+  "dogru": 1,
+  "aciklama": "Watson, doğal dildeki soruları anlayıp yanıtlayabilen bir yapay zekâ sistemiydi.",
+  "konu": "yapay zekâ"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir videoyu ya da müziği tamamen indirmeden internet üzerinden anlık olarak oynatmaya ne denir?",
+  "secenekler": [
+   "Yedekleme",
+   "Akış (streaming)",
+   "Arşivleme",
+   "Biçimlendirme"
+  ],
+  "dogru": 1,
+  "aciklama": "Akış hizmetlerinde içerik parça parça gelir ve indirildiği anda oynatılır.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kameralarda kullanılan 'megapiksel' terimi neyi ifade eder?",
+  "secenekler": [
+   "Bir milyon piksel",
+   "Bin piksel",
+   "Lens genişliği",
+   "Bir milyar piksel"
+  ],
+  "dogru": 0,
+  "aciklama": "Megapiksel değeri, sensörün kaç milyon piksellik görüntü üretebildiğini gösterir.",
+  "konu": "veri birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir kod parçasını belirli bir koşul sağlanana dek tekrar tekrar çalıştıran yapıya ne denir?",
+  "secenekler": [
+   "Döngü",
+   "Değişken",
+   "Yorum satırı",
+   "Kütüphane"
+  ],
+  "dogru": 0,
+  "aciklama": "for ve while gibi döngüler aynı işlemi tekrar tekrar yapmayı sağlar.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Robotiğin üç yasası'nı ortaya koyan bilimkurgu yazarı kimdir?",
+  "secenekler": [
+   "Isaac Asimov",
+   "Arthur C. Clarke",
+   "Philip K. Dick",
+   "Ray Bradbury"
+  ],
+  "dogru": 0,
+  "aciklama": "Asimov, robotların insanlara zarar vermemesini öngören üç yasayı öykülerinde tanımladı.",
+  "konu": "yapay zekâ"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Candy Crush Saga hangi tür oyundur?",
+  "secenekler": [
+   "Spor oyunu",
+   "Nişancı oyunu",
+   "Eşleştirme bulmaca oyunu",
+   "Yarış oyunu"
+  ],
+  "dogru": 2,
+  "aciklama": "Candy Crush'ta aynı renkte en az üç şekeri yan yana getirip patlatırsınız.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mario ve Zelda serilerini yaratan Japon oyun tasarımcısı kimdir?",
+  "secenekler": [
+   "Hideo Kojima",
+   "Toru Iwatani",
+   "Hironobu Sakaguchi",
+   "Shigeru Miyamoto"
+  ],
+  "dogru": 3,
+  "aciklama": "Shigeru Miyamoto, Nintendo'nun en etkili oyun tasarımcısı olarak kabul edilir.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'HDMI' bağlantısı en çok hangi amaçla kullanılır?",
+  "secenekler": [
+   "Yalnızca elektrik şarjı",
+   "Fare bağlamak",
+   "Kablosuz internet yayını",
+   "Görüntü ve ses aktarımı"
+  ],
+  "dogru": 3,
+  "aciklama": "HDMI, yüksek çözünürlüklü görüntü ve sesi tek kabloyla aktaran bir arayüzdür.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Klavyede basılan tuşları gizlice kaydedip saldırgana gönderen zararlı yazılıma ne denir?",
+  "secenekler": [
+   "Rootkit",
+   "Keylogger (tuş kaydedici)",
+   "Firewall",
+   "Adware"
+  ],
+  "dogru": 1,
+  "aciklama": "Keylogger'lar özellikle parola ve kart bilgilerini çalmak için kullanılır.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "WhatsApp'ı 2014'te satın alan şirket hangisidir?",
+  "secenekler": [
+   "Apple",
+   "Facebook",
+   "Google",
+   "Amazon"
+  ],
+  "dogru": 1,
+  "aciklama": "Facebook, WhatsApp'ı 2014'te yaklaşık 19 milyar dolara satın aldı.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Half-Life serisinin gözlüklü fizikçi kahramanı kimdir?",
+  "secenekler": [
+   "Master Chief",
+   "Gordon Freeman",
+   "Marcus Fenix",
+   "Duke Nukem"
+  ],
+  "dogru": 1,
+  "aciklama": "Gordon Freeman, Black Mesa araştırma tesisinde çalışan bir teorik fizikçidir.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İlk PlayStation Japonya'da hangi yıl piyasaya çıkmıştır?",
+  "secenekler": [
+   "2000",
+   "1989",
+   "1998",
+   "1994"
+  ],
+  "dogru": 3,
+  "aciklama": "PlayStation, Aralık 1994'te Japonya'da satışa sunuldu.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Oyun yayıncılarıyla öne çıkan, mor renkli canlı yayın platformu hangisidir?",
+  "secenekler": [
+   "Pinterest",
+   "Twitch",
+   "Netflix",
+   "Spotify"
+  ],
+  "dogru": 1,
+  "aciklama": "Twitch, özellikle oyun oynayanların canlı yayın yaptığı bir platformdur.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "OLED ekranları klasik LCD ekranlardan ayıran temel özellik nedir?",
+  "secenekler": [
+   "Sadece projeksiyonda kullanılır",
+   "Katot ışın tüpü kullanır",
+   "Yalnızca siyah-beyaz görüntü verir",
+   "Her piksel kendi ışığını üretir, arka aydınlatma gerekmez"
+  ],
+  "dogru": 3,
+  "aciklama": "OLED'de organik diyotlar ışığı doğrudan ürettiği için arka aydınlatmaya gerek kalmaz.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Android'i geliştirmeye başlayan ve 2005'te Google'a satılan şirketin kurucularından biri kimdir?",
+  "secenekler": [
+   "Tony Fadell",
+   "Andy Grove",
+   "Phil Schiller",
+   "Andy Rubin"
+  ],
+  "dogru": 3,
+  "aciklama": "Andy Rubin'in kurucuları arasında olduğu Android Inc., 2005'te Google tarafından satın alındı.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Google Haritalar'da sokakları 360 derece fotoğraflarla gezmeyi sağlayan özellik hangisidir?",
+  "secenekler": [
+   "City Walk",
+   "Earth View",
+   "Live View",
+   "Street View"
+  ],
+  "dogru": 3,
+  "aciklama": "Street View, özel kameralı araçlarla çekilmiş panoramik sokak görüntüleri sunar.",
+  "konu": "ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi güçlü bir parola örneğidir?",
+  "secenekler": [
+   "Harf, rakam ve sembol karışık uzun bir ifade",
+   "Kullanıcı adının aynısı",
+   "123456",
+   "Doğum tarihi"
+  ],
+  "dogru": 0,
+  "aciklama": "Uzun ve farklı karakter türlerini karıştıran parolaların tahmin edilmesi çok daha zordur.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'.txt' uzantılı dosyalar genellikle ne tür içerik barındırır?",
+  "secenekler": [
+   "Çalıştırılabilir program",
+   "Video",
+   "Sıkıştırılmış arşiv",
+   "Biçimlendirilmemiş düz metin"
+  ],
+  "dogru": 3,
+  "aciklama": ".txt dosyaları yazı tipi ya da stil bilgisi içermeyen düz metin saklar.",
+  "konu": "yazılım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Telefon klavyelerinde yanlış yazılan kelimeleri kendiliğinden düzelten özelliğe ne denir?",
+  "secenekler": [
+   "Otomatik parlaklık",
+   "Otomatik düzeltme",
+   "Otomatik döndürme",
+   "Otomatik kaydetme"
+  ],
+  "dogru": 1,
+  "aciklama": "Otomatik düzeltme, yazım hatalarını sözlüğe göre tahmin ederek düzeltir.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Online oyunlarda sıkça bakılan 'ping' değeri neyi ölçer?",
+  "secenekler": [
+   "İndirme kotasını",
+   "Ekran kartı sıcaklığını",
+   "Pil seviyesini",
+   "Verinin sunucuya gidip dönme süresini (gecikme)"
+  ],
+  "dogru": 3,
+  "aciklama": "Ping, milisaniye cinsinden ölçülen ağ gecikmesini gösterir.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mario karakteri ilk kez hangi oyunda ortaya çıkmıştır?",
+  "secenekler": [
+   "Donkey Kong",
+   "Pac-Man",
+   "Super Mario Bros.",
+   "Mario Kart"
+  ],
+  "dogru": 0,
+  "aciklama": "Mario, 1981 yapımı Donkey Kong'da goril Donkey Kong'la mücadele eden kahraman olarak doğdu.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdakilerden hangisi 'camelCase' yazım biçimine bir örnektir?",
+  "secenekler": [
+   "kullanici_adi",
+   "kullanici.adi",
+   "kullanici-adi",
+   "kullaniciAdi"
+  ],
+  "dogru": 3,
+  "aciklama": "camelCase'de ilk kelime küçük, sonraki kelimelerin baş harfi büyük yazılır ve boşluk kullanılmaz.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Microsoft'un IBM PC için sunduğu, komut satırı tabanlı popüler işletim sistemi hangisidir?",
+  "secenekler": [
+   "Windows 95",
+   "Unix",
+   "MS-DOS",
+   "OS/2"
+  ],
+  "dogru": 2,
+  "aciklama": "MS-DOS, 1981'de IBM PC ile birlikte sunuldu ve Microsoft'un yükselişini başlattı.",
+  "konu": "yazılım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bilgisayarda dosyaları düzenli tutmak için kullanılan, simgesi genellikle sarı bir dosya kabı olan yapıya ne denir?",
+  "secenekler": [
+   "Slayt",
+   "Sekme",
+   "Klasör",
+   "Hücre"
+  ],
+  "dogru": 2,
+  "aciklama": "Klasörler dosyaları gruplayarak bilgisayarda düzen sağlar.",
+  "konu": "yazılım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Televizyonlarda '4K UHD' olarak bilinen çözünürlük kaç pikseldir?",
+  "secenekler": [
+   "3840 × 2160",
+   "1280 × 720",
+   "1920 × 1080",
+   "2560 × 1440"
+  ],
+  "dogru": 0,
+  "aciklama": "4K UHD, Full HD'nin dört katı piksel içeren 3840 × 2160 çözünürlüktür.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bilgisayar kasasında prizden gelen elektriği bileşenlere uygun biçimde dağıtan birime ne denir?",
+  "secenekler": [
+   "Ekran kartı",
+   "Ağ kartı",
+   "Güç kaynağı (PSU)",
+   "Ses kartı"
+  ],
+  "dogru": 2,
+  "aciklama": "Güç kaynağı, şebeke elektriğini bileşenlerin kullanabileceği doğru akıma çevirir.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Adını üç mucidinin soyadlarının baş harflerinden alan ünlü açık anahtarlı şifreleme algoritması hangisidir?",
+  "secenekler": [
+   "RSA",
+   "AES",
+   "DES",
+   "SHA"
+  ],
+  "dogru": 0,
+  "aciklama": "RSA; Rivest, Shamir ve Adleman tarafından 1977'de geliştirildi.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok kısa sürede dünya çapında popüler olan Flappy Bird oyunu hangi ülkeden bir geliştirici tarafından yapılmıştır?",
+  "secenekler": [
+   "Vietnam",
+   "Endonezya",
+   "Güney Kore",
+   "Japonya"
+  ],
+  "dogru": 0,
+  "aciklama": "Flappy Bird, Vietnamlı geliştirici Dong Nguyen tarafından 2013'te yayımlandı.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bilgisayar çiplerinin üretiminde en çok kullanılan yarı iletken element hangisidir?",
+  "secenekler": [
+   "Germanyum",
+   "Altın",
+   "Bakır",
+   "Silisyum"
+  ],
+  "dogru": 3,
+  "aciklama": "Silisyum, bol bulunması ve yarı iletken özellikleri nedeniyle çip üretiminin temel maddesidir.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk oyun şirketi TaleWorlds'ün ortaçağ temalı ünlü oyun serisi hangisidir?",
+  "secenekler": [
+   "Mount & Blade",
+   "Crusader Kings",
+   "Total War",
+   "Age of Empires"
+  ],
+  "dogru": 0,
+  "aciklama": "Mount & Blade serisi Ankara merkezli TaleWorlds Entertainment tarafından geliştirildi.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'SMS' kısaltması hangi hizmeti ifade eder?",
+  "secenekler": [
+   "Kısa mesaj servisi",
+   "Akıllı medya sistemi",
+   "Ses kayıt hizmeti",
+   "Güvenli posta sunucusu"
+  ],
+  "dogru": 0,
+  "aciklama": "SMS, Short Message Service yani kısa mesaj servisi demektir.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Nintendo'nun pembe, yuvarlak ve düşmanlarını yutabilen karakteri kimdir?",
+  "secenekler": [
+   "Toad",
+   "Jigglypuff",
+   "Kirby",
+   "Yoshi"
+  ],
+  "dogru": 2,
+  "aciklama": "Kirby, 1992'den beri Nintendo oyunlarında yer alan pembe kahramandır.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2017'de dünya genelinde hastaneler dahil yüz binlerce bilgisayarı etkileyen fidye yazılımı hangisidir?",
+  "secenekler": [
+   "Stuxnet",
+   "WannaCry",
+   "ILOVEYOU",
+   "Morris"
+  ],
+  "dogru": 1,
+  "aciklama": "WannaCry, Windows'taki bir açığı kullanarak hızla yayıldı.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Enigma şifresinin çözülmesinde kilit rol oynayan İngiliz matematikçi kimdir?",
+  "secenekler": [
+   "Charles Babbage",
+   "Alan Turing",
+   "John von Neumann",
+   "Isaac Newton"
+  ],
+  "dogru": 1,
+  "aciklama": "Alan Turing'in tasarımına dayanan 'Bombe' makineleri Enigma mesajlarını çözmeye yardım etti.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Minecraft'ta oyuncuya yaklaşınca tıslayıp patlayan yeşil yaratığın adı nedir?",
+  "secenekler": [
+   "Skeleton",
+   "Zombie",
+   "Enderman",
+   "Creeper"
+  ],
+  "dogru": 3,
+  "aciklama": "Creeper, Minecraft'ın en ikonik düşmanıdır ve yaklaşınca patlar.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Elon Musk'ın 2002'de kurduğu uzay şirketi hangisidir?",
+  "secenekler": [
+   "Virgin Galactic",
+   "SpaceX",
+   "Blue Origin",
+   "Rocket Lab"
+  ],
+  "dogru": 1,
+  "aciklama": "SpaceX, yeniden kullanılabilir roketleriyle tanınan, Elon Musk'ın kurduğu uzay şirketidir.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Twitter'ın tanınmış logosunda hangi hayvan yer alıyordu?",
+  "secenekler": [
+   "Kelebek",
+   "Balina",
+   "Kuş",
+   "Kedi"
+  ],
+  "dogru": 2,
+  "aciklama": "Twitter adı da kuş cıvıltısını (tweet) çağrıştırır ve logo mavi bir kuştu.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "IBM kısaltmasındaki 'B' harfi neyi ifade eder?",
+  "secenekler": [
+   "Board",
+   "Binary",
+   "Bureau",
+   "Business"
+  ],
+  "dogru": 3,
+  "aciklama": "IBM, International Business Machines Corporation'ın kısaltmasıdır.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kripto para Bitcoin'in yaratıcısı olarak bilinen takma ad hangisidir?",
+  "secenekler": [
+   "Satoshi Nakamoto",
+   "Vitalik Buterin",
+   "Nick Szabo",
+   "Hal Finney"
+  ],
+  "dogru": 0,
+  "aciklama": "Bitcoin'in tanıtım makalesi 2008'de Satoshi Nakamoto takma adıyla yayımlandı; gerçek kimliği bilinmiyor.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Microsoft'un uzun yıllar Windows ile birlikte sunduğu ve 2022'de desteğini sonlandırdığı tarayıcı hangisidir?",
+  "secenekler": [
+   "Internet Explorer",
+   "Edge",
+   "Opera",
+   "Firefox"
+  ],
+  "dogru": 0,
+  "aciklama": "Microsoft, Internet Explorer'ın desteğini Haziran 2022'de sonlandırarak Edge'e geçti.",
+  "konu": "web"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Firefox tarayıcısının logosunda dünyayı saran hayvan genellikle hangisi olarak bilinir?",
+  "secenekler": [
+   "Kartal",
+   "Tilki",
+   "Kedi",
+   "Kurt"
+  ],
+  "dogru": 1,
+  "aciklama": "Firefox logosu, dünyanın etrafına sarılmış alev renkli bir tilkiyi gösterir.",
+  "konu": "web"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Google arama motorunun ilk adı neydi?",
+  "secenekler": [
+   "SearchNet",
+   "Googly",
+   "BackRub",
+   "PageRank"
+  ],
+  "dogru": 2,
+  "aciklama": "Page ve Brin'in Stanford'daki projesi, bağlantıları incelediği için önce BackRub adını taşıyordu.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Buhar makinesini büyük ölçüde geliştirerek Sanayi Devrimi'ne güç veren İskoç mühendis kimdir?",
+  "secenekler": [
+   "Isaac Newton",
+   "Henry Ford",
+   "George Stephenson",
+   "James Watt"
+  ],
+  "dogru": 3,
+  "aciklama": "Güç birimi watt, James Watt'ın onuruna adlandırılmıştır.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "GPS uydu navigasyon sistemi ilk olarak hangi ülke tarafından geliştirilmiştir?",
+  "secenekler": [
+   "Çin",
+   "Rusya",
+   "ABD",
+   "Fransa"
+  ],
+  "dogru": 2,
+  "aciklama": "GPS, ABD Savunma Bakanlığı tarafından askerî amaçlarla geliştirildi.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "E-posta göndermek için kullanılan standart internet protokolü hangisidir?",
+  "secenekler": [
+   "DHCP",
+   "SSH",
+   "SMTP",
+   "FTP"
+  ],
+  "dogru": 2,
+  "aciklama": "SMTP (Simple Mail Transfer Protocol), e-postaların sunucular arasında iletilmesini sağlar.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Spotify hangi ülkede kurulmuştur?",
+  "secenekler": [
+   "Almanya",
+   "Norveç",
+   "İsveç",
+   "ABD"
+  ],
+  "dogru": 2,
+  "aciklama": "Spotify, 2006'da Stockholm'de Daniel Ek ve Martin Lorentzon tarafından kuruldu.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Legend of Zelda' serisinde oyuncunun kontrol ettiği ana kahramanın adı nedir?",
+  "secenekler": [
+   "Ganon",
+   "Zelda",
+   "Navi",
+   "Link"
+  ],
+  "dogru": 3,
+  "aciklama": "Serinin adı Prenses Zelda'dan gelse de oyuncu Link adlı kahramanı yönetir.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bilgisayar monitörlerinin ve televizyonların ekran boyutu genellikle hangi birimle ifade edilir?",
+  "secenekler": [
+   "Lümen",
+   "Piksel",
+   "Hertz",
+   "İnç"
+  ],
+  "dogru": 3,
+  "aciklama": "Ekran boyutu, köşegen uzunluğunun inç cinsinden ölçülmesiyle belirtilir.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir web sayfasında tıklandığında başka bir sayfaya götüren metin ya da görsele ne denir?",
+  "secenekler": [
+   "Önbellek",
+   "Çerez",
+   "Bağlantı (link)",
+   "Sunucu"
+  ],
+  "dogru": 2,
+  "aciklama": "Bağlantılar web sayfalarını birbirine bağlayarak 'ağ' yapısını oluşturur.",
+  "konu": "web"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fiber optik kablolar veriyi neyle taşır?",
+  "secenekler": [
+   "Manyetik alan",
+   "Işık",
+   "Elektrik akımı",
+   "Ses dalgası"
+  ],
+  "dogru": 1,
+  "aciklama": "Fiber optik kablolarda veri, cam liflerin içinde yansıyarak ilerleyen ışık sinyalleriyle taşınır.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Oyun türü olarak 'FPS' neyi ifade eder?",
+  "secenekler": [
+   "Birinci şahıs nişancı (First-Person Shooter)",
+   "Hızlı bulmaca oyunu",
+   "Uçuş simülatörü",
+   "Futbol simülasyonu"
+  ],
+  "dogru": 0,
+  "aciklama": "FPS oyunlarında oyuncu dünyayı karakterin gözünden görür ve silah kullanır.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi bir Linux dağıtımıdır?",
+  "secenekler": [
+   "Windows",
+   "macOS",
+   "iOS",
+   "Ubuntu"
+  ],
+  "dogru": 3,
+  "aciklama": "Ubuntu, Linux çekirdeği üzerine kurulu popüler bir açık kaynak dağıtımdır.",
+  "konu": "yazılım"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ada Lovelace'ın programını yazdığı, Charles Babbage'ın tasarladığı makine hangisidir?",
+  "secenekler": [
+   "ENIAC",
+   "Analitik Makine",
+   "Enigma",
+   "Colossus"
+  ],
+  "dogru": 1,
+  "aciklama": "Babbage'ın Analitik Makinesi hiç tamamlanmasa da modern bilgisayarın kavramsal atası sayılır.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Unix işletim sistemi hangi kurumda geliştirilmiştir?",
+  "secenekler": [
+   "Bell Laboratuvarları",
+   "CERN",
+   "Xerox PARC",
+   "MIT"
+  ],
+  "dogru": 0,
+  "aciklama": "Unix, 1969'da AT&T'nin Bell Laboratuvarları'nda Ken Thompson ve Dennis Ritchie tarafından geliştirildi.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın ilk ticari mikroişlemcisi olarak kabul edilen 1971 yapımı Intel çipi hangisidir?",
+  "secenekler": [
+   "Intel 8086",
+   "Intel 4004",
+   "Intel 80386",
+   "Pentium"
+  ],
+  "dogru": 1,
+  "aciklama": "Intel 4004, bir hesap makinesi için tasarlanan 4 bitlik bir işlemciydi.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Microsoft'un 2018'de satın aldığı kod barındırma platformu hangisidir?",
+  "secenekler": [
+   "SourceForge",
+   "GitLab",
+   "Bitbucket",
+   "GitHub"
+  ],
+  "dogru": 3,
+  "aciklama": "Microsoft, GitHub'ı 2018'de 7,5 milyar dolara satın aldı.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Moore Yasası'na adını veren Gordon Moore hangi şirketin kurucularındandır?",
+  "secenekler": [
+   "Intel",
+   "AMD",
+   "IBM",
+   "Apple"
+  ],
+  "dogru": 0,
+  "aciklama": "Gordon Moore, 1968'de Robert Noyce ile birlikte Intel'i kurdu.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ASCII tablosu temelde neyi tanımlar?",
+  "secenekler": [
+   "Dosya boyutlarını",
+   "Ekran çözünürlüklerini",
+   "Ağ adreslerini",
+   "Karakterlerin sayısal kodlarını"
+  ],
+  "dogru": 3,
+  "aciklama": "ASCII, harf, rakam ve sembollere 0-127 arasında sayısal kodlar atayan standarttır.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "IPv4 adresleri kaç bitten oluşur?",
+  "secenekler": [
+   "64",
+   "16",
+   "128",
+   "32"
+  ],
+  "dogru": 3,
+  "aciklama": "IPv4 adresleri 32 bittir ve noktalarla ayrılmış dört sayıyla yazılır.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'FTP' hangi amaçla geliştirilmiş bir protokoldür?",
+  "secenekler": [
+   "E-posta gönderimi",
+   "Dosya aktarımı",
+   "Görüntülü konuşma",
+   "Alan adı çözümleme"
+  ],
+  "dogru": 1,
+  "aciklama": "FTP (File Transfer Protocol), bilgisayarlar arasında dosya aktarmak için kullanılır.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sega'nın maskotu olan, çok hızlı koşan mavi kirpi hangisidir?",
+  "secenekler": [
+   "Spyro",
+   "Crash",
+   "Sonic",
+   "Knuckles"
+  ],
+  "dogru": 2,
+  "aciklama": "Sonic the Hedgehog, 1991'de Sega'nın maskotu olarak tanıtıldı.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çekimden kısa süre sonra fotoğrafın baskısını veren 'anında fotoğraf' makineleriyle özdeşleşen marka hangisidir?",
+  "secenekler": [
+   "Canon",
+   "Nikon",
+   "Kodak",
+   "Polaroid"
+  ],
+  "dogru": 3,
+  "aciklama": "Polaroid, 1948'den itibaren anında baskı veren fotoğraf makineleriyle tanındı.",
+  "konu": "ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bilgisayarlarda görüntülü görüşme için kullanılan küçük kameraya ne denir?",
+  "secenekler": [
+   "Tarayıcı",
+   "Web kamerası",
+   "Projektör",
+   "Fotokopi"
+  ],
+  "dogru": 1,
+  "aciklama": "Web kamerası, görüntüyü gerçek zamanlı olarak bilgisayara aktaran küçük bir kameradır.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Apple'ın 2012'de tanıtıp uzun yıllar iPhone'larda kullandığı bağlantı noktasının adı nedir?",
+  "secenekler": [
+   "Thunderbolt",
+   "FireWire",
+   "Lightning",
+   "Dock"
+  ],
+  "dogru": 2,
+  "aciklama": "Lightning bağlantısı 2012'de iPhone 5 ile geldi ve sonraki yıllarda yerini USB-C'ye bıraktı.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Verilerin kaybolma riskine karşı kopyasını başka bir yerde saklamaya ne denir?",
+  "secenekler": [
+   "Şifreleme",
+   "Yedekleme",
+   "Sıkıştırma",
+   "Biçimlendirme"
+  ],
+  "dogru": 1,
+  "aciklama": "Yedekleme, veri kaybı yaşandığında bilgilerin geri getirilebilmesini sağlar.",
+  "konu": "yazılım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Onaltılık (hexadecimal) sistemde 'F' basamağı onluk sistemde kaça karşılık gelir?",
+  "secenekler": [
+   "15",
+   "14",
+   "10",
+   "16"
+  ],
+  "dogru": 0,
+  "aciklama": "Onaltılık sistemde A-F harfleri 10'dan 15'e kadar olan değerleri temsil eder.",
+  "konu": "veri birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Angry Birds oyununda kuşların saldırdığı ve yumurtalarını çalan düşmanlar hangi hayvanlardır?",
+  "secenekler": [
+   "Kediler",
+   "Tilkiler",
+   "Domuzlar",
+   "Yılanlar"
+  ],
+  "dogru": 2,
+  "aciklama": "Kuşlar, yumurtalarını çalan yeşil domuzları sapanla yıkmaya çalışır.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İnsanları kandırarak ya da güvenlerini kazanarak bilgi elde etmeye dayanan saldırı yöntemlerinin genel adı nedir?",
+  "secenekler": [
+   "Veri madenciliği",
+   "Kaba kuvvet",
+   "Sosyal mühendislik",
+   "Tersine mühendislik"
+  ],
+  "dogru": 2,
+  "aciklama": "Sosyal mühendislik teknik açıklardan çok insan psikolojisini hedef alır.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Logosunda buharı tüten bir kahve fincanı bulunan programlama dili hangisidir?",
+  "secenekler": [
+   "Java",
+   "Ruby",
+   "Python",
+   "Go"
+  ],
+  "dogru": 0,
+  "aciklama": "Java'nın adı ve fincan logosu, kahveye gönderme yapar.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'.tr' alan adı uzantısı hangi ülkeyi temsil eder?",
+  "secenekler": [
+   "Türkiye",
+   "Trinidad ve Tobago",
+   "Tunus",
+   "Türkmenistan"
+  ],
+  "dogru": 0,
+  "aciklama": ".tr, Türkiye'nin ülke kodu üst düzey alan adıdır.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Android sürümlerine 2018'e kadar geleneksel olarak ne tür takma adlar verilirdi?",
+  "secenekler": [
+   "Şehir adları",
+   "Gezegen adları",
+   "Tatlı ve şekerleme adları",
+   "Hayvan adları"
+  ],
+  "dogru": 2,
+  "aciklama": "Cupcake, KitKat, Oreo ve Pie gibi sürüm adları alfabetik sırayla verilen tatlı isimleriydi.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en büyük sözleşmeli çip üreticilerinden TSMC nerede kuruludur?",
+  "secenekler": [
+   "Hollanda",
+   "Japonya",
+   "Tayvan",
+   "Güney Kore"
+  ],
+  "dogru": 2,
+  "aciklama": "TSMC (Taiwan Semiconductor Manufacturing Company), 1987'de Tayvan'da kuruldu.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Need for Speed serisi hangi tür oyundur?",
+  "secenekler": [
+   "Dövüş",
+   "Strateji",
+   "Bulmaca",
+   "Yarış"
+  ],
+  "dogru": 3,
+  "aciklama": "Need for Speed, EA'nın uzun soluklu araba yarışı serisidir.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Avrupa Birliği'nin GPS'e alternatif olarak kurduğu uydu navigasyon sistemi hangisidir?",
+  "secenekler": [
+   "Galileo",
+   "Kepler",
+   "GLONASS",
+   "BeiDou"
+  ],
+  "dogru": 0,
+  "aciklama": "GLONASS Rusya'nın, BeiDou Çin'in sistemiyken Galileo Avrupa'nın sistemidir.",
+  "konu": "teknoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Telefonlarda 'uçak modu' açıldığında ne olur?",
+  "secenekler": [
+   "Telefonun sesi tamamen açılır",
+   "Hücresel bağlantı gibi kablosuz iletişimler kapanır",
+   "Pil hızlı şarj olur",
+   "Ekran kararır ve kilitlenir"
+  ],
+  "dogru": 1,
+  "aciklama": "Uçak modu, uçuşta sinyal yayılmasını önlemek için kablosuz bağlantıları kapatır.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Red Dead Redemption serisi hangi dönemde ve ortamda geçer?",
+  "secenekler": [
+   "Vahşi Batı",
+   "Antik Roma",
+   "Uzak gelecek",
+   "İkinci Dünya Savaşı"
+  ],
+  "dogru": 0,
+  "aciklama": "Rockstar'ın Red Dead serisi kovboyların Amerikan Vahşi Batısı'nda geçer.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Super Mario'nun yeşil şapkalı kardeşinin adı nedir?",
+  "secenekler": [
+   "Luigi",
+   "Wario",
+   "Toad",
+   "Yoshi"
+  ],
+  "dogru": 0,
+  "aciklama": "Luigi, Mario'nun daha uzun boylu ve yeşil giysili ikiz kardeşidir.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Apple'ın 2001'de çıkardığı ve 'cebinizde 1000 şarkı' sloganıyla tanıtılan müzik çalar hangisidir?",
+  "secenekler": [
+   "Zune",
+   "iPod",
+   "iPad",
+   "Walkman"
+  ],
+  "dogru": 1,
+  "aciklama": "iPod, dijital müziği cebe sığdırarak müzik dinleme alışkanlıklarını değiştirdi.",
+  "konu": "ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hem şarj hem veri aktarımı için kullanılan, iki yönlü takılabilen USB bağlantı tipi hangisidir?",
+  "secenekler": [
+   "USB-C",
+   "USB-A",
+   "Micro-USB",
+   "Mini-USB"
+  ],
+  "dogru": 0,
+  "aciklama": "USB-C konnektörü simetrik olduğu için hangi yönde takıldığı fark etmez.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Herkese açık Wi-Fi ağlarında internet trafiğini şifreli bir tünelden geçirerek koruyan hizmete ne denir?",
+  "secenekler": [
+   "FTP",
+   "USB",
+   "DNS",
+   "VPN"
+  ],
+  "dogru": 3,
+  "aciklama": "VPN (sanal özel ağ), verileri şifreleyip uzak bir sunucu üzerinden iletir.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mobil uygulamalar için kullanılan 'app' kelimesi neyin kısaltmasıdır?",
+  "secenekler": [
+   "Application (uygulama)",
+   "Appear",
+   "Apple",
+   "Approve"
+  ],
+  "dogru": 0,
+  "aciklama": "'App', İngilizce application kelimesinin kısaltılmış hâlidir.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Wikipedia hangi yıl yayına başlamıştır?",
+  "secenekler": [
+   "2008",
+   "2001",
+   "1995",
+   "1998"
+  ],
+  "dogru": 1,
+  "aciklama": "Wikipedia, 15 Ocak 2001'de yayına girdi.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Web 2.0' kavramı en çok neyi vurgular?",
+  "secenekler": [
+   "Kullanıcıların içerik üretip paylaştığı etkileşimli web",
+   "İnternetin ikinci kez icat edilmesini",
+   "Web sitelerinin yalnızca metinden oluşmasını",
+   "İnternet hızının iki katına çıkmasını"
+  ],
+  "dogru": 0,
+  "aciklama": "Web 2.0; bloglar, wikiler ve sosyal ağlarla kullanıcı katılımını öne çıkaran dönemi anlatır.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Telefonun mucidi olarak bilinen kişi kimdir?",
+  "secenekler": [
+   "Samuel Morse",
+   "Alexander Graham Bell",
+   "Thomas Edison",
+   "Guglielmo Marconi"
+  ],
+  "dogru": 1,
+  "aciklama": "Bell, 1876'da telefon patentini aldı.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir mesajı resim veya ses gibi başka bir dosyanın içine fark edilmeyecek biçimde gizleme yöntemine ne denir?",
+  "secenekler": [
+   "Topografi",
+   "Steganografi",
+   "Kriptografi",
+   "Tipografi"
+  ],
+  "dogru": 1,
+  "aciklama": "Steganografi, mesajın varlığını gizler; kriptografi ise içeriğini okunmaz yapar.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "AdBlock gibi tarayıcı eklentileri ne işe yarar?",
+  "secenekler": [
+   "Web sayfalarındaki reklamları engeller",
+   "Parolaları saklar",
+   "İndirmeleri hızlandırır",
+   "Sayfaları başka dile çevirir"
+  ],
+  "dogru": 0,
+  "aciklama": "Reklam engelleyiciler, bilinen reklam sunucularından gelen içeriği yüklemez.",
+  "konu": "web"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir dönem cep telefonu pazarına damgasını vuran Nokia hangi ülkenin şirketidir?",
+  "secenekler": [
+   "Finlandiya",
+   "Norveç",
+   "İsveç",
+   "Danimarka"
+  ],
+  "dogru": 0,
+  "aciklama": "Nokia, adını Finlandiya'daki Nokia kasabasından alan bir Fin şirketidir.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bilgisayarların temelini oluşturan 'Boolean' mantığı adını hangi matematikçiden alır?",
+  "secenekler": [
+   "Alan Turing",
+   "George Boole",
+   "Blaise Pascal",
+   "John von Neumann"
+  ],
+  "dogru": 1,
+  "aciklama": "George Boole, 19. yüzyılda mantığı cebirsel olarak ifade eden sistemi geliştirdi.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ampulü geliştirip ticari olarak yaygınlaştırmasıyla tanınan mucit kimdir?",
+  "secenekler": [
+   "Alexander Graham Bell",
+   "Nikola Tesla",
+   "James Watt",
+   "Thomas Edison"
+  ],
+  "dogru": 3,
+  "aciklama": "Edison, 1879'da uzun süre yanabilen karbon flamanlı ampulü geliştirdi.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Akıllı telefon ve dizüstü bilgisayar pillerinde en yaygın kullanılan pil teknolojisi hangisidir?",
+  "secenekler": [
+   "Çinko karbon",
+   "Nikel kadmiyum",
+   "Kurşun asit",
+   "Lityum iyon"
+  ],
+  "dogru": 3,
+  "aciklama": "Lityum iyon piller yüksek enerji yoğunlukları sayesinde taşınabilir cihazlarda yaygındır.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İşlemcinin içinde ya da hemen yanında bulunan, sık kullanılan verileri tutan çok hızlı belleğe ne denir?",
+  "secenekler": [
+   "Disket",
+   "Önbellek (cache)",
+   "Takas alanı (swap)",
+   "ROM"
+  ],
+  "dogru": 1,
+  "aciklama": "Önbellek, işlemcinin sık ihtiyaç duyduğu verilere RAM'den çok daha hızlı erişmesini sağlar.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Modern akıllı telefonların dokunmatik ekranlarında çoğunlukla hangi teknoloji kullanılır?",
+  "secenekler": [
+   "Kızılötesi ızgara",
+   "Akustik dalga",
+   "Kapasitif",
+   "Rezistif"
+  ],
+  "dogru": 2,
+  "aciklama": "Kapasitif ekranlar parmağın elektriksel özelliğini algılar ve çoklu dokunmayı destekler.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Windows'ta 'Alt + F4' kısayolu genellikle ne yapar?",
+  "secenekler": [
+   "Yeni pencere açar",
+   "Ekran görüntüsü alır",
+   "Etkin pencereyi kapatır",
+   "Sesi açar"
+  ],
+  "dogru": 2,
+  "aciklama": "Alt + F4, öndeki pencereyi veya programı kapatır.",
+  "konu": "klavye"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "iPhone'larda Apple'ın getirdiği yazılım kısıtlamalarının kaldırılmasına ne ad verilir?",
+  "secenekler": [
+   "Rooting",
+   "Jailbreak",
+   "Flashing",
+   "Overclock"
+  ],
+  "dogru": 1,
+  "aciklama": "Jailbreak, iOS'ta App Store dışından uygulama yüklemeyi mümkün kılar; Android'deki benzeri 'root'tur.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Java programlama dili hangi şirkette geliştirilmiştir?",
+  "secenekler": [
+   "Apple",
+   "IBM",
+   "Sun Microsystems",
+   "Microsoft"
+  ],
+  "dogru": 2,
+  "aciklama": "Java, Sun Microsystems'ta geliştirildi; şirket daha sonra Oracle tarafından satın alındı.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Nokia telefonlarla özdeşleşen, yem yedikçe uzayan bir karakterin kontrol edildiği klasik oyun hangisidir?",
+  "secenekler": [
+   "Snake (Yılan)",
+   "Tetris",
+   "Pong",
+   "Pac-Man"
+  ],
+  "dogru": 0,
+  "aciklama": "Snake, 1990'ların sonundan itibaren Nokia telefonlara yüklü gelen ikonik bir oyundu.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Street Fighter ve Mortal Kombat hangi oyun türünün örnekleridir?",
+  "secenekler": [
+   "Yarış",
+   "Dövüş",
+   "Strateji",
+   "Bulmaca"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu seriler, iki karakterin karşı karşıya geldiği dövüş oyunlarının en ünlüleridir.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elektrik pilini (Volta pili) icat eden İtalyan bilim insanı kimdir?",
+  "secenekler": [
+   "Alessandro Volta",
+   "Luigi Galvani",
+   "Enrico Fermi",
+   "Guglielmo Marconi"
+  ],
+  "dogru": 0,
+  "aciklama": "Volta, 1800'de çinko ve bakır disklerden oluşan ilk kimyasal pili yaptı; volt birimi onun adını taşır.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "GTA: San Andreas oyununun ana karakteri kimdir?",
+  "secenekler": [
+   "Niko Bellic",
+   "Trevor Philips",
+   "Tommy Vercetti",
+   "Carl 'CJ' Johnson"
+  ],
+  "dogru": 3,
+  "aciklama": "CJ, annesinin ölümü üzerine Los Santos'a dönen San Andreas kahramanıdır.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "3,5 inçlik standart bir disketin yaygın kapasitesi ne kadardı?",
+  "secenekler": [
+   "1,44 MB",
+   "144 MB",
+   "14,4 MB",
+   "1,44 GB"
+  ],
+  "dogru": 0,
+  "aciklama": "Yüksek yoğunluklu 3,5 inçlik disketler 1,44 MB veri saklayabiliyordu.",
+  "konu": "veri birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gmail, duyurulduğu tarih nedeniyle başlangıçta pek çok kişi tarafından şaka sanılmıştı. Bu tarih hangisidir?",
+  "secenekler": [
+   "29 Şubat",
+   "14 Şubat",
+   "31 Aralık",
+   "1 Nisan"
+  ],
+  "dogru": 3,
+  "aciklama": "Gmail, 1 Nisan 2004'te 1 GB gibi o dönem için çok büyük bir depolama alanıyla duyuruldu.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Telefonun pili azaldığında arka plan etkinliklerini kısıtlayarak pili daha uzun süre dayandıran moda ne denir?",
+  "secenekler": [
+   "Geliştirici modu",
+   "Gizli mod",
+   "Uçak modu",
+   "Güç tasarrufu modu"
+  ],
+  "dogru": 3,
+  "aciklama": "Güç tasarrufu modu parlaklığı düşürüp arka plan işlemlerini sınırlayarak pil ömrünü uzatır.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bilgisayar açılırken donanımı kontrol edip işletim sistemini yüklemeyi başlatan temel yazılım hangisidir?",
+  "secenekler": [
+   "VPN",
+   "SQL",
+   "BIOS",
+   "DNS"
+  ],
+  "dogru": 2,
+  "aciklama": "BIOS (günümüzde UEFI), açılışta donanımı başlatan ve işletim sistemini yükleyen ürün yazılımıdır.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atari'nin kurucularından biri olan ve 'video oyun endüstrisinin babası' olarak anılan kişi kimdir?",
+  "secenekler": [
+   "Steve Jobs",
+   "Ralph Baer",
+   "Nolan Bushnell",
+   "Shigeru Miyamoto"
+  ],
+  "dogru": 2,
+  "aciklama": "Nolan Bushnell, 1972'de Ted Dabney ile birlikte Atari'yi kurdu.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İlk dijital fotoğraf makinesi 1975'te hangi şirkette çalışan bir mühendis tarafından geliştirilmiştir?",
+  "secenekler": [
+   "Sony",
+   "Canon",
+   "Kodak",
+   "Nikon"
+  ],
+  "dogru": 2,
+  "aciklama": "Kodak mühendisi Steven Sasson, 1975'te ilk dijital fotoğraf makinesini yaptı.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Pac-Man'in yaratıcısı olan oyun tasarımcısı kimdir?",
+  "secenekler": [
+   "Yuji Naka",
+   "Toru Iwatani",
+   "Shigeru Miyamoto",
+   "Hideo Kojima"
+  ],
+  "dogru": 1,
+  "aciklama": "Toru Iwatani, Pac-Man'i Namco'da tasarladı.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "MP3 ses biçiminin geliştirilmesinde öncü rol oynayan Fraunhofer Enstitüsü hangi ülkededir?",
+  "secenekler": [
+   "Hollanda",
+   "Japonya",
+   "Almanya",
+   "ABD"
+  ],
+  "dogru": 2,
+  "aciklama": "MP3, büyük ölçüde Almanya'daki Fraunhofer Enstitüsü'nde geliştirildi.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Google ana sayfasında özel günlerde logonun yerine konan çizimlere ne ad verilir?",
+  "secenekler": [
+   "Doodle",
+   "Meme",
+   "Banner",
+   "Sticker"
+  ],
+  "dogru": 0,
+  "aciklama": "Google Doodle'lar önemli günleri ve kişileri anmak için logonun yerine konur.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bilgisayar biliminin Nobel'i' olarak anılan ödül hangisidir?",
+  "secenekler": [
+   "Pulitzer Ödülü",
+   "Abel Ödülü",
+   "Fields Madalyası",
+   "Turing Ödülü"
+  ],
+  "dogru": 3,
+  "aciklama": "ACM'nin verdiği Turing Ödülü, bilgisayar bilimindeki en prestijli ödüldür.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Nvidia hangi ürünleriyle tanınan bir teknoloji şirketidir?",
+  "secenekler": [
+   "Yazıcılar",
+   "Akıllı saatler",
+   "Arama motorları",
+   "Ekran kartları (grafik işlemciler)"
+  ],
+  "dogru": 3,
+  "aciklama": "Nvidia, GeForce gibi grafik işlemci serileriyle tanınır.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kâğıda benzeyen 'e-mürekkep' ekran teknolojisi en çok hangi cihazlarda kullanılır?",
+  "secenekler": [
+   "Televizyonlarda",
+   "Oyun konsollarında",
+   "E-kitap okuyucularında",
+   "Projektörlerde"
+  ],
+  "dogru": 2,
+  "aciklama": "E-mürekkep ekranlar az enerji harcar ve güneş altında rahat okunur.",
+  "konu": "ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Twitter kurulduğunda bir gönderinin karakter sınırı kaçtı?",
+  "secenekler": [
+   "140",
+   "160",
+   "280",
+   "100"
+  ],
+  "dogru": 0,
+  "aciklama": "Twitter'ın sınırı 2017'de 280'e çıkarılana kadar 140 karakterdi.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Apple'ın tablet bilgisayarı iPad ilk kez hangi yıl tanıtılmıştır?",
+  "secenekler": [
+   "2013",
+   "2007",
+   "2005",
+   "2010"
+  ],
+  "dogru": 3,
+  "aciklama": "İlk iPad, Ocak 2010'da tanıtıldı ve Nisan 2010'da satışa çıktı.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İran'ın nükleer tesislerindeki santrifüjleri hedef aldığı bilinen siber silah hangisidir?",
+  "secenekler": [
+   "Zeus",
+   "Mirai",
+   "Stuxnet",
+   "WannaCry"
+  ],
+  "dogru": 2,
+  "aciklama": "Stuxnet, 2010'da ortaya çıkarılan ve endüstriyel kontrol sistemlerini hedefleyen bir solucandır.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Wi-Fi kablosuz ağ standartları hangi IEEE numarasıyla anılır?",
+  "secenekler": [
+   "802.11",
+   "802.3",
+   "1394",
+   "3.0"
+  ],
+  "dogru": 0,
+  "aciklama": "IEEE 802.11 ailesi Wi-Fi standartlarını tanımlar; 802.3 ise kablolu Ethernet'tir.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir parolayı olası tüm kombinasyonları tek tek deneyerek kırmaya çalışan saldırıya ne denir?",
+  "secenekler": [
+   "Oltalama",
+   "Yama",
+   "Kaba kuvvet (brute force)",
+   "Sosyal mühendislik"
+  ],
+  "dogru": 2,
+  "aciklama": "Parola ne kadar uzunsa kaba kuvvet saldırısının sonuca ulaşması o kadar uzun sürer.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Genellikle ilk ev video oyun konsolu olarak kabul edilen, 1972'de çıkan cihaz hangisidir?",
+  "secenekler": [
+   "Atari 2600",
+   "Magnavox Odyssey",
+   "ColecoVision",
+   "NES"
+  ],
+  "dogru": 1,
+  "aciklama": "Ralph Baer'in tasarladığı Magnavox Odyssey, 1972'de piyasaya çıktı.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "YouTube'a yüklenen ilk videonun adı nedir?",
+  "secenekler": [
+   "Hello YouTube",
+   "First Video",
+   "Charlie bit my finger",
+   "Me at the zoo"
+  ],
+  "dogru": 3,
+  "aciklama": "2005'te kurucu Jawed Karim'in hayvanat bahçesinde çektiği 'Me at the zoo' ilk YouTube videosudur.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kompakt diski (CD) ortaklaşa geliştiren iki şirket hangisidir?",
+  "secenekler": [
+   "Panasonic ve Toshiba",
+   "Samsung ve LG",
+   "Apple ve IBM",
+   "Philips ve Sony"
+  ],
+  "dogru": 3,
+  "aciklama": "CD, 1980'lerin başında Philips ve Sony işbirliğiyle geliştirildi.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Akıllı telefonlardaki 'karanlık mod' ne yapar?",
+  "secenekler": [
+   "Ekranı tamamen kapatır",
+   "Arayüzü koyu renklere çevirir",
+   "İnterneti keser",
+   "Kamerayı gece moduna alır"
+  ],
+  "dogru": 1,
+  "aciklama": "Karanlık mod göz yorgunluğunu azaltabilir ve OLED ekranlarda pil tasarrufu sağlar.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Telefon yan çevrildiğinde ekranın dönmesini sağlayan hareket sensörü hangisidir?",
+  "secenekler": [
+   "Işık sensörü",
+   "Termometre",
+   "İvmeölçer (akselerometre)",
+   "Barometre"
+  ],
+  "dogru": 2,
+  "aciklama": "İvmeölçer, cihazın yerçekimine göre konumunu algılayarak ekran yönünü belirler.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Windows'un ilk sürümü olan Windows 1.0 hangi yıl piyasaya çıkmıştır?",
+  "secenekler": [
+   "1985",
+   "1975",
+   "1995",
+   "1990"
+  ],
+  "dogru": 0,
+  "aciklama": "Windows 1.0, MS-DOS üzerinde çalışan bir grafik arayüz olarak 1985'te yayımlandı.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sık ziyaret edilen bir web sayfasını tarayıcıya kaydetmeye ne denir?",
+  "secenekler": [
+   "Çerez silmek",
+   "Sayfayı biçimlendirmek",
+   "Yer imi eklemek",
+   "Önbelleği temizlemek"
+  ],
+  "dogru": 2,
+  "aciklama": "Yer imleri, beğenilen sayfalara tek tıkla dönmeyi sağlar.",
+  "konu": "web"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sesli komutlarla müzik çalan, soru yanıtlayan Amazon Echo ve Google Home gibi cihazlara genel olarak ne denir?",
+  "secenekler": [
+   "Akıllı saat",
+   "Ses kartı",
+   "Amfi",
+   "Akıllı hoparlör"
+  ],
+  "dogru": 3,
+  "aciklama": "Akıllı hoparlörler, içindeki sesli asistan sayesinde konuşarak kontrol edilir.",
+  "konu": "ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Safari web tarayıcısı hangi şirketin ürünüdür?",
+  "secenekler": [
+   "Microsoft",
+   "Mozilla",
+   "Apple",
+   "Google"
+  ],
+  "dogru": 2,
+  "aciklama": "Safari, Apple'ın macOS ve iOS cihazlarında varsayılan tarayıcısıdır.",
+  "konu": "web"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Microsoft'un Xbox 360 için çıkardığı, kumandasız ve vücut hareketleriyle oynamayı sağlayan aksesuar hangisidir?",
+  "secenekler": [
+   "Kinect",
+   "EyeToy",
+   "Wii Remote",
+   "PlayStation Move"
+  ],
+  "dogru": 0,
+  "aciklama": "Kinect, kamera ve derinlik sensörleriyle oyuncunun vücut hareketlerini algıladı.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'.org' uzantısı geleneksel olarak hangi tür kuruluşlar için düşünülmüştür?",
+  "secenekler": [
+   "Üniversiteler",
+   "Kâr amacı gütmeyen kuruluşlar",
+   "Askerî birimler",
+   "Devlet kurumları"
+  ],
+  "dogru": 1,
+  "aciklama": ".org başlangıçta ticari olmayan kuruluşlar için tasarlanmıştır; devlet için .gov, eğitim için .edu kullanılır.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tarihteki ilk bilgisayar programını yazdığı kabul edilen kişi kimdir?",
+  "secenekler": [
+   "Hedy Lamarr",
+   "Grace Hopper",
+   "Marie Curie",
+   "Ada Lovelace"
+  ],
+  "dogru": 3,
+  "aciklama": "Ada Lovelace, 1840'larda Analitik Makine için bir algoritma yazarak ilk programcı olarak anıldı.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ctrl + S' kısayolu genellikle ne yapar?",
+  "secenekler": [
+   "Yeni pencere açar",
+   "Tümünü seçer",
+   "Dosyayı kaydeder",
+   "Arama yapar"
+  ],
+  "dogru": 2,
+  "aciklama": "Ctrl + S, çoğu programda açık belgeyi kaydetmek için kullanılır.",
+  "konu": "klavye"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kullanıcıların kendi oyunlarını yapıp paylaşabildiği, 'Robux' sanal parasıyla bilinen platform hangisidir?",
+  "secenekler": [
+   "Minecraft",
+   "Twitch",
+   "Roblox",
+   "Steam"
+  ],
+  "dogru": 2,
+  "aciklama": "Roblox'ta oyunların çoğu kullanıcılar tarafından oluşturulur.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Apple dizüstü bilgisayarlarında mıknatısla tutunan ve kabloya takılınca kolayca ayrılan şarj konnektörünün adı nedir?",
+  "secenekler": [
+   "Qi",
+   "Lightning",
+   "AirPower",
+   "MagSafe"
+  ],
+  "dogru": 3,
+  "aciklama": "MagSafe, kabloya takılan birinin bilgisayarı yere düşürmesini önlemek için tasarlanmıştır.",
+  "konu": "ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Apple'ın iOS ve macOS uygulamaları için 2014'te tanıttığı programlama dili hangisidir?",
+  "secenekler": [
+   "Dart",
+   "Swift",
+   "Kotlin",
+   "Rust"
+  ],
+  "dogru": 1,
+  "aciklama": "Swift, Objective-C'nin yerini alması için Apple tarafından tanıtıldı.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'RADAR' kısaltmasının ilk harfi hangi kelimeyi ifade eder?",
+  "secenekler": [
+   "Radio (radyo)",
+   "Range (menzil)",
+   "Remote (uzak)",
+   "Rapid (hızlı)"
+  ],
+  "dogru": 0,
+  "aciklama": "RADAR, Radio Detection And Ranging yani radyo dalgalarıyla tespit ve mesafe ölçme demektir.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bluetooth teknolojisi adını kimden almıştır?",
+  "secenekler": [
+   "Mavi dişli bir köpekten",
+   "Bir dişçi markasından",
+   "Bir İsveçli mühendisten",
+   "Danimarkalı bir Viking kralından"
+  ],
+  "dogru": 3,
+  "aciklama": "Ad, İskandinav kabilelerini birleştiren 10. yüzyıl kralı Harald 'Blåtand' Gormsson'dan gelir.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Üreticinin henüz farkında olmadığı ya da yamalamadığı güvenlik açığına ne denir?",
+  "secenekler": [
+   "Son gün açığı",
+   "Arka kapı yaması",
+   "Çift faktör açığı",
+   "Sıfırıncı gün (zero-day)"
+  ],
+  "dogru": 3,
+  "aciklama": "Zero-day adı, üreticinin açığı düzeltmek için 'sıfır günü' olduğunu anlatır.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'GUI' kısaltması neyi ifade eder?",
+  "secenekler": [
+   "Küresel güncelleme indeksi",
+   "Genel kullanım interneti",
+   "Grafik kullanıcı arayüzü",
+   "Oyun kullanıcı girişi"
+  ],
+  "dogru": 2,
+  "aciklama": "GUI, kullanıcının pencere, simge ve menülerle etkileşim kurduğu grafik arayüzdür.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir monitör için '144 Hz' ifadesi neyi gösterir?",
+  "secenekler": [
+   "Ekranın saniyede kaç kez yenilendiğini",
+   "Piksel sayısını",
+   "Güç tüketimini",
+   "Ekranın parlaklığını"
+  ],
+  "dogru": 0,
+  "aciklama": "Yenileme hızı, ekrandaki görüntünün saniyede kaç kez güncellendiğini belirtir.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir sosyal medya içeriğinin kısa sürede çok sayıda kişi tarafından paylaşılarak hızla yayılmasına ne denir?",
+  "secenekler": [
+   "Arşivlenmek",
+   "Senkronize olmak",
+   "Biçimlendirilmek",
+   "Viral olmak"
+  ],
+  "dogru": 3,
+  "aciklama": "'Viral' ifadesi içeriğin virüs gibi kişiden kişiye hızla yayılmasından gelir.",
+  "konu": "internet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Witcher' oyun serisini geliştiren CD Projekt Red hangi ülkenin şirketidir?",
+  "secenekler": [
+   "Macaristan",
+   "Polonya",
+   "Çekya",
+   "Ukrayna"
+  ],
+  "dogru": 1,
+  "aciklama": "The Witcher oyunları, Polonyalı yazar Andrzej Sapkowski'nin romanlarına dayanır.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'LASER' kısaltmasındaki 'L' harfi neyi ifade eder?",
+  "secenekler": [
+   "Light (ışık)",
+   "Line (çizgi)",
+   "Long (uzun)",
+   "Liquid (sıvı)"
+  ],
+  "dogru": 0,
+  "aciklama": "LASER, 'uyarılmış ışınım salımıyla ışığın kuvvetlendirilmesi' ifadesinin kısaltmasıdır.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fark Makinesi'ni tasarlayan ve 'bilgisayarın babası' olarak anılan İngiliz matematikçi kimdir?",
+  "secenekler": [
+   "Charles Babbage",
+   "George Boole",
+   "Isaac Newton",
+   "Alan Turing"
+  ],
+  "dogru": 0,
+  "aciklama": "Babbage, 19. yüzyılda programlanabilir hesap makinesi fikrini ortaya koydu.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Programlamada 'özyineleme' (recursion) ne demektir?",
+  "secenekler": [
+   "Programın otomatik yeniden başlatılması",
+   "Kodun başka dile çevrilmesi",
+   "Bir fonksiyonun kendi kendini çağırması",
+   "Değişkenlerin silinmesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Özyinelemeli fonksiyonlar problemi kendi küçük kopyalarını çağırarak çözer.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Java ile JavaScript arasındaki ilişki için hangisi doğrudur?",
+  "secenekler": [
+   "JavaScript, Java'nın web sürümüdür",
+   "İsim benzerliğine rağmen farklı dillerdir",
+   "Java, JavaScript'in eski adıdır",
+   "İkisi aynı kişi tarafından aynı yıl yazılmıştır"
+  ],
+  "dogru": 1,
+  "aciklama": "JavaScript adını pazarlama amacıyla Java'dan almıştır ama iki dil farklı tasarımlara sahiptir.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bilgisayarın fiziksel olarak dokunulabilen parçalarına genel olarak ne denir?",
+  "secenekler": [
+   "Arayüz",
+   "Algoritma",
+   "Donanım",
+   "Yazılım"
+  ],
+  "dogru": 2,
+  "aciklama": "Donanım, bilgisayarın elle tutulabilen fiziksel bileşenlerinin genel adıdır.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "C++ programlama dilini geliştiren kişi kimdir?",
+  "secenekler": [
+   "Bjarne Stroustrup",
+   "Guido van Rossum",
+   "Niklaus Wirth",
+   "Ken Thompson"
+  ],
+  "dogru": 0,
+  "aciklama": "Danimarkalı Bjarne Stroustrup, C++'ı Bell Laboratuvarları'nda C diline sınıflar ekleyerek geliştirdi.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "World Wide Web hangi araştırma merkezinde doğmuştur?",
+  "secenekler": [
+   "CERN",
+   "Bell Laboratuvarları",
+   "MIT",
+   "NASA"
+  ],
+  "dogru": 0,
+  "aciklama": "Web, 1989'da İsviçre'deki CERN'de bilim insanlarının bilgi paylaşması için önerildi.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Web'de uzun yıllar animasyon ve oyunlar için kullanılan, desteği 2020 sonunda sona eren Adobe eklentisi hangisidir?",
+  "secenekler": [
+   "Flash Player",
+   "Java Applet",
+   "Silverlight",
+   "QuickTime"
+  ],
+  "dogru": 0,
+  "aciklama": "Adobe Flash Player'ın desteği 31 Aralık 2020'de resmen sona erdi.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Belge yazdırma penceresini açmak için çoğu programda kullanılan kısayol hangisidir?",
+  "secenekler": [
+   "Ctrl + Q",
+   "Ctrl + D",
+   "Ctrl + P",
+   "Ctrl + Y"
+  ],
+  "dogru": 2,
+  "aciklama": "P harfi İngilizce 'print' (yazdır) kelimesinden gelir.",
+  "konu": "klavye"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Google'ın web sayfalarını aldıkları bağlantılara göre önem sırasına koyan ilk temel algoritmasının adı nedir?",
+  "secenekler": [
+   "WebIndex",
+   "LinkScore",
+   "SiteRank",
+   "PageRank"
+  ],
+  "dogru": 3,
+  "aciklama": "PageRank, bir sayfaya verilen bağlantıların sayısı ve kalitesine göre önem puanı hesaplar.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Radyonun geliştirilmesindeki katkılarıyla Nobel Fizik Ödülü alan İtalyan mucit kimdir?",
+  "secenekler": [
+   "Enrico Fermi",
+   "Galileo Galilei",
+   "Alessandro Volta",
+   "Guglielmo Marconi"
+  ],
+  "dogru": 3,
+  "aciklama": "Marconi, kablosuz telgraf çalışmalarıyla 1909'da Nobel Ödülü'nü paylaştı.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir sunucuyu çok sayıda kaynaktan gelen sahte isteklerle boğarak hizmet veremez hâle getiren saldırı hangisidir?",
+  "secenekler": [
+   "Keylogging",
+   "Phishing",
+   "SQL enjeksiyonu",
+   "DDoS"
+  ],
+  "dogru": 3,
+  "aciklama": "DDoS (dağıtık hizmet engelleme) saldırısında binlerce cihaz aynı hedefe istek gönderir.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ağ üzerinden ilk e-postayı gönderen ve '@' işaretini adreslerde kullanan kişi kimdir?",
+  "secenekler": [
+   "Ray Tomlinson",
+   "Marc Andreessen",
+   "Tim Berners-Lee",
+   "Vint Cerf"
+  ],
+  "dogru": 0,
+  "aciklama": "Ray Tomlinson 1971'de ARPANET üzerinden ilk ağ e-postasını gönderdi.",
+  "konu": "internet tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Anakarttaki 'PCIe' yuvaları en çok hangi bileşen için kullanılır?",
+  "secenekler": [
+   "İşlemci soğutucusu",
+   "Ekran kartı",
+   "Güç kaynağı",
+   "Klavye"
+  ],
+  "dogru": 1,
+  "aciklama": "PCI Express yuvaları, ekran kartı gibi yüksek bant genişliği isteyen kartlar için kullanılır.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "FIFA futbol oyun serisini uzun yıllar yayımlayan şirket hangisidir?",
+  "secenekler": [
+   "Ubisoft",
+   "Activision",
+   "Konami",
+   "Electronic Arts (EA)"
+  ],
+  "dogru": 3,
+  "aciklama": "EA, FIFA lisanslı oyunları 1993'ten itibaren yayımladı.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir bilgisayar faresinin 'DPI' değeri neyi ifade eder?",
+  "secenekler": [
+   "Kablo uzunluğunu",
+   "Tuş sayısını",
+   "Hassasiyetini",
+   "Pil ömrünü"
+  ],
+  "dogru": 2,
+  "aciklama": "DPI (inç başına nokta), farenin hareketine karşılık imlecin ne kadar ilerleyeceğini belirler.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'IoT' kavramı neyi ifade eder?",
+  "secenekler": [
+   "Çevrim içi tahmin sistemi",
+   "Görüntü işleme teknolojisi",
+   "Uluslararası teknoloji kurumu",
+   "Nesnelerin interneti"
+  ],
+  "dogru": 3,
+  "aciklama": "IoT (Internet of Things), ev aletleri ve sensörler gibi nesnelerin internete bağlanmasını anlatır.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Apple'ın Macintosh'u tanıttığı, George Orwell'e gönderme yapan ünlü Super Bowl reklamını yöneten yönetmen kimdir?",
+  "secenekler": [
+   "James Cameron",
+   "Steven Spielberg",
+   "Ridley Scott",
+   "George Lucas"
+  ],
+  "dogru": 2,
+  "aciklama": "Ridley Scott'ın yönettiği '1984' reklamı, reklamcılık tarihinin en ünlülerinden biridir.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir makinenin insan gibi düşünüp düşünemediğini ölçmek için 1950'de önerilen test hangisidir?",
+  "secenekler": [
+   "Rorschach Testi",
+   "Bechdel Testi",
+   "Turing Testi",
+   "Voigt-Kampff Testi"
+  ],
+  "dogru": 2,
+  "aciklama": "Alan Turing'in önerdiği testte, sorgulayıcı insanı makineden ayırt edemezse makine testi geçer.",
+  "konu": "yapay zekâ"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Her cep telefonuna özgü olan ve *#06# tuşlanınca görüntülenen 15 haneli kimlik numarasına ne denir?",
+  "secenekler": [
+   "PUK",
+   "PIN",
+   "IMEI",
+   "MAC"
+  ],
+  "dogru": 2,
+  "aciklama": "IMEI numarası, cihazı ağda tanımlar ve kayıp/çalıntı telefonların engellenmesinde kullanılır.",
+  "konu": "mobil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bilgisayardaki görüntüyü büyük bir perdeye ya da duvara yansıtan cihaz hangisidir?",
+  "secenekler": [
+   "Tarayıcı",
+   "Modem",
+   "Yönlendirici",
+   "Projeksiyon cihazı"
+  ],
+  "dogru": 3,
+  "aciklama": "Projeksiyon cihazı, görüntüyü ışıkla büyütüp bir yüzeye yansıtır.",
+  "konu": "donanım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Grand Theft Auto' (GTA) serisi hangi oyun şirketiyle özdeşleşmiştir?",
+  "secenekler": [
+   "Valve",
+   "Rockstar Games",
+   "Electronic Arts",
+   "Ubisoft"
+  ],
+  "dogru": 1,
+  "aciklama": "GTA serisi Rockstar Games tarafından yayımlanır.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ctrl + A' kısayolu genellikle ne işe yarar?",
+  "secenekler": [
+   "Yazdırır",
+   "Pencereyi kapatır",
+   "Tümünü seçer",
+   "Kaydeder"
+  ],
+  "dogru": 2,
+  "aciklama": "Ctrl + A, bulunulan alandaki tüm içeriği seçer.",
+  "konu": "klavye"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "YouTube'un üç kurucusu, şirketi kurmadan önce hangi şirkette birlikte çalışmıştı?",
+  "secenekler": [
+   "Google",
+   "eBay",
+   "PayPal",
+   "Yahoo"
+  ],
+  "dogru": 2,
+  "aciklama": "Chad Hurley, Steve Chen ve Jawed Karim, PayPal'ın ilk çalışanları arasındaydı.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Samsung hangi ülkenin şirketidir?",
+  "secenekler": [
+   "Çin",
+   "Tayvan",
+   "Japonya",
+   "Güney Kore"
+  ],
+  "dogru": 3,
+  "aciklama": "Samsung, 1938'de Güney Kore'de kurulan bir şirketler grubudur.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "SQL'de bir tablodan veri okumak için kullanılan komut hangisidir?",
+  "secenekler": [
+   "INSERT",
+   "DELETE",
+   "UPDATE",
+   "SELECT"
+  ],
+  "dogru": 3,
+  "aciklama": "SELECT komutu, tablolardan istenen satır ve sütunları getirir.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'HDD' kısaltması hangi depolama aygıtını ifade eder?",
+  "secenekler": [
+   "Yüksek çözünürlüklü ekran",
+   "Sabit disk (Hard Disk Drive)",
+   "Harici DVD sürücü",
+   "Ses kartı"
+  ],
+  "dogru": 1,
+  "aciklama": "HDD, verileri dönen manyetik plakalarda saklayan sabit disktir.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Facebook'un çatı şirketi 2021'de hangi adı almıştır?",
+  "secenekler": [
+   "Horizon",
+   "Meta",
+   "Alphabet",
+   "Oculus"
+  ],
+  "dogru": 1,
+  "aciklama": "Şirket, metaverse vizyonunu vurgulamak için 2021'de adını Meta Platforms olarak değiştirdi.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'LED' kısaltmasındaki 'D' harfi neyi ifade eder?",
+  "secenekler": [
+   "Disk",
+   "Diyot (Diode)",
+   "Dijital",
+   "Dalga"
+  ],
+  "dogru": 1,
+  "aciklama": "LED, Light Emitting Diode yani ışık yayan diyot anlamına gelir.",
+  "konu": "kısaltmalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mario oyunlarında tesisatçı Mario'yu sırtında taşıyan yeşil dinozorun adı nedir?",
+  "secenekler": [
+   "Birdo",
+   "Rex",
+   "Yoshi",
+   "Toad"
+  ],
+  "dogru": 2,
+  "aciklama": "Yoshi, uzun diliyle düşmanları yutabilen sevimli bir dinozordur.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Web tarayıcılarında 'F5' tuşu genellikle ne işe yarar?",
+  "secenekler": [
+   "Tarayıcıyı kapatır",
+   "Sayfayı yazdırır",
+   "Yeni sekme açar",
+   "Sayfayı yeniler"
+  ],
+  "dogru": 3,
+  "aciklama": "F5, açık web sayfasını yeniden yükler.",
+  "konu": "web"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1839'da fotoğrafçılığın yaygınlaşmasını sağlayan ve kendi adını taşıyan yöntemi tanıtan Fransız kimdir?",
+  "secenekler": [
+   "Gustave Eiffel",
+   "Louis Daguerre",
+   "Louis Lumière",
+   "Nicéphore Niépce"
+  ],
+  "dogru": 1,
+  "aciklama": "Dagerreyotip yöntemi, ilk ticari olarak başarılı fotoğraf tekniğiydi.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Terabayttan (TB) bir sonraki büyük veri birimi hangisidir?",
+  "secenekler": [
+   "Eksabayt (EB)",
+   "Zettabayt (ZB)",
+   "Gigabayt (GB)",
+   "Petabayt (PB)"
+  ],
+  "dogru": 3,
+  "aciklama": "Sıralama gigabayt, terabayt, petabayt, eksabayt şeklinde ilerler.",
+  "konu": "veri birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hem el konsolu hem televizyona bağlanan ev konsolu olarak kullanılabilen 2017 çıkışlı Nintendo konsolu hangisidir?",
+  "secenekler": [
+   "Nintendo Switch",
+   "Nintendo DS",
+   "Game Boy Advance",
+   "Wii U"
+  ],
+  "dogru": 0,
+  "aciklama": "Switch, yuvasına takılınca televizyona, çıkarılınca taşınabilir moda geçer.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İngiliz kod kırıcıların Enigma üzerinde çalıştığı gizli merkezin adı nedir?",
+  "secenekler": [
+   "Bletchley Park",
+   "Los Alamos",
+   "Greenwich",
+   "Scotland Yard"
+  ],
+  "dogru": 0,
+  "aciklama": "Bletchley Park, savaş boyunca İngiltere'nin kod çözme merkeziydi.",
+  "konu": "teknoloji tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Parmak izi okuma ve yüz tanıma gibi kimlik doğrulama yöntemlerine genel olarak ne denir?",
+  "secenekler": [
+   "Biyometrik doğrulama",
+   "Manyetik doğrulama",
+   "Çift SIM doğrulama",
+   "Kriptografik özet"
+  ],
+  "dogru": 0,
+  "aciklama": "Biyometrik doğrulama, kişinin fiziksel özelliklerini kullanarak kimliğini doğrular.",
+  "konu": "siber güvenlik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Apple'ın 1976'daki ilk logosunda ne yer alıyordu?",
+  "secenekler": [
+   "Elma ağacının altında oturan Isaac Newton",
+   "Bir bilgisayar ekranı",
+   "Bir armut",
+   "Isırılmış gökkuşağı renkli elma"
+  ],
+  "dogru": 0,
+  "aciklama": "İlk logo Ronald Wayne tarafından çizilmiş, ağaç altında kitap okuyan Newton'u gösteren bir gravürdü.",
+  "konu": "şirketler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çocuklara kodlamayı öğretmek için geliştirilmiş, renkli blokların sürüklenip bırakıldığı görsel dil hangisidir?",
+  "secenekler": [
+   "Scratch",
+   "COBOL",
+   "Fortran",
+   "Assembly"
+  ],
+  "dogru": 0,
+  "aciklama": "Scratch, MIT Media Lab tarafından geliştirilmiş blok tabanlı bir programlama ortamıdır.",
+  "konu": "programlama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Excel'de bir formül yazmaya başlarken hücreye ilk olarak hangi işaret girilir?",
+  "secenekler": [
+   "@",
+   "#",
+   "=",
+   "$"
+  ],
+  "dogru": 2,
+  "aciklama": "Excel, '=' ile başlayan girdileri hesaplanacak formül olarak yorumlar.",
+  "konu": "ofis yazılımları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Among Us' oyununda mürettebatı sabote etmeye çalışan gizli oyuncuya ne ad verilir?",
+  "secenekler": [
+   "Kaptan",
+   "Doktor",
+   "Impostor (sahtekâr)",
+   "Mühendis"
+  ],
+  "dogru": 2,
+  "aciklama": "Among Us'ta mürettebat, aralarındaki sahtekârı bulmaya çalışır.",
+  "konu": "video oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir telefonda aynı anda iki farklı hat kullanabilmeyi sağlayan özelliğe ne denir?",
+  "secenekler": [
+   "Çift ekran",
+   "Çift SIM",
+   "Çift kamera",
+   "Çift çekirdek"
+  ],
+  "dogru": 1,
+  "aciklama": "Çift SIM'li telefonlar iki ayrı numarayı tek cihazda kullanmayı sağlar.",
+  "konu": "mobil"
+ }
+]

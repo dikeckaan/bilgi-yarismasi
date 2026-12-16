@@ -1,0 +1,1952 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "'Gaza gelmek' ne demektir?",
+  "secenekler": [
+   "Uyuyakalmak",
+   "Mide şişmek",
+   "Kışkırtmaya kapılıp coşmak",
+   "Arabaya yakıt almak"
+  ],
+  "dogru": 2,
+  "aciklama": "Gaza gelmek, başkalarının kışkırtmasıyla harekete geçmektir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kalitesiz, değersiz, kötü yapılmış şey için kullanılan argo sözcük hangisidir?",
+  "secenekler": [
+   "Dandik",
+   "Cuk",
+   "Afili",
+   "Kıyak"
+  ],
+  "dogru": 0,
+  "aciklama": "Dandik, kalitesiz ve değersiz demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gençlik argosunda 'ezik' kime denir?",
+  "secenekler": [
+   "Zengin çocuğa",
+   "Kavgacı kişiye",
+   "Özgüvensiz, silik kişiye",
+   "Kaza geçirmiş kişiye"
+  ],
+  "dogru": 2,
+  "aciklama": "Ezik, kendine güveni olmayan, silik kişidir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dallama' kime söylenir?",
+  "secenekler": [
+   "Ağaç budayana",
+   "Güzel kıza",
+   "Sporcuya",
+   "Sinir bozucu, ahmak kişiye"
+  ],
+  "dogru": 3,
+  "aciklama": "Dallama, sinir bozucu ve ahmak kişi için hakarettir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'tüymek' ne demektir?",
+  "secenekler": [
+   "Gizlice kaçmak, sıvışmak",
+   "Üşümek",
+   "Tüy dökmek",
+   "Sarhoş olmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Tüymek, ortadan çaktırmadan kaybolmaktır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kazıklamak' ne anlama gelir?",
+  "secenekler": [
+   "Borç vermek",
+   "Fahiş fiyat alarak ya da hileyle dolandırmak",
+   "Toprağı kazmak",
+   "Çit yapmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Kazıklamak, birine bir şeyi gerçek değerinden çok pahalıya satmaktır.",
+  "konu": "esnaf argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Birinin sosyal medyasını gizlice incelemeye ne denir?",
+  "secenekler": [
+   "Troll'lemek",
+   "Shiplemek",
+   "Stalklamak",
+   "Ghostlamak"
+  ],
+  "dogru": 2,
+  "aciklama": "Stalklamak, İngilizce stalk'tan; birini gizlice takip etmektir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gençlik argosunda 'tırt' bir film nasıldır?",
+  "secenekler": [
+   "Berbat, kötü",
+   "Çok komik",
+   "Çok uzun",
+   "Çok korkunç"
+  ],
+  "dogru": 0,
+  "aciklama": "Tırt, kalitesiz ve kötü anlamındadır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Çakma' bir ürün nedir?",
+  "secenekler": [
+   "Yasa dışı yollarla getirilmiş",
+   "Taklit, sahte",
+   "Çok pahalı",
+   "İkinci el"
+  ],
+  "dogru": 1,
+  "aciklama": "Çakma, orijinalin taklidi olan ürün demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Nüfuzlu, sözü geçen, zengin ve güçlü kişiye argoda ne denir?",
+  "secenekler": [
+   "Keriz",
+   "Dümbük",
+   "Kodaman",
+   "Lavuk"
+  ],
+  "dogru": 2,
+  "aciklama": "Kodaman, ensesi kalın, sözü geçen büyük adamdır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Saklanan, gizlenen şey ve gizli saklama yeri anlamındaki argo sözcük nedir?",
+  "secenekler": [
+   "Racon",
+   "Papel",
+   "Kodes",
+   "Zula"
+  ],
+  "dogru": 3,
+  "aciklama": "Zula gizli saklama yeri ya da saklanan maldır; 'zulalamak' saklamaktır.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Lan' ünlemi hangi kelimenin kısalmış halidir?",
+  "secenekler": [
+   "Alan",
+   "İlan",
+   "Oğlan",
+   "Ulema"
+  ],
+  "dogru": 2,
+  "aciklama": "Lan/ulan, 'oğlan' kelimesinden aşınarak oluşmuştur.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Götünü kollamak' ne demektir?",
+  "secenekler": [
+   "Spor yapmak",
+   "Oturacak yer aramak",
+   "Birine dalkavukluk etmek",
+   "Kendini sorumluluktan ve riskten korumak"
+  ],
+  "dogru": 3,
+  "aciklama": "Götünü kollamak, yalnızca kendi güvenliğini düşünmektir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Siktir git!' ne demektir?",
+  "secenekler": [
+   "Acele et",
+   "Hoş geldin",
+   "Biraz bekle",
+   "Defol git"
+  ],
+  "dogru": 3,
+  "aciklama": "Siktir, kaba bir kovma ünlemidir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Taşaklı' biri nasıldır?",
+  "secenekler": [
+   "Cimri",
+   "Cesur, yürekli",
+   "Korkak",
+   "Şakacı"
+  ],
+  "dogru": 1,
+  "aciklama": "Taşaklı, gözü pek ve cesur demektir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İki kişinin aynı kıyafetle aynı ortamda karşılaşmasına hangi kart oyunu terimi kullanılır?",
+  "secenekler": [
+   "Okey olmak",
+   "Pişti olmak",
+   "Blöf olmak",
+   "Batak olmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Pişti, kart oyununda aynı kartla eşleşmektir; aynı kıyafeti giyenler pişti olur.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Başı belaya girmek, kötü duruma düşmek anlamında 'ayvayı ___' deyiminin eksik kelimesi?",
+  "secenekler": [
+   "atmak",
+   "soymak",
+   "toplamak",
+   "yemek"
+  ],
+  "dogru": 3,
+  "aciklama": "Ayvayı yemek, kötü duruma düşmektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dükkân önünde durup müşteriyi içeri çekmeye çalışan kişiye ne denir?",
+  "secenekler": [
+   "Torbacı",
+   "Papelci",
+   "Hanutçu",
+   "Simitçi"
+  ],
+  "dogru": 2,
+  "aciklama": "Hanutçu, müşteri çekmeye çalışan kişidir; 'hanut' dükkân demektir.",
+  "konu": "esnaf argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Enayi' sözünün en yakın anlamı nedir?",
+  "secenekler": [
+   "Cimri, pinti",
+   "Yalancı, palavracı",
+   "Saf, kolay aldatılan",
+   "Kavgacı, saldırgan"
+  ],
+  "dogru": 2,
+  "aciklama": "Enayi, kolayca kazıklanan, saf kişiyi anlatır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'kıl' biri nasıl biridir?",
+  "secenekler": [
+   "Çok cömert",
+   "Sinir bozucu, itici",
+   "Çok zayıf",
+   "Çok sakin"
+  ],
+  "dogru": 1,
+  "aciklama": "'Kıl adam' veya 'kıl olmak' sinir bozuculuğu anlatır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'gacı' ne demektir?",
+  "secenekler": [
+   "Bıçak",
+   "Kız, kadın",
+   "Para",
+   "Polis"
+  ],
+  "dogru": 1,
+  "aciklama": "Gacı, kız ya da kadın anlamındaki argo sözcüktür.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Argoda 'aptal' anlamında kullanılan 'angut' kelimesi aslında neyin adıdır?",
+  "secenekler": [
+   "Bir balık türünün",
+   "Bir yaban ördeği türünün",
+   "Bir köpek ırkının",
+   "Bir Osmanlı sikkesinin"
+  ],
+  "dogru": 1,
+  "aciklama": "Angıt/angut, kızıl renkli bir yaban ördeğidir; ahmak kişi anlamı buradan gelir.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yarrağı yemek' ne anlama gelir?",
+  "secenekler": [
+   "Başı büyük belaya girmek",
+   "Kumarda kazanmak",
+   "Âşık olmak",
+   "Çok yemek yemek"
+  ],
+  "dogru": 0,
+  "aciklama": "Yarrağı yemek, kötü duruma düşmenin kaba söylenişidir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ayak yapmak' ne demektir?",
+  "secenekler": [
+   "Numara yapmak, rol keserek kandırmaya çalışmak",
+   "Dans etmek",
+   "Yürüyüş yapmak",
+   "Futbol oynamak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Bana ayak yapma' numara yapma demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kaba dille 'ölmek' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Pabuç bırakmak",
+   "Gözü dönmek",
+   "Kulak kabartmak",
+   "Nalları dikmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Nalları dikmek, ölmenin kaba ve alaycı söylenişidir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Göt olmak' ne demektir?",
+  "secenekler": [
+   "Şişmanlamak",
+   "Rezil olmak, gülünç duruma düşmek",
+   "Korkmak",
+   "Oturmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Göt olmak, rezil olmanın kaba ifadesidir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir işi savsaklamak, işten kaçmak anlamındaki argo fiil nedir?",
+  "secenekler": [
+   "Kazıklamak",
+   "Kaytarmak",
+   "Araklamak",
+   "Tırsmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Kaytarmak, işten kaçmak ve tembellik etmektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Otuz bir çekmek' ne demektir?",
+  "secenekler": [
+   "Kumarda kazanmak",
+   "Sınavdan geçmek",
+   "Mastürbasyon yapmak",
+   "Sigara içmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Otuz bir çekmek, mastürbasyon için yaygın argo kalıptır.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Değersiz, önemsiz, uyduruk şey için söylenen kaba sözcük hangisidir?",
+  "secenekler": [
+   "Siktirici",
+   "Sikko",
+   "Sikindirik",
+   "Sikik"
+  ],
+  "dogru": 2,
+  "aciklama": "Sikindirik, önemsiz ve kalitesiz şey anlamındadır.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'boynuzlu' kime denir?",
+  "secenekler": [
+   "Çok yaşlı erkeğe",
+   "Karısı tarafından aldatılan erkeğe",
+   "İnatçı erkeğe",
+   "Kavgacı erkeğe"
+  ],
+  "dogru": 1,
+  "aciklama": "Boynuzlu, eşi tarafından aldatılan erkek demektir; 'boynuz takmak' aldatmaktır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Triplere girmek' ne demektir?",
+  "secenekler": [
+   "Uzun yolculuğa çıkmak",
+   "Spor yapmak",
+   "Uyuşturucu satmak",
+   "Alınganlık, kapris ve kuruntu yapmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Triplere girmek, sebepsiz alınganlık ve kaprislere kapılmaktır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Laf sokmak' ne demektir?",
+  "secenekler": [
+   "İğneleyici, imalı söz söylemek",
+   "Konuşmayı kesmek",
+   "Söz vermek",
+   "Fısıldamak"
+  ],
+  "dogru": 0,
+  "aciklama": "Laf sokmak, dolaylı biçimde iğnelemektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ananın amı!' ünlemi hangi durumda söylenir?",
+  "secenekler": [
+   "Teşekkür etmek için",
+   "Özür dilemek için",
+   "Söylenene inanmadığını belirtmek için",
+   "Selam vermek için"
+  ],
+  "dogru": 2,
+  "aciklama": "Ananın amı, 'hadi oradan, yalan' anlamında kaba bir ünlemdir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Leş gibi' nitelemesi ne anlatır?",
+  "secenekler": [
+   "Çok pis, berbat",
+   "Çok hızlı",
+   "Çok sessiz",
+   "Çok cesur"
+  ],
+  "dogru": 0,
+  "aciklama": "Leş gibi, kötü kokulu ve berbat demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kapak olsun!' ne zaman söylenir?",
+  "secenekler": [
+   "Bir işe başlarken",
+   "Bir şişeyi kapatınca",
+   "Birine ağzının payını verince",
+   "Vedalaşırken"
+  ],
+  "dogru": 2,
+  "aciklama": "Kapak olsun, karşı tarafı susturan bir söz söyledikten sonra söylenir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hapishane argosunda 'ötmek' ne demektir?",
+  "secenekler": [
+   "Polise bilgi vermek, itiraf etmek",
+   "Şarkı söylemek",
+   "Kavga etmek",
+   "Firar etmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Ötmek, sorguda konuşup suç ortaklarını ele vermektir.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Görgüsüz, kaba saba, zevksiz kişiye argoda ne denir?",
+  "secenekler": [
+   "Kıro",
+   "Keriz",
+   "Kodaman",
+   "Kalantor"
+  ],
+  "dogru": 0,
+  "aciklama": "Kıro, görgüsüz ve kaba tavırlı kişiyi anlatır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda esrara ne denir?",
+  "secenekler": [
+   "Toz",
+   "Çay",
+   "Ot",
+   "Mangır"
+  ],
+  "dogru": 2,
+  "aciklama": "Argoda esrar 'ot' diye anılır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gösteriş yapmak anlamındaki 'caka ___' deyiminin eksik kelimesi nedir?",
+  "secenekler": [
+   "kesmek",
+   "atmak",
+   "yapmak",
+   "satmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Caka satmak, gösteriş yapmak, böbürlenmek demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Uyanık' biri argoda nasıldır?",
+  "secenekler": [
+   "Saf",
+   "Açıkgöz, fırsatı kaçırmayan, kurnaz",
+   "Hasta",
+   "Uykusuz"
+  ],
+  "dogru": 1,
+  "aciklama": "Uyanık, kurnaz ve açıkgöz kişidir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Nüfus cüzdanına argoda ne denir?",
+  "secenekler": [
+   "Kafa kâğıdı",
+   "Kimlik pulu",
+   "Ayak kâğıdı",
+   "Kara kaplı"
+  ],
+  "dogru": 0,
+  "aciklama": "Kafa kâğıdı, nüfus cüzdanının argodaki adıdır.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ayar vermek' ne anlama gelir?",
+  "secenekler": [
+   "Akort yapmak",
+   "Birine haddini bildirmek, laf sokmak",
+   "Tamir etmek",
+   "Saat kurmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Ayar vermek, birini sözle yerine oturtmaktır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda paraya verilen adlardan biri hangisidir?",
+  "secenekler": [
+   "Racon",
+   "Mangır",
+   "Kodes",
+   "Zula"
+  ],
+  "dogru": 1,
+  "aciklama": "Mangır, para demektir; aslen küçük bakır bir Osmanlı sikkesidir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tırsmak' ne demektir?",
+  "secenekler": [
+   "Tırmanmak",
+   "Gülmek",
+   "Korkmak",
+   "Sinirlenmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Tırsmak korkmak, 'tırsak' da korkak demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zampara' kime denir?",
+  "secenekler": [
+   "Esrar satıcısına",
+   "Kavgacı gence",
+   "Kumar borcu olan kişiye",
+   "Kadın peşinde koşan erkeğe"
+  ],
+  "dogru": 3,
+  "aciklama": "Zampara, sürekli kadın peşinde koşan çapkın erkektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Pezo' hangi kelimenin kısaltmasıdır?",
+  "secenekler": [
+   "Pezük",
+   "Peşkir",
+   "Pezevenk",
+   "Peşin"
+  ],
+  "dogru": 2,
+  "aciklama": "Pezo, pezevengin kısaltılmış argo halidir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dalyarak' sözü bir kişi için söylendiğinde ne anlatır?",
+  "secenekler": [
+   "Ahmak, sinir bozucu, işe yaramaz biri",
+   "Uzun boylu, yakışıklı biri",
+   "Cömert biri",
+   "Çok çalışkan biri"
+  ],
+  "dogru": 0,
+  "aciklama": "Dalyarak kaba bir hakarettir; ahmak ve sinir bozucu kişi için kullanılır.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Götten bacaklı' kime denir?",
+  "secenekler": [
+   "Kısa bacaklı kişiye",
+   "Uzun boylu kişiye",
+   "Korkak kişiye",
+   "Hızlı koşana"
+  ],
+  "dogru": 0,
+  "aciklama": "Götten bacaklı, bacakları kısa kişiyle alay etmektir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İskambilde 'papaz' hangi karttır?",
+  "secenekler": [
+   "Vale (J)",
+   "Kız (Q)",
+   "Kral (K)",
+   "As (A)"
+  ],
+  "dogru": 2,
+  "aciklama": "Halk ağzında kral kartına papaz denir.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Dalyarak' ve 'yarak' sözlerindeki 'yarak' kelimesinin eski Türkçedeki asıl anlamı nedir?",
+  "secenekler": [
+   "Dal, ağaç",
+   "Silah, teçhizat",
+   "At, binek",
+   "Ayak, bacak"
+  ],
+  "dogru": 1,
+  "aciklama": "Eski Türkçe 'yarag' silah ve donanım demekti; 'yaraklanmak' silahlanmak anlamındadır.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Öğrenci argosunda 'dersten çakmak' ne demektir?",
+  "secenekler": [
+   "Dersten kalmak",
+   "Kopya çekmek",
+   "Dersi geçmek",
+   "Derste uyumak"
+  ],
+  "dogru": 0,
+  "aciklama": "Çakmak, dersten kalmaktır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dalkavukluk etmeyi anlatan kaba deyim hangisidir?",
+  "secenekler": [
+   "Götünü yalamak",
+   "Götünü yırtmak",
+   "Götü tutuşmak",
+   "Götü kalkmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Birinin götünü yalamak, ona yaranmak için aşırı dalkavukluk yapmaktır.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Okulda çok çalışan, sürekli ders başında olan öğrenciye ne denir?",
+  "secenekler": [
+   "Kıro",
+   "Lavuk",
+   "İnek",
+   "Keriz"
+  ],
+  "dogru": 2,
+  "aciklama": "İnek, çok ders çalışan öğrenciye takılan addır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda hapishaneye ne denir?",
+  "secenekler": [
+   "Zula",
+   "Papel",
+   "Kodes",
+   "Racon"
+  ],
+  "dogru": 2,
+  "aciklama": "Kodes, hapishanenin argodaki adıdır.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kafayı bulmak' (belirtme ekiyle) ne anlama gelir?",
+  "secenekler": [
+   "Alay etmek",
+   "Delirmek",
+   "Sarhoş olmak",
+   "Akıllanmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Kafayı bulmak içip sarhoş olmaktır; 'kafa bulmak' ise dalga geçmektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Esnaf dilinde 'ayakçı' kimdir?",
+  "secenekler": [
+   "Ayakkabı tamircisi",
+   "Seyyar satıcı",
+   "Kumar borçlusu",
+   "Dükkânda ayak işlerine bakan genç"
+  ],
+  "dogru": 3,
+  "aciklama": "Ayakçı, dükkânda getir-götür işlerine bakan çırak ve hizmetlidir.",
+  "konu": "esnaf argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Angut' sözü argoda ne anlama gelir?",
+  "secenekler": [
+   "Ahmak, aptal",
+   "Kurnaz",
+   "Cesur",
+   "Cimri"
+  ],
+  "dogru": 0,
+  "aciklama": "Angut (angıt) bir ördek türünün adıdır; argoda ahmak kişi demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yemezler!' diyen kişi ne demek ister?",
+  "secenekler": [
+   "Kimse aç değil",
+   "Bu numaraya kimse inanmaz",
+   "Yemekler kötü",
+   "Fiyat çok yüksek"
+  ],
+  "dogru": 1,
+  "aciklama": "Argoda 'yemek' bir yalana inanmaktır; 'yemezler' inanmam demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ana avrat dümdüz gitmek' ne demektir?",
+  "secenekler": [
+   "Yolu düz takip etmek",
+   "Herkese saygı göstermek",
+   "Birinin anasına karısına küfürler yağdırmak",
+   "Ailece yolculuğa çıkmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Ana avrat küfretmek, ağır küfür etmektir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yalaka' kime denir?",
+  "secenekler": [
+   "Korkağa",
+   "Cimriye",
+   "Yalancıya",
+   "Dalkavuğa"
+  ],
+  "dogru": 3,
+  "aciklama": "Yalaka, çıkarı için büyüklerine yaranmaya çalışan dalkavuktur.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'keriz' kime denir?",
+  "secenekler": [
+   "Kolay kandırılan, saf kişi",
+   "Polis muhbiri",
+   "Zengin iş adamı",
+   "Kumarhane sahibi"
+  ],
+  "dogru": 0,
+  "aciklama": "Keriz, özellikle kumarda ve dolandırıcılıkta kolayca yolunan saf kişidir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Oyun ve gençlik argosunda 'tilt olmak' ne anlama gelir?",
+  "secenekler": [
+   "Sinirden kontrolünü kaybetmek",
+   "Uyuyakalmak",
+   "Bağlantısı kopmak",
+   "Oyunu kazanmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Tilt olmak, sinirlenip kafası atmaktır; poker ve langırt dünyasından gelir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok korkmak, paniğe kapılmak anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Götten bacaklı olmak",
+   "Götünü yalamak",
+   "Götü tutuşmak",
+   "Götüne koymak"
+  ],
+  "dogru": 2,
+  "aciklama": "Götü tutuşmak, telaş ve korkuya kapılmaktır.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tavladan gelen 'mars etmek' günlük dilde ne anlama gelir?",
+  "secenekler": [
+   "Askerlik yapmak",
+   "Kaçmak",
+   "Rakibi ezici biçimde yenmek",
+   "Uzaya çıkmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Mars, rakip hiç taş toplayamadan oyunu bitirmektir; mecazen ezici yenilgidir.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dükkâna müşteri gelmemesi, işlerin durgun olması hangi deyimle anlatılır?",
+  "secenekler": [
+   "Sinek avlamak",
+   "Kuş uçurmak",
+   "Balık tutmak",
+   "Tavşan kovalamak"
+  ],
+  "dogru": 0,
+  "aciklama": "Sinek avlamak, işsiz ve müşterisiz beklemektir.",
+  "konu": "esnaf argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kumar argosunda 'ütmek' ne demektir?",
+  "secenekler": [
+   "Hile yapmak",
+   "Oyunda yenip parasını almak",
+   "Borç vermek",
+   "Elbise ütülemek"
+  ],
+  "dogru": 1,
+  "aciklama": "Ütmek, kumarda karşı tarafın parasını kazanmaktır; 'ütülmek' kaybetmektir.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Siktiri boktan' bir iş nasıldır?",
+  "secenekler": [
+   "Gizli",
+   "Önemsiz, değersiz, saçma",
+   "Çok kârlı",
+   "Çok tehlikeli"
+  ],
+  "dogru": 1,
+  "aciklama": "Siktiri boktan, değersiz ve saçma şey için söylenir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kasma!' diyen biri ne demek ister?",
+  "secenekler": [
+   "Abartma, zorlama",
+   "Korkma",
+   "Hızlanma",
+   "Kas yapma"
+  ],
+  "dogru": 0,
+  "aciklama": "Kasmak, bir şeyi zorlamak ve abartmaktır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda polise ne denir?",
+  "secenekler": [
+   "Kodaman",
+   "Kalantor",
+   "Keriz",
+   "Aynasız"
+  ],
+  "dogru": 3,
+  "aciklama": "Aynasız, polis için kullanılan eski bir argo sözcüktür.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kafese koymak' ne anlama gelir?",
+  "secenekler": [
+   "Hapse atmak",
+   "Sıkıştırmak",
+   "Kuş beslemek",
+   "Birini kandırmak, aldatmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Kafese koymak, birini oyuna getirip kandırmaktır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tavlada iki zarın da 6 gelmesine ne denir?",
+  "secenekler": [
+   "Düşeş",
+   "Dübeş",
+   "Hep yek",
+   "Şeşbeş"
+  ],
+  "dogru": 0,
+  "aciklama": "Düşeş, çift altıdır.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kalantor' ne demektir?",
+  "secenekler": [
+   "Zengin, varlıklı kişi",
+   "Hapishane gardiyanı",
+   "Sahte para basan",
+   "Ayakkabı boyacısı"
+  ],
+  "dogru": 0,
+  "aciklama": "Kalantor, varlıklı ve gösterişli zengin kişidir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birine gözdağı verip haddini bildirmek anlamında 'posta ___' deyiminin eksik kelimesi?",
+  "secenekler": [
+   "kesmek",
+   "yapmak",
+   "atmak",
+   "koymak"
+  ],
+  "dogru": 3,
+  "aciklama": "Posta koymak, sert tavırla gözdağı vermektir.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bugün 'haylaz, yaramaz' anlamında şakayla kullanılan 'kerata' kelimesi Rumcada ne demektir?",
+  "secenekler": [
+   "Şeytan",
+   "Çocuk",
+   "Boynuzlar",
+   "Keçi"
+  ],
+  "dogru": 2,
+  "aciklama": "Kerata Rumca 'boynuzlar'dan gelir; ayakkabı çekeceği ve aldatılan erkek anlamlarını da taşır.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hassiktir!' ünlemi çoğunlukla hangi duyguyu ifade eder?",
+  "secenekler": [
+   "Sevinç ve teşekkür",
+   "Saygı",
+   "Uykulu olmak",
+   "Ani şaşkınlık ya da öfke"
+  ],
+  "dogru": 3,
+  "aciklama": "Hassiktir, beklenmedik bir şeye karşı şaşkınlık ünlemidir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Maganda' kime denir?",
+  "secenekler": [
+   "Uzun saçlı gence",
+   "Zengin iş kadınına",
+   "Kaba, görgüsüz, saldırgan erkeğe",
+   "Mafya babasına"
+  ],
+  "dogru": 2,
+  "aciklama": "Maganda kaba, saldırgan ve görgüsüz erkek tipini anlatır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İskambilde vale (J) kartına halk ağzında ne denir?",
+  "secenekler": [
+   "Kupa",
+   "Papaz",
+   "Kız",
+   "Bacak"
+  ],
+  "dogru": 3,
+  "aciklama": "Vale kartına kahvehane dilinde 'bacak' denir.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kıçına tekmeyi basmak' ne demektir?",
+  "secenekler": [
+   "Birini kovmak",
+   "Birini uyandırmak",
+   "Futbol oynamak",
+   "Birine destek olmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Kıçına tekmeyi basmak, kaba biçimde kovmaktır.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dolandırıcı, hileci kişiye ne denir?",
+  "secenekler": [
+   "Üçkâğıtçı",
+   "Altıpatlar",
+   "Dörtdörtlük",
+   "Beşparmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Üçkâğıtçı, adını üç kâğıt hilesinden alır.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kız tavlamak' ne demektir?",
+  "secenekler": [
+   "Kızla tavla oynamak",
+   "Kıza ders vermek",
+   "Kızı dövmek",
+   "Kızı kandırıp gönlünü çelmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Tavlamak, birini kandırıp elde etmektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Amcık ağızlı' kime denir?",
+  "secenekler": [
+   "Boşboğaz, laf taşıyan kişiye",
+   "Çok yemek yiyen kişiye",
+   "Çok sessiz kişiye",
+   "Çok küfreden kişiye"
+  ],
+  "dogru": 0,
+  "aciklama": "Amcık ağızlı, ağzında bakla ıslanmayan dedikoducu kişidir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Racon kesmek' ne anlama gelir?",
+  "secenekler": [
+   "Bıçakla yaralamak",
+   "Hapisten kaçmak",
+   "Kabadayıca tavır takınıp gözdağı vermek",
+   "Saç kestirmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Racon kesmek, kabadayı ağzıyla posta koymaktır.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Şutlamak' argoda ne anlama gelir?",
+  "secenekler": [
+   "Gol atmak",
+   "Kovmak, başından savmak",
+   "Ateş etmek",
+   "Hızla koşmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Şutlamak, birini kovup göndermektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kart oyunlarından gelen 'pas geçmek' günlük dilde ne demektir?",
+  "secenekler": [
+   "İlgilenmemek, geçiştirmek",
+   "Hızla ilerlemek",
+   "Top atmak",
+   "Sınavı geçmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Pas geçmek, bir şeyle ilgilenmeyip geçmektir.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Lavuk' sözü argoda kime söylenir?",
+  "secenekler": [
+   "Yaşlı ve bilge kişiye",
+   "Mahallenin muhtarına",
+   "Zengin kadına",
+   "Kendini bilmez, aptal ve sevimsiz erkeğe"
+  ],
+  "dogru": 3,
+  "aciklama": "Lavuk, sevimsiz, kendini bilmez, ahmak tip için aşağılayıcı bir sözdür.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kandırılmak, oyuna gelmek anlamında 'dolma ___' deyiminin eksik kelimesi?",
+  "secenekler": [
+   "yutmak",
+   "yemek",
+   "sarmak",
+   "pişirmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Dolma yutmak, kandırılmak demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sözleştiği kişiyi buluşmada bekletip hiç gelmemek argoda nasıl söylenir?",
+  "secenekler": [
+   "Biçmek",
+   "Yemek",
+   "Ekmek",
+   "Kesmek"
+  ],
+  "dogru": 2,
+  "aciklama": "'Beni ekti' buluşmaya gelmedi demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok sarhoş olmak anlamında kullanılan argo kalıp hangisidir?",
+  "secenekler": [
+   "Zom olmak",
+   "Kıl olmak",
+   "Gıcık olmak",
+   "Zula olmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Zom olmak, iyice sarhoş olmaktır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kerizi işletmek' ne demektir?",
+  "secenekler": [
+   "Kumarhaneyi kapatmak",
+   "Saf birini kandırıp parasını almak",
+   "Birine iş bulmak",
+   "Borcunu ödemek"
+  ],
+  "dogru": 1,
+  "aciklama": "Keriz, kumarda ve dolandırıcılıkta kandırılan saf kişidir; işletmek onu yolmaktır.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Makaraya almak' ne demektir?",
+  "secenekler": [
+   "Biriyle alay etmek",
+   "Film çekmek",
+   "İp sarmak",
+   "Hapse atmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Makaraya almak, biriyle eğlenip dalga geçmektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Esnaf dilinde günün ilk satışına ne denir?",
+  "secenekler": [
+   "Haraç",
+   "Kelepir",
+   "Kazık",
+   "Siftah"
+  ],
+  "dogru": 3,
+  "aciklama": "Siftah, ilk satıştır; 'siftah yapmak' yaygın esnaf deyimidir.",
+  "konu": "esnaf argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kayırma anlamındaki 'torpil' kelimesinin asıl anlamı nedir?",
+  "secenekler": [
+   "Ağır bir çekiç",
+   "Bir kumar oyunu",
+   "Bir tür mektup",
+   "Denizaltı silahı"
+  ],
+  "dogru": 3,
+  "aciklama": "Torpil Fransızca torpille'den gelir ve su altı mermisidir.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Orospuluk yapmak' kadın-erkek ayırt etmeden kullanıldığında ne anlatır?",
+  "secenekler": [
+   "Yalnız kalmak",
+   "Kalleşlik, hile yapmak",
+   "Çok çalışmak",
+   "Cömert davranmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu kaba deyim, birine oyun oynamak, kalleşlik etmek anlamında kullanılır.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dayısı olmak' deyimi argoda ne anlatır?",
+  "secenekler": [
+   "Arkasında kayıran nüfuzlu biri olmak",
+   "Kalabalık bir aileden gelmek",
+   "Annesinin kardeşine benzemek",
+   "Yaşça büyük olmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Dayısı olan, işini torpille hallettirebilir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kabadayı argosunda 'şişlemek' ne demektir?",
+  "secenekler": [
+   "Kebap yapmak",
+   "Bıçaklamak",
+   "Şişmanlamak",
+   "Yalan söylemek"
+  ],
+  "dogru": 1,
+  "aciklama": "Şişlemek, bıçakla yaralamaktır.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Başarısız olmak anlamındaki argo fiil hangisidir?",
+  "secenekler": [
+   "Kazıklamak",
+   "Çuvallamak",
+   "Şutlamak",
+   "Araklamak"
+  ],
+  "dogru": 1,
+  "aciklama": "Çuvallamak, bir işte başarısız olmaktır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tuzak kurmak, dolap çevirmek anlamında kullanılan argo fiil hangisidir?",
+  "secenekler": [
+   "Tezgâhlamak",
+   "Tartmak",
+   "Ölçmek",
+   "Paketlemek"
+  ],
+  "dogru": 0,
+  "aciklama": "Tezgâhlamak, gizlice bir oyun hazırlamaktır.",
+  "konu": "esnaf argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Araklamak' ne demektir?",
+  "secenekler": [
+   "Rakı içmek",
+   "Arkadan konuşmak",
+   "Saklanmak",
+   "Çalmak, aşırmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Araklamak, birinin malını gizlice çalmaktır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gavat' sözünün argodaki asıl anlamı nedir?",
+  "secenekler": [
+   "Kumarda hile yapan",
+   "Kadın pazarlayan, pezevenk",
+   "Polis memuru",
+   "Zengin tüccar"
+  ],
+  "dogru": 1,
+  "aciklama": "Gavat aslen pezevenk demektir; genel bir hakaret olarak da kullanılır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Külhanbeyi' sözündeki 'külhan' aslında nedir?",
+  "secenekler": [
+   "Mahalle kahvesi",
+   "Hamamın ocağı, ateşlik",
+   "Kale burcu",
+   "Hapishane avlusu"
+  ],
+  "dogru": 1,
+  "aciklama": "Eskiden hamam külhanlarında yatıp kalkan serserilere külhanbeyi denirdi.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Külhanbeyi' kime denir?",
+  "secenekler": [
+   "Kabadayılık taslayan serseriye",
+   "Kömür satıcısına",
+   "Bir Osmanlı paşasına",
+   "Hamam sahibine"
+  ],
+  "dogru": 0,
+  "aciklama": "Külhanbeyi, kabadayı tavırlı serseridir.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'benzetmek' fiili ne anlama gelir?",
+  "secenekler": [
+   "Kıyaslamak",
+   "Boyamak",
+   "Birini çok dövmek",
+   "Taklit etmek"
+  ],
+  "dogru": 2,
+  "aciklama": "'Adamı fena benzettiler' çok dövdüler demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uyuşturucuyu küçük paketlerle satan kişiye argoda ne denir?",
+  "secenekler": [
+   "Papelci",
+   "Torbacı",
+   "Ayakçı",
+   "Hanutçu"
+  ],
+  "dogru": 1,
+  "aciklama": "Torbacı, sokakta uyuşturucu satan kişidir.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sike sike yapacaksın!' sözündeki 'sike sike' ne anlama gelir?",
+  "secenekler": [
+   "Seve seve",
+   "Gizlice",
+   "Hızlıca",
+   "İstemeye istemeye, zorla"
+  ],
+  "dogru": 3,
+  "aciklama": "Sike sike, mecburen ve istemeyerek demektir.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sevgilisine sürekli alınıp surat asan biri için hangisi söylenir?",
+  "secenekler": [
+   "Trip atıyor",
+   "Ayak yapıyor",
+   "Kafa buluyor",
+   "Racon kesiyor"
+  ],
+  "dogru": 0,
+  "aciklama": "Trip atmak, kırgınlık ve kapris göstermektir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gömmek' gençlik argosunda ne demektir?",
+  "secenekler": [
+   "Uyumak",
+   "Ölüyü defnetmek",
+   "Saklamak",
+   "Birini sert eleştirip yerin dibine sokmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Gömmek, eleştiriyle rezil etmektir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Elinde güçlü kâğıt yokmuş gibi ya da varmış gibi yaparak rakibi yanıltmaya ne denir?",
+  "secenekler": [
+   "Rest",
+   "Pas",
+   "Blöf",
+   "Pişti"
+  ],
+  "dogru": 2,
+  "aciklama": "Blöf, İngilizce bluff'tan gelir ve pokerden yayılmıştır.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kıyak' sözü argoda ne demektir?",
+  "secenekler": [
+   "Yalan",
+   "Hırsızlık",
+   "Güzel, hoş; iyilik",
+   "Kavga"
+  ],
+  "dogru": 2,
+  "aciklama": "Kıyak, güzel anlamına gelir; 'kıyak yapmak' iyilik etmektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hile, dalavere anlamında 'dümen ___' deyiminin eksik kelimesi?",
+  "secenekler": [
+   "atmak",
+   "çevirmek",
+   "kırmak",
+   "sürmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Dümen çevirmek, gizlice hile yapmaktır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda sevgiliye, özellikle kız arkadaşa ne denir?",
+  "secenekler": [
+   "Manita",
+   "Fıstık",
+   "Afet",
+   "Gacı"
+  ],
+  "dogru": 0,
+  "aciklama": "Manita, sevgili anlamındadır. 'Gacı' ise sevgili değil, genel olarak kız ve kadın demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zibidi' kime denir?",
+  "secenekler": [
+   "Cimri kişiye",
+   "Çok dindar kişiye",
+   "Yaşlı bilgeye",
+   "Tuhaf giyinen, şımarık, densiz kişiye"
+  ],
+  "dogru": 3,
+  "aciklama": "Zibidi, garip kılıklı ve densiz kişi için kullanılır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kaba, anlayışsız, görgüsüz kişiye söylenen 'z' ile başlayan argo sözcük hangisidir?",
+  "secenekler": [
+   "Zula",
+   "Zıpır",
+   "Zonta",
+   "Zom"
+  ],
+  "dogru": 2,
+  "aciklama": "Zonta, kaba ve anlayışsız kişi için kullanılır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gençlik argosunda 'efso' ne demektir?",
+  "secenekler": [
+   "Sıkıcı",
+   "Efsane, harika",
+   "Eski moda",
+   "Pahalı"
+  ],
+  "dogru": 1,
+  "aciklama": "Efso, 'efsane'nin kısaltmasıdır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Racon' ne demektir?",
+  "secenekler": [
+   "Hapishane yemeği",
+   "Kabadayılığın yazısız kuralları, usul",
+   "Kumar borcu",
+   "Bir tür bıçak"
+  ],
+  "dogru": 1,
+  "aciklama": "Racon, kabadayı dünyasının uyulması gereken kurallarıdır.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kenar mahalle anlamındaki 'varoş' kelimesi hangi dilden gelir?",
+  "secenekler": [
+   "Rumca",
+   "İtalyanca",
+   "Macarca",
+   "Ermenice"
+  ],
+  "dogru": 2,
+  "aciklama": "Varoş, Macarca 'város' (şehir) kelimesinden gelir.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Zorla, tehditle para almak anlamındaki deyim hangisidir?",
+  "secenekler": [
+   "Haraç kesmek",
+   "Siftah yapmak",
+   "Torpil geçmek",
+   "Kazık yemek"
+  ],
+  "dogru": 0,
+  "aciklama": "Haraç kesmek, korkutarak düzenli para sızdırmaktır.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kafa bulmak' ne anlama gelir?",
+  "secenekler": [
+   "Sarhoş olmak",
+   "Biriyle alay etmek, dalga geçmek",
+   "Baş ağrısı çekmek",
+   "Fikir üretmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Kafa bulmak, biriyle eğlenmek, dalga geçmektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Zarla oynanan, eskiden sokaklarda yaygın kumar oyununun adı nedir?",
+  "secenekler": [
+   "Barbut",
+   "Pişti",
+   "Prefa",
+   "Batak"
+  ],
+  "dogru": 0,
+  "aciklama": "Barbut, iki zarla oynanan bir kumar oyunudur.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tavlada iki zarın da 1 gelmesine ne denir?",
+  "secenekler": [
+   "Dubara",
+   "Hep yek",
+   "Dübeş",
+   "Düşeş"
+  ],
+  "dogru": 1,
+  "aciklama": "Yek Farsça birdir; çift bire 'hep yek' denir.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kabadayı ağzıyla 'delikanlı' kime denir?",
+  "secenekler": [
+   "Kulağı delik olana",
+   "On yaşındaki çocuğa",
+   "Racon bilen, sözünün eri mert adama",
+   "Hapisten kaçana"
+  ],
+  "dogru": 2,
+  "aciklama": "Kabadayı jargonunda delikanlılık, mertlik ve sözüne sadakattir.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Atmasyon' sözü ne anlama gelir?",
+  "secenekler": [
+   "Fırlatma",
+   "İhraç",
+   "Atletizm",
+   "Uydurma, yalan"
+  ],
+  "dogru": 3,
+  "aciklama": "Argoda 'atmak' yalan söylemektir; atmasyon da uydurmadır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'AMK' kısaltması hangi küfrün kısaltmasıdır?",
+  "secenekler": [
+   "Ağzına mı kaçtı",
+   "Amına koyayım",
+   "Anan mı kızdı",
+   "Allah muhafaza kerem"
+  ],
+  "dogru": 1,
+  "aciklama": "AMK yazışmalarda en yaygın küfür kısaltmasıdır.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Genelev anlamındaki 'kerhane' kelimesi Farsçada aslen ne demekti?",
+  "secenekler": [
+   "Meyhane",
+   "İşyeri, atölye",
+   "Gece sarayı",
+   "Kadınlar evi"
+  ],
+  "dogru": 1,
+  "aciklama": "Kerhane Farsça kârhâne (işyeri) sözcüğünden gelir.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Konuştuğu kişiyle aniden ve açıklamasız tüm iletişimi kesmeye ne denir?",
+  "secenekler": [
+   "Stalklamak",
+   "Trip atmak",
+   "Gaza gelmek",
+   "Ghostlamak"
+  ],
+  "dogru": 3,
+  "aciklama": "Ghostlamak, İngilizce ghost'tan; aniden ortadan kaybolmaktır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dersi asmak' ne demektir?",
+  "secenekler": [
+   "Dersi bitirmek",
+   "Dersi tekrar etmek",
+   "Ders notunu duvara asmak",
+   "Derse girmemek"
+  ],
+  "dogru": 3,
+  "aciklama": "Asmak, derse ya da okula gitmemektir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kötü ya da bozuk bir malı birine yutturmaya argoda ne denir?",
+  "secenekler": [
+   "Kazınmak",
+   "Kakalamak",
+   "Kollamak",
+   "Kapışmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Kakalamak, işe yaramaz malı birine satıp başından savmaktır.",
+  "konu": "esnaf argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Düşünce ve zevkleri birbirine uyan arkadaşa ne denir?",
+  "secenekler": [
+   "Kafa dengi",
+   "Kafadan atma",
+   "Kafa kâğıdı",
+   "Kafa ütüsü"
+  ],
+  "dogru": 0,
+  "aciklama": "Kafa dengi, anlaşılan, zevkleri uyuşan kişidir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Arıza adam' kime denir?",
+  "secenekler": [
+   "Hastalıklı kişiye",
+   "Elektrikçiye",
+   "Tamirciye",
+   "Sürekli sorun çıkaran kişiye"
+  ],
+  "dogru": 3,
+  "aciklama": "Arıza, başa bela, olay çıkaran kişi demektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Birini aşağılayarak kovmak anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Siki tutmak",
+   "Sike sike gitmek",
+   "Sikini sikine takmamak",
+   "Siktiri çekmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Siktiri çekmek, birini defolup gitmesi için kovmaktır.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gençlik argosunda 'kafa adam' ne demektir?",
+  "secenekler": [
+   "İnatçı kişi",
+   "Rahat, anlayışlı, eğlenceli kişi",
+   "Kafası büyük kişi",
+   "Kafa atan kavgacı"
+  ],
+  "dogru": 1,
+  "aciklama": "'Çok kafa adam' rahat ve eğlenceli biri demektir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Argoda 'para' anlamına gelen 'mangır' aslında neydi?",
+  "secenekler": [
+   "Kâğıt bir senet",
+   "Altın bir bilezik",
+   "Küçük değerli bakır bir sikke",
+   "Gümüş bir madalya"
+  ],
+  "dogru": 2,
+  "aciklama": "Mangır, Osmanlı'da kullanılan değeri düşük bakır paraydı.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'çakal' denilen kişi nasıl biridir?",
+  "secenekler": [
+   "Çok korkak",
+   "Saf ve iyi niyetli",
+   "Aşırı utangaç",
+   "Kurnaz, fırsatçı, üçkâğıtçı"
+  ],
+  "dogru": 3,
+  "aciklama": "Çakal, açıkgöz ve fırsatçı, güvenilmez kişidir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'İspiyon' kelimesi hangi dilden gelir?",
+  "secenekler": [
+   "Farsça",
+   "Rumca",
+   "İtalyanca",
+   "Arapça"
+  ],
+  "dogru": 2,
+  "aciklama": "İspiyon İtalyanca 'spione' (casus) kelimesinden gelir.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kayırma, iltimas anlamında kullanılan argo sözcük nedir?",
+  "secenekler": [
+   "Racon",
+   "Kazık",
+   "Torpil",
+   "Zula"
+  ],
+  "dogru": 2,
+  "aciklama": "Torpil, birinin işini nüfuz kullanarak kayırmaktır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bu film beni hiç sarmadı' cümlesinde 'sarmak' ne anlama gelir?",
+  "secenekler": [
+   "Paketlemek",
+   "Hoşuna gitmek, ilgisini çekmek",
+   "Korkutmak",
+   "Kucaklamak"
+  ],
+  "dogru": 1,
+  "aciklama": "Sarmak, hoşa gitmek ve ilgi çekmektir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yarıldım' diyen bir genç ne anlatıyor?",
+  "secenekler": [
+   "Korktuğunu",
+   "Gülmekten kırıldığını",
+   "Yaralandığını",
+   "Yorulduğunu"
+  ],
+  "dogru": 1,
+  "aciklama": "Yarılmak, çok gülmektir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Siktir et!' ifadesi en yaygın olarak hangi anlamda kullanılır?",
+  "secenekler": [
+   "Boş ver, umursama",
+   "Kapıyı kapat",
+   "Saldır",
+   "Hemen bitir"
+  ],
+  "dogru": 0,
+  "aciklama": "Siktir et, bir şeyi önemsememeyi söyler.",
+  "konu": "küfürlü argo"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sokakta üç kâğıt oyunuyla insanları dolandıran kişiye ne denir?",
+  "secenekler": [
+   "Ayakçı",
+   "Hanutçu",
+   "Torbacı",
+   "Papelci"
+  ],
+  "dogru": 3,
+  "aciklama": "Papelci, üç kâğıt oyunuyla para tuzağı kuran dolandırıcıdır.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yamuk yapmak' ne demektir?",
+  "secenekler": [
+   "Hile yapmak, kazık atmak, haksızlık etmek",
+   "Eğri çizmek",
+   "Yanlış park etmek",
+   "Dans etmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Yamuk yapmak, birine haksızlık ya da kalleşlik etmektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hapı yutmak' ne anlama gelir?",
+  "secenekler": [
+   "Suçu üstlenmek",
+   "Hastalanmak",
+   "Başı büyük belaya girmek, mahvolmak",
+   "İlaç almak"
+  ],
+  "dogru": 2,
+  "aciklama": "Hapı yutmak, kurtuluşu olmayan bir belaya düşmektir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'hıyar' denilen kişi nasıldır?",
+  "secenekler": [
+   "Çok kibar",
+   "Zayıf ve uzun",
+   "Kaba, anlayışsız, densiz",
+   "Çok sağlıklı"
+  ],
+  "dogru": 2,
+  "aciklama": "Hıyar (salatalık) argoda kaba ve anlayışsız kişi için kullanılır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pokerden gelen 'rest çekmek' günlük dilde ne anlama gelir?",
+  "secenekler": [
+   "Hesabı ödemek",
+   "Dinlenmeye çekilmek",
+   "Oyundan kaçmak",
+   "Son sözünü söyleyip meydan okumak"
+  ],
+  "dogru": 3,
+  "aciklama": "Rest çekmek, her şeyi ortaya koyup kesin tavır almaktır.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Geyik yapmak' ne demektir?",
+  "secenekler": [
+   "Avlanmak",
+   "Ders çalışmak",
+   "Boş, eğlencesine sohbet etmek",
+   "Kaçmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Geyik yapmak, amaçsız eğlenceli muhabbettir.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birini yetkililere gizlice ihbar etmeye ne denir?",
+  "secenekler": [
+   "Kazıklamak",
+   "İspiyonlamak",
+   "Araklamak",
+   "Şutlamak"
+  ],
+  "dogru": 1,
+  "aciklama": "İspiyonlamak, gammazlamak ve ihbar etmektir.",
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Argoda 'sırnaşık, yılışık kişi' anlamına gelen 'yavşak' sözcüğünün asıl anlamı nedir?",
+  "secenekler": [
+   "Çürük meyve",
+   "Sokak köpeği",
+   "Kurtlu peynir",
+   "Bit yavrusu"
+  ],
+  "dogru": 3,
+  "aciklama": "Yavşak aslen bit yavrusu/sirkesidir; sırnaşıklık anlamı buradan gelir.",
+  "konu": "argo köken"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gençler arasında 'kanka' ne demektir?",
+  "secenekler": [
+   "Sevgili",
+   "Öğretmen",
+   "Düşman",
+   "Çok yakın arkadaş"
+  ],
+  "dogru": 3,
+  "aciklama": "Kanka, 'kan kardeşi'nden kısaltılmış yakın arkadaş hitabıdır.",
+  "konu": "gençlik argosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dümbük' sözü kimi niteler?",
+  "secenekler": [
+   "Çok konuşan kişi",
+   "Şişman kişi",
+   "Zengin kişi",
+   "Aptal, beceriksiz kişi"
+  ],
+  "dogru": 3,
+  "aciklama": "Dümbük, ahmak ve beceriksiz kişi için söylenen argo bir hakarettir.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kendini tutamayıp kahkahayla gülmeye başlamak anlamındaki kalıp hangisidir?",
+  "secenekler": [
+   "Kafa bulmak",
+   "Makaraları koyvermek",
+   "Makaraya almak",
+   "Racon kesmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Makaraları koyvermek, gülmekten kendini alamamaktır.",
+  "konu": "sokak argosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tavlada çift ikinin adı olan hangi söz, argoda 'hile, dolap' anlamına da gelir?",
+  "secenekler": [
+   "Düşeş",
+   "Hep yek",
+   "Şeşbeş",
+   "Dubara"
+  ],
+  "dogru": 3,
+  "aciklama": "Dubara çift ikidir; 'dubara çevirmek' hile yapmaktır.",
+  "konu": "kumar argosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yeraltı dünyasında 'ağır abi' kimdir?",
+  "secenekler": [
+   "Şişman bir mahkûm",
+   "Hapishane aşçısı",
+   "Ağır ceza hâkimi",
+   "Sözü dinlenen, saygı gören kabadayı"
+  ],
+  "dogru": 3,
+  "aciklama": "Ağır abi, sözü geçen, saygın kabadayıdır.",
+  "konu": "hapishane-kabadayı argosu"
+ }
+]

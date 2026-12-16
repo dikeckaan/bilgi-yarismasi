@@ -1,0 +1,1406 @@
+[
+ {
+  "difficulty": "zor",
+  "soru": "Başkasına ait bir taşınmazı haksız olarak işgal eden kişinin, mal sahibine ödemekle yükümlü olduğu tazminata ne ad verilir?",
+  "secenekler": [
+   "Ecrimisil",
+   "Kira",
+   "Nafaka",
+   "Diyet"
+  ],
+  "dogru": 0,
+  "aciklama": "Ecrimisil, haksız işgal süresince taşınmazdan yararlanmanın karşılığı olarak ödenir.",
+  "konu": "Medeni hukuk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Roma'da 2019'dan itibaren ünlü İspanyol Merdivenleri'nde yapılması yasaklanan davranış hangisidir?",
+  "secenekler": [
+   "Çiçek satın almak",
+   "Merdivenlerde oturmak",
+   "Fotoğraf çekmek",
+   "Merdivenlerden inmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Tarihi merdiveni korumak amacıyla merdivenlere oturmak para cezası gerektiren bir davranış oldu.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Şüphelinin ya da sanığın kendisini suçlayacak açıklama yapmaya zorlanamamasını sağlayan hak hangisidir?",
+  "secenekler": [
+   "Susma hakkı",
+   "Cevap hakkı",
+   "Son söz hakkı",
+   "Dilekçe hakkı"
+  ],
+  "dogru": 0,
+  "aciklama": "Susma hakkı kullanıldığı için kişi aleyhine sonuç çıkarılamaz.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Lex specialis derogat legi generali' ilkesi neyi ifade eder?",
+  "secenekler": [
+   "Sonraki kanun önceki kanunu kaldırır",
+   "Kanunlar geriye yürümez",
+   "Özel kanun, genel kanuna göre önce uygulanır",
+   "Üst norm alt normdan üstündür"
+  ],
+  "dogru": 2,
+  "aciklama": "Aynı konuyu düzenleyen genel ve özel kural çatıştığında özel kural uygulanır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Miras bırakanın, bazı yakın mirasçılarına vasiyetle bile dokunamayacağı mirastaki paya ne denir?",
+  "secenekler": [
+   "Muris payı",
+   "Tereke",
+   "Saklı pay",
+   "Hibe payı"
+  ],
+  "dogru": 2,
+  "aciklama": "Saklı pay, altsoy gibi yakın mirasçıları mirastan tamamen yoksun bırakılmaya karşı korur.",
+  "konu": "Medeni hukuk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangisi bir özel hukuk dalıdır?",
+  "secenekler": [
+   "Vergi hukuku",
+   "Ticaret hukuku",
+   "Ceza hukuku",
+   "Anayasa hukuku"
+  ],
+  "dogru": 1,
+  "aciklama": "Ticaret hukuku eşit konumdaki kişiler arasındaki ilişkileri düzenlediği için özel hukuka girer.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tanıkların gerçeği söyleyeceklerine dair mahkemede ettikleri söze ne denir?",
+  "secenekler": [
+   "Yemin",
+   "Beyanname",
+   "Taahhüt",
+   "İkrar"
+  ],
+  "dogru": 0,
+  "aciklama": "Tanıklar ifade vermeden önce ya da sonra gerçeği söylediklerine dair yemin ederler.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mesafeli satışta tüketicinin gerekçe göstermeden belli bir süre içinde sözleşmeden dönebilmesine ne ad verilir?",
+  "secenekler": [
+   "Geri alım hakkı",
+   "Hapis hakkı",
+   "Önalım hakkı",
+   "Cayma hakkı"
+  ],
+  "dogru": 3,
+  "aciklama": "Cayma hakkı, internetten alışveriş gibi mesafeli satışlarda tüketiciyi korumak için tanınmıştır.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1598'de Fransa'da Protestanlara (Hugenotlara) din özgürlüğü tanıyan ferman hangisidir?",
+  "secenekler": [
+   "Augsburg Barışı",
+   "Nantes Fermanı",
+   "Milano Fermanı",
+   "Worms Fermanı"
+  ],
+  "dogru": 1,
+  "aciklama": "IV. Henri'nin yayımladığı Nantes Fermanı, Fransa'daki din savaşlarını sona erdirmeyi amaçladı.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kamu görevlisinin, görevi gereği kendisine teslim edilen kamu malını kendi malı gibi edinmesi hangi suçtur?",
+  "secenekler": [
+   "Rüşvet",
+   "İrtikap",
+   "Yağma",
+   "Zimmet"
+  ],
+  "dogru": 3,
+  "aciklama": "Zimmet, kamu görevlisinin korumakla yükümlü olduğu malı mal edinmesidir.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Magna Carta'nın hukuk tarihindeki en büyük önemi nedir?",
+  "secenekler": [
+   "Köleliği tamamen kaldırması",
+   "Kiliseyi devletten ayırması",
+   "Kralın da hukukla bağlı olduğu fikrini kabul ettirmesi",
+   "Kadınlara oy hakkı tanıması"
+  ],
+  "dogru": 2,
+  "aciklama": "Magna Carta, hükümdarın yetkisinin sınırsız olmadığı ve onun da hukuka tabi olduğu düşüncesinin simgesi oldu.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kira ilişkisinden doğan tahliye davaları ve ortaklığın giderilmesi (izale-i şuyu) davalarına hangi mahkeme bakar?",
+  "secenekler": [
+   "Sulh hukuk mahkemesi",
+   "Ağır ceza mahkemesi",
+   "Asliye ticaret mahkemesi",
+   "İdare mahkemesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Sulh hukuk mahkemeleri kira, ortaklığın giderilmesi ve vesayet gibi işlere bakar.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Savaş veya olağanüstü hal gibi durumlarda bile hiçbir şekilde sınırlanamayan haklardan biri hangisidir?",
+  "secenekler": [
+   "Basın hürriyeti",
+   "Seyahat hürriyeti",
+   "İşkence yasağı",
+   "Toplantı hakkı"
+  ],
+  "dogru": 2,
+  "aciklama": "İşkence yasağı mutlak bir haktır ve hiçbir koşulda askıya alınamaz.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mahkemenin bir olayı yerinde incelemek için olay yerine gitmesine ne ad verilir?",
+  "secenekler": [
+   "Tebligat",
+   "Talimat",
+   "Keşif",
+   "Celp"
+  ],
+  "dogru": 2,
+  "aciklama": "Keşif, hakimin bir yeri veya şeyi bizzat inceleyerek delil topladığı yöntemdir.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir devletin, başka bir devlette yargılanması veya cezasını çekmesi için bir kişiyi o devlete teslim etmesine ne denir?",
+  "secenekler": [
+   "Sınır dışı etme",
+   "Suçluların iadesi",
+   "İltica",
+   "Vatandaşlıktan çıkarma"
+  ],
+  "dogru": 1,
+  "aciklama": "Suçluların iadesi (ekstradisyon), genellikle devletler arası antlaşmalara dayanır.",
+  "konu": "Uluslararası hukuk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yola bağlantısı olmayan bir arazi sahibinin, komşu araziden geçiş isteme hakkına ne denir?",
+  "secenekler": [
+   "Geçit hakkı",
+   "İntifa hakkı",
+   "Önalım hakkı",
+   "Hapis hakkı"
+  ],
+  "dogru": 0,
+  "aciklama": "Geçit hakkında yola çıkışı olmayan taşınmaz sahibi, tam bedelini ödeyerek komşusundan geçit isteyebilir.",
+  "konu": "Medeni hukuk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1764'te yayımlanan 'Suçlar ve Cezalar Hakkında' adlı eseriyle işkenceye ve idam cezasına karşı çıkan İtalyan düşünür kimdir?",
+  "secenekler": [
+   "Cesare Beccaria",
+   "Niccolò Machiavelli",
+   "Giambattista Vico",
+   "Cesare Lombroso"
+  ],
+  "dogru": 0,
+  "aciklama": "Beccaria'nın eseri modern ceza hukukunun ve insancıl ceza anlayışının temel taşlarından sayılır.",
+  "konu": "Hukuk düşünürleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Taşınmazların mülkiyet ve diğer haklarının kaydedildiği resmi sicile ne ad verilir?",
+  "secenekler": [
+   "Nüfus kütüğü",
+   "Tapu sicili",
+   "Ticaret sicili",
+   "Adli sicil"
+  ],
+  "dogru": 1,
+  "aciklama": "Taşınmaz mülkiyeti tapu siciline tescil ile kazanılır.",
+  "konu": "Medeni hukuk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Adalet heykellerinde adalet tanrıçasının gözlerinin bağlı olması neyi simgeler?",
+  "secenekler": [
+   "Merhameti",
+   "Gecikmeyi",
+   "Cezanın ağırlığını",
+   "Tarafsızlığı"
+  ],
+  "dogru": 3,
+  "aciklama": "Gözbağı, adaletin kişilerin kim olduğuna bakmadan, tarafsız dağıtılması gerektiğini simgeler.",
+  "konu": "Hukuk düşünürleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Latince 'quid pro quo' ifadesi ne anlama gelir?",
+  "secenekler": [
+   "Hiçbir şey karşılığında",
+   "Bir şey karşılığında bir şey",
+   "Kim olursa olsun",
+   "Ne olursa olsun"
+  ],
+  "dogru": 1,
+  "aciklama": "Quid pro quo, karşılıklı bir değiş tokuşu, bir edim karşılığında başka bir edim verilmesini anlatır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Magna Carta hangi yıl mühürlenmiştir?",
+  "secenekler": [
+   "1688",
+   "1215",
+   "1492",
+   "1066"
+  ],
+  "dogru": 1,
+  "aciklama": "Magna Carta 1215'te Runnymede'de Kral John tarafından mühürlendi.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de Soyadı Kanunu hangi yıl kabul edilmiştir?",
+  "secenekler": [
+   "1926",
+   "1928",
+   "1938",
+   "1934"
+  ],
+  "dogru": 3,
+  "aciklama": "Soyadı Kanunu 21 Haziran 1934'te kabul edildi ve herkesin bir soyadı alması zorunlu oldu.",
+  "konu": "Türk hukuk tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye Cumhuriyeti'nin ilk anayasası sayılan 1921 tarihli anayasa hangisidir?",
+  "secenekler": [
+   "Kanun-i Esasi",
+   "Misak-ı Milli",
+   "Teşkilat-ı Esasiye Kanunu",
+   "Mecelle"
+  ],
+  "dogru": 2,
+  "aciklama": "1921 Teşkilat-ı Esasiye Kanunu, egemenliğin kayıtsız şartsız millete ait olduğunu ilan etti.",
+  "konu": "Türk hukuk tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Uyuşmazlık yaşayan tarafları bir araya getirip anlaşmalarına yardımcı olan, karar verme yetkisi olmayan tarafsız kişiye ne denir?",
+  "secenekler": [
+   "Bilirkişi",
+   "Kayyım",
+   "Hakem",
+   "Arabulucu"
+  ],
+  "dogru": 3,
+  "aciklama": "Arabulucu taraflar arasında iletişimi sağlar ama hakemden farklı olarak bağlayıcı karar veremez.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İngiltere'de açık sularda yaşayan işaretsiz dilsiz kuğuların hukuken sahibi kim sayılır?",
+  "secenekler": [
+   "Sahipsiz sayılırlar",
+   "Kraliyet Kuş Koruma Derneği",
+   "Hükümdar (Kraliyet)",
+   "Bulundukları belediye"
+  ],
+  "dogru": 2,
+  "aciklama": "Yüzyıllardır süren gelenek gereği bu kuğular Kraliyet'e ait sayılır ve her yıl 'Swan Upping' ile sayılır.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Savaşta yaralıları, esirleri ve sivilleri korumayı amaçlayan uluslararası sözleşmeler hangi adla bilinir?",
+  "secenekler": [
+   "Cenevre Sözleşmeleri",
+   "Lahey Barış Antlaşmaları",
+   "Paris Antlaşmaları",
+   "Viyana Sözleşmeleri"
+  ],
+  "dogru": 0,
+  "aciklama": "Cenevre Sözleşmeleri, uluslararası insancıl hukukun temelini oluşturur.",
+  "konu": "Uluslararası hukuk"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "2008'de anayasasında doğaya hak tanıyan ilk ülke hangisidir?",
+  "secenekler": [
+   "Yeni Zelanda",
+   "Kosta Rika",
+   "Ekvador",
+   "Bolivya"
+  ],
+  "dogru": 2,
+  "aciklama": "Ekvador'un 2008 anayasası, doğanın (Pachamama) var olma ve yenilenme hakkını tanıdı.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'de 1920-1933 arasında alkollü içki üretimi ve satışının yasak olduğu döneme ne ad verilir?",
+  "secenekler": [
+   "İçki Yasağı (Prohibition)",
+   "Büyük Buhran",
+   "Yeniden Yapılanma",
+   "Altın Hücum"
+  ],
+  "dogru": 0,
+  "aciklama": "Prohibition döneminde alkol yasağı kaçakçılığı ve organize suçu büyüttü; yasak 1933'te kaldırıldı.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bhutan'da kalkınmanın ölçütü olarak anayasaya giren kavram hangisidir?",
+  "secenekler": [
+   "Ulusal Huzur Endeksi",
+   "Gayrisafi Milli Hasıla",
+   "Toplumsal Refah Payı",
+   "Gayrisafi Milli Mutluluk"
+  ],
+  "dogru": 3,
+  "aciklama": "Bhutan, kalkınmayı yalnızca ekonomik büyümeyle değil halkın mutluluğuyla ölçmeyi benimser.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Baronların baskısıyla Magna Carta'yı mühürlemek zorunda kalan İngiliz kralı kimdir?",
+  "secenekler": [
+   "Kral John (Yurtsuz John)",
+   "Fatih William",
+   "Aslan Yürekli Richard",
+   "VIII. Henry"
+  ],
+  "dogru": 0,
+  "aciklama": "Aslan Yürekli Richard'ın kardeşi Kral John, 1215'te Magna Carta'yı kabul etmek zorunda kaldı.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dava dilekçesi, duruşma günü gibi resmi belgelerin ilgili kişiye usulüne uygun iletilmesine ne denir?",
+  "secenekler": [
+   "Celp",
+   "İhtar",
+   "Tebligat",
+   "Keşif"
+  ],
+  "dogru": 2,
+  "aciklama": "Tebligat, yargılamada tarafların haberdar edilmesini sağlayan resmi bildirim işlemidir.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mecelle hangi devletin döneminde hazırlanmıştır?",
+  "secenekler": [
+   "Safevi Devleti",
+   "Büyük Selçuklu Devleti",
+   "Osmanlı Devleti",
+   "Abbasi Devleti"
+  ],
+  "dogru": 2,
+  "aciklama": "Mecelle, Osmanlı'da 1869-1876 yılları arasında hazırlanan bir medeni hukuk kanunudur.",
+  "konu": "Türk hukuk tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tarafların uyuşmazlığı devlet mahkemesi yerine kendi seçtikleri kişilere bağlayıcı şekilde çözdürmesine ne denir?",
+  "secenekler": [
+   "Arabuluculuk",
+   "Tahkim",
+   "İstinaf",
+   "Uzlaştırma"
+  ],
+  "dogru": 1,
+  "aciklama": "Tahkimde tarafların seçtiği hakemlerin verdiği karar bağlayıcıdır; ticari uyuşmazlıklarda sık kullanılır.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ceza hukukunda Latince 'mens rea' terimi neyi ifade eder?",
+  "secenekler": [
+   "Suç ortaklığı",
+   "Suçun maddi unsuru olan fiil",
+   "Suçlu zihin hali, yani kast veya kusur",
+   "Hafifletici sebep"
+  ],
+  "dogru": 2,
+  "aciklama": "Mens rea 'suçlu zihin' demektir; failin kastını veya taksirini anlatır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir sözleşmenin tehdit veya korkutma altında yapılması durumunda iradeyi sakatlayan bu hale ne denir?",
+  "secenekler": [
+   "Gabin",
+   "Hata",
+   "İkrah",
+   "Hile"
+  ],
+  "dogru": 2,
+  "aciklama": "İkrah, korkutma yoluyla sözleşme yapmaya zorlanmadır ve sözleşmeyi iptal edilebilir kılar.",
+  "konu": "Medeni hukuk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Seçimlerde oy kullanmanın zorunlu olduğu ve oy kullanmayanlara ceza kesilebilen ülke hangisidir?",
+  "secenekler": [
+   "Avustralya",
+   "ABD",
+   "İngiltere",
+   "Kanada"
+  ],
+  "dogru": 0,
+  "aciklama": "Avustralya 1924'ten beri federal seçimlerde oy kullanmayı zorunlu tutar.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "II. Dünya Savaşı'ndan sonra Nazi liderlerinin yargılandığı ünlü davalar hangi şehirde görülmüştür?",
+  "secenekler": [
+   "Münih",
+   "Berlin",
+   "Nürnberg",
+   "Lahey"
+  ],
+  "dogru": 2,
+  "aciklama": "Nürnberg Davaları 1945-1946'da uluslararası bir askeri mahkemede görüldü.",
+  "konu": "Ünlü davalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Latince 'salus populi suprema lex esto' sözü ne anlama gelir?",
+  "secenekler": [
+   "Yasa kraldan üstündür",
+   "Halkın esenliği en yüce yasa olsun",
+   "Halk kendi kanununu yapar",
+   "Kanun önünde herkes eşittir"
+  ],
+  "dogru": 1,
+  "aciklama": "Cicero'nun sözü olan bu ifade, kamu yararının en üstün ilke olduğunu anlatır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Uluslararası hukukta 'terra nullius' terimi neyi ifade eder?",
+  "secenekler": [
+   "Ortak kullanılan sular",
+   "Tarafsız bölge",
+   "Askerden arındırılmış bölge",
+   "Hiçbir devlete ait olmayan sahipsiz toprak"
+  ],
+  "dogru": 3,
+  "aciklama": "Terra nullius 'kimsenin toprağı' anlamına gelir ve tarihte sömürgecilik için gerekçe olarak kullanılmıştır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Göze göz, dişe diş' anlayışıyla suçluya verdiği zararın aynısını verme ilkesine ne ad verilir?",
+  "secenekler": [
+   "Müsadere",
+   "Kısas",
+   "Diyet",
+   "Tazir"
+  ],
+  "dogru": 1,
+  "aciklama": "Latincede lex talionis denen kısas, failin sebep olduğu zararın aynısıyla cezalandırılmasıdır.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Avukatların kaydolmak zorunda olduğu, her ilde bulunan meslek kuruluşuna ne ad verilir?",
+  "secenekler": [
+   "Oda",
+   "Baro",
+   "Sendika",
+   "Lonca"
+  ],
+  "dogru": 1,
+  "aciklama": "Avukatlar mesleklerini yapabilmek için bulundukları yerdeki baroya kaydolmak zorundadır.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Uluslararası hukukun babası' olarak anılan ve denizlerin serbestliğini savunan Hollandalı hukukçu kimdir?",
+  "secenekler": [
+   "Hans Kelsen",
+   "Hugo Grotius",
+   "Spinoza",
+   "Erasmus"
+  ],
+  "dogru": 1,
+  "aciklama": "Grotius, 'Mare Liberum' ve 'Savaş ve Barış Hukuku' adlı eserleriyle uluslararası hukukun kurucularından sayılır.",
+  "konu": "Hukuk düşünürleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ülkesinde zulüm gören bir kişinin başka bir devletten koruma talep etmesine ne ad verilir?",
+  "secenekler": [
+   "Vatandaşlığa alınma",
+   "İltica (sığınma)",
+   "Sınır dışı etme",
+   "Suçluların iadesi"
+  ],
+  "dogru": 1,
+  "aciklama": "Sığınma hakkı 1951 Cenevre Mülteci Sözleşmesi ile uluslararası güvenceye kavuşmuştur.",
+  "konu": "Vatandaşlık"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ombudsman (kamu denetçiliği) kurumu ilk kez hangi ülkede kurulmuştur?",
+  "secenekler": [
+   "İngiltere",
+   "İsveç",
+   "Hollanda",
+   "Fransa"
+  ],
+  "dogru": 1,
+  "aciklama": "Ombudsman sözcüğü İsveççedir ve kurum 1809'da İsveç'te anayasal olarak kuruldu.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Latince 'in absentia' yargılama ne demektir?",
+  "secenekler": [
+   "Sanık yokken, gıyabında yargılama",
+   "Halka kapalı yargılama",
+   "Seri yargılama",
+   "Jürili yargılama"
+  ],
+  "dogru": 0,
+  "aciklama": "In absentia 'yokluğunda' anlamına gelir; sanık hazır bulunmadan yapılan yargılamayı anlatır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Haksız bir fiilin yol açtığı hiddet veya şiddetli elemin etkisiyle suç işleyen kişiye cezada indirim sağlayan durum hangisidir?",
+  "secenekler": [
+   "Zorunluluk hali",
+   "Meşru müdafaa",
+   "Etkin pişmanlık",
+   "Haksız tahrik"
+  ],
+  "dogru": 3,
+  "aciklama": "Haksız tahrik cezayı tamamen kaldırmaz, ancak indirim sebebidir.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hükümlünün cezasının bir kısmını iyi halli olarak geçirmesi üzerine cezaevinden şartlı olarak bırakılmasına ne denir?",
+  "secenekler": [
+   "Genel af",
+   "Koşullu salıverilme",
+   "Tahliye talebi",
+   "Beraat"
+  ],
+  "dogru": 1,
+  "aciklama": "Koşullu salıverilen hükümlü, denetim süresinde yeniden suç işlerse cezaevine geri dönebilir.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD'de gözaltına alınan kişiye 'susma hakkınız var' gibi haklarının okunması hangi ünlü davadan gelir?",
+  "secenekler": [
+   "Marbury - Madison",
+   "Gideon - Wainwright",
+   "Brown - Eğitim Kurulu",
+   "Miranda - Arizona"
+  ],
+  "dogru": 3,
+  "aciklama": "1966 tarihli Miranda kararından sonra polisin şüpheliye haklarını bildirmesi zorunlu hale geldi.",
+  "konu": "Ünlü davalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Şirketler arası uyuşmazlıklar gibi ticari davalara hangi mahkeme bakar?",
+  "secenekler": [
+   "İş mahkemesi",
+   "Asliye ticaret mahkemesi",
+   "Sulh hukuk mahkemesi",
+   "Vergi mahkemesi"
+  ],
+  "dogru": 1,
+  "aciklama": "Ticari davalar, ticaret hukukunda uzmanlaşmış asliye ticaret mahkemelerinde görülür.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Galileo Galilei, Dünya'nın Güneş etrafında döndüğünü savunduğu için hangi kurum tarafından yargılanmıştır?",
+  "secenekler": [
+   "Roma Engizisyonu",
+   "Floransa Meclisi",
+   "Venedik Senatosu",
+   "Paris Üniversitesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Galileo 1633'te Roma Engizisyonu tarafından yargılandı ve ömrünün sonuna kadar ev hapsinde kaldı.",
+  "konu": "Ünlü davalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1926 tarihli Türk Ceza Kanunu hangi ülkenin ceza kanunu örnek alınarak hazırlanmıştır?",
+  "secenekler": [
+   "İsviçre",
+   "Fransa",
+   "İtalya",
+   "Almanya"
+  ],
+  "dogru": 2,
+  "aciklama": "1926 Türk Ceza Kanunu, İtalyan Zanardelli Ceza Kanunu'ndan uyarlandı.",
+  "konu": "Türk hukuk tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de kadınlar milletvekili seçme ve seçilme hakkını hangi yıl kazanmıştır?",
+  "secenekler": [
+   "1923",
+   "1950",
+   "1934",
+   "1946"
+  ],
+  "dogru": 2,
+  "aciklama": "Kadınlar 1930'da yerel seçimlerde, 1934'te ise milletvekili seçimlerinde seçme ve seçilme hakkı kazandı.",
+  "konu": "Türk hukuk tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir ülkenin topraklarında doğan herkesin o ülkenin vatandaşı sayılması ilkesine Latince ne ad verilir?",
+  "secenekler": [
+   "Jus sanguinis",
+   "Jus cogens",
+   "Lex loci",
+   "Jus soli"
+  ],
+  "dogru": 3,
+  "aciklama": "Jus soli 'toprak hakkı' demektir; ABD ve Kanada gibi ülkeler doğum yerine dayalı vatandaşlık tanır.",
+  "konu": "Vatandaşlık"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kriminolojide Latince 'modus operandi' neyi ifade eder?",
+  "secenekler": [
+   "Failin suç işleme yöntemini",
+   "Mağdurun ifadesini",
+   "Suçun nedenini",
+   "Suçun işlendiği yeri"
+  ],
+  "dogru": 0,
+  "aciklama": "Modus operandi 'çalışma tarzı' demektir; dedektifler benzer suçları bu yöntem benzerliğinden ilişkilendirir.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Interpol'ün genel merkezi hangi şehirdedir?",
+  "secenekler": [
+   "Brüksel",
+   "Paris",
+   "Lyon",
+   "Cenevre"
+  ],
+  "dogru": 2,
+  "aciklama": "Uluslararası Kriminal Polis Teşkilatı Interpol'ün genel merkezi Fransa'nın Lyon kentindedir.",
+  "konu": "Uluslararası hukuk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Her yıl 10 Aralık'ın İnsan Hakları Günü olarak kutlanmasının nedeni nedir?",
+  "secenekler": [
+   "Avrupa İnsan Hakları Mahkemesi'nin bu tarihte açılması",
+   "Magna Carta'nın bu tarihte imzalanması",
+   "İnsan Hakları Evrensel Beyannamesi'nin bu tarihte kabul edilmesi",
+   "BM'nin bu tarihte kurulması"
+  ],
+  "dogru": 2,
+  "aciklama": "Beyanname 10 Aralık 1948'de kabul edildiği için bu gün İnsan Hakları Günü sayılır.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1839'da ilan edilen ve tebaanın can, mal ve namus güvenliğini taahhüt eden belge hangisidir?",
+  "secenekler": [
+   "Islahat Fermanı",
+   "Tanzimat Fermanı",
+   "Sened-i İttifak",
+   "Kanun-i Esasi"
+  ],
+  "dogru": 1,
+  "aciklama": "Gülhane Hatt-ı Hümayunu da denen Tanzimat Fermanı, Mustafa Reşit Paşa tarafından okundu.",
+  "konu": "Türk hukuk tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vatandaşın kamu kurumlarından bilgi ve belge talep etme hakkına ne ad verilir?",
+  "secenekler": [
+   "Bilgi edinme hakkı",
+   "Haberleşme hürriyeti",
+   "Hak arama hürriyeti",
+   "Dilekçe hakkı"
+  ],
+  "dogru": 0,
+  "aciklama": "Bilgi edinme hakkı, kamu yönetiminin şeffaflığını sağlamaya yönelik bir haktır.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Latince 'conditio sine qua non' ifadesi ne anlama gelir?",
+  "secenekler": [
+   "Geçersiz şart",
+   "Sonradan eklenen şart",
+   "Kendiliğinden doğan şart",
+   "Olmazsa olmaz şart"
+  ],
+  "dogru": 3,
+  "aciklama": "Conditio sine qua non, o olmadan sonucun gerçekleşemeyeceği zorunlu koşuldur.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuvvetler ayrılığı ilkesini savunduğu 'Kanunların Ruhu' adlı eserin yazarı kimdir?",
+  "secenekler": [
+   "Montesquieu",
+   "Hobbes",
+   "Voltaire",
+   "Rousseau"
+  ],
+  "dogru": 0,
+  "aciklama": "Montesquieu 1748'de yayımlanan eserinde yasama, yürütme ve yargının ayrılmasını savundu.",
+  "konu": "Hukuk düşünürleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye, yazılı kanunları esas alan hangi hukuk sistemine dahildir?",
+  "secenekler": [
+   "İskandinav örf hukuku",
+   "Anglo-Sakson (common law) hukuku",
+   "Sosyalist hukuk",
+   "Kıta Avrupası (Roma-Germen) hukuku"
+  ],
+  "dogru": 3,
+  "aciklama": "Türk hukuku, İsviçre, İtalya ve Almanya gibi ülkelerden alınan yazılı kanunlara dayanan Kıta Avrupası geleneğindedir.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Anayasa Mahkemesi, Cumhurbaşkanı ve bakanlar gibi üst düzey görevlileri görevleriyle ilgili suçlardan yargılarken hangi adı alır?",
+  "secenekler": [
+   "Divan-ı Hümayun",
+   "Yüce Divan",
+   "Uyuşmazlık Mahkemesi",
+   "Yargıtay Ceza Genel Kurulu"
+  ],
+  "dogru": 1,
+  "aciklama": "Anayasa Mahkemesi bu yargılamaları Yüce Divan sıfatıyla yapar.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir işi yaptırmak için kamu görevlisine çıkar sağlanması hangi suçtur?",
+  "secenekler": [
+   "Kaçakçılık",
+   "Hırsızlık",
+   "Zimmet",
+   "Rüşvet"
+  ],
+  "dogru": 3,
+  "aciklama": "Rüşvette kamu görevlisi, görevine ilişkin bir işi yapması veya yapmaması için haksız menfaat alır.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1863'te Konfederasyon topraklarındaki köleleri özgür ilan eden Özgürlük Bildirgesi'ni hangi ABD başkanı yayımlamıştır?",
+  "secenekler": [
+   "Thomas Jefferson",
+   "Abraham Lincoln",
+   "Ulysses S. Grant",
+   "George Washington"
+  ],
+  "dogru": 1,
+  "aciklama": "Abraham Lincoln, İç Savaş sırasında 1 Ocak 1863'te Özgürlük Bildirgesi'ni yayımladı.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hakimin, yargılama süresince şüpheli veya sanığın özgürlüğünü kararla kısıtlayıp cezaevine koymasına ne denir?",
+  "secenekler": [
+   "Gözaltı",
+   "Adli kontrol",
+   "Tutuklama",
+   "Hapis cezası"
+  ],
+  "dogru": 2,
+  "aciklama": "Tutuklama bir ceza değil, kaçma veya delil karartma şüphesine karşı alınan bir koruma tedbiridir.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Latince 'status quo' ifadesi ne anlama gelir?",
+  "secenekler": [
+   "Yasal statü",
+   "Hukuki kişilik",
+   "Mevcut durum",
+   "Sosyal sınıf"
+  ],
+  "dogru": 2,
+  "aciklama": "Status quo, var olan durumun korunmasını ifade etmek için kullanılır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Satın alınan maldaki, alıcının satın alırken bilmediği ve malın değerini azaltan kusura ne ad verilir?",
+  "secenekler": [
+   "Muvazaa",
+   "Gabin",
+   "Ayıp",
+   "Temerrüt"
+  ],
+  "dogru": 2,
+  "aciklama": "Ayıplı mal satılan alıcı; malın onarımını, değişimini veya bedel indirimini isteyebilir.",
+  "konu": "Medeni hukuk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1696'da İngiltere'de konulan ve birçok evin pencerelerinin tuğlayla örülmesine yol açan vergi hangisidir?",
+  "secenekler": [
+   "Pencere vergisi",
+   "Kapı vergisi",
+   "Çatı vergisi",
+   "Baca vergisi"
+  ],
+  "dogru": 0,
+  "aciklama": "Pencere sayısına göre alınan bu vergiden kaçınmak isteyenler pencerelerini kapattı; vergi 1851'de kaldırıldı.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mali sıkıntıdaki borçlunun iflastan kurtulmak için alacaklılarıyla vade veya indirim konusunda yaptığı, mahkemece onaylanan anlaşmaya ne denir?",
+  "secenekler": [
+   "Takas",
+   "Konkordato",
+   "Temlik",
+   "İflas"
+  ],
+  "dogru": 1,
+  "aciklama": "Konkordato, borçlunun faaliyetini sürdürerek borçlarını yeniden yapılandırmasına imkân tanır.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Marka, patent ve telif hakkı gibi konulardaki davalara hangi uzmanlık mahkemesi bakar?",
+  "secenekler": [
+   "Fikri ve sınai haklar mahkemesi",
+   "İdare mahkemesi",
+   "Tüketici mahkemesi",
+   "Asliye ticaret mahkemesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Fikri ve sınai haklar mahkemeleri, fikri mülkiyet uyuşmazlıklarına bakan ihtisas mahkemeleridir.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vatandaşlıkta 'jus sanguinis' ilkesi neye dayanır?",
+  "secenekler": [
+   "Soy bağına, yani anne veya babanın vatandaşlığına",
+   "Evlilik bağına",
+   "Ülkede yaşanan süreye",
+   "Doğulan ülkenin toprağına"
+  ],
+  "dogru": 0,
+  "aciklama": "Jus sanguinis 'kan hakkı' demektir; Türkiye dahil birçok ülke vatandaşlıkta esas olarak bu ilkeyi uygular.",
+  "konu": "Vatandaşlık"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Antik Atina'da yargılanan Sokrates hangi cezaya çarptırılmıştır?",
+  "secenekler": [
+   "Ağır para cezası",
+   "Sürgün",
+   "Hapis",
+   "Baldıran zehri içerek ölüm"
+  ],
+  "dogru": 3,
+  "aciklama": "Sokrates, gençleri yoldan çıkarmak ve tanrılara saygısızlıkla suçlanıp baldıran zehri içerek öldü.",
+  "konu": "Ünlü davalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hukukta 'doğal hukuk' karşısında, belirli bir zamanda yürürlükte olan yazılı kurallar bütününe ne denir?",
+  "secenekler": [
+   "Pozitif hukuk",
+   "Kanonik hukuk",
+   "Örf ve adet hukuku",
+   "İdeal hukuk"
+  ],
+  "dogru": 0,
+  "aciklama": "Pozitif hukuk, bir ülkede belli bir anda geçerli olan, devletçe konulmuş kurallardır.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir avukatın 'pro bono' iş yapması ne demektir?",
+  "secenekler": [
+   "Kamu yararına, ücretsiz çalışması",
+   "Yalnızca devlet adına çalışması",
+   "Davayı başka avukata devretmesi",
+   "Yüksek ücretle çalışması"
+  ],
+  "dogru": 0,
+  "aciklama": "Pro bono, Latince 'kamu iyiliği için' ifadesinin kısaltmasıdır ve ücretsiz hukuki yardımı anlatır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Doğu Roma İmparatoru Justinianus döneminde derlenen büyük Roma hukuku külliyatına ne ad verilir?",
+  "secenekler": [
+   "Oniki Levha Kanunları",
+   "Corpus Iuris Civilis",
+   "Lex Salica",
+   "Code civil"
+  ],
+  "dogru": 1,
+  "aciklama": "Corpus Iuris Civilis, 6. yüzyılda Justinianus'un emriyle Roma hukukunu derleyen dev bir eserdir.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kesinleşmiş bir davada sonradan ortaya çıkan önemli yeni delil nedeniyle davanın yeniden görülmesine ne denir?",
+  "secenekler": [
+   "İstinaf",
+   "Hakimin reddi",
+   "Yargılamanın yenilenmesi",
+   "Temyiz"
+  ],
+  "dogru": 2,
+  "aciklama": "Yargılamanın yenilenmesi, kesinleşmiş kararlara karşı kanunda sayılan sınırlı sebeplerle başvurulabilen olağanüstü bir yoldur.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yeni Zelanda 2017'de hangi doğal varlığa tüzel kişilik tanımıştır?",
+  "secenekler": [
+   "Cook Boğazı",
+   "Whanganui Nehri",
+   "Rotorua Gölü",
+   "Tasman Denizi"
+  ],
+  "dogru": 1,
+  "aciklama": "Maori halkının kutsal saydığı Whanganui Nehri, bir insan gibi haklara sahip tüzel kişi olarak tanındı.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avrupa İnsan Hakları Sözleşmesi hangi uluslararası örgüt bünyesinde hazırlanmıştır?",
+  "secenekler": [
+   "AGİT",
+   "NATO",
+   "Avrupa Konseyi",
+   "Avrupa Birliği"
+  ],
+  "dogru": 2,
+  "aciklama": "AİHS 1950'de Avrupa Konseyi bünyesinde imzalandı; Avrupa Birliği ile karıştırılmamalıdır.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Almanya'daki 'Sonntagsruhe' (Pazar sükûneti) kuralları neyi kısıtlar?",
+  "secenekler": [
+   "Pazar günleri yemek pişirmeyi",
+   "Pazar günleri araba kullanmayı",
+   "Pazar günleri ibadet etmeyi",
+   "Pazar günleri çim biçmek gibi gürültülü işleri"
+  ],
+  "dogru": 3,
+  "aciklama": "Almanya'da Pazar günleri dinlenme günü sayılır ve gürültülü işler ile çoğu mağazanın açık olması kısıtlanır.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Savcının soruşturma sonunda dava açmak için yeterli şüphe bulunmadığına karar vermesine ne denir?",
+  "secenekler": [
+   "Beraat kararı",
+   "Kovuşturmaya yer olmadığına dair karar",
+   "Düşme kararı",
+   "Mahkûmiyet kararı"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu karara takipsizlik de denir ve mağdur buna karşı sulh ceza hakimliğine itiraz edebilir.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir işletmenin mal ve hizmetlerini diğerlerinden ayırt etmeye yarayan, tescil ettirilebilen işarete ne denir?",
+  "secenekler": [
+   "Coğrafi işaret",
+   "Faydalı model",
+   "Patent",
+   "Marka"
+  ],
+  "dogru": 3,
+  "aciklama": "Marka; bir isim, logo veya şekil olabilir ve tescil edilerek korunur.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "ABD'de devlet okullarındaki ırk ayrımını anayasaya aykırı bulan 1954 tarihli dava hangisidir?",
+  "secenekler": [
+   "Brown - Eğitim Kurulu",
+   "Miranda - Arizona",
+   "Plessy - Ferguson",
+   "Marbury - Madison"
+  ],
+  "dogru": 0,
+  "aciklama": "Brown kararı, 'ayrı ama eşit' doktrinini kabul eden Plessy - Ferguson kararını eğitim alanında terk etti.",
+  "konu": "Ünlü davalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "ABD Yüksek Mahkemesi'nin kanunları anayasaya uygunluk yönünden denetleme yetkisini ilk kez ortaya koyduğu 1803 davası hangisidir?",
+  "secenekler": [
+   "Marbury - Madison",
+   "Brown - Eğitim Kurulu",
+   "Dred Scott - Sandford",
+   "Miranda - Arizona"
+  ],
+  "dogru": 0,
+  "aciklama": "Marbury - Madison kararı, yargısal denetim ilkesinin temeli kabul edilir.",
+  "konu": "Ünlü davalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Toplum Sözleşmesi' adlı ünlü eserin yazarı kimdir?",
+  "secenekler": [
+   "John Locke",
+   "Thomas Hobbes",
+   "Montesquieu",
+   "Jean-Jacques Rousseau"
+  ],
+  "dogru": 3,
+  "aciklama": "Rousseau 1762'de yayımladığı eserinde egemenliğin halkın genel iradesine dayandığını savundu.",
+  "konu": "Hukuk düşünürleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hukuk davasında davacının, dava konusu talebinden tamamen vazgeçmesine ne denir?",
+  "secenekler": [
+   "İkrar",
+   "Sulh",
+   "Kabul",
+   "Feragat"
+  ],
+  "dogru": 3,
+  "aciklama": "Feragat eden davacı aleyhine kesin hüküm doğar ve aynı davayı yeniden açamaz.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Anglo-Amerikan hukukunda 'stare decisis' ilkesi neyi ifade eder?",
+  "secenekler": [
+   "Kanunların yazılı olmasını",
+   "Hakimin tarafsız olmasını",
+   "Mahkemelerin önceki emsal kararlara bağlı olmasını",
+   "Davanın kesinleşmesini"
+  ],
+  "dogru": 2,
+  "aciklama": "Stare decisis 'karar verilene bağlı kal' demektir ve emsal sisteminin temelidir.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İsveç'te herkesin özel araziler dahil doğada serbestçe dolaşmasını ve kısa süreli kamp kurmasını sağlayan hakka ne ad verilir?",
+  "secenekler": [
+   "Fika",
+   "Hygge",
+   "Lagom",
+   "Allemansrätten (herkesin hakkı)"
+  ],
+  "dogru": 3,
+  "aciklama": "Allemansrätten, doğaya saygı göstermek şartıyla herkese doğaya erişim hakkı tanıyan bir İsveç geleneğidir.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de mahkemeler kararlarını kimin adına verir?",
+  "secenekler": [
+   "Türk Milleti adına",
+   "Adalet Bakanlığı adına",
+   "Meclis adına",
+   "Cumhurbaşkanı adına"
+  ],
+  "dogru": 0,
+  "aciklama": "Anayasaya göre yargı yetkisi Türk Milleti adına bağımsız mahkemelerce kullanılır.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Birleşik Krallık'ta 1986 tarihli bir yasa, hangi balığı 'şüpheli koşullarda elde bulundurmayı' suç olarak tanımlar?",
+  "secenekler": [
+   "Uskumru",
+   "Morina",
+   "Somon",
+   "Ringa"
+  ],
+  "dogru": 2,
+  "aciklama": "1986 tarihli Salmon Act, kaçak avlandığından şüphelenilen somonun ele geçirilmesini yasaklar.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hukuka aykırı yolla elde edilen bir delilden yola çıkılarak bulunan diğer delillerin de kullanılamayacağını anlatan öğreti hangisidir?",
+  "secenekler": [
+   "Kartopu etkisi",
+   "Zehirli ağacın meyvesi",
+   "Domino teorisi",
+   "Kara kutu ilkesi"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu öğreti, hukuka aykırı yöntemlerin dolaylı yoldan da sonuç doğurmasını engellemeyi amaçlar.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik Roma'da ailedeki herkes üzerinde çok geniş yetkiye sahip olan aile reisine ne denirdi?",
+  "secenekler": [
+   "Konsül",
+   "Praetor",
+   "Patricius",
+   "Pater familias"
+  ],
+  "dogru": 3,
+  "aciklama": "Roma hukukunda pater familias, ailesinin malvarlığı ve bireyleri üzerinde geniş bir hukuki otoriteye sahipti.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bilinen en eski yazılı kanun metni olarak kabul edilen Sümer kanunları hangisidir?",
+  "secenekler": [
+   "Ur-Nammu Kanunları",
+   "Drakon Kanunları",
+   "Manu Kanunları",
+   "Oniki Levha Kanunları"
+  ],
+  "dogru": 0,
+  "aciklama": "Ur kralı Ur-Nammu'ya atfedilen kanunlar MÖ 21. yüzyıla tarihlenir ve Hammurabi'den yaklaşık üç yüzyıl eskidir.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Japonya'da 2008'de yürürlüğe giren ve 'metabo yasası' olarak bilinen düzenleme kapsamında yetişkinlerin sağlık kontrolünde ne ölçülür?",
+  "secenekler": [
+   "Ayakkabı numarası",
+   "Göz numarası",
+   "Boy uzunluğu",
+   "Bel çevresi"
+  ],
+  "dogru": 3,
+  "aciklama": "Metabolik sendromla mücadele için 40-74 yaş arası kişilerin bel çevreleri yıllık kontrollerde ölçülür.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ticari faaliyette bulunan borçlunun borçlarını ödeyememesi üzerine tüm malvarlığının tasfiye edilerek alacaklılara paylaştırılmasına ne denir?",
+  "secenekler": [
+   "Temlik",
+   "İflas",
+   "Konkordato",
+   "Haciz"
+  ],
+  "dogru": 1,
+  "aciklama": "İflasta borçlunun tüm malvarlığı tasfiye edilir ve elde edilen para alacaklılar arasında paylaştırılır.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Latince 'summum ius, summa iniuria' sözü ne anlatır?",
+  "secenekler": [
+   "En yüksek mahkeme en adil olanıdır",
+   "Hukukun aşırı katı uygulanması en büyük haksızlığa yol açabilir",
+   "Hukuk herkese eşit uygulanmalıdır",
+   "Ceza suçla orantılı olmalıdır"
+  ],
+  "dogru": 1,
+  "aciklama": "Cicero'nun aktardığı bu söz, hakkaniyetten uzak katı hukuk uygulamasının adaletsizlik doğuracağını anlatır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İzlanda'da bebeklere konulmak istenen ad onaylı listede yoksa adın kabul edilmesine kim karar verir?",
+  "secenekler": [
+   "Parlamento",
+   "Adlar Komitesi",
+   "Kilise meclisi",
+   "Belediye başkanı"
+  ],
+  "dogru": 1,
+  "aciklama": "İzlanda Adlar Komitesi, yeni adların İzlanda dilbilgisine ve geleneklerine uygunluğunu değerlendirir.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Latince 'prima facie' ifadesi ne anlama gelir?",
+  "secenekler": [
+   "Herkese karşı",
+   "İlk bakışta",
+   "Son karar",
+   "Kesin delil"
+  ],
+  "dogru": 1,
+  "aciklama": "Prima facie delil, aksi ispat edilmedikçe ilk bakışta yeterli görülen delildir.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fransa'da kadınların tahta çıkmasını engellemek için dayanak gösterilen eski Frank kanunu hangisidir?",
+  "secenekler": [
+   "Napolyon Kanunu",
+   "Corpus Iuris Civilis",
+   "Salik Kanunu (Lex Salica)",
+   "Oniki Levha Kanunları"
+  ],
+  "dogru": 2,
+  "aciklama": "Salik Frankların kanunu, kadınların toprak mirasından dışlanması gerekçesiyle tahta veraset kuralına dönüştürüldü.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İnsan Hakları Evrensel Beyannamesi'ni hazırlayan komisyona başkanlık eden isim kimdir?",
+  "secenekler": [
+   "Eleanor Rathbone",
+   "Eleanor Roosevelt",
+   "Golda Meir",
+   "Eva Perón"
+  ],
+  "dogru": 1,
+  "aciklama": "ABD Başkanı Franklin Roosevelt'in eşi Eleanor Roosevelt, BM İnsan Hakları Komisyonu'nun başkanıydı.",
+  "konu": "Tarihî yasalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mecelle'yi hazırlayan heyete başkanlık eden ünlü devlet adamı ve hukukçu kimdir?",
+  "secenekler": [
+   "Mithat Paşa",
+   "Ziya Paşa",
+   "Mustafa Reşit Paşa",
+   "Ahmed Cevdet Paşa"
+  ],
+  "dogru": 3,
+  "aciklama": "Ahmed Cevdet Paşa başkanlığındaki Mecelle Cemiyeti kanunu kitaplar halinde hazırladı.",
+  "konu": "Türk hukuk tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fransa'da haksız yere casuslukla suçlanan Yahudi subay için Émile Zola'nın 'J'accuse' (Suçluyorum) makalesini yazdığı dava hangisidir?",
+  "secenekler": [
+   "Calas Davası",
+   "Panama Skandalı",
+   "Dreyfus Davası",
+   "Marie Antoinette Davası"
+  ],
+  "dogru": 2,
+  "aciklama": "Dreyfus Davası Fransa'yı bölen bir skandala dönüştü ve Alfred Dreyfus sonunda aklandı.",
+  "konu": "Ünlü davalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Latince 'caveat emptor' ilkesi ne anlama gelir?",
+  "secenekler": [
+   "Satıcı her zaman sorumludur",
+   "Fiyat pazarlık konusudur",
+   "Alıcı dikkat etsin",
+   "Borç ödenmelidir"
+  ],
+  "dogru": 2,
+  "aciklama": "Caveat emptor, satın alırken malın kusurlarını kontrol etme sorumluluğunun alıcıda olduğunu anlatır.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İşyerinde bir çalışana sistematik olarak uygulanan psikolojik baskı ve yıldırma davranışlarına ne ad verilir?",
+  "secenekler": [
+   "Mobbing",
+   "Grev",
+   "Fazla mesai",
+   "Lokavt"
+  ],
+  "dogru": 0,
+  "aciklama": "Mobbing (psikolojik taciz), çalışanı işten soğutmaya yönelik süreklilik gösteren davranışlardır.",
+  "konu": "Hukuk terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Latince 'ubi societas, ibi ius' sözü ne anlatır?",
+  "secenekler": [
+   "Kimse kendi davasında hakim olamaz",
+   "Toplum neredeyse hukuk da oradadır",
+   "Hukuk sert ama hukuktur",
+   "Halkın esenliği en yüce yasadır"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu söz, insan topluluklarının olduğu her yerde onları düzenleyen hukuk kurallarının da bulunduğunu vurgular.",
+  "konu": "Latince deyişler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türk Medeni Kanunu'na göre evlenme vaadiyle kurulan ilişkiye ne denir?",
+  "secenekler": [
+   "Nikâh",
+   "Nişanlanma",
+   "Kayın hısımlığı",
+   "Birlikte yaşama"
+  ],
+  "dogru": 1,
+  "aciklama": "Nişanlanma evlenme vaadiyle kurulur, ancak evlenmeye zorlamak için dava açılamaz.",
+  "konu": "Medeni hukuk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İzlanda'da 1989'a kadar yasak olan alkollü içki hangisidir?",
+  "secenekler": [
+   "Bira",
+   "Şarap",
+   "Votka",
+   "Viski"
+  ],
+  "dogru": 0,
+  "aciklama": "İzlanda'da bira yasağı 1 Mart 1989'da kalktı ve bu gün 'Bira Günü' olarak kutlanır.",
+  "konu": "Tuhaf yasalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Milletvekillerinin Meclis çalışmalarındaki oy ve sözlerinden dolayı sorumlu tutulamamasına ne denir?",
+  "secenekler": [
+   "Yasama dokunulmazlığı",
+   "Diplomatik dokunulmazlık",
+   "Yasama sorumsuzluğu",
+   "Kesin hüküm"
+  ],
+  "dogru": 2,
+  "aciklama": "Yasama sorumsuzluğu süreklidir; yasama dokunulmazlığı ise milletvekilinin tutuklanıp yargılanmasına karşı geçici bir korumadır.",
+  "konu": "Vatandaşlık"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir buluş için sahibine belirli bir süre kullanım tekeli sağlayan koruma belgesine ne denir?",
+  "secenekler": [
+   "Marka",
+   "Lisans sözleşmesi",
+   "Patent",
+   "Telif"
+  ],
+  "dogru": 2,
+  "aciklama": "Patent, buluş sahibine buluşunu başkalarının izinsiz kullanmasını engelleme hakkı verir.",
+  "konu": "Hukuk terimleri"
+ }
+]

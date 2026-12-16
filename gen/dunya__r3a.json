@@ -1,0 +1,2862 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Bayrağının ortasında yeşil bir sedir ağacı bulunan ülke hangisidir?",
+  "secenekler": [
+   "Ürdün",
+   "Kıbrıs",
+   "Lübnan",
+   "Suriye"
+  ],
+  "dogru": 2,
+  "aciklama": "Lübnan bayrağında, ülkenin simgesi olan Lübnan sediri yer alır.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Avusturya'nın resmi dili hangisidir?",
+  "secenekler": [
+   "Çekçe",
+   "İtalyanca",
+   "Almanca",
+   "Macarca"
+  ],
+  "dogru": 2,
+  "aciklama": "Avusturya'nın resmi dili Almancadır.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya Aborjinlerinin geleneksel uzun ve borumsu üflemeli çalgısı hangisidir?",
+  "secenekler": [
+   "Gayda",
+   "Pan flüt",
+   "Didgeridoo",
+   "Şakuhaçi"
+  ],
+  "dogru": 2,
+  "aciklama": "Didgeridoo, genellikle termitlerin içini oyduğu okaliptüs gövdesinden yapılır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rusça hangi alfabeyle yazılır?",
+  "secenekler": [
+   "Yunan",
+   "Kiril",
+   "Gürcü",
+   "Latin"
+  ],
+  "dogru": 1,
+  "aciklama": "Rusça Kiril alfabesiyle yazılır.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Güney Afrika'da 1948-1994 arasında uygulanan ırk ayrımcılığı politikasının adı nedir?",
+  "secenekler": [
+   "Gulag",
+   "Feodalizm",
+   "Apartheid",
+   "Kast sistemi"
+  ],
+  "dogru": 2,
+  "aciklama": "Apartheid, Afrikaans dilinde 'ayrılık' anlamına gelir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bayrağında yüzü olan bir güneş ('Mayıs Güneşi') bulunan ülke hangisidir?",
+  "secenekler": [
+   "Şili",
+   "Arjantin",
+   "Brezilya",
+   "Peru"
+  ],
+  "dogru": 1,
+  "aciklama": "Arjantin bayrağının ortasındaki beyaz şeritte Mayıs Güneşi (Sol de Mayo) yer alır.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kopenhag limanında, Andersen'in masalından esinlenen ünlü küçük heykel hangisidir?",
+  "secenekler": [
+   "Manneken Pis",
+   "Kurtarıcı İsa",
+   "Viking Savaşçısı",
+   "Küçük Deniz Kızı"
+  ],
+  "dogru": 3,
+  "aciklama": "Küçük Deniz Kızı heykeli 1913'ten beri Kopenhag'ın simgesidir.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vezüv Yanardağı'nın MS 79'daki patlamasıyla küller altında kalan antik Roma kenti hangisidir?",
+  "secenekler": [
+   "Ostia",
+   "Pompeii",
+   "Siracusa",
+   "Paestum"
+  ],
+  "dogru": 1,
+  "aciklama": "Pompeii'nin kazıları Roma günlük yaşamına dair eşsiz bilgiler sunar.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İrlanda'nın koruyucu azizine adanmış, yeşil giyilerek kutlanan bayram hangisidir?",
+  "secenekler": [
+   "Aziz George Günü",
+   "Aziz David Günü",
+   "Aziz Patrick Günü",
+   "Aziz Andreas Günü"
+  ],
+  "dogru": 2,
+  "aciklama": "Aziz Patrick Günü her yıl 17 Mart'ta İrlanda ve dünyanın birçok yerinde kutlanır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sihizm hangi bölgede doğmuştur?",
+  "secenekler": [
+   "Keşmir",
+   "Bengal",
+   "Pencap",
+   "Tibet"
+  ],
+  "dogru": 2,
+  "aciklama": "Sihizm 15. yüzyılda Guru Nanak tarafından Pencap'ta kuruldu.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Esvatini'nin 2018'e kadarki adı neydi?",
+  "secenekler": [
+   "Basutoland",
+   "Lesotho",
+   "Svaziland",
+   "Zululand"
+  ],
+  "dogru": 2,
+  "aciklama": "Kral III. Mswati 2018'de ülkenin adını Svazi dilindeki 'Esvatini' olarak değiştirdi.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Viyana'daki Habsburg hanedanının yazlık sarayı hangisidir?",
+  "secenekler": [
+   "Schönbrunn Sarayı",
+   "Sanssouci Sarayı",
+   "Hofburg Sarayı",
+   "Versay Sarayı"
+  ],
+  "dogru": 0,
+  "aciklama": "Schönbrunn, 1.441 odası ve bahçeleriyle UNESCO Dünya Mirası'dır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Küresel ısınmayı 2°C'nin altında tutmayı hedefleyen 2015 iklim anlaşması hangi şehirde kabul edildi?",
+  "secenekler": [
+   "Glasgow",
+   "Paris",
+   "Kyoto",
+   "Kopenhag"
+  ],
+  "dogru": 1,
+  "aciklama": "Paris Anlaşması Aralık 2015'te COP21'de kabul edildi.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Büyük Britanya adası üzerinde yer alan üç ülke hangileridir?",
+  "secenekler": [
+   "İngiltere, Galler, İrlanda",
+   "İngiltere, İskoçya, Galler",
+   "İskoçya, Galler, Kuzey İrlanda",
+   "İngiltere, İskoçya, Kuzey İrlanda"
+  ],
+  "dogru": 1,
+  "aciklama": "Kuzey İrlanda ise İrlanda adasında yer alır.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birleşik Krallık'ın Avrupa Birliği'nden ayrılma sürecine verilen ad nedir?",
+  "secenekler": [
+   "Euroexit",
+   "Britout",
+   "Grexit",
+   "Brexit"
+  ],
+  "dogru": 3,
+  "aciklama": "Brexit, 'Britain' ve 'exit' kelimelerinin birleşiminden oluşur.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Arapçadan gelişmiş, Latin alfabesiyle yazılan ve AB'nin resmi dilleri arasındaki tek Sami dili hangisidir?",
+  "secenekler": [
+   "İbranice",
+   "Aramice",
+   "Maltaca",
+   "Arapça"
+  ],
+  "dogru": 2,
+  "aciklama": "Maltaca, Arapça kökenli olup İtalyanca ve İngilizceden de etkilenmiş, Latin harfleriyle yazılan bir dildir.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yunanistan'da dev kaya sütunlarının tepesine kurulmuş manastırlarıyla ünlü bölge hangisidir?",
+  "secenekler": [
+   "Delfi",
+   "Mikene",
+   "Olimpia",
+   "Meteora"
+  ],
+  "dogru": 3,
+  "aciklama": "Meteora'nın Yunancada anlamı 'havada asılı'dır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanada'nın kuzeyi ve Grönland gibi Arktik bölgelerde yaşayan yerli halk hangisidir?",
+  "secenekler": [
+   "Samiler",
+   "Maoriler",
+   "Aynular",
+   "İnuitler"
+  ],
+  "dogru": 3,
+  "aciklama": "İnuitler binlerce yıldır Arktik koşullarına uyum sağlamış bir halktır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İskoç erkeklerinin geleneksel ekose eteğine ne ad verilir?",
+  "secenekler": [
+   "Kilt",
+   "Panço",
+   "Sarong",
+   "Lederhosen"
+  ],
+  "dogru": 0,
+  "aciklama": "Kilt, klanın tartan desenini taşıyan dizlere kadar uzanan geleneksel İskoç giysisidir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İskoç klanlarıyla özdeşleşmiş, kareli yünlü kumaş desenine ne ad verilir?",
+  "secenekler": [
+   "Pied-de-poule",
+   "Argyle",
+   "Paisley",
+   "Tartan"
+  ],
+  "dogru": 3,
+  "aciklama": "Her İskoç klanının kendine özgü bir tartan deseni vardır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "2016'da açıldığında dünyanın en uzun demiryolu tüneli olan İsviçre Alpleri'ndeki tünel hangisidir?",
+  "secenekler": [
+   "Manş Tüneli",
+   "Gotthard Temel Tüneli",
+   "Seikan Tüneli",
+   "Simplon Tüneli"
+  ],
+  "dogru": 1,
+  "aciklama": "Gotthard Temel Tüneli yaklaşık 57 km uzunluğundadır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kızılhaç hareketinin kurucusu kabul edilen ve ilk Nobel Barış Ödülü'nü alanlardan olan İsviçreli kimdir?",
+  "secenekler": [
+   "Jean-Jacques Rousseau",
+   "Henry Dunant",
+   "Alfred Nobel",
+   "Florence Nightingale"
+  ],
+  "dogru": 1,
+  "aciklama": "Henry Dunant, Solferino Savaşı'nda gördüklerinden etkilenerek Kızılhaç'ın kurulmasına öncülük etti.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Suudi Arabistan'ın para birimi nedir?",
+  "secenekler": [
+   "Dinar",
+   "Rupi",
+   "Riyal",
+   "Dirhem"
+  ],
+  "dogru": 2,
+  "aciklama": "Suudi Arabistan'ın resmi para birimi Suudi riyalidir.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kızılhaç amblemi, hangi ülkenin bayrağının renklerinin tersine çevrilmesiyle oluşturulmuştur?",
+  "secenekler": [
+   "İsviçre",
+   "Gürcistan",
+   "Danimarka",
+   "İngiltere"
+  ],
+  "dogru": 0,
+  "aciklama": "Kızılhaç, kurucusu Henry Dunant'ın ülkesi İsviçre'ye saygıyla onun bayrağının renk tersi olarak seçildi.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kırık seramikleri altın tozlu cilayla onaran Japon sanatı hangisidir?",
+  "secenekler": [
+   "Kirigami",
+   "Kintsugi",
+   "Raku",
+   "Ikebana"
+  ],
+  "dogru": 1,
+  "aciklama": "Kintsugi, kırığı saklamak yerine altınla vurgulayarak nesnenin geçmişini onurlandırır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Almanya'nın ulusal marşı olarak bugün 'Das Lied der Deutschen'in hangi kıtası söylenir?",
+  "secenekler": [
+   "İkinci kıtası",
+   "Birinci kıtası",
+   "Tüm kıtaları",
+   "Üçüncü kıtası"
+  ],
+  "dogru": 3,
+  "aciklama": "1991'den beri yalnızca 'birlik, hukuk ve özgürlük' diye başlayan üçüncü kıta resmi marştır.",
+  "konu": "ulusal marş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Meksika kökenli, doğum günlerinde çocukların sopayla kırdığı, içi şeker dolu figür hangisidir?",
+  "secenekler": [
+   "Maraka",
+   "Piñata",
+   "Sombrero",
+   "Taco"
+  ],
+  "dogru": 1,
+  "aciklama": "Piñata, gözleri bağlı çocukların sopayla vurarak kırdığı süslü kaptır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avrupa Birliği üyesi olmasına rağmen kendi para birimi kronu kullanmayı sürdüren, euroya geçmeme hakkı (opt-out) bulunan ülke hangisidir?",
+  "secenekler": [
+   "Danimarka",
+   "Finlandiya",
+   "Fransa",
+   "Belçika"
+  ],
+  "dogru": 0,
+  "aciklama": "Danimarka antlaşmalarla tanınan muafiyeti sayesinde Danimarka kronunu kullanmaya devam eder.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bayrağında hem Union Jack hem de Güney Haçı takımyıldızı bulunan iki ülke hangileridir?",
+  "secenekler": [
+   "Yeni Zelanda ve Güney Afrika",
+   "Avustralya ve Yeni Zelanda",
+   "Hindistan ve Avustralya",
+   "Kanada ve Avustralya"
+  ],
+  "dogru": 1,
+  "aciklama": "Avustralya ve Yeni Zelanda bayraklarında Union Jack ve Güney Haçı birlikte yer alır.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hırvatistan'da surlarıyla ünlü, 'Adriyatik'in İncisi' olarak bilinen şehir hangisidir?",
+  "secenekler": [
+   "Kotor",
+   "Dubrovnik",
+   "Zadar",
+   "Split"
+  ],
+  "dogru": 1,
+  "aciklama": "Dubrovnik'in tarihi surları bütün eski şehri çevreler.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Portekiz'in hüzünlü, UNESCO listesindeki geleneksel şarkı türü hangisidir?",
+  "secenekler": [
+   "Fado",
+   "Flamenko",
+   "Morna",
+   "Bossa nova"
+  ],
+  "dogru": 0,
+  "aciklama": "Fado, özlem ve hüzün duygusunu (saudade) anlatan Portekiz şarkı türüdür.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdakilerden hangisi Birleşmiş Milletler'in altı resmi dilinden biri değildir?",
+  "secenekler": [
+   "Almanca",
+   "Rusça",
+   "Arapça",
+   "Çince"
+  ],
+  "dogru": 0,
+  "aciklama": "BM'nin resmi dilleri Arapça, Çince, İngilizce, Fransızca, Rusça ve İspanyolcadır.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'¥' sembolü hangi iki ülkenin para birimi için kullanılır?",
+  "secenekler": [
+   "Japonya ve Çin",
+   "Güney Kore ve Japonya",
+   "Tayland ve Japonya",
+   "Çin ve Vietnam"
+  ],
+  "dogru": 0,
+  "aciklama": "Hem Japon yeni hem de Çin yuanı ¥ sembolüyle gösterilir.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kore'nin geleneksel kıyafeti hangisidir?",
+  "secenekler": [
+   "Hanbok",
+   "Kimono",
+   "Qipao",
+   "Sari"
+  ],
+  "dogru": 0,
+  "aciklama": "Hanbok, canlı renkleri ve sade çizgileriyle geleneksel Kore kıyafetidir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bugünkü Avrupa Birliği'nin temelini oluşturan Avrupa Ekonomik Topluluğu'nu kuran 1957 antlaşması hangisidir?",
+  "secenekler": [
+   "Roma Antlaşması",
+   "Maastricht Antlaşması",
+   "Nice Antlaşması",
+   "Lizbon Antlaşması"
+  ],
+  "dogru": 0,
+  "aciklama": "1957 Roma Antlaşması ile Avrupa Ekonomik Topluluğu kuruldu.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yeni Zelanda'nın yerli halkının dili olup resmi statüdeki dil hangisidir?",
+  "secenekler": [
+   "Tongaca",
+   "Hawaii dili",
+   "Maorice",
+   "Samoaca"
+  ],
+  "dogru": 2,
+  "aciklama": "Maorice (te reo Māori), 1987'den beri Yeni Zelanda'da resmi dildir.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mavi zemin üzerinde sarı bir İskandinav haçı bulunan bayrak hangi ülkenindir?",
+  "secenekler": [
+   "Finlandiya",
+   "İsveç",
+   "Danimarka",
+   "Norveç"
+  ],
+  "dogru": 1,
+  "aciklama": "İsveç bayrağı mavi zemin üzerinde sarı İskandinav haçından oluşur.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Güney Kore'nin para birimi nedir?",
+  "secenekler": [
+   "Yen",
+   "Won",
+   "Baht",
+   "Yuan"
+  ],
+  "dogru": 1,
+  "aciklama": "Güney Kore'nin resmi para birimi Güney Kore wonudur.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gösterişli kostümleri ve geniş şapkalarıyla bilinen, keman ve trompetli geleneksel Meksika müzik grubuna ne ad verilir?",
+  "secenekler": [
+   "Mariachi",
+   "Flamenko",
+   "Fado",
+   "Calypso"
+  ],
+  "dogru": 0,
+  "aciklama": "Mariachi müziği UNESCO'nun somut olmayan kültürel miras listesindedir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bayrağının ortasında 24 kollu mavi bir çark (Ashoka çakrası) bulunan ülke hangisidir?",
+  "secenekler": [
+   "Sri Lanka",
+   "Nepal",
+   "Pakistan",
+   "Hindistan"
+  ],
+  "dogru": 3,
+  "aciklama": "Hindistan bayrağının ortasında lacivert Ashoka çakrası yer alır.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD bayrağındaki 13 kırmızı-beyaz çizgi neyi temsil eder?",
+  "secenekler": [
+   "Bağımsızlık Bildirgesi'ndeki 13 maddeyi",
+   "Kuruluştaki 13 büyük şehri",
+   "Bağımsızlığını ilan eden ilk 13 koloniyi",
+   "İlk 13 başkanı"
+  ],
+  "dogru": 2,
+  "aciklama": "Çizgiler, Britanya'ya karşı bağımsızlık ilan eden 13 koloniyi simgeler.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Oktoberfest, adına rağmen genellikle hangi ayda başlar?",
+  "secenekler": [
+   "Ekim",
+   "Eylül",
+   "Kasım",
+   "Ağustos"
+  ],
+  "dogru": 1,
+  "aciklama": "Oktoberfest genellikle eylülün ikinci yarısında başlar ve ekimin ilk pazarına kadar sürer.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pasifik ülkesi Tuvalu'nun televizyonla çağrışım yapan ve ülkeye gelir sağlayan internet uzantısı hangisidir?",
+  "secenekler": [
+   ".tv",
+   ".tl",
+   ".tu",
+   ".to"
+  ],
+  "dogru": 0,
+  "aciklama": "Tuvalu, '.tv' alan adlarını kiralayarak önemli bir gelir elde eder.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "New York'taki, 1931'de tamamlanıp uzun yıllar dünyanın en yüksek binası olan gökdelen hangisidir?",
+  "secenekler": [
+   "Empire State Binası",
+   "Rockefeller Center",
+   "Dünya Ticaret Merkezi",
+   "Chrysler Binası"
+  ],
+  "dogru": 0,
+  "aciklama": "Empire State Binası 1970'lere kadar dünyanın en yüksek binası unvanını korudu.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fransa'nın ulusal bayramı 14 Temmuz hangi olayın yıldönümüdür?",
+  "secenekler": [
+   "Napolyon'un taç giymesi",
+   "Versay Antlaşması",
+   "Paris'in kurtuluşu",
+   "Bastille Hapishanesi'nin alınması"
+  ],
+  "dogru": 3,
+  "aciklama": "14 Temmuz 1789'da Bastille'in halk tarafından ele geçirilmesi Fransız Devrimi'nin simgesidir.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Brüksel'in simgelerinden olan küçük çeşme heykeli 'Manneken Pis' neyi tasvir eder?",
+  "secenekler": [
+   "Kılıçlı bir şövalyeyi",
+   "Çeşmeye işeyen küçük bir çocuğu",
+   "Bir deniz kızını",
+   "Bir aslanı"
+  ],
+  "dogru": 1,
+  "aciklama": "Manneken Pis'e özel günlerde yüzlerce farklı kostüm giydirilir.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya arması üzerinde kanguruyla birlikte yer alan kuş hangisidir?",
+  "secenekler": [
+   "Kivi",
+   "Kartal",
+   "Emu",
+   "Kakadu"
+  ],
+  "dogru": 2,
+  "aciklama": "Kanguru ve emu, geri geri yürüyemedikleri için 'ilerlemeyi' simgelediği söylenerek armaya seçilmiştir.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Londra'da Thames Nehri üzerindeki, iki kuleli ve açılabilir ünlü köprü hangisidir?",
+  "secenekler": [
+   "Tower Bridge",
+   "London Bridge",
+   "Westminster Köprüsü",
+   "Millennium Köprüsü"
+  ],
+  "dogru": 0,
+  "aciklama": "Tower Bridge, sık sık sade görünümlü London Bridge ile karıştırılır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kenya ve Tanzanya gibi Doğu Afrika ülkelerinde yaygın konuşulan dil hangisidir?",
+  "secenekler": [
+   "Zulu",
+   "Yoruba",
+   "Svahili",
+   "Amharca"
+  ],
+  "dogru": 2,
+  "aciklama": "Svahili, Doğu Afrika'nın ortak iletişim dili olarak milyonlarca kişi tarafından konuşulur.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güney Amerika'da resmi dili İngilizce olan ülke hangisidir?",
+  "secenekler": [
+   "Guyana",
+   "Surinam",
+   "Uruguay",
+   "Venezuela"
+  ],
+  "dogru": 0,
+  "aciklama": "Guyana eski bir Britanya sömürgesidir ve kıtada İngilizcenin resmi dil olduğu tek ülkedir.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tamamen Güney Afrika topraklarıyla çevrili bağımsız ülke hangisidir?",
+  "secenekler": [
+   "Esvatini",
+   "Namibya",
+   "Lesotho",
+   "Botsvana"
+  ],
+  "dogru": 2,
+  "aciklama": "Lesotho, dört bir yanı tek bir ülkeyle çevrili üç devletten biridir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Avustralya'nın yerli halklarına genel olarak ne ad verilir?",
+  "secenekler": [
+   "Papualılar",
+   "Maoriler",
+   "Polinezyalılar",
+   "Aborjinler"
+  ],
+  "dogru": 3,
+  "aciklama": "Aborjinler on binlerce yıldır Avustralya'da yaşayan yerli halklardır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "St. Louis'deki, ABD'nin batıya açılan kapısını simgeleyen paslanmaz çelik kemer hangisidir?",
+  "secenekler": [
+   "Delicate Arch",
+   "Gateway Arch",
+   "Marble Arch",
+   "Zafer Takı"
+  ],
+  "dogru": 1,
+  "aciklama": "192 metrelik Gateway Arch dünyanın en yüksek kemer anıtıdır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çekoslovakya'nın 1993'teki barışçıl ayrılışına verilen ad nedir?",
+  "secenekler": [
+   "Kadife Boşanma",
+   "Kadife Devrim",
+   "Turuncu Devrim",
+   "Karanfil Devrimi"
+  ],
+  "dogru": 0,
+  "aciklama": "Kadife Boşanma adı, 1989'daki Kadife Devrim'e gönderme yapar.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birleşik Krallık bayrağının yaygın adı nedir?",
+  "secenekler": [
+   "Union Jack",
+   "Old Glory",
+   "Dannebrog",
+   "Tricolore"
+  ],
+  "dogru": 0,
+  "aciklama": "Birleşik Krallık bayrağı Union Jack (Union Flag) olarak bilinir.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İngiliz hükümdarının Londra'daki resmi ikametgâhı olan saray hangisidir?",
+  "secenekler": [
+   "Hampton Court",
+   "Westminster Sarayı",
+   "Kensington Sarayı",
+   "Buckingham Sarayı"
+  ],
+  "dogru": 3,
+  "aciklama": "Buckingham Sarayı, nöbet değişimi töreniyle de ünlüdür.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Gana'nın sömürge dönemindeki adı neydi?",
+  "secenekler": [
+   "Altın Sahili",
+   "Biber Sahili",
+   "Fildişi Sahili",
+   "Köle Sahili"
+  ],
+  "dogru": 0,
+  "aciklama": "Gana 1957'de bağımsızlığını kazanan ilk Sahra altı Afrika ülkelerindendir; öncesinde Altın Sahili adını taşıyordu.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Süveyş Kanalı'nın yapımına öncülük eden Fransız diplomat kimdir?",
+  "secenekler": [
+   "Ferdinand de Lesseps",
+   "Gustave Eiffel",
+   "Charles de Gaulle",
+   "III. Napolyon"
+  ],
+  "dogru": 0,
+  "aciklama": "Ferdinand de Lesseps daha sonra Panama Kanalı'nın ilk girişimine de öncülük etti.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Schengen bölgesinin temel özelliği nedir?",
+  "secenekler": [
+   "Ortak vergi sistemi uygulanması",
+   "Ortak para birimi kullanılması",
+   "Üye ülkeler arasında iç sınır kontrollerinin kaldırılması",
+   "Ortak bir ordu kurulması"
+  ],
+  "dogru": 2,
+  "aciklama": "Schengen bölgesinde ülkeler arası seyahatte rutin pasaport kontrolü yapılmaz.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanada'da Fransızcanın tek resmi dil olduğu eyalet hangisidir?",
+  "secenekler": [
+   "Manitoba",
+   "Ontario",
+   "Quebec",
+   "New Brunswick"
+  ],
+  "dogru": 2,
+  "aciklama": "Quebec'te Fransızca eyaletin tek resmi dilidir.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Endonezya'nın eski sömürgeci gücü hangi ülkedir?",
+  "secenekler": [
+   "Portekiz",
+   "Fransa",
+   "Birleşik Krallık",
+   "Hollanda"
+  ],
+  "dogru": 3,
+  "aciklama": "Endonezya yaklaşık 350 yıl Hollanda Doğu Hint Adaları olarak yönetildi.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Büyük Elma' (Big Apple) lakaplı şehir hangisidir?",
+  "secenekler": [
+   "New York",
+   "Boston",
+   "Chicago",
+   "Los Angeles"
+  ],
+  "dogru": 0,
+  "aciklama": "New York'a 'The Big Apple' lakabı 20. yüzyılın başlarında verilmiştir.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdakilerden hangisi Latinceden türeyen Roman dillerinden biri değildir?",
+  "secenekler": [
+   "Katalanca",
+   "Portekizce",
+   "Arnavutça",
+   "Rumence"
+  ],
+  "dogru": 2,
+  "aciklama": "Arnavutça, Hint-Avrupa ailesinin kendi başına bir koludur; diğerleri Roman dilleridir.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1991'de dağılan Sovyetler Birliği'nden kaç bağımsız devlet ortaya çıktı?",
+  "secenekler": [
+   "12",
+   "10",
+   "20",
+   "15"
+  ],
+  "dogru": 3,
+  "aciklama": "SSCB'yi oluşturan 15 cumhuriyetin tamamı bağımsız devlet oldu.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "NATO antlaşmasının 'üyelerden birine yapılan saldırı hepsine yapılmış sayılır' ilkesini içeren maddesi hangisidir?",
+  "secenekler": [
+   "5. madde",
+   "1. madde",
+   "10. madde",
+   "51. madde"
+  ],
+  "dogru": 0,
+  "aciklama": "5. madde ortak savunma ilkesini düzenler ve ilk kez 11 Eylül saldırılarından sonra işletildi.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Manş Denizi'nin altından İngiltere ile Fransa'yı bağlayan demiryolu tüneli hangisidir?",
+  "secenekler": [
+   "Seikan Tüneli",
+   "Simplon Tüneli",
+   "Manş Tüneli",
+   "Gotthard Tüneli"
+  ],
+  "dogru": 2,
+  "aciklama": "1994'te açılan Manş Tüneli'nin önemli bir kısmı deniz tabanının altındadır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Soldan sağa mavi, beyaz ve kırmızı dikey şeritlerden oluşan bayrak hangi ülkenindir?",
+  "secenekler": [
+   "İtalya",
+   "Hollanda",
+   "Fransa",
+   "Rusya"
+  ],
+  "dogru": 2,
+  "aciklama": "Fransa'nın üç renkli bayrağı (Tricolore) mavi, beyaz ve kırmızı dikey şeritlerden oluşur.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vatikan'daki Aziz Petrus Bazilikası'nın kubbesini tasarlayan sanatçı kimdir?",
+  "secenekler": [
+   "Michelangelo",
+   "Bernini",
+   "Leonardo da Vinci",
+   "Raffaello"
+  ],
+  "dogru": 0,
+  "aciklama": "Kubbe Michelangelo'nun tasarımıdır ve ölümünden sonra tamamlanmıştır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnternet alan adı uzantısı '.de' olan ülke hangisidir?",
+  "secenekler": [
+   "Danimarka",
+   "Almanya",
+   "Hollanda",
+   "İspanya"
+  ],
+  "dogru": 1,
+  "aciklama": "'.de', Almanca 'Deutschland' adından gelir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Zimbabve'nin bağımsızlık öncesi adı neydi?",
+  "secenekler": [
+   "Bechuanaland",
+   "Zaire",
+   "Nyasaland",
+   "Rodezya"
+  ],
+  "dogru": 3,
+  "aciklama": "Rodezya adı İngiliz sömürgeci Cecil Rhodes'tan geliyordu.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hindistan'da şiddetsiz direniş ilkesiyle bağımsızlık mücadelesine önderlik eden kişi kimdir?",
+  "secenekler": [
+   "Muhammed Ali Cinnah",
+   "Cevahirlal Nehru",
+   "Mahatma Gandhi",
+   "Indira Gandhi"
+  ],
+  "dogru": 2,
+  "aciklama": "Gandhi'nin şiddetsizlik (ahimsa) felsefesi dünyadaki birçok sivil hak hareketini etkiledi.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Singapur'da üç kule ve tepedeki gemi biçimli platformuyla ünlü otel hangisidir?",
+  "secenekler": [
+   "Marina Bay Sands",
+   "Raffles Oteli",
+   "Burj al Arab",
+   "Petronas Kuleleri"
+  ],
+  "dogru": 0,
+  "aciklama": "Marina Bay Sands'in tepesindeki platformda sonsuzluk havuzu bulunur.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'de kasımın dördüncü perşembesi kutlanan, hindi yemeğiyle özdeşleşmiş bayram hangisidir?",
+  "secenekler": [
+   "İşçi Bayramı",
+   "Bağımsızlık Günü",
+   "Şükran Günü",
+   "Anma Günü"
+  ],
+  "dogru": 2,
+  "aciklama": "Şükran Günü (Thanksgiving) aile sofralarında hindi yenerek kutlanır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Avrupa Birliği üyesi olmadığı halde euroyu resmi para birimi olarak kullanan ülke hangisidir?",
+  "secenekler": [
+   "Vatikan",
+   "Danimarka",
+   "İsveç",
+   "Macaristan"
+  ],
+  "dogru": 0,
+  "aciklama": "Vatikan AB üyesi değildir ancak bir anlaşmayla euroyu kullanır ve kendi euro madeni paralarını basar.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bayrağında kırmızı bir ejderha bulunan Birleşik Krallık ülkesi hangisidir?",
+  "secenekler": [
+   "Kuzey İrlanda",
+   "İngiltere",
+   "İskoçya",
+   "Galler"
+  ],
+  "dogru": 3,
+  "aciklama": "Galler bayrağı yeşil-beyaz zemin üzerinde kırmızı ejderhayı (Y Ddraig Goch) taşır.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Endonezya'nın Bali Adası'nda baskın olan din hangisidir?",
+  "secenekler": [
+   "Hinduizm",
+   "Hristiyanlık",
+   "Budizm",
+   "İslam"
+  ],
+  "dogru": 0,
+  "aciklama": "Müslüman çoğunluklu Endonezya'da Bali nüfusunun büyük kısmı Hindudur.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "IMF ve Dünya Bankası'nın kurulmasını sağlayan 1944 konferansı hangisidir?",
+  "secenekler": [
+   "Potsdam",
+   "Versay",
+   "Yalta",
+   "Bretton Woods"
+  ],
+  "dogru": 3,
+  "aciklama": "ABD'nin New Hampshire eyaletindeki Bretton Woods'ta yapılan konferans savaş sonrası para düzenini belirledi.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bordo ve beyaz renkli, iki rengi dokuz dişli tırtıklı bir çizgiyle ayrılan bayrak hangi Körfez ülkesinindir?",
+  "secenekler": [
+   "Katar",
+   "Bahreyn",
+   "Umman",
+   "Birleşik Arap Emirlikleri"
+  ],
+  "dogru": 0,
+  "aciklama": "Katar bayrağı beyaz ve bordo bölümleri ayıran dokuz dişli çizgisiyle tanınır.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kudüs'teki altın kubbeli ünlü İslami yapı hangisidir?",
+  "secenekler": [
+   "Emevi Camii",
+   "Ezher Camii",
+   "Kubbet-üs Sahra",
+   "Kutubiye Camii"
+  ],
+  "dogru": 2,
+  "aciklama": "7. yüzyılın sonunda inşa edilen Kubbet-üs Sahra, en eski İslami anıtlardandır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Neuschwanstein Şatosu'nu yaptıran Bavyera kralı kimdir?",
+  "secenekler": [
+   "I. Maximilian",
+   "II. Ludwig",
+   "Büyük Friedrich",
+   "II. Wilhelm"
+  ],
+  "dogru": 1,
+  "aciklama": "'Masal Kralı' II. Ludwig şatonun tamamlandığını göremeden 1886'da öldü.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1993'te barışçıl biçimde Çekya ve Slovakya olarak ikiye ayrılan ülke hangisidir?",
+  "secenekler": [
+   "Çekoslovakya",
+   "Sovyetler Birliği",
+   "Yugoslavya",
+   "Avusturya-Macaristan"
+  ],
+  "dogru": 0,
+  "aciklama": "Çekoslovakya 1 Ocak 1993'te iki bağımsız devlete ayrıldı.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İspanya'nın Santiago de Compostela kentine giden ünlü hac yolunun adı nedir?",
+  "secenekler": [
+   "Via Francigena",
+   "Via Appia",
+   "Camino de Santiago",
+   "İpek Yolu"
+  ],
+  "dogru": 2,
+  "aciklama": "Camino de Santiago, Aziz Yakup'un mezarına giden ortaçağ hac yoludur.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Louvre Müzesi'nin girişindeki cam piramidin mimarı kimdir?",
+  "secenekler": [
+   "Renzo Piano",
+   "I. M. Pei",
+   "Frank Gehry",
+   "Zaha Hadid"
+  ],
+  "dogru": 1,
+  "aciklama": "Çin asıllı Amerikalı mimar I. M. Pei'nin piramidi 1989'da açıldı.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İtalyan folklorunda 6 Ocak gecesi çocuklara hediye getirdiğine inanılan, süpürgeli yaşlı kadın figürü kimdir?",
+  "secenekler": [
+   "Sinterklaas",
+   "Krampus",
+   "Babuşka",
+   "Befana"
+  ],
+  "dogru": 3,
+  "aciklama": "Befana, Epifani arifesinde iyi çocuklara şeker, yaramazlara kömür bırakır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İsrail'in resmi dili hangisidir?",
+  "secenekler": [
+   "Ladino",
+   "Aramice",
+   "İbranice",
+   "Yidiş"
+  ],
+  "dogru": 2,
+  "aciklama": "İsrail'in resmi dili İbranicedir; 19. yüzyıl sonunda günlük dil olarak yeniden canlandırılmıştır.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1977-2011 arasında hiçbir sembol içermeyen düz yeşil bir bayrak kullanan ülke hangisidir?",
+  "secenekler": [
+   "Libya",
+   "Suudi Arabistan",
+   "Cezayir",
+   "Pakistan"
+  ],
+  "dogru": 0,
+  "aciklama": "Kaddafi döneminde Libya'nın bayrağı tamamen yeşildi; 2011'de eski bayrağa dönüldü.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya'nın geleneksel çiçek düzenleme sanatı hangisidir?",
+  "secenekler": [
+   "Origami",
+   "Ikebana",
+   "Bonsai",
+   "Haiku"
+  ],
+  "dogru": 1,
+  "aciklama": "Ikebana, çiçek ve dalları belirli estetik kurallarla düzenleme sanatıdır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "NATO'nun karargâhı hangi şehirdedir?",
+  "secenekler": [
+   "Paris",
+   "Londra",
+   "Brüksel",
+   "Washington"
+  ],
+  "dogru": 2,
+  "aciklama": "NATO karargâhı 1967'den beri Brüksel'dedir.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyada 'büyük dükalık' unvanını taşıyan tek egemen devlet hangisidir?",
+  "secenekler": [
+   "Lihtenştayn",
+   "Lüksemburg",
+   "Monako",
+   "Andorra"
+  ],
+  "dogru": 1,
+  "aciklama": "Lüksemburg, bir büyük dük tarafından yönetilen dünyadaki tek ülkedir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birleşik Arap Emirlikleri'nin para birimi nedir?",
+  "secenekler": [
+   "Riyal",
+   "Dinar",
+   "Lira",
+   "Dirhem"
+  ],
+  "dogru": 3,
+  "aciklama": "BAE'de resmi para birimi olarak BAE dirhemi kullanılır.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2004'te tamamlandığında dünyanın en yüksek binası olan Tayvan'daki gökdelen hangisidir?",
+  "secenekler": [
+   "Burç Halife",
+   "Taipei 101",
+   "Shanghai Tower",
+   "Petronas Kuleleri"
+  ],
+  "dogru": 1,
+  "aciklama": "Taipei 101, 2010'da Burç Halife açılana kadar bu unvanı korudu.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fransa'da parfüm üretiminin dünya merkezi olarak bilinen şehir hangisidir?",
+  "secenekler": [
+   "Lyon",
+   "Grasse",
+   "Bordeaux",
+   "Lille"
+  ],
+  "dogru": 1,
+  "aciklama": "Grasse'ın parfüm yapım bilgisi UNESCO'nun somut olmayan miras listesindedir.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Granada'daki ünlü Endülüs dönemi saray-kale kompleksi hangisidir?",
+  "secenekler": [
+   "Alcázar",
+   "Kurtuba Ulu Camii",
+   "El Escorial",
+   "Elhamra (Alhambra)"
+  ],
+  "dogru": 3,
+  "aciklama": "Elhamra, Nasrî hanedanının İslam mimarisinin başyapıtıdır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hollanda'da 5 Aralık akşamı kutlanan ve Noel Baba figürünün kökenlerinden sayılan geleneğin kahramanı kimdir?",
+  "secenekler": [
+   "Krampus",
+   "Sinterklaas",
+   "Befana",
+   "Ded Moroz"
+  ],
+  "dogru": 1,
+  "aciklama": "Santa Claus adı, Hollandalı göçmenlerin Sinterklaas geleneğinden türemiştir.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vietnamca günümüzde hangi alfabeyle yazılır?",
+  "secenekler": [
+   "Çin karakterleri",
+   "Khmer alfabesi",
+   "Kiril alfabesi",
+   "Aksan işaretli Latin alfabesi"
+  ],
+  "dogru": 3,
+  "aciklama": "Vietnamca, 'chữ Quốc ngữ' denen aksan işaretli Latin alfabesiyle yazılır.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ekvador 2000 yılında kendi para birimi sucre yerine hangi para birimini resmi olarak benimsemiştir?",
+  "secenekler": [
+   "Peso",
+   "Sol",
+   "ABD doları",
+   "Euro"
+  ],
+  "dogru": 2,
+  "aciklama": "Ekvador 2000'de dolarizasyona giderek ABD dolarını resmi para birimi yaptı.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birleşik Krallık Avrupa Birliği'nden resmen hangi yıl ayrılmıştır?",
+  "secenekler": [
+   "2016",
+   "2019",
+   "2021",
+   "2020"
+  ],
+  "dogru": 3,
+  "aciklama": "Birleşik Krallık 2016 referandumunun ardından 31 Ocak 2020'de AB'den ayrıldı.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Japonya'da şubat başında 'Oni wa soto!' diye bağırılarak kötü ruhları kovmak için kavrulmuş soya fasulyesi atılan gelenek hangisidir?",
+  "secenekler": [
+   "Setsubun",
+   "Shichi-Go-San",
+   "Tanabata",
+   "Obon"
+  ],
+  "dogru": 0,
+  "aciklama": "Setsubun, ilkbaharın başlangıcını kötü ruhları fasulyeyle kovarak karşılar.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Floransa Katedrali'nin ünlü kubbesini inşa eden mimar kimdir?",
+  "secenekler": [
+   "Donato Bramante",
+   "Filippo Brunelleschi",
+   "Leonardo da Vinci",
+   "Michelangelo"
+  ],
+  "dogru": 1,
+  "aciklama": "Brunelleschi'nin kubbesi 1436'da tamamlandı ve Rönesans mühendisliğinin simgesi oldu.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Birleşmiş Milletler bayrağının ortasında, iki zeytin dalı arasında ne bulunur?",
+  "secenekler": [
+   "Kuzey Kutbu merkezli dünya haritası",
+   "Bir güvercin",
+   "Bir terazi",
+   "Bir meşale"
+  ],
+  "dogru": 0,
+  "aciklama": "BM amblemi, zeytin dallarıyla çevrili, Kuzey Kutbu merkezli bir dünya haritasıdır.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Venedik Karnavalı en çok hangi unsuruyla ünlüdür?",
+  "secenekler": [
+   "Gösterişli maskeler",
+   "Domates savaşı",
+   "Boğa koşuları",
+   "Dev heykel yakma"
+  ],
+  "dogru": 0,
+  "aciklama": "Venedik Karnavalı'nda katılımcılar özenle süslenmiş maskeler ve kostümler giyer.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uluslararası Olimpiyat Komitesi'nin merkezi hangi şehirdedir?",
+  "secenekler": [
+   "Paris",
+   "Cenevre",
+   "Atina",
+   "Lozan"
+  ],
+  "dogru": 3,
+  "aciklama": "IOC 1915'ten beri İsviçre'nin Lozan kentinde bulunur.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kuzey Amerika'da Fransızcanın ağırlıklı olarak konuşulduğu en büyük şehir hangisidir?",
+  "secenekler": [
+   "New Orleans",
+   "Montreal",
+   "Quebec City",
+   "Ottawa"
+  ],
+  "dogru": 1,
+  "aciklama": "Montreal, Quebec eyaletinin en büyük şehri ve dünyanın en büyük Fransızca konuşulan şehirlerinden biridir.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arjantin, Uruguay ve Paraguay'da su kabağından bir kapta metal pipetle içilen geleneksel bitki çayı hangisidir?",
+  "secenekler": [
+   "Mate",
+   "Chai",
+   "Rooibos",
+   "Matcha"
+  ],
+  "dogru": 0,
+  "aciklama": "Mate, 'bombilla' denen metal pipetle paylaşılarak içilir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Londra'daki St Paul Katedrali'ni tasarlayan mimar kimdir?",
+  "secenekler": [
+   "Norman Foster",
+   "Christopher Wren",
+   "John Nash",
+   "Inigo Jones"
+  ],
+  "dogru": 1,
+  "aciklama": "Christopher Wren, 1666 Büyük Londra Yangını'ndan sonra katedrali yeniden tasarladı.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Demokratik Kongo Cumhuriyeti 1971-1997 arasında hangi adı taşıyordu?",
+  "secenekler": [
+   "Biafra",
+   "Dahomey",
+   "Rodezya",
+   "Zaire"
+  ],
+  "dogru": 3,
+  "aciklama": "Ülke Mobutu döneminde Zaire adını taşıdı.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Abu Dabi'deki dev beyaz mermer cami hangisidir?",
+  "secenekler": [
+   "Kutubiye Camii",
+   "Emevi Camii",
+   "II. Hasan Camii",
+   "Şeyh Zayed Camii"
+  ],
+  "dogru": 3,
+  "aciklama": "Şeyh Zayed Camii 2007'de ibadete açıldı.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yidiş temelde hangi dilden gelişmiştir?",
+  "secenekler": [
+   "Rusça",
+   "İbranice",
+   "Almanca",
+   "Lehçe"
+  ],
+  "dogru": 2,
+  "aciklama": "Yidiş, Aşkenaz Yahudilerinin Orta Çağ Almancasından gelişen ve İbrani alfabesiyle yazılan dilidir.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fransa'yı kişileştiren, özgürlüğü simgeleyen kadın figürü hangisidir?",
+  "secenekler": [
+   "Helvetia",
+   "Germania",
+   "Britannia",
+   "Marianne"
+  ],
+  "dogru": 3,
+  "aciklama": "Marianne'ın büstleri Fransız belediye binalarında bulunur ve pullarda yer alır.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vietnam'ın para birimi nedir?",
+  "secenekler": [
+   "Dong",
+   "Kip",
+   "Kyat",
+   "Riel"
+  ],
+  "dogru": 0,
+  "aciklama": "Vietnam'ın resmi para birimi Vietnam dongudur.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Adı İspanyolcada 'melekler' anlamına gelen ABD şehri hangisidir?",
+  "secenekler": [
+   "San Francisco",
+   "San Diego",
+   "Los Angeles",
+   "Las Vegas"
+  ],
+  "dogru": 2,
+  "aciklama": "Los Angeles, 'Los Ángeles' yani 'melekler' demektir.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yeni Zelanda'nın simgesi olan ve Yeni Zelandalılara lakap olarak da verilen uçamayan kuş hangisidir?",
+  "secenekler": [
+   "Deve kuşu",
+   "Emu",
+   "Penguen",
+   "Kivi"
+  ],
+  "dogru": 3,
+  "aciklama": "Kivi, Yeni Zelanda'ya özgü gececi ve uçamayan bir kuştur.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya'ya özgü, doğa ruhlarına (kami) dayanan geleneksel din hangisidir?",
+  "secenekler": [
+   "Taoizm",
+   "Jainizm",
+   "Şintoizm",
+   "Konfüçyüsçülük"
+  ],
+  "dogru": 2,
+  "aciklama": "Şintoizm'de dağlar, ağaçlar ve atalar gibi pek çok varlıkta kami bulunduğuna inanılır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çin zodyakında (burçlarında) kaç hayvan vardır?",
+  "secenekler": [
+   "10",
+   "12",
+   "9",
+   "8"
+  ],
+  "dogru": 1,
+  "aciklama": "Çin zodyakı, her yıla bir hayvanın karşılık geldiği 12 yıllık bir döngüdür.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Floransa'da Arno Nehri üzerindeki, üzerinde kuyumcu dükkânları bulunan köprü hangisidir?",
+  "secenekler": [
+   "Ponte Vecchio",
+   "Charles Köprüsü",
+   "Rialto Köprüsü",
+   "Sant'Angelo Köprüsü"
+  ],
+  "dogru": 0,
+  "aciklama": "Ponte Vecchio, II. Dünya Savaşı'nda Floransa'da yıkılmayan tek köprüdür.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Münih'te her yıl düzenlenen dünyaca ünlü bira festivali hangisidir?",
+  "secenekler": [
+   "Fasching",
+   "Karneval",
+   "Walpurgis",
+   "Oktoberfest"
+  ],
+  "dogru": 3,
+  "aciklama": "Oktoberfest, 1810'daki bir kraliyet düğününden doğan Bavyera halk festivalidir.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japon Şinto tapınaklarının girişindeki geleneksel kapıya ne ad verilir?",
+  "secenekler": [
+   "Ryokan",
+   "Stupa",
+   "Torii",
+   "Pagoda"
+  ],
+  "dogru": 2,
+  "aciklama": "Torii, sıradan dünyadan kutsal alana geçişi simgeler.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kolombiya adını hangi kâşiften alır?",
+  "secenekler": [
+   "Ferdinand Macellan",
+   "Vasco da Gama",
+   "Amerigo Vespucci",
+   "Kristof Kolomb"
+  ],
+  "dogru": 3,
+  "aciklama": "Kolombiya, Kristof Kolomb'un onuruna adlandırılmıştır.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kore kökenli, tekme teknikleriyle öne çıkan dövüş sanatı hangisidir?",
+  "secenekler": [
+   "Taekwondo",
+   "Kendo",
+   "Judo",
+   "Karate"
+  ],
+  "dogru": 0,
+  "aciklama": "Taekwondo Kore'nin ulusal dövüş sanatıdır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İngiltere'nin (England) ulusal çiçeği hangisidir?",
+  "secenekler": [
+   "Devedikeni",
+   "Lale",
+   "Gül",
+   "Nergis"
+  ],
+  "dogru": 2,
+  "aciklama": "Tudor gülü, Güller Savaşı'nın ardından İngiltere'nin simgesi olmuştur.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Macarca hangi dil ailesine mensuptur?",
+  "secenekler": [
+   "Germen dilleri",
+   "Slav dilleri",
+   "Roman dilleri",
+   "Ural (Fin-Ugor) dilleri"
+  ],
+  "dogru": 3,
+  "aciklama": "Macarca, Fince ve Estonca ile birlikte Ural dil ailesindendir.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arjantin'in adı hangi değerli madenle ilişkilidir?",
+  "secenekler": [
+   "Altın",
+   "Bakır",
+   "Gümüş",
+   "Zümrüt"
+  ],
+  "dogru": 2,
+  "aciklama": "Arjantin adı Latince gümüş anlamındaki 'argentum'dan gelir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kudüs'te Yahudilerin dua ettiği, eski tapınaktan kalan duvara ne ad verilir?",
+  "secenekler": [
+   "Ağlama Duvarı",
+   "Berlin Duvarı",
+   "Servius Surları",
+   "Hadrian Duvarı"
+  ],
+  "dogru": 0,
+  "aciklama": "Batı Duvarı olarak da bilinen Ağlama Duvarı, Yahudilik için en kutsal mekânlardandır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kore alfabesi Hangul'u 15. yüzyılda oluşturtan hükümdar kimdir?",
+  "secenekler": [
+   "Kral Jeongjo",
+   "Kral Taejo",
+   "Kral Gojong",
+   "Kral Sejong"
+  ],
+  "dogru": 3,
+  "aciklama": "Hangul, Joseon Kralı Büyük Sejong döneminde 1443'te oluşturulmuştur.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Polonya'nın para birimi nedir?",
+  "secenekler": [
+   "Forint",
+   "Leu",
+   "Kron",
+   "Zloti"
+  ],
+  "dogru": 3,
+  "aciklama": "Polonya AB üyesi olsa da euroya geçmemiştir ve zloti kullanır.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kahire'deki, dünyanın en eski üniversitelerinden birine ev sahipliği yapan cami-medrese hangisidir?",
+  "secenekler": [
+   "Ezher",
+   "Emevi",
+   "Karaviyyin",
+   "Kutubiye"
+  ],
+  "dogru": 0,
+  "aciklama": "Ezher 10. yüzyılda Fatımîler tarafından kuruldu.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avrupa İnsan Hakları Mahkemesi hangi şehirdedir?",
+  "secenekler": [
+   "Lüksemburg",
+   "Strazburg",
+   "Lahey",
+   "Brüksel"
+  ],
+  "dogru": 1,
+  "aciklama": "Avrupa Konseyi'ne bağlı Avrupa İnsan Hakları Mahkemesi Strazburg'dadır.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya'nın geleneksel kıyafeti hangisidir?",
+  "secenekler": [
+   "Sari",
+   "Kimono",
+   "Hanbok",
+   "Ao dai"
+  ],
+  "dogru": 1,
+  "aciklama": "Kimono, 'obi' denen kuşakla bağlanan geleneksel Japon giysisidir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hong Kong 1997'de hangi ülke tarafından Çin'e devredildi?",
+  "secenekler": [
+   "Japonya",
+   "Portekiz",
+   "Fransa",
+   "Birleşik Krallık"
+  ],
+  "dogru": 3,
+  "aciklama": "Hong Kong 1 Temmuz 1997'de Birleşik Krallık tarafından Çin'e devredildi.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gize piramitlerinin yanında yer alan aslan gövdeli, insan başlı dev heykel hangisidir?",
+  "secenekler": [
+   "Rodos Heykeli",
+   "Memnon Heykelleri",
+   "Ebu Simbel",
+   "Büyük Sfenks"
+  ],
+  "dogru": 3,
+  "aciklama": "Büyük Sfenks tek parça kayadan oyulmuş dev bir heykeldir.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Rusya'da Ortodoks Noeli hangi tarihte kutlanır?",
+  "secenekler": [
+   "19 Ocak",
+   "7 Ocak",
+   "1 Ocak",
+   "25 Aralık"
+  ],
+  "dogru": 1,
+  "aciklama": "Rus Ortodoks Kilisesi Jülyen takvimini kullandığından Noel 7 Ocak'a denk gelir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Avrupa Birliği'nin resmi sloganı nedir?",
+  "secenekler": [
+   "Çeşitlilik içinde birlik",
+   "Birlik güçtür",
+   "Özgürlük, eşitlik, kardeşlik",
+   "Barış ve refah"
+  ],
+  "dogru": 0,
+  "aciklama": "'In varietate concordia', yani 'Çeşitlilik içinde birlik' 2000'de kabul edildi.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Doğa koruma kuruluşu WWF'nin logosunda hangi hayvan yer alır?",
+  "secenekler": [
+   "Kaplan",
+   "Kutup ayısı",
+   "Dev panda",
+   "Fil"
+  ],
+  "dogru": 2,
+  "aciklama": "WWF'nin logosu, kuruluşun 1961'deki doğuşundan beri bir dev pandadır.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uluslararası para birimi kodlarında 'GBP' hangi para birimini ifade eder?",
+  "secenekler": [
+   "Cebelitarık doları",
+   "Gürcü larisi",
+   "İngiliz sterlini",
+   "Gana sedisi"
+  ],
+  "dogru": 2,
+  "aciklama": "GBP, 'Great Britain Pound' yani İngiliz sterlininin ISO kodudur.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pamplona'da boğaların sokaklarda koşturulduğu ünlü festival hangisidir?",
+  "secenekler": [
+   "La Tomatina",
+   "San Fermín",
+   "Las Fallas",
+   "Semana Santa"
+  ],
+  "dogru": 1,
+  "aciklama": "San Fermín festivali her temmuz Pamplona'da boğa koşularıyla kutlanır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çin kültüründe 'ölüm' kelimesine sesteş olduğu için uğursuz kabul edilen sayı hangisidir?",
+  "secenekler": [
+   "8",
+   "4",
+   "9",
+   "7"
+  ],
+  "dogru": 1,
+  "aciklama": "Çincede 'dört' (sì) ile 'ölüm' (sǐ) kelimesi neredeyse aynı okunur.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD Savunma Bakanlığı'nın beş kenarlı karargâh binası hangisidir?",
+  "secenekler": [
+   "Capitol",
+   "Beyaz Saray",
+   "Langley",
+   "Pentagon"
+  ],
+  "dogru": 3,
+  "aciklama": "Pentagon adını beşgen biçiminden alır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kırmızı, beyaz veya mavi içermeyen, siyah, yeşil ve altın sarısından oluşan bayrak hangi ülkenindir?",
+  "secenekler": [
+   "Brezilya",
+   "Etiyopya",
+   "Gana",
+   "Jamaika"
+  ],
+  "dogru": 3,
+  "aciklama": "Jamaika bayrağı yalnızca siyah, yeşil ve altın sarısından oluşur.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdaki ülkelerden hangisi monarşiyle yönetilir?",
+  "secenekler": [
+   "Almanya",
+   "İsveç",
+   "Fransa",
+   "İtalya"
+  ],
+  "dogru": 1,
+  "aciklama": "İsveç bir anayasal monarşidir; diğerleri cumhuriyettir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birleşmiş Milletler hangi yıl kuruldu?",
+  "secenekler": [
+   "1955",
+   "1939",
+   "1919",
+   "1945"
+  ],
+  "dogru": 3,
+  "aciklama": "BM, II. Dünya Savaşı'nın ardından 24 Ekim 1945'te resmen kuruldu.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Japonca yazımında Çince kökenli karakterlerin (kanji) yanında kullanılan iki hece alfabesi hangileridir?",
+  "secenekler": [
+   "Hangul ve Hanja",
+   "Hiragana ve Katakana",
+   "Devanagari ve Kana",
+   "Pinyin ve Bopomofo"
+  ],
+  "dogru": 1,
+  "aciklama": "Japoncada kanjiye ek olarak hiragana ve katakana hece alfabeleri kullanılır.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yunanistan bayrağında kaç yatay şerit vardır?",
+  "secenekler": [
+   "7",
+   "9",
+   "5",
+   "13"
+  ],
+  "dogru": 1,
+  "aciklama": "Yunan bayrağı mavi ve beyaz dönüşümlü dokuz yatay şeritten oluşur.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Japonya'da imparatorluk ailesinin sembolü olan çiçek hangisidir?",
+  "secenekler": [
+   "Kiraz çiçeği",
+   "Lotus",
+   "Krizantem",
+   "Erik çiçeği"
+  ],
+  "dogru": 2,
+  "aciklama": "On altı yapraklı krizantem imparatorluk mührüdür; bu yüzden tahta 'Krizantem Tahtı' denir.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kızılhaç ve Kızılay'a ek olarak 2005'te kabul edilen, dinî çağrışım taşımayan üçüncü koruyucu amblem hangisidir?",
+  "secenekler": [
+   "Kızıl Kristal",
+   "Kızıl Yıldız",
+   "Yeşil Daire",
+   "Mavi Haç"
+  ],
+  "dogru": 0,
+  "aciklama": "Kızıl Kristal, köşesi üzerinde duran kırmızı bir kare çerçeve biçiminde tarafsız bir amblemdir.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Özgürlük Heykeli ABD'ye hangi ülke tarafından hediye edilmiştir?",
+  "secenekler": [
+   "Hollanda",
+   "Fransa",
+   "İspanya",
+   "İngiltere"
+  ],
+  "dogru": 1,
+  "aciklama": "Heykel, iki ülke arasındaki dostluğun simgesi olarak 1886'da Fransa'dan hediye edildi.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gize'deki Büyük Piramit hangi firavun için yaptırılmıştır?",
+  "secenekler": [
+   "Kefren",
+   "Keops (Hufu)",
+   "Tutankamon",
+   "II. Ramses"
+  ],
+  "dogru": 1,
+  "aciklama": "Büyük Piramit, MÖ 26. yüzyılda Firavun Keops için inşa edildi.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İsrail'de ordu için geliştirilmiş yakın dövüş sistemi hangisidir?",
+  "secenekler": [
+   "Silat",
+   "Sambo",
+   "Krav Maga",
+   "Capoeira"
+  ],
+  "dogru": 2,
+  "aciklama": "Krav Maga, İbranicede 'temas dövüşü' anlamına gelir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Roma'da tüm tanrılara adanmış, kubbesinin tepesinde açıklık (oculus) bulunan antik yapı hangisidir?",
+  "secenekler": [
+   "Kolezyum",
+   "Pantheon",
+   "Forum Romanum",
+   "Caracalla Hamamları"
+  ],
+  "dogru": 1,
+  "aciklama": "Pantheon'un donatısız beton kubbesi hâlâ dünyanın en büyükleri arasındadır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antarktika'yı yalnızca barışçıl ve bilimsel amaçlara ayıran antlaşma hangi yıl imzalanmıştır?",
+  "secenekler": [
+   "1945",
+   "1972",
+   "1959",
+   "1991"
+  ],
+  "dogru": 2,
+  "aciklama": "Antarktika Antlaşması 1959'da Washington'da imzalandı ve 1961'de yürürlüğe girdi.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İskoçya ile özdeşleşmiş, hava torbalı üflemeli çalgı hangisidir?",
+  "secenekler": [
+   "Didgeridoo",
+   "Akordeon",
+   "Gayda",
+   "Obua"
+  ],
+  "dogru": 2,
+  "aciklama": "İskoç gaydası (Great Highland bagpipe) İskoç kültürünün simgesidir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Moğol göçebelerinin taşınabilir keçe çadırına ne ad verilir?",
+  "secenekler": [
+   "Wigwam",
+   "Tipi",
+   "İglu",
+   "Ger (yurt)"
+  ],
+  "dogru": 3,
+  "aciklama": "Ger, kolayca sökülüp taşınabilen geleneksel Moğol çadırıdır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Finlandiya'da neredeyse her evde bulunan ve ulusal kültürün parçası sayılan oda hangisidir?",
+  "secenekler": [
+   "Çay odası",
+   "Hamam",
+   "Sauna",
+   "Şarap mahzeni"
+  ],
+  "dogru": 2,
+  "aciklama": "Finlandiya'da nüfusa oranla milyonlarca sauna bulunur ve sauna kültürü UNESCO listesindedir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fransa'da gelgitle adaya dönüşen kayalık üzerine kurulu ünlü manastır hangisidir?",
+  "secenekler": [
+   "Chambord",
+   "Mont-Saint-Michel",
+   "Carcassonne",
+   "Rocamadour"
+  ],
+  "dogru": 1,
+  "aciklama": "Normandiya kıyısındaki Mont-Saint-Michel, yükselen suyla birlikte adaya dönüşür.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'de cazın doğduğu şehir olarak bilinen yer hangisidir?",
+  "secenekler": [
+   "New Orleans",
+   "Chicago",
+   "Nashville",
+   "Memphis"
+  ],
+  "dogru": 0,
+  "aciklama": "Caz 20. yüzyılın başında New Orleans'ta Afro-Amerikan topluluklarında doğdu.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fransa'daki Versay Sarayı hangi kralın döneminde görkemli bir saraya dönüştürülmüştür?",
+  "secenekler": [
+   "I. François",
+   "XVI. Louis",
+   "I. Napolyon",
+   "XIV. Louis"
+  ],
+  "dogru": 3,
+  "aciklama": "'Güneş Kral' XIV. Louis, Versay'ı genişletip sarayı oraya taşıdı.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Flamenko hangi ülkenin geleneksel müzik ve dansıdır?",
+  "secenekler": [
+   "İspanya",
+   "İtalya",
+   "Meksika",
+   "Portekiz"
+  ],
+  "dogru": 0,
+  "aciklama": "Flamenko, özellikle Endülüs bölgesiyle özdeşleşmiş İspanyol sanatıdır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Euroya geçmeden önce Hollanda'nın para birimi neydi?",
+  "secenekler": [
+   "Gulden",
+   "Kron",
+   "Frank",
+   "Mark"
+  ],
+  "dogru": 0,
+  "aciklama": "Hollanda euroya geçmeden önce gulden (florin) kullanıyordu.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Avrupa Birliği bayrağında kaç yıldız vardır?",
+  "secenekler": [
+   "12",
+   "27",
+   "15",
+   "10"
+  ],
+  "dogru": 0,
+  "aciklama": "Yıldız sayısı üye sayısından bağımsız olarak 12'dir ve birlik ile bütünlüğü simgeler.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dalai Lama hangi dinî geleneğin ruhani lideridir?",
+  "secenekler": [
+   "Hinduizm",
+   "Zen Budizmi",
+   "Şintoizm",
+   "Tibet Budizmi"
+  ],
+  "dogru": 3,
+  "aciklama": "Dalai Lama, Tibet Budizmi'nin Gelug okulunun en yüksek ruhani lideridir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Petra'daki kayaya oyulmuş en ünlü cepheye ne ad verilir?",
+  "secenekler": [
+   "Parthenon",
+   "Ebu Simbel",
+   "Kubbet-üs Sahra",
+   "El-Hazne (Hazine)"
+  ],
+  "dogru": 3,
+  "aciklama": "El-Hazne, Nebatiler tarafından pembe kumtaşına oyulmuştur.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tango, Río de la Plata kıyısındaki hangi iki ülkede doğmuştur?",
+  "secenekler": [
+   "İspanya ve Portekiz",
+   "Arjantin ve Uruguay",
+   "Brezilya ve Arjantin",
+   "Küba ve Meksika"
+  ],
+  "dogru": 1,
+  "aciklama": "Tango 19. yüzyıl sonunda Buenos Aires ve Montevideo'da doğmuştur.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yapay dil Esperanto'yu 1887'de yayımlayan kişi kimdir?",
+  "secenekler": [
+   "J. R. R. Tolkien",
+   "Noam Chomsky",
+   "L. L. Zamenhof",
+   "Johann Martin Schleyer"
+  ],
+  "dogru": 2,
+  "aciklama": "Polonyalı göz doktoru Ludwik Lejzer Zamenhof, Esperanto'yu 1887'de yayımladı.",
+  "konu": "dil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Guatemala'nın para birimi, adını ülkenin ulusal kuşundan alır. Bu para biriminin adı nedir?",
+  "secenekler": [
+   "Córdoba",
+   "Lempira",
+   "Colón",
+   "Quetzal"
+  ],
+  "dogru": 3,
+  "aciklama": "Guatemala'nın para birimi quetzal, aynı zamanda ülkenin ulusal kuşunun adıdır.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İsveç'teki 'fika' geleneği neyi ifade eder?",
+  "secenekler": [
+   "Yaz ortası dansını",
+   "Sauna sonrası soğuk suya girmeyi",
+   "Noel'de mum yakmayı",
+   "Kahve ve tatlı eşliğinde mola verip sohbet etmeyi"
+  ],
+  "dogru": 3,
+  "aciklama": "Fika, İsveçlilerin iş yerinde bile uyguladığı kahve ve sohbet molasıdır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Singapur adı Sanskritçede ne anlama gelir?",
+  "secenekler": [
+   "Fil kapısı",
+   "Ejderha limanı",
+   "Aslan şehri",
+   "Kaplan adası"
+  ],
+  "dogru": 2,
+  "aciklama": "Singapura, Sanskritçe 'simha' (aslan) ve 'pura' (şehir) kelimelerinden oluşur.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en büyük adası Grönland hangi ülkeye bağlı özerk bir bölgedir?",
+  "secenekler": [
+   "Norveç",
+   "İzlanda",
+   "Danimarka",
+   "Kanada"
+  ],
+  "dogru": 2,
+  "aciklama": "Grönland, Danimarka Krallığı içinde geniş özerkliğe sahip bir bölgedir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünya Gıda Programı (WFP) Nobel Barış Ödülü'nü hangi yıl almıştır?",
+  "secenekler": [
+   "2001",
+   "2020",
+   "2010",
+   "2015"
+  ],
+  "dogru": 1,
+  "aciklama": "WFP açlıkla mücadele çabaları nedeniyle 2020 Nobel Barış Ödülü'ne layık görüldü.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Soğuk Savaş döneminde NATO'ya karşı Sovyetler Birliği önderliğinde kurulan askeri ittifak hangisidir?",
+  "secenekler": [
+   "CENTO",
+   "SEATO",
+   "Bağlantısızlar Hareketi",
+   "Varşova Paktı"
+  ],
+  "dogru": 3,
+  "aciklama": "Varşova Paktı 1955'te kuruldu ve 1991'de dağıldı.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vatikan'ın güvenliğini 1506'dan beri sağlayan muhafız birliği hangi ülkenin askerlerinden oluşur?",
+  "secenekler": [
+   "İtalya",
+   "Fransa",
+   "İspanya",
+   "İsviçre"
+  ],
+  "dogru": 3,
+  "aciklama": "Papalık İsviçre Muhafızları renkli Rönesans üniformalarıyla tanınır.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Vietnam zodyakında, Çin zodyakındaki tavşanın yerinde hangi hayvan bulunur?",
+  "secenekler": [
+   "Leylek",
+   "Fil",
+   "Kedi",
+   "Kurt"
+  ],
+  "dogru": 2,
+  "aciklama": "Vietnam'ın geleneksel takviminde tavşan yılı yerine kedi yılı vardır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya'da kiraz çiçeklerini seyretme geleneğine ne ad verilir?",
+  "secenekler": [
+   "Ikebana",
+   "Hanami",
+   "Kabuki",
+   "Origami"
+  ],
+  "dogru": 1,
+  "aciklama": "Hanami, ilkbaharda açan kiraz çiçeklerinin altında piknik yapma geleneğidir.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Paris'te Napolyon'un zaferlerini anmak için yaptırılan anıtsal kemer hangisidir?",
+  "secenekler": [
+   "Brandenburg Kapısı",
+   "Marble Arch",
+   "Konstantin Takı",
+   "Zafer Takı (Arc de Triomphe)"
+  ],
+  "dogru": 3,
+  "aciklama": "Zafer Takı, Champs-Élysées'nin batı ucunda yer alır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fransa'nın geleneksel ulusal sembollerinden olan hayvan hangisidir?",
+  "secenekler": [
+   "Ayı",
+   "Galya horozu",
+   "Kartal",
+   "Aslan"
+  ],
+  "dogru": 1,
+  "aciklama": "Latincede 'gallus' hem horoz hem Galyalı anlamına geldiğinden horoz Fransa'nın simgesi olmuştur.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Euroya geçmeden önce İspanya'nın para birimi neydi?",
+  "secenekler": [
+   "Peseta",
+   "Lira",
+   "Frank",
+   "Escudo"
+  ],
+  "dogru": 0,
+  "aciklama": "İspanya euroya geçmeden önce pesetayı kullanıyordu.",
+  "konu": "para birimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arjantin'in Pampa bölgesinin geleneksel atlı çobanlarına ne ad verilir?",
+  "secenekler": [
+   "Kovboy",
+   "Gaucho",
+   "Llanero",
+   "Vaquero"
+  ],
+  "dogru": 1,
+  "aciklama": "Gaucholar Arjantin ulusal kimliğinin simgesi kabul edilir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Musevilikte en kutsal gün kabul edilen, oruç tutulan 'Kefaret Günü' hangisidir?",
+  "secenekler": [
+   "Roş Haşana",
+   "Pesah",
+   "Şavuot",
+   "Yom Kippur"
+  ],
+  "dogru": 3,
+  "aciklama": "Yom Kippur, tövbe ve oruçla geçirilen kefaret günüdür.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sidney Opera Binası'nın Danimarkalı mimarı kimdir?",
+  "secenekler": [
+   "Alvar Aalto",
+   "Bjarke Ingels",
+   "Arne Jacobsen",
+   "Jørn Utzon"
+  ],
+  "dogru": 3,
+  "aciklama": "Jørn Utzon bu tasarımla 2003'te Pritzker Ödülü'nü aldı.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hindistan'da 'Pembe Şehir' lakaplı kent hangisidir?",
+  "secenekler": [
+   "Agra",
+   "Jaipur",
+   "Udaipur",
+   "Jodhpur"
+  ],
+  "dogru": 1,
+  "aciklama": "Jaipur'un binaları 1876'da Galler Prensi'nin ziyareti için pembeye boyanmıştır.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Japonya'nın kuzeyinde, özellikle Hokkaido'da yaşayan yerli halk hangisidir?",
+  "secenekler": [
+   "Maoriler",
+   "Samiler",
+   "Hmonglar",
+   "Aynular"
+  ],
+  "dogru": 3,
+  "aciklama": "Aynular, 2019'da Japonya tarafından resmen yerli halk olarak tanındı.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuzey ve Güney Kore'yi ayıran sınır yaklaşık hangi enlem çizgisi boyunca uzanır?",
+  "secenekler": [
+   "17. paralel",
+   "45. paralel",
+   "49. paralel",
+   "38. paralel"
+  ],
+  "dogru": 3,
+  "aciklama": "İki Kore arasındaki askerden arındırılmış bölge kabaca 38. paralel boyunca uzanır.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "BM Mülteciler Yüksek Komiserliği'nin kısaltması hangisidir?",
+  "secenekler": [
+   "UNICEF",
+   "UNDP",
+   "UNFPA",
+   "UNHCR"
+  ],
+  "dogru": 3,
+  "aciklama": "UNHCR mültecileri korumak ve onlara yardım etmekle görevlidir.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hindistan'ın ulusal çiçeği hangisidir?",
+  "secenekler": [
+   "Gül",
+   "Yasemin",
+   "Lotus",
+   "Krizantem"
+  ],
+  "dogru": 2,
+  "aciklama": "Lotus, Hint kültüründe saflığı simgeler.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünya Bankası ve IMF'nin merkezleri hangi şehirdedir?",
+  "secenekler": [
+   "Washington",
+   "New York",
+   "Cenevre",
+   "Londra"
+  ],
+  "dogru": 0,
+  "aciklama": "Her iki kuruluşun merkezi de ABD'nin başkenti Washington D.C.'dedir.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İspanya'da öğle yemeğinden sonra yapılan kısa uykuya ne ad verilir?",
+  "secenekler": [
+   "Tapas",
+   "Siesta",
+   "Paella",
+   "Fiesta"
+  ],
+  "dogru": 1,
+  "aciklama": "Siesta adı Latince 'altıncı saat' (sexta) ifadesinden gelir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ozon tabakasını incelten maddelerin kullanımını aşamalı olarak yasaklayan 1987 protokolü hangisidir?",
+  "secenekler": [
+   "Cartagena Protokolü",
+   "Kyoto Protokolü",
+   "Montreal Protokolü",
+   "Paris Anlaşması"
+  ],
+  "dogru": 2,
+  "aciklama": "Montreal Protokolü, en başarılı çevre anlaşmalarından biri olarak kabul edilir.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Soldan sağa yeşil, beyaz ve turuncu dikey şeritlerden oluşan bayrak hangi ülkenindir?",
+  "secenekler": [
+   "İtalya",
+   "İrlanda",
+   "Hindistan",
+   "Macaristan"
+  ],
+  "dogru": 1,
+  "aciklama": "İrlanda bayrağı yeşil, beyaz ve turuncu dikey şeritlerden oluşur.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kyoto'daki, binlerce turuncu torii kapısının dizildiği yollarıyla ünlü Şinto tapınağı hangisidir?",
+  "secenekler": [
+   "Meiji Jingu",
+   "Fushimi Inari",
+   "Kinkaku-ji",
+   "Itsukushima"
+  ],
+  "dogru": 1,
+  "aciklama": "Fushimi Inari, pirinç tanrısı Inari'ye adanmıştır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'nin ulusal kuşu hangisidir?",
+  "secenekler": [
+   "Kızıl kardinal",
+   "Kel kartal",
+   "Hindi",
+   "Akbaba"
+  ],
+  "dogru": 1,
+  "aciklama": "Kel kartal 1782'den beri ABD'nin büyük mührünün merkezinde yer alır.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İrlanda'nın simgesi olan üç yapraklı bitki hangisidir?",
+  "secenekler": [
+   "Devedikeni",
+   "Gül",
+   "Yonca (shamrock)",
+   "Lale"
+  ],
+  "dogru": 2,
+  "aciklama": "Efsaneye göre Aziz Patrick, Teslis inancını üç yapraklı yoncayla anlatmıştır.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hinduizmde kutsal kabul edilen ve Hindistan'da sokaklarda serbestçe dolaşabilen hayvan hangisidir?",
+  "secenekler": [
+   "İnek",
+   "Fil",
+   "Maymun",
+   "Kaplan"
+  ],
+  "dogru": 0,
+  "aciklama": "Hinduizmde inek, cömertliği ve anneliği simgeleyen kutsal bir hayvandır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dubai'de palmiye ağacı biçiminde inşa edilen yapay ada hangisidir?",
+  "secenekler": [
+   "Palm Jumeirah",
+   "The World",
+   "Sentosa",
+   "Yas Adası"
+  ],
+  "dogru": 0,
+  "aciklama": "Palm Jumeirah'nın gövde ve yaprakları uzaydan bile seçilebilir.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güney Afrika için kullanılan 'Gökkuşağı Ulusu' ifadesini yaygınlaştıran din adamı kimdir?",
+  "secenekler": [
+   "Desmond Tutu",
+   "Steve Biko",
+   "Albert Luthuli",
+   "Nelson Mandela"
+  ],
+  "dogru": 0,
+  "aciklama": "Başpiskopos Desmond Tutu bu ifadeyi apartheid sonrası çok kültürlü toplumu anlatmak için kullandı.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "G7 grubunda yer alan tek Asya ülkesi hangisidir?",
+  "secenekler": [
+   "Japonya",
+   "Hindistan",
+   "Güney Kore",
+   "Çin"
+  ],
+  "dogru": 0,
+  "aciklama": "G7; ABD, Kanada, Birleşik Krallık, Fransa, Almanya, İtalya ve Japonya'dan oluşur.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fransa'nın Pireneler eteğindeki, Katolikler için önemli bir hac merkezi olan kasabası hangisidir?",
+  "secenekler": [
+   "Grasse",
+   "Chamonix",
+   "Cannes",
+   "Lourdes"
+  ],
+  "dogru": 3,
+  "aciklama": "Lourdes'a 1858'deki Meryem Ana görünmesi rivayetinden sonra milyonlarca hacı gelir.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Üstte kırmızı, altta beyaz iki yatay şeritten oluşan ve Endonezya bayrağına çok benzeyen bayrak hangi ülkenindir?",
+  "secenekler": [
+   "Monako",
+   "Singapur",
+   "Avusturya",
+   "Polonya"
+  ],
+  "dogru": 0,
+  "aciklama": "Monako ve Endonezya bayrakları aynı renk düzenine sahiptir, yalnızca en-boy oranları farklıdır.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "BRICS kısaltmasındaki 'S' harfi hangi ülkeyi ifade eder?",
+  "secenekler": [
+   "Suudi Arabistan",
+   "Singapur",
+   "İsveç",
+   "Güney Afrika"
+  ],
+  "dogru": 3,
+  "aciklama": "'S' harfi, 2010'da gruba katılan Güney Afrika'yı (South Africa) temsil eder.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fas ve Kuzey Afrika'da giyilen, başlıklı uzun geleneksel giysiye ne ad verilir?",
+  "secenekler": [
+   "Kimono",
+   "Panço",
+   "Sari",
+   "Cellabiye (djellaba)"
+  ],
+  "dogru": 3,
+  "aciklama": "Djellaba, kadın ve erkeklerin giydiği geniş kollu, başlıklı bir giysidir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Jaipur'daki, kraliyet kadınlarının sokağı görünmeden izleyebilmesi için yüzlerce küçük pencereyle yapılmış yapı hangisidir?",
+  "secenekler": [
+   "Kızıl Kale",
+   "Kutub Minar",
+   "Hawa Mahal (Rüzgâr Sarayı)",
+   "Amber Kalesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Hawa Mahal, 1799'da pembe kumtaşından inşa edildi.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yeni Zelanda'nın ulusal günü Waitangi Günü hangi olayı anar?",
+  "secenekler": [
+   "İlk Avrupalının adaya ayak basmasını",
+   "Bağımsızlığın ilanını",
+   "1840'ta Maori şefleriyle İngiliz Kraliyeti arasında imzalanan antlaşmayı",
+   "Kadınlara oy hakkı verilmesini"
+  ],
+  "dogru": 2,
+  "aciklama": "Waitangi Antlaşması 6 Şubat 1840'ta imzalanmış ve Yeni Zelanda'nın kurucu belgesi sayılmıştır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Greenpeace hangi ülkede kurulmuştur?",
+  "secenekler": [
+   "Norveç",
+   "ABD",
+   "Kanada",
+   "Hollanda"
+  ],
+  "dogru": 2,
+  "aciklama": "Greenpeace 1971'de Kanada'nın Vancouver kentinde kuruldu.",
+  "konu": "kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kumarhaneleriyle ünlü, 'Günah Şehri' lakaplı ABD şehri hangisidir?",
+  "secenekler": [
+   "Las Vegas",
+   "Atlantic City",
+   "Miami",
+   "Reno"
+  ],
+  "dogru": 0,
+  "aciklama": "Nevada çölündeki Las Vegas, kumarhaneleri ve gösterileriyle ünlüdür.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bollywood' adıyla anılan Hint film endüstrisinin merkezi hangi şehirdir?",
+  "secenekler": [
+   "Chennai",
+   "Delhi",
+   "Mumbai",
+   "Kalküta"
+  ],
+  "dogru": 2,
+  "aciklama": "Bollywood adı, Mumbai'nin eski adı Bombay ile Hollywood'un birleşiminden gelir.",
+  "konu": "şehir"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tayland'da yeni yılı kutlamak için insanların birbirine su sıçrattığı festival hangisidir?",
+  "secenekler": [
+   "Loy Krathong",
+   "Tet",
+   "Vesak",
+   "Songkran"
+  ],
+  "dogru": 3,
+  "aciklama": "Nisan ortasındaki Songkran, dev bir su savaşıyla kutlanan Tay yeni yılıdır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Endonezya'nın Cava Adası'nda bulunan, dünyanın en büyük Budist tapınağı hangisidir?",
+  "secenekler": [
+   "Bagan",
+   "Borobudur",
+   "Angkor Wat",
+   "Prambanan"
+  ],
+  "dogru": 1,
+  "aciklama": "9. yüzyılda yapılan Borobudur, yüzlerce Buda heykeli ve kabartmasıyla ünlüdür.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya'nın geleneksel kâğıt katlama sanatı hangisidir?",
+  "secenekler": [
+   "Kintsugi",
+   "Ikebana",
+   "Origami",
+   "Bonsai"
+  ],
+  "dogru": 2,
+  "aciklama": "Origami, kâğıdı kesmeden katlayarak figürler oluşturma sanatıdır.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en eski cumhuriyeti olduğunu öne süren küçük Avrupa devleti hangisidir?",
+  "secenekler": [
+   "San Marino",
+   "Lihtenştayn",
+   "Andorra",
+   "Monako"
+  ],
+  "dogru": 0,
+  "aciklama": "San Marino'nun MS 301'de kurulduğu kabul edilir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hollanda ile özdeşleşmiş, 17. yüzyılda büyük bir spekülasyon çılgınlığına konu olan çiçek hangisidir?",
+  "secenekler": [
+   "Gül",
+   "Orkide",
+   "Lale",
+   "Ayçiçeği"
+  ],
+  "dogru": 2,
+  "aciklama": "1630'lardaki 'Lale Çılgınlığı'nda bazı lale soğanları bir ev fiyatına satılmıştı.",
+  "konu": "ulusal sembol"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Eyfel Kulesi hangi etkinlik için inşa edilmiştir?",
+  "secenekler": [
+   "1900 Paris Olimpiyatları",
+   "Fransız Devrimi'nin 50. yılı",
+   "1889 Paris Dünya Fuarı",
+   "I. Dünya Savaşı zaferi"
+  ],
+  "dogru": 2,
+  "aciklama": "Kule, Fransız Devrimi'nin 100. yılında düzenlenen 1889 Dünya Fuarı için yapıldı.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "And Dağları'nda yaygın, ortasındaki delikten başın geçirildiği yün giysi hangisidir?",
+  "secenekler": [
+   "Sombrero",
+   "Sarong",
+   "Panço",
+   "Kilt"
+  ],
+  "dogru": 2,
+  "aciklama": "Panço, And halklarının soğuktan korunmak için giydiği geleneksel giysidir.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Valensiya'da dev karikatür heykellerinin (ninot) yakıldığı mart festivali hangisidir?",
+  "secenekler": [
+   "La Tomatina",
+   "Las Fallas",
+   "San Fermín",
+   "La Mercè"
+  ],
+  "dogru": 1,
+  "aciklama": "Las Fallas, 19 Mart'ta dev heykellerin ateşe verilmesiyle sona erer.",
+  "konu": "gelenek"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Andorra'nın iki eş prensi kimlerdir?",
+  "secenekler": [
+   "Fransa Cumhurbaşkanı ve Urgell Piskoposu",
+   "Monako Prensi ve İspanya Kralı",
+   "Papa ve İspanya Kralı",
+   "İspanya Kralı ve Fransa Cumhurbaşkanı"
+  ],
+  "dogru": 0,
+  "aciklama": "Andorra'da devlet başkanlığı Fransa Cumhurbaşkanı ile Katalonya'daki Urgell Piskoposu tarafından ortaklaşa üstlenilir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdaki ülkelerden hangisinde trafik yolun solundan akar?",
+  "secenekler": [
+   "ABD",
+   "Japonya",
+   "Çin",
+   "Fransa"
+  ],
+  "dogru": 1,
+  "aciklama": "Japonya, trafiğin soldan aktığı ülkelerden biridir.",
+  "konu": "ülke"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Danimarka kültüründe sıcaklık, rahatlık ve huzur hissini anlatan kavram hangisidir?",
+  "secenekler": [
+   "Fika",
+   "Hygge",
+   "Lagom",
+   "Sisu"
+  ],
+  "dogru": 1,
+  "aciklama": "Hygge, mum ışığı ve sevdiklerle geçirilen rahat anların sıcaklığını anlatır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kenya ve Tanzanya'da yaşayan, kırmızı giysileri ve zıplama danslarıyla tanınan halk hangisidir?",
+  "secenekler": [
+   "Berberi",
+   "Maasai",
+   "Tuareg",
+   "Zulu"
+  ],
+  "dogru": 1,
+  "aciklama": "Maasailer geleneksel olarak sığır yetiştiriciliğiyle geçinen yarı göçebe bir halktır.",
+  "konu": "kültür"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fransa'da Gard Nehri üzerindeki üç katlı antik Roma su kemeri hangisidir?",
+  "secenekler": [
+   "Pont du Gard",
+   "Pont Alexandre III",
+   "Millau Viyadüğü",
+   "Pont Neuf"
+  ],
+  "dogru": 0,
+  "aciklama": "Pont du Gard, Nîmes kentine su taşıyan Roma kemerinin parçasıdır.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fransa'nın ulusal marşı hangisidir?",
+  "secenekler": [
+   "Il Canto degli Italiani",
+   "Das Lied der Deutschen",
+   "Marcha Real",
+   "La Marseillaise"
+  ],
+  "dogru": 3,
+  "aciklama": "La Marseillaise 1792'de yazılmış ve Marsilyalı gönüllüler sayesinde yayılmıştır.",
+  "konu": "ulusal marş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bavyera'da, Disney'in Uyuyan Güzel şatosuna ilham verdiği bilinen şato hangisidir?",
+  "secenekler": [
+   "Neuschwanstein Şatosu",
+   "Linderhof Sarayı",
+   "Heidelberg Şatosu",
+   "Hohenzollern Şatosu"
+  ],
+  "dogru": 0,
+  "aciklama": "Neuschwanstein 19. yüzyılda romantik bir masal şatosu olarak inşa edildi.",
+  "konu": "yapı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bayrağında kırmızı-beyaz damalı bir arma bulunan ülke hangisidir?",
+  "secenekler": [
+   "Slovenya",
+   "Sırbistan",
+   "Hırvatistan",
+   "Polonya"
+  ],
+  "dogru": 2,
+  "aciklama": "Hırvatistan bayrağının ortasında kırmızı-beyaz damalı 'şahovnica' arması yer alır.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Üzerinde hiçbir sembol bulunmayan, soldan sağa yeşil, beyaz ve kırmızı dikey şeritli bayrak hangi ülkenindir?",
+  "secenekler": [
+   "İtalya",
+   "Bulgaristan",
+   "İrlanda",
+   "Macaristan"
+  ],
+  "dogru": 0,
+  "aciklama": "İtalya bayrağı yeşil, beyaz ve kırmızı dikey şeritlerden oluşur.",
+  "konu": "bayrak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sri Lanka'nın 1972'ye kadarki adı neydi?",
+  "secenekler": [
+   "Formoza",
+   "Burma",
+   "Siyam",
+   "Seylan"
+  ],
+  "dogru": 3,
+  "aciklama": "Seylan adı bugün hâlâ ülkenin ünlü çayıyla yaşamaktadır.",
+  "konu": "ülke"
+ }
+]

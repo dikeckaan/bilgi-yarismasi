@@ -1,0 +1,878 @@
+[
+ {
+  "soru": "'Anasının ___' (kurnaz, açıkgöz kimse) deyimindeki eksik kelime nedir?",
+  "cevap": "gözü",
+  "sahte": [
+   "körü",
+   "dili",
+   "yüzü",
+   "eli",
+   "başı"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Ebesinin ___!' (olmaz, hiç olur mu) sözündeki eksik kelime nedir?",
+  "cevap": "örekesi",
+  "sahte": [
+   "çeyizi",
+   "kınası",
+   "sandığı",
+   "yemenisi",
+   "tülbendi"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Ananın ___!' (kaba ret: asla olmaz) sözündeki eksik kelime nedir?",
+  "cevap": "nikâhı",
+  "sahte": [
+   "düğünü",
+   "kınası",
+   "çeyizi",
+   "yazması",
+   "beşiği"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Anasını ___' (birini perişan etmek, bir şeyi bozmak) deyiminin eksik kelimesi nedir?",
+  "cevap": "bellemek",
+  "sahte": [
+   "sürmek",
+   "kazımak",
+   "dövmek",
+   "biçmek",
+   "taramak"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "Umursamazlık bildiren 'Anasını ___!' sözünün eksik kelimesi nedir?",
+  "cevap": "satayım",
+  "sahte": [
+   "sorayım",
+   "arayayım",
+   "bileyim",
+   "vereyim",
+   "yakayım"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Anasından emdiği ___ burnundan gelmek' deyiminin eksik kelimesi nedir?",
+  "cevap": "süt",
+  "sahte": [
+   "kan",
+   "su",
+   "bal",
+   "ayran",
+   "şerbet"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Anasının ak sütü gibi ___' sözünün eksik kelimesi nedir?",
+  "cevap": "helal",
+  "sahte": [
+   "temiz",
+   "beyaz",
+   "tatlı",
+   "sıcak",
+   "saf"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Ana ___ dümdüz gitmek' (en ağır küfürleri etmek) deyiminin eksik kelimesi nedir?",
+  "cevap": "avrat",
+  "sahte": [
+   "kuzu",
+   "hala",
+   "dayı",
+   "ebe",
+   "yenge"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Anan ___, baban ___' (dalkavuklukla idare etmek) deyiminde iki boşluğa da gelen kelime nedir?",
+  "cevap": "yahşi",
+  "sahte": [
+   "yaman",
+   "kurban",
+   "sultan",
+   "sağ ol",
+   "efendi"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Ana ___ günü' (büyük kalabalık, curcuna) deyiminin eksik kelimesi nedir?",
+  "cevap": "baba",
+  "sahte": [
+   "kuzu",
+   "pazar",
+   "düğün",
+   "bayram",
+   "oğul"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'___ doğma' (çırılçıplak) ifadesinin eksik kelimesi nedir?",
+  "cevap": "Anadan",
+  "sahte": [
+   "Yeniden",
+   "Sudan",
+   "Babadan",
+   "Göbekten",
+   "Yerden"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Anasından doğduğuna ___ etmek' deyiminin eksik kelimesi nedir?",
+  "cevap": "pişman",
+  "sahte": [
+   "memnun",
+   "dua",
+   "yemin",
+   "şükür",
+   "tövbe"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Analar neler ___!' (alaycı hayret) sözünün eksik kelimesi nedir?",
+  "cevap": "doğuruyor",
+  "sahte": [
+   "görüyor",
+   "pişiriyor",
+   "çekiyor",
+   "biliyor",
+   "söylüyor"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Anasını ağlatmak' bir eşya için söylenirse ne anlatır?",
+  "cevap": "Hor kullanıp eskitmek",
+  "sahte": [
+   "Tamir ettirmek",
+   "Pahalıya satmak",
+   "Hediye etmek",
+   "Çalıp kaçırmak",
+   "Kutusunda saklamak"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "Küfürlerdeki 'ebe' halk ağzında kimdir?",
+  "cevap": "Nine, büyükanne",
+  "sahte": [
+   "Kayınvalide",
+   "Teyze",
+   "Üvey anne",
+   "Yenge",
+   "Hala"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Ebesinin örekesi'ndeki 'öreke' nedir?",
+  "cevap": "Yün eğirme değneği",
+  "sahte": [
+   "Hamur teknesi",
+   "Başörtüsü",
+   "Çeyiz sandığı",
+   "Ebe çantası",
+   "Bakır tas"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "'Avrat' kelimesi hangi Arapça kelimeden gelir?",
+  "cevap": "avret",
+  "sahte": [
+   "evrak",
+   "ahret",
+   "hurma",
+   "nefret",
+   "ibret"
+  ],
+  "konu": "Ana-avrat deyimleri"
+ },
+ {
+  "soru": "Mesaj argosunda 'ABV' neyin kısaltmasıdır?",
+  "cevap": "Allah belanı versin",
+  "sahte": [
+   "Ağzına bal versin",
+   "Abi bak valla",
+   "Ana baba vasiyeti",
+   "Allah bereket versin",
+   "Aman be valla"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "Mesaj argosunda 'sg' neyin kısaltmasıdır?",
+  "cevap": "Siktir git",
+  "sahte": [
+   "Selam gençler",
+   "Sağ ol gardaş",
+   "Saygılar",
+   "Sus gel",
+   "Sonra görüşürüz"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "'Oç' kısaltmasının açılımı nedir?",
+  "cevap": "Orospu çocuğu",
+  "sahte": [
+   "Ortaokul çocuğu",
+   "Oğlum çabuk",
+   "Olmaz çünkü",
+   "Ocak çorbası",
+   "Oyun çocuğu"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "'Siktiri ___' (önemsiz, değersiz, berbat) kalıbının eksik kelimesi nedir?",
+  "cevap": "boktan",
+  "sahte": [
+   "yerden",
+   "başından",
+   "yoktan",
+   "kökten",
+   "dibinden"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "Argoda 'sikko' ne demektir?",
+  "cevap": "Değersiz, önemsiz",
+  "sahte": [
+   "Çok sinirli",
+   "Çok kurnaz",
+   "Çok zengin",
+   "Çok korkak",
+   "Çok güçlü"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "'Piç ___' (yaramaz, sinsi velet) sövgüsünün eksik kelimesi nedir?",
+  "cevap": "kurusu",
+  "sahte": [
+   "oğlu",
+   "yavrusu",
+   "kafası",
+   "dölü",
+   "kırığı"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "'Kodumun dünyası' sözündeki 'kodumun' neyin kısalmasıdır?",
+  "cevap": "koyduğumun",
+  "sahte": [
+   "kodamanın",
+   "konduğumun",
+   "kovduğumun",
+   "kokladığımın",
+   "kopardığımın"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "'Hassiktir!' ünlemi ne anlatır?",
+  "cevap": "Ani şaşkınlık",
+  "sahte": [
+   "Teşekkür",
+   "Vedalaşma",
+   "Tebrik",
+   "Özlem",
+   "Onay"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "'Sike sike yapacaksın' sözündeki 'sike sike' ne demektir?",
+  "cevap": "Zorla, istemeye istemeye",
+  "sahte": [
+   "Severek",
+   "Hızlı hızlı",
+   "Sık sık",
+   "Gizli gizli",
+   "Yavaş yavaş"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "Argoda 'dalyarak' ne demektir?",
+  "cevap": "Aptal, ahmak",
+  "sahte": [
+   "Uzun boylu",
+   "Çok tembel",
+   "Kavgacı",
+   "Çok cimri",
+   "Geveze"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "'Yarağı yemek' deyimi ne anlama gelir?",
+  "cevap": "Başı belaya girmek",
+  "sahte": [
+   "Çok yemek yemek",
+   "Piyango çıkması",
+   "Aşık olmak",
+   "Kavgayı kazanmak",
+   "Uyuyakalmak"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "'Yedi ___ rahmet okutmak' (öncekileri aratmak) deyiminin eksik kelimesi nedir?",
+  "cevap": "ceddine",
+  "sahte": [
+   "göğe",
+   "kuşağına",
+   "komşusuna",
+   "köyüne",
+   "imamına"
+  ],
+  "konu": "Küfürlü kalıplar"
+ },
+ {
+  "soru": "'Küfrü ___' (sövmeye başlamak) deyiminin eksik kelimesi nedir?",
+  "cevap": "basmak",
+  "sahte": [
+   "kesmek",
+   "dökmek",
+   "atmak",
+   "salmak",
+   "yemek"
+  ],
+  "konu": "Küfür kültürü"
+ },
+ {
+  "soru": "'___ basmak' (ağır sövüp azarlamak) deyiminin eksik kelimesi nedir?",
+  "cevap": "Kalayı",
+  "sahte": [
+   "Bakırı",
+   "Tavayı",
+   "Damgayı",
+   "Mührü",
+   "Kazanı"
+  ],
+  "konu": "Küfür kültürü"
+ },
+ {
+  "soru": "'___ bir küfür' (ağır, sağlam küfür) ifadesindeki eksik sıfat nedir?",
+  "cevap": "Okkalı",
+  "sahte": [
+   "Kantarlı",
+   "Dirhemli",
+   "Tonlu",
+   "Batmanlı",
+   "Arşınlı"
+  ],
+  "konu": "Küfür kültürü"
+ },
+ {
+  "soru": "'Galiz' kelimesi ne demektir?",
+  "cevap": "Çok kaba, iğrenç",
+  "sahte": [
+   "İnce, zarif",
+   "Gizli, saklı",
+   "Yeni, taze",
+   "Uzun, sıkıcı",
+   "Komik, güldürücü"
+  ],
+  "konu": "Küfür kültürü"
+ },
+ {
+  "soru": "'Küfür' kelimesinin Arapça kökündeki asıl anlam nedir?",
+  "cevap": "İnkâr, inançsızlık",
+  "sahte": [
+   "Bağırma, çağırma",
+   "Kavga, dövüş",
+   "Kir, pislik",
+   "Utanç, ayıp",
+   "Öfke, hiddet"
+  ],
+  "konu": "Küfür kültürü"
+ },
+ {
+  "soru": "'Ağzımı ___!' (kızdırma, küfredeceğim) uyarısının eksik kelimesi nedir?",
+  "cevap": "bozdurma",
+  "sahte": [
+   "kırdırma",
+   "yaktırma",
+   "sıktırma",
+   "kanatma",
+   "yordurma"
+  ],
+  "konu": "Küfür kültürü"
+ },
+ {
+  "soru": "'Kötü söz ___ aittir' sözünün eksik kelimesi nedir?",
+  "cevap": "sahibine",
+  "sahte": [
+   "dinleyene",
+   "herkese",
+   "rüzgâra",
+   "ağza",
+   "yazana"
+  ],
+  "konu": "Küfür kültürü"
+ },
+ {
+  "soru": "'Veryansın etmek' ne demektir?",
+  "cevap": "Öfkeyle ağır sözler sarf etmek",
+  "sahte": [
+   "Malını dağıtmak",
+   "Teslim olmak",
+   "Borcunu ödemek",
+   "Herkese selam vermek",
+   "Pazarlık etmek"
+  ],
+  "konu": "Küfür kültürü"
+ },
+ {
+  "soru": "'Hay ağzına ___!' öfke ünleminin eksik kelimesi nedir?",
+  "cevap": "tükürdüğüm",
+  "sahte": [
+   "sövdüğüm",
+   "vurduğum",
+   "baktığım",
+   "yandığım",
+   "güldüğüm"
+  ],
+  "konu": "Küfür kültürü"
+ },
+ {
+  "soru": "'Gün ___ görmesin!' bedduasının eksik kelimesi nedir?",
+  "cevap": "yüzü",
+  "sahte": [
+   "akşamı",
+   "doğumu",
+   "ortası",
+   "sonu",
+   "batımı"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Ocağına ___ ağacı dikmek' deyiminin eksik kelimesi nedir?",
+  "cevap": "incir",
+  "sahte": [
+   "dut",
+   "ceviz",
+   "söğüt",
+   "servi",
+   "erik"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'___ devrilsin!' (ölsün) bedduasının eksik kelimesi nedir?",
+  "cevap": "Boyu",
+  "sahte": [
+   "Evi",
+   "Atı",
+   "Tahtı",
+   "Arabası",
+   "Kazanı"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Sürüm sürüm ___!' bedduasının eksik kelimesi nedir?",
+  "cevap": "sürünsün",
+  "sahte": [
+   "sürülsün",
+   "dolaşsın",
+   "kaybolsun",
+   "yürüsün",
+   "koşsun"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Dilin ___!' bedduasının eksik kelimesi nedir?",
+  "cevap": "kurusun",
+  "sahte": [
+   "uzasın",
+   "bal olsun",
+   "dönsün",
+   "çözülsün",
+   "tatlansın"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Canı ___!' (umurumda değil) sözünün eksik kelimesi nedir?",
+  "cevap": "cehenneme",
+  "sahte": [
+   "gönülden",
+   "yansın",
+   "çıksın",
+   "kurban",
+   "burnunda"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Ocağın ___!' bedduasının eksik kelimesi nedir?",
+  "cevap": "sönsün",
+  "sahte": [
+   "tütsün",
+   "kaynasın",
+   "taşsın",
+   "parlasın",
+   "ısınsın"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Kara ___ girsin' (ölsün) bedduasının eksik kelimesi nedir?",
+  "cevap": "toprağa",
+  "sahte": [
+   "denize",
+   "kuyuya",
+   "zindana",
+   "çarşafa",
+   "geceye"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Hayrını ___' bedduasının eksik kelimesi nedir?",
+  "cevap": "görmeyesice",
+  "sahte": [
+   "bilmeyesice",
+   "bulmayasıca",
+   "yemeyesice",
+   "almayasıca",
+   "duymayasıca"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Zehir ___ olsun!' bedduasının eksik kelimesi nedir?",
+  "cevap": "zıkkım",
+  "sahte": [
+   "zakkum",
+   "ağı",
+   "acı",
+   "kezzap",
+   "sirke"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Burnundan ___ ___ gelsin!' bedduasının eksik ikilemesi nedir?",
+  "cevap": "fitil fitil",
+  "sahte": [
+   "damla damla",
+   "kana kana",
+   "şıp şıp",
+   "sicim sicim",
+   "yudum yudum"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Allah ___ versin' (hak ettiği cezayı bulsun) bedduasının eksik kelimesi nedir?",
+  "cevap": "müstahakını",
+  "sahte": [
+   "selametini",
+   "bereketini",
+   "rızkını",
+   "şifasını",
+   "sabrını"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Gözünü ___ doyursun' (açgözlü için) sözünün eksik kelimesi nedir?",
+  "cevap": "toprak",
+  "sahte": [
+   "ekmek",
+   "tuz",
+   "kefen",
+   "mezar",
+   "altın"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Mazlumun ___ yerde kalmaz' atasözünün eksik kelimesi nedir?",
+  "cevap": "ahı",
+  "sahte": [
+   "kanı",
+   "hakkı",
+   "duası",
+   "gözyaşı",
+   "sözü"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Allah'ın ___ yoktur' (kötü er geç cezasını bulur) sözünün eksik kelimesi nedir?",
+  "cevap": "sopası",
+  "sahte": [
+   "kılıcı",
+   "zinciri",
+   "kırbacı",
+   "terazisi",
+   "kapısı"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Ölünü ___' (anne sitemi) sözünün eksik kelimesi nedir?",
+  "cevap": "göreyim",
+  "sahte": [
+   "öpeyim",
+   "yıkayayım",
+   "gömeyim",
+   "sarayım",
+   "bekleyeyim"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'___ görsün yüzünü!' (bir daha görmek istemem) sözünün eksik kelimesi nedir?",
+  "cevap": "Şeytan",
+  "sahte": [
+   "Güneş",
+   "Kör",
+   "Ecel",
+   "Cin",
+   "Zebani"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "Eski Türkçede 'beddua' anlamına gelen kelime nedir?",
+  "cevap": "kargış",
+  "sahte": [
+   "kırgın",
+   "kakış",
+   "kargı",
+   "kargaş",
+   "alkış"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "Eski Türkçede 'dua, övgü' anlamına gelen kelime nedir?",
+  "cevap": "alkış",
+  "sahte": [
+   "kargış",
+   "yarlık",
+   "bitig",
+   "tamga",
+   "ögüt"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'İlenmek' fiili ne demektir?",
+  "cevap": "Beddua etmek",
+  "sahte": [
+   "Yavaş ilerlemek",
+   "İplik eğirmek",
+   "Ağır hastalanmak",
+   "Bağırarak çağırmak",
+   "Yemin etmek"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Melun' kelimesi ne demektir?",
+  "cevap": "Lanetlenmiş",
+  "sahte": [
+   "Hüzünlü",
+   "Renkli",
+   "Ünlü",
+   "Kırgın",
+   "Yalnız"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Melanet' kelimesi ne demektir?",
+  "cevap": "Kötülük, şeytanlık",
+  "sahte": [
+   "Hüzün, keder",
+   "Bereket",
+   "Tembellik",
+   "Hastalık",
+   "Yalnızlık"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'___köyü boylamak' (ölmek) deyiminin eksik kısmı nedir?",
+  "cevap": "Tahtalı",
+  "sahte": [
+   "Mezarlı",
+   "Taşlı",
+   "Kefenli",
+   "Selviler",
+   "Ölüler"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "Argoda 'kuyruğu ___' (ölmek) deyiminin eksik kelimesi nedir?",
+  "cevap": "titretmek",
+  "sahte": [
+   "bağlamak",
+   "kıstırmak",
+   "kesmek",
+   "dikmek",
+   "bükmek"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "Argoda 'cortlamak' ne demektir?",
+  "cevap": "Ölmek",
+  "sahte": [
+   "Bağırmak",
+   "Kaçmak",
+   "Tıkınmak",
+   "Uyuyakalmak",
+   "Sızlanmak"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Kahpe ___' (talihten yakınma) sözünün eksik kelimesi nedir?",
+  "cevap": "felek",
+  "sahte": [
+   "mahalle",
+   "rüzgâr",
+   "şehir",
+   "pazar",
+   "kumar"
+  ],
+  "konu": "Beddua ve lanet"
+ },
+ {
+  "soru": "'Kaltak' kelimesinin hakaret dışı asıl anlamı nedir?",
+  "cevap": "Eyerin tahta iskeleti",
+  "sahte": [
+   "Balık ağı",
+   "Kapı tokmağı",
+   "Bir tür çörek",
+   "Kilim deseni",
+   "At nalı"
+  ],
+  "konu": "Sövgü sözcükleri"
+ },
+ {
+  "soru": "'Kerata' kelimesinin eşya olarak asıl anlamı nedir?",
+  "cevap": "Ayakkabı çekeceği",
+  "sahte": [
+   "Kapı sürgüsü",
+   "Tespih püskülü",
+   "Ocak maşası",
+   "Kemer tokası",
+   "Saç tarağı"
+  ],
+  "konu": "Sövgü sözcükleri"
+ },
+ {
+  "soru": "'Hınzır' kelimesinin asıl anlamı nedir?",
+  "cevap": "Domuz",
+  "sahte": [
+   "Kurt",
+   "Tilki",
+   "Çakal",
+   "Akrep",
+   "Sırtlan"
+  ],
+  "konu": "Sövgü sözcükleri"
+ },
+ {
+  "soru": "'Deyyus' kime denir?",
+  "cevap": "Kadınlarını kıskanmayan erkek",
+  "sahte": [
+   "Zalim hükümdar",
+   "Yalancı şahit",
+   "Hırsız tüccar",
+   "Dinsiz adam",
+   "Kumarbaz"
+  ],
+  "konu": "Sövgü sözcükleri"
+ },
+ {
+  "soru": "Argoda 'gavat' kime denir?",
+  "cevap": "Pezevenge",
+  "sahte": [
+   "Gardiyana",
+   "Kabadayıya",
+   "Tefeciye",
+   "Kumarbaza",
+   "Hırsıza"
+  ],
+  "konu": "Sövgü sözcükleri"
+ },
+ {
+  "soru": "Eski bir sövgü olan 'kevaşe' kime denir?",
+  "cevap": "Fahişeye",
+  "sahte": [
+   "Cadıya",
+   "Kocakarıya",
+   "Dedikoducuya",
+   "Hizmetçiye",
+   "Kaynanaya"
+  ],
+  "konu": "Sövgü sözcükleri"
+ },
+ {
+  "soru": "'Meymenetsiz' ne demektir?",
+  "cevap": "Sevimsiz, uğursuz",
+  "sahte": [
+   "Parasız",
+   "Maymun suratlı",
+   "Tembel",
+   "Aç gözlü",
+   "Dilsiz"
+  ],
+  "konu": "Sövgü sözcükleri"
+ },
+ {
+  "soru": "'Köpoğlu' sövgüsü hangi sözün kısalmasıdır?",
+  "cevap": "Köpek oğlu",
+  "sahte": [
+   "Köprü oğlu",
+   "Köylü oğlu",
+   "Kör oğlu",
+   "Köle oğlu",
+   "Kötü oğlu"
+  ],
+  "konu": "Sövgü sözcükleri"
+ },
+ {
+  "soru": "Argoda 'kancık' insanlar için ne demektir?",
+  "cevap": "Sinsi, hain",
+  "sahte": [
+   "Cesur, gözü kara",
+   "Cimri",
+   "Geveze",
+   "Ürkek",
+   "Sarhoş"
+  ],
+  "konu": "Sövgü sözcükleri"
+ }
+]

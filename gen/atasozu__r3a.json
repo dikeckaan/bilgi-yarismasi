@@ -1,0 +1,2797 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "'İpliği pazara çıkmak' deyimi ne demektir?",
+  "secenekler": [
+   "Kötü yönleri, gizli kusurları herkesçe öğrenilmek",
+   "Terzilik yapmak",
+   "Pazarda iyi satış yapmak",
+   "Ünlü olmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Birinin gizlediği kötü içyüzünün ortaya çıkıp herkesçe bilinmesini anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Ava giden ...'",
+  "secenekler": [
+   "kaybolur",
+   "avlanır",
+   "ödüllenir",
+   "yorulur"
+  ],
+  "dogru": 1,
+  "aciklama": "'Ava giden avlanır' atasözü, başkasına tuzak kuranın kendisinin tuzağa düşebileceğini anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Deyimi tamamlayın: 'Fincancı ... ürkütmek'",
+  "secenekler": [
+   "atlarını",
+   "eşeklerini",
+   "develerini",
+   "katırlarını"
+  ],
+  "dogru": 3,
+  "aciklama": "'Fincancı katırlarını ürkütmek' güçlü ve etkili kişilerin çıkarlarına dokunarak onları kızdırmayı anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Leb demeden leblebiyi anlamak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Söylenmek isteneni hemen kavramak, çok zeki olmak",
+   "Yanlış anlamak",
+   "Sözü yarıda kesmek",
+   "Leblebi yemeyi sevmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Söylenecek olan sözün sonunu daha başından anlayan zeki kişileri anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kardeşinin oyuncağını alıp bozan, sonra da hiçbir şey olmamış gibi masum masum bakan çocuk için hangi deyim kullanılır?",
+  "secenekler": [
+   "Turp gibi",
+   "Bal dök yala",
+   "İki dirhem bir çekirdek",
+   "Sütten çıkmış ak kaşık gibi"
+  ],
+  "dogru": 3,
+  "aciklama": "Hiçbir suçu yokmuş gibi davranan kişileri anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atasözünü tamamlayın: 'Akıl akıldan ...'",
+  "secenekler": [
+   "üstündür",
+   "doğar",
+   "kaçar",
+   "öğrenir"
+  ],
+  "dogru": 0,
+  "aciklama": "'Akıl akıldan üstündür' atasözü, danışarak birden fazla aklın daha iyi çözüm bulacağını anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Meyve veren ağacı taşlarlar' ne anlatır?",
+  "secenekler": [
+   "Bahçeler iyi korunmalıdır",
+   "Başarılı ve yararlı kişiler kıskanılıp saldırıya uğrar",
+   "Meyve toplamak için ağaca taş atmak gerekir",
+   "Cömert insanlar fakirleşir"
+  ],
+  "dogru": 1,
+  "aciklama": "Değerli ve verimli insanların başkalarının kıskançlığına ve eleştirisine hedef olduğunu anlatır.",
+  "konu": "Doğa ve tarım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimi tamamlayın: 'Kediye ciğer ...'",
+  "secenekler": [
+   "pişirmek",
+   "vermek",
+   "ısmarlamak",
+   "saklamak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kediye ciğer ısmarlamak' bir şeyi ona göz dikmiş kişiye emanet etmeyi anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Küplere binmek' sözü hangi türe girer?",
+  "secenekler": [
+   "Atasözü",
+   "Özdeyiş",
+   "Tekerleme",
+   "Deyim"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir öğüt vermeyip öfkelenme durumunu mecazla anlatan kalıplaşmış bir söz olduğu için deyimdir.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Ak koyunun kara kuzusu da olur' ne anlatır?",
+  "secenekler": [
+   "Koyunlar farklı renkte doğurur",
+   "İyi bir aileden kötü huylu bir çocuk da çıkabilir",
+   "Her sürüde bir lider olur",
+   "Beyaz yün daha değerlidir"
+  ],
+  "dogru": 1,
+  "aciklama": "İyi ve dürüst ana babanın çocuğunun onlara benzemeyebileceğini anlatır.",
+  "konu": "Aile ve ev"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Şapkayı önüne koyup düşünmek' deyimi ne demektir?",
+  "secenekler": [
+   "Durumu ve hatalarını derin derin gözden geçirmek",
+   "Dinlenmek için oturmak",
+   "Bir toplantıdan ayrılmak",
+   "Saygıyla selam vermek"
+  ],
+  "dogru": 0,
+  "aciklama": "Kişinin içinde bulunduğu durumu ve kendi davranışlarını ciddiyetle değerlendirmesini anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bir kötünün yedi mahalleye zararı var' ne anlatır?",
+  "secenekler": [
+   "Kötüler kalabalıkta kaybolur",
+   "Kötü bir insanın zararı çevresinde pek çok kişiye dokunur",
+   "Mahalleler birbirinden uzak olmalıdır",
+   "Yedi sayısı uğursuzdur"
+  ],
+  "dogru": 1,
+  "aciklama": "Kötü niyetli tek bir kişinin bile geniş bir çevreye zarar verebileceğini anlatır.",
+  "konu": "Komşuluk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atasözünü tamamlayın: 'Atı alan ... geçti.'",
+  "secenekler": [
+   "Üsküdar'ı",
+   "Galata'yı",
+   "Beykoz'u",
+   "Boğaz'ı"
+  ],
+  "dogru": 0,
+  "aciklama": "İş işten geçtikten sonra yapılan girişimin boşuna olduğunu anlatır.",
+  "konu": "Sabır ve zaman"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uzun süre şirkette tek uzman olan çalışanın, yeni ve daha genç bir uzman gelince unutulması hangi deyimle anlatılır?",
+  "secenekler": [
+   "Can kulağıyla dinlemek",
+   "Pabucu dama atılmak",
+   "Eli açık",
+   "Gözü kara"
+  ],
+  "dogru": 1,
+  "aciklama": "Yerine yenisi geldiği için değerini yitirmeyi anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kendisine her zaman yardım eden patronunu herkese kötüleyen bir çalışan için hangi deyim söylenir?",
+  "secenekler": [
+   "Kulak kabartmak",
+   "Dil dökmek",
+   "Taşı gediğine koymak",
+   "Bindiği dalı kesmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Kendisine yarar sağlayan şeye kendi eliyle zarar vermeyi anlatır.",
+  "konu": "Doğa ve tarım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Deyimi tamamlayın: 'Şeytanın ... kırmak' (bir işe sonunda başlamak)",
+  "secenekler": [
+   "boynunu",
+   "dişini",
+   "bacağını",
+   "kolunu"
+  ],
+  "dogru": 2,
+  "aciklama": "'Şeytanın bacağını kırmak' türlü engellere karşın bir işe girişmeyi başarmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sinek avlamak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Böcek ilacı sıkmak",
+   "Çok titiz olmak",
+   "İşsiz kalmak, hiç müşterisi olmamak",
+   "Çabuk sinirlenmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Özellikle esnafın işinin durgun olup boş beklediği hâli anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Defalarca 'Montunu giy, üşüteceksin' diyen annenin durumunu en iyi hangi deyim anlatır?",
+  "secenekler": [
+   "Taşı gediğine koymak",
+   "Ağzında bakla ıslanmamak",
+   "Dilinde tüy bitmek",
+   "Lafı ağzında gevelemek"
+  ],
+  "dogru": 2,
+  "aciklama": "Aynı şeyi söylemekten bıkmayı anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aslan payı' deyimi ne demektir?",
+  "secenekler": [
+   "Cesur olanın ödülü",
+   "Eşit pay",
+   "Bir paylaşımda alınan en büyük pay",
+   "Hayvanat bahçesi yemi"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir bölüşümde en büyük ya da haksız biçimde büyük olan payı anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Deyimi tamamlayın: 'İnce eleyip sık ...' (çok titiz davranmak)",
+  "secenekler": [
+   "örmek",
+   "biçmek",
+   "dokumak",
+   "dikmek"
+  ],
+  "dogru": 2,
+  "aciklama": "'İnce eleyip sık dokumak' bir işte aşırı titizlik göstermeyi anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözlerini deyimlerden ayıran temel özellik hangisidir?",
+  "secenekler": [
+   "Söyleyeninin bilinmesi",
+   "Tek kelimeden oluşmaları",
+   "Genel bir yargı ya da öğüt bildirmeleri",
+   "Mutlaka hayvan adı içermeleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Atasözleri toplumun deneyimine dayanan genel yargılar ve öğütler bildirir; deyimler ise bir durumu çarpıcı biçimde anlatır.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Tereciye tere satmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Bir şeyi, onu en iyi bilen kişiye öğretmeye kalkmak",
+   "Aynı işi iki kez yapmak",
+   "Ucuza mal almak",
+   "Pazarda sebze satmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir konunun uzmanına o konuda bilgiçlik taslamayı anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimi tamamlayın: 'Kulak ...' (gizlice dinlemeye çalışmak)",
+  "secenekler": [
+   "çekmek",
+   "tıkamak",
+   "kabartmak",
+   "asmak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kulak kabartmak' konuşulanları duyabilmek için dikkatle dinlemeyi anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İşi yokuşa sürmek' deyimi ne anlatır?",
+  "secenekler": [
+   "Bir işi yapmamak için zorlaştırmak, güçlük çıkarmak",
+   "Dağa tırmanmak",
+   "Bir işi hızlandırmak",
+   "Yeni bir işe başlamak"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir işin yapılmasını istemeyip türlü engeller çıkarmayı anlatır.",
+  "konu": "Çalışma ve emek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Düşmanın karınca ise de hor bakma' ne öğütler?",
+  "secenekler": [
+   "Düşmanla barışmayı",
+   "Düşman ne kadar zayıf görünse de onu küçümsememeyi",
+   "Böcekleri öldürmemeyi",
+   "Küçük şeylerle uğraşmamayı"
+  ],
+  "dogru": 1,
+  "aciklama": "Zayıf görünen bir rakibin de zarar verebileceği için hafife alınmaması gerektiğini öğütler.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gönül ferman dinlemez' ne anlatır?",
+  "secenekler": [
+   "Gönül kırmak günahtır",
+   "Padişah emirleri kesindir",
+   "İnsan aklına uymalıdır",
+   "Sevgiye ve isteğe zorla hükmedilemez"
+  ],
+  "dogru": 3,
+  "aciklama": "Sevgi ve gönül işlerinin emirle, zorla yönlendirilemeyeceğini anlatır.",
+  "konu": "Sevgi ve gönül"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Deyimi tamamlayın: 'Bit ...' (gizli bir kusur, kuşkulu durum)",
+  "secenekler": [
+   "yeniği",
+   "izi",
+   "yuvası",
+   "sesi"
+  ],
+  "dogru": 0,
+  "aciklama": "'Bit yeniği' bir işin altında yatan şüpheli, gizli noktayı anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kan kanla yunmaz' sözü hangi türe girer?",
+  "secenekler": [
+   "Deyim",
+   "İkileme",
+   "Atasözü",
+   "Tekerleme"
+  ],
+  "dogru": 2,
+  "aciklama": "Kötülüğe kötülükle karşılık verilmemesi gerektiğini bildiren genel bir yargı olduğu için atasözüdür.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Raydan çıkmak' deyimi ne anlatır?",
+  "secenekler": [
+   "Ödül kazanmak",
+   "Tren yolculuğu yapmak",
+   "Bir yerden aceleyle çıkmak",
+   "Düzenin bozulup işlerin olağan yolundan sapması"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir işin ya da kişinin doğru ve olağan gidişinden sapmasını anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Konuşma sırasında arkadaşının boşanmış olduğunu bilmeden 'Eşin nasıl?' diye soran biri ne yapmış olur?",
+  "secenekler": [
+   "Dil dökmüş olur",
+   "Göz boyamış olur",
+   "Kuş uçurmamış olur",
+   "Çam devirmiş olur"
+  ],
+  "dogru": 3,
+  "aciklama": "Bilmeden uygunsuz bir söz söyleyip karşısındakini kırmak 'çam devirmek'tir.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Büyük lokma ye, büyük söz söyleme' ne öğütler?",
+  "secenekler": [
+   "Az konuşup çok yemeyi",
+   "Hızlı yemek yemeyi",
+   "Övünmekten ve iddialı konuşmaktan kaçınmayı",
+   "Söz verirken cömert olmayı"
+  ],
+  "dogru": 2,
+  "aciklama": "Gelecekte neyle karşılaşacağın bilinmediğinden büyük iddialı sözlerden kaçınmak gerektiğini öğütler.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangi seçenekteki söz bir atasözüdür?",
+  "secenekler": [
+   "Taşı gediğine koymak",
+   "Taş kesilmek",
+   "Taş çatlasa",
+   "Delikli taş yerde kalmaz"
+  ],
+  "dogru": 3,
+  "aciklama": "'Delikli taş yerde kalmaz' hünerli kişinin işsiz kalmayacağını bildiren bir atasözüdür.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Evdeki hesap çarşıya uymaz' ne anlatır?",
+  "secenekler": [
+   "Alışveriş listesi gereksizdir",
+   "Evde hesap yapılmamalıdır",
+   "Önceden yapılan planlar uygulamada her zaman tutmaz",
+   "Çarşıda fiyatlar ucuzdur"
+  ],
+  "dogru": 2,
+  "aciklama": "Kurulan planların gerçek koşullarla karşılaşınca değişebileceğini anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Hiçbir yerden yardım ya da umut yok' anlamına gelen söz hangisidir?",
+  "secenekler": [
+   "Yer demir, gök bakır",
+   "Sel gider kum kalır",
+   "Güneş balçıkla sıvanmaz",
+   "Gün doğmadan neler doğar"
+  ],
+  "dogru": 0,
+  "aciklama": "Her yanın kapalı olduğu, çaresiz kalınan durumları anlatır.",
+  "konu": "Dert ve acı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Kara gün ... kalmaz.'",
+  "secenekler": [
+   "geçmeden",
+   "yağıp",
+   "kararıp",
+   "uzayıp"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kara gün kararıp kalmaz' atasözü, sıkıntılı günlerin de bir gün sona ereceğini anlatır.",
+  "konu": "Sabır ve zaman"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Dikkatli ve uyanık ol, yoksa seni aldatırlar' anlamına gelen atasözü hangisidir?",
+  "secenekler": [
+   "Gözden ırak olan gönülden de ırak olur",
+   "Dört gözle beklemek",
+   "Göz yummak",
+   "Aç gözünü, açarlar gözünü"
+  ],
+  "dogru": 3,
+  "aciklama": "Uyanık olmayanın kandırılıp zarara uğrayacağını anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Turp gibi' deyimi kimin için söylenir?",
+  "secenekler": [
+   "Kızgın kişi için",
+   "Utangaç kişi için",
+   "Zayıf ve hasta kişi için",
+   "Çok sağlıklı ve dinç kişi için"
+  ],
+  "dogru": 3,
+  "aciklama": "Sağlığı yerinde, gürbüz ve dinç kişileri anlatmak için kullanılır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Bağ dua değil, çapa ister' ne anlatır?",
+  "secenekler": [
+   "Bağ bozumu zamanında yapılmalıdır",
+   "Çapa en önemli tarım aracıdır",
+   "Bir işin olması için dilemek değil, emek vermek gerekir",
+   "Bağcılar dindar insanlardır"
+  ],
+  "dogru": 2,
+  "aciklama": "Sonuç almak için yalnızca dilekte bulunmanın değil, çalışmanın gerektiğini anlatır.",
+  "konu": "Doğa ve tarım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çevresindekilerin davranışına, ortama uyum sağlamak' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Bel bağlamak",
+   "Ayak uydurmak",
+   "Burnunun dikine gitmek",
+   "Ayağını denk almak"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir topluluğun gidişine ve koşullarına uymayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bıçak yarası geçer, dil yarası geçmez' ne anlatır?",
+  "secenekler": [
+   "Bıçak dikkatli kullanılmalıdır",
+   "Kırıcı sözlerin açtığı yara bedendeki yaradan daha kalıcıdır",
+   "Yaralar zamanla izsiz kaybolur",
+   "Dil yaraları çabuk iyileşir"
+  ],
+  "dogru": 1,
+  "aciklama": "Söz ile verilen incinmenin, fiziksel yaradan daha uzun süre unutulmadığını anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimi tamamlayın: 'Kanı ...' (birine karşı içten bir sempati duymak)",
+  "secenekler": [
+   "kaynamak",
+   "çekilmek",
+   "donmak",
+   "akmak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Kanı kaynamak' tanımadığı birine karşı sıcaklık ve yakınlık duymayı anlatır.",
+  "konu": "Duygular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimi tamamlayın: 'Bal dök ...' (çok temiz)",
+  "secenekler": [
+   "bak",
+   "yala",
+   "sil",
+   "koy"
+  ],
+  "dogru": 1,
+  "aciklama": "'Bal dök yala' bir yerin tertemiz olduğunu anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bindiği dalı kesmek' deyimi ne anlatır?",
+  "secenekler": [
+   "Tehlikeli sporlarla uğraşmak",
+   "Ağaç budamak",
+   "Bir işi yarıda bırakmak",
+   "Kendisine yarar sağlayan şeye kendi eliyle zarar vermek"
+  ],
+  "dogru": 3,
+  "aciklama": "Dayanağı olan kişi ya da duruma zarar vererek kendi sonunu hazırlamayı anlatır.",
+  "konu": "Doğa ve tarım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ölmüş eşek kurttan korkmaz' ne anlatır?",
+  "secenekler": [
+   "Kurtlar ölü hayvan yemez",
+   "Cesaret ölüme yol açar",
+   "Kaybedecek bir şeyi kalmayan kimse hiçbir şeyden çekinmez",
+   "Eşekler kurtlardan güçlüdür"
+  ],
+  "dogru": 2,
+  "aciklama": "Her şeyini yitirmiş kişinin daha kötü bir şeyden korkmadığını anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bir kişi ya da aile hakkındaki gizli ve utanç verici konuları herkesin önünde konuşmak' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Hasır altı etmek",
+   "Kirli çamaşırları ortaya dökmek",
+   "İpliği pazara çıkmak",
+   "Ağzında bakla ıslanmamak"
+  ],
+  "dogru": 1,
+  "aciklama": "Özel ve utandırıcı meselelerin başkalarının önünde açığa vurulmasını anlatır.",
+  "konu": "Aile ve ev"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atasözünü tamamlayın: 'Güvenme varlığa, düşersin ...'",
+  "secenekler": [
+   "darlığa",
+   "yoksulluğa",
+   "yokluğa",
+   "borca"
+  ],
+  "dogru": 0,
+  "aciklama": "Sahip olunan servete güvenip savurganlık yapanın sıkıntıya düşeceğini anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atasözünü tamamlayın: 'Gün doğmadan neler ...'",
+  "secenekler": [
+   "geçer",
+   "biter",
+   "doğar",
+   "olur"
+  ],
+  "dogru": 2,
+  "aciklama": "Gelecekte beklenmedik pek çok şeyin olabileceğini, umut kesilmemesi gerektiğini anlatır.",
+  "konu": "Sabır ve zaman"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kendi düşen ağlamaz' ne anlatır?",
+  "secenekler": [
+   "Kendi hatasıyla zarara uğrayan kimseden şikâyet edemez",
+   "Düşen kişi hemen kalkmalıdır",
+   "Yere düşmek utanç vericidir",
+   "Güçlü insanlar ağlamaz"
+  ],
+  "dogru": 0,
+  "aciklama": "Kendi kusuru yüzünden zarar gören kişinin sonucuna katlanması gerektiğini anlatır.",
+  "konu": "Dert ve acı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hık demiş burnundan düşmüş' deyimi ne anlatır?",
+  "secenekler": [
+   "Kibirli olmak",
+   "Hapşırıp üşütmek",
+   "Çok konuşmak",
+   "Birine, özellikle anne babasına çok benzemek"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir kimsenin bir başkasının, çoğunlukla ebeveyninin tıpatıp aynısı olduğunu anlatır.",
+  "konu": "Aile ve ev"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Boyunun ölçüsünü almak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Kendini başkalarıyla kıyaslamak",
+   "Terziye gitmek",
+   "Gücünü aşan bir işe girişip kötü bir sonuçla ders almak",
+   "Boyunu uzatmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Haddini aşan kişinin yaşadığı başarısızlıkla gerçek gücünü anlamasını anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ayvayı yemek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Kötü bir duruma düşmek, başı derde girmek",
+   "Meyve yemeyi sevmek",
+   "Bir yarışmayı kazanmak",
+   "Çok zengin olmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Beklenmedik ve kötü bir duruma düşüldüğünü anlatan bir deyimdir.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bilgi yaşla değil, görüp geçirdiklerle kazanılır' anlamına gelen atasözü hangisidir?",
+  "secenekler": [
+   "Bin ölç bir biç",
+   "Akıl akıldan üstündür",
+   "Çok yaşayan bilmez, çok gezen bilir",
+   "Kaçan balık büyük olur"
+  ],
+  "dogru": 2,
+  "aciklama": "Deneyim ve gezip görmenin insana yaştan daha çok şey öğrettiğini anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bir şey yalnızca adını söylemekle elde edilmez, çaba gerekir' anlamına gelen atasözü hangisidir?",
+  "secenekler": [
+   "Ne doğrarsan aşına o çıkar kaşığına",
+   "Bal bal demekle ağız tatlanmaz",
+   "Emek olmadan yemek olmaz",
+   "Bal tutan parmağını yalar"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir şeyi dilemenin, ondan söz etmenin onu elde etmeye yetmediğini anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Sürüden ayrılanı ... kapar.'",
+  "secenekler": [
+   "kurt",
+   "kartal",
+   "çakal",
+   "tilki"
+  ],
+  "dogru": 0,
+  "aciklama": "Topluluktan ayrılıp yalnız kalanın tehlikeye açık olacağını anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Pabucu dama atılmak' deyimi ne anlatır?",
+  "secenekler": [
+   "Ayakkabısını kaybetmek",
+   "Yerine yenisi bulunduğu için değerini yitirmek",
+   "Bir yarışı kazanmak",
+   "Evde ayakkabı çıkarmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Birinin ya da bir şeyin yerine daha yenisi gelince önemini kaybetmesini anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Deyimi tamamlayın: 'Haddini ...' (kendi sınırlarının farkında olup ona göre davranmak)",
+  "secenekler": [
+   "bilmek",
+   "bulmak",
+   "aşmak",
+   "vermek"
+  ],
+  "dogru": 0,
+  "aciklama": "'Haddini bilmek' kişinin kendi yerini ve sınırlarını bilip ona göre davranmasını anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yorgan gitti, kavga bitti' ne anlatır?",
+  "secenekler": [
+   "Yorgan pahalı bir eşyadır",
+   "Kavgadan sonra barışmak gerekir",
+   "Kışın yorgan şarttır",
+   "Kavganın konusu ortadan kalkınca kavga da sona erer"
+  ],
+  "dogru": 3,
+  "aciklama": "Nasreddin Hoca fıkrasından gelen bu söz, uğruna çekişilen şey yok olunca tartışmanın bittiğini anlatır.",
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çok zeki, kurnaz düşünceli' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Örümcek kafalı",
+   "Mürekkep yalamış",
+   "Cin fikirli",
+   "Ağzı süt kokan"
+  ],
+  "dogru": 2,
+  "aciklama": "Çabuk ve akıllıca çözümler bulan kişileri anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Suya sabuna dokunmamak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Temizliğe önem vermemek",
+   "Bulaşık yıkamamak",
+   "Yüzme bilmemek",
+   "Sorun çıkaracak işlere hiç karışmamak"
+  ],
+  "dogru": 3,
+  "aciklama": "Başını derde sokabilecek konulardan uzak durmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Ayinesi iştir kişinin, lafa bakılmaz' ne anlatır?",
+  "secenekler": [
+   "İnsanın değeri sözüyle değil, yaptığı işle anlaşılır",
+   "Ayna insanın gerçek yüzünü gösterir",
+   "İşte başarı için güzel konuşmak şarttır",
+   "Çok konuşan çok iş yapar"
+  ],
+  "dogru": 0,
+  "aciklama": "Kişiyi tanıtan şeyin sözleri değil, ortaya koyduğu iş olduğunu vurgular.",
+  "konu": "Çalışma ve emek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ateş pahası' deyimi neyi anlatır?",
+  "secenekler": [
+   "Bir şeyin çok pahalı olmasını",
+   "Bir şeyin çok sıcak olmasını",
+   "Yangın sigortasını",
+   "Odun fiyatlarının düşmesini"
+  ],
+  "dogru": 0,
+  "aciklama": "Fiyatı aşırı yüksek olan şeyler için kullanılır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Deyimi tamamlayın: 'Dimyat'a ... giderken evdeki bulgurdan olmak'",
+  "secenekler": [
+   "şekere",
+   "pamuğa",
+   "buğdaya",
+   "pirince"
+  ],
+  "dogru": 3,
+  "aciklama": "Daha fazlasını isterken elindekini de kaybetmeyi anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Dünyadaki hiçbir mal kalıcı değildir; sahipler gelir geçer' anlamına gelen söz hangisidir?",
+  "secenekler": [
+   "Mal sahibi mülk sahibi, hani bunun ilk sahibi",
+   "Mal canın yongasıdır",
+   "Kimse ayranım ekşi demez",
+   "Para parayı çeker"
+  ],
+  "dogru": 0,
+  "aciklama": "Mülkün asıl sahibinin olmadığını, insanların gelip geçici olduğunu anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ödevini son dakikada bitirmeye çalışırken bilgisayarı da bozulan bir öğrenci hangi deyimi kullanabilir?",
+  "secenekler": [
+   "Turp gibi",
+   "Ağzı süt kokmak",
+   "Bal dök yala",
+   "Ayvayı yemek"
+  ],
+  "dogru": 3,
+  "aciklama": "Başı derde girip kötü bir duruma düşmeyi anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ev taşırken bütün eşyaları kolilere koyup yola çıkmaya hazırlanan aile için hangi deyim uygundur?",
+  "secenekler": [
+   "Bal dök yala",
+   "Sudan çıkmış balığa dönmek",
+   "Tası tarağı toplamak",
+   "Kesenin ağzını açmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir yerden ayrılmak için bütün eşyaları toplamayı anlatır.",
+  "konu": "Aile ve ev"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Deyimi tamamlayın: 'Zılgıt ...' (azar işitmek)",
+  "secenekler": [
+   "yemek",
+   "atmak",
+   "duymak",
+   "çalmak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Zılgıt yemek' birinden sert bir azar işitmeyi anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Maçtan önce 'Bunları farklı yeneriz, bize rakip olamazlar' diye övünüp kaybeden takım için hangi deyim uygundur?",
+  "secenekler": [
+   "Tuzu kuru",
+   "Mangalda kül bırakmamak",
+   "Göze girmek",
+   "Suya sabuna dokunmamak"
+  ],
+  "dogru": 1,
+  "aciklama": "Yapamayacağı şeyler için büyük laflar edip övünmeyi anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yağmur yağarken küpleri doldurmalı' ne öğütler?",
+  "secenekler": [
+   "Yağmur suyunu içmemeyi",
+   "Fırsat varken ondan yararlanmayı",
+   "Küpleri her gün temizlemeyi",
+   "Kışa erzak hazırlamamayı"
+  ],
+  "dogru": 1,
+  "aciklama": "Elverişli fırsat ele geçtiğinde onu değerlendirmek gerektiğini öğütler.",
+  "konu": "Doğa ve tarım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kardeşlerin kavga ettiği bir anda ortamı daha da gerecek bir söz söyleyen biri için hangi deyim uygundur?",
+  "secenekler": [
+   "Yangına körükle gitmek",
+   "Göz boyamak",
+   "Kulak misafiri olmak",
+   "Dört gözle beklemek"
+  ],
+  "dogru": 0,
+  "aciklama": "Zaten kızışmış bir durumu daha da kızıştırmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Bugünkü tavuk yarınki kazdan yeğdir' ne anlatır?",
+  "secenekler": [
+   "Elde olan küçük şey, belirsiz büyük vaatten iyidir",
+   "Bugünün işi yarına bırakılmamalıdır",
+   "Küçük hayvan yetiştirmek kolaydır",
+   "Tavuk eti kazdan lezzetlidir"
+  ],
+  "dogru": 0,
+  "aciklama": "Kesin olan küçük bir kazancın, gelip gelmeyeceği belli olmayan büyük bir kazançtan daha değerli olduğunu anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ucuz alan pahalı alır' ne anlatır?",
+  "secenekler": [
+   "Pahalı ürünler hep iyidir",
+   "Pazarlık yapmak gerekmez",
+   "İndirim günlerinde alışveriş yapılmalıdır",
+   "Ucuz diye alınan kalitesiz mal sonunda daha pahalıya gelir"
+  ],
+  "dogru": 3,
+  "aciklama": "Kalitesiz ucuz ürünün çabuk bozulup yeniden alınacağı için daha masraflı olduğunu anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Şakaklarına ak düşmek' deyimi ne anlatır?",
+  "secenekler": [
+   "Yaşlanmaya başlamak",
+   "Çok korkmak",
+   "Saçını boyatmak",
+   "Başı ağrımak"
+  ],
+  "dogru": 0,
+  "aciklama": "Saçlarına beyaz düşmesiyle yaşlılığın başladığını anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dört gözle beklemek' deyimi ne demektir?",
+  "secenekler": [
+   "Gözlük takmak",
+   "Pusuya yatmak",
+   "Bir şeyi büyük bir özlem ve sabırsızlıkla beklemek",
+   "İki kişiyle birlikte beklemek"
+  ],
+  "dogru": 2,
+  "aciklama": "Gelmesi çok istenen şeyi büyük bir heyecanla beklemeyi anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Mürekkep yalamış' deyimi ne tür kişileri anlatır?",
+  "secenekler": [
+   "Kitap satan kişileri",
+   "Yazısı kötü olan kişileri",
+   "Elleri kirli kişileri",
+   "Okumuş, öğrenim görmüş kişileri"
+  ],
+  "dogru": 3,
+  "aciklama": "Okuyup yazmış, belli ölçüde eğitim görmüş kişileri anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atasözünü tamamlayın: 'Arayan Mevlâsını da bulur, ... da.'",
+  "secenekler": [
+   "kısmetini",
+   "belâsını",
+   "yolunu",
+   "dostunu"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir şeyin peşine düşen kişinin hem iyiyi hem kötüyü bulabileceğini anlatır.",
+  "konu": "İnsan doğası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Eşek ... ne anlar?'",
+  "secenekler": [
+   "ottan",
+   "şekerden",
+   "hoşaftan",
+   "samandan"
+  ],
+  "dogru": 2,
+  "aciklama": "'Eşek hoşaftan ne anlar' atasözü, değerli bir şeyin kıymetini bilmeyen kişiler için söylenir.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir deyim değil, atasözüdür?",
+  "secenekler": [
+   "Kabak tadı vermek",
+   "Göz boyamak",
+   "Burun kıvırmak",
+   "Erken kalkan yol alır"
+  ],
+  "dogru": 3,
+  "aciklama": "'Erken kalkan yol alır' genel bir öğüt bildiren atasözüdür; diğerleri deyimdir.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Nuh deyip peygamber dememek' deyimi ne anlatır?",
+  "secenekler": [
+   "Dinî bilgisi zayıf olmak",
+   "Az konuşmak",
+   "İnadından hiç vazgeçmemek",
+   "Herkesle hemfikir olmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir kararında ya da görüşünde direnip asla geri adım atmamayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Deyimi tamamlayın: 'Dağdan gelip ... kovmak'",
+  "secenekler": [
+   "köydekini",
+   "evdekini",
+   "bağdakini",
+   "yoldakini"
+  ],
+  "dogru": 2,
+  "aciklama": "Sonradan gelen birinin, eskiden beri orada olanları yerinden etmeye kalkmasını anlatır.",
+  "konu": "Doğa ve tarım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hasır altı etmek' deyimi ne demektir?",
+  "secenekler": [
+   "Bir işi ya da konuyu örtbas edip unutturmak",
+   "Evi temizlemek",
+   "Yerde oturmak",
+   "Bir şeyi güvenle saklamak"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir sorunu çözmek yerine üstünü örtüp gündemden düşürmeyi anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ağzından baklayı çıkarmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Bir sözü geri almak",
+   "Sakladığı şeyi sonunda söylemek",
+   "Dişçiye gitmek",
+   "Yemeği bitirmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Uzun süre içinde tuttuğu bir şeyi en sonunda açıklamayı anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözleri hangi özelliği nedeniyle 'kalıplaşmış söz' sayılır?",
+  "secenekler": [
+   "Yalnızca yazı dilinde kullanılırlar",
+   "Mutlaka uyaklı yazılırlar",
+   "Hepsi tek cümleden oluşur ve soru bildirir",
+   "Kelimelerinin yeri ve biçimi değiştirilemez"
+  ],
+  "dogru": 3,
+  "aciklama": "Atasözlerinin kelimeleri eş anlamlılarıyla bile değiştirilmez; söz kalıp olarak kullanılır.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi deyim değil, atasözüdür?",
+  "secenekler": [
+   "Ayak uydurmak",
+   "Beş parmak bir değil",
+   "Dil dökmek",
+   "Gözü dönmek"
+  ],
+  "dogru": 1,
+  "aciklama": "'Beş parmak bir değil' insanların farklılığına dair genel bir yargı bildirdiği için atasözüdür.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atasözünü tamamlayın: 'Tembele iş buyur, sana ... öğretsin.'",
+  "secenekler": [
+   "akıl",
+   "hile",
+   "yol",
+   "sabır"
+  ],
+  "dogru": 0,
+  "aciklama": "Tembel kişiye iş verildiğinde yapmamak için akıl öğretir gibi bahaneler sıralayacağını anlatır.",
+  "konu": "Çalışma ve emek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dost acı söyler' atasözü ne anlatır?",
+  "secenekler": [
+   "Gerçek dost, hoşa gitmese de doğruyu söyler",
+   "Dostun sözü her zaman kırıcıdır",
+   "Dostlar arasında kavga eksik olmaz",
+   "Acı yiyecekler dostlukla paylaşılır"
+  ],
+  "dogru": 0,
+  "aciklama": "Gerçek dostun, insanın iyiliği için kırıcı da olsa gerçeği söyleyeceğini anlatır.",
+  "konu": "Dostluk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Karşılaştıkları her sorunu birlikte çözen bir mahalle ekibini anlatmak için hangi atasözü uygundur?",
+  "secenekler": [
+   "Kurt dumanlı havayı sever",
+   "Yalnız taş duvar olmaz",
+   "Eden bulur",
+   "Sağır duymaz uydurur"
+  ],
+  "dogru": 1,
+  "aciklama": "Büyük işlerin ancak birlikte başarılabileceğini anlatır.",
+  "konu": "Dostluk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimi tamamlayın: 'Kulak ... olmak' (konuşmaya istemeden tanık olmak)",
+  "secenekler": [
+   "şahidi",
+   "dostu",
+   "misafiri",
+   "konuğu"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kulak misafiri olmak' başkalarının konuşmasını istemeden duymayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Birinin en hassas noktasına dokunup onu kızdırmak' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Göze girmek",
+   "Damarına basmak",
+   "Kafa tutmak",
+   "Gönlünü almak"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir kimseyi en çok kızacağı biçimde davranarak öfkelendirmeyi anlatır.",
+  "konu": "Duygular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Gün görmüş' deyimi nasıl bir kişiyi anlatır?",
+  "secenekler": [
+   "Çok yaşamış, deneyimli kişiyi",
+   "Güneşte çok kalmış kişiyi",
+   "Erken kalkan kişiyi",
+   "Talihli kişiyi"
+  ],
+  "dogru": 0,
+  "aciklama": "Uzun ömründe çok şey yaşamış, tecrübeli kişileri anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Deyimi tamamlayın: 'Avucunu ...' (umduğunu bulamamak)",
+  "secenekler": [
+   "açmak",
+   "sıkmak",
+   "kaşımak",
+   "yalamak"
+  ],
+  "dogru": 3,
+  "aciklama": "'Avucunu yalamak' bir şeyden çıkar beklerken eli boş kalmayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimi tamamlayın: 'Parmak ...' (hayranlık uyandırmak)",
+  "secenekler": [
+   "basmak",
+   "göstermek",
+   "sallamak",
+   "ısırtmak"
+  ],
+  "dogru": 3,
+  "aciklama": "'Parmak ısırtmak' yaptığı işle insanları şaşırtıp hayran bırakmayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ev alma, komşu al' sözü hangi türe girer?",
+  "secenekler": [
+   "İkileme",
+   "Atasözü",
+   "Ünlem",
+   "Deyim"
+  ],
+  "dogru": 1,
+  "aciklama": "Genel bir yargı ve öğüt bildiren kalıplaşmış bir halk sözü olduğu için atasözüdür.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yıllardır terzilik yapan birine dikiş dikmeyi anlatmaya kalkan acemi biri ne yapmaktadır?",
+  "secenekler": [
+   "Çam devirmek",
+   "Tereciye tere satmak",
+   "Pire için yorgan yakmak",
+   "Kuş uçurmamak"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir konuyu en iyi bilene o konuyu anlatmaya kalkmak 'tereciye tere satmak'tır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zamanında çalışıp hazırlık yapan, sıkıntılı günlerde rahat eder' anlamına gelen atasözü hangisidir?",
+  "secenekler": [
+   "Sabah ola hayrola",
+   "Yazın başı pişen kışın aşı pişer",
+   "Kervan yolda düzülür",
+   "Kara gün kararıp kalmaz"
+  ],
+  "dogru": 1,
+  "aciklama": "Yaz sıcağında çalışanın kışın yiyeceğinin hazır olacağını anlatır.",
+  "konu": "Çalışma ve emek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Doğum günü sürprizini hiç kimseye çaktırmadan hazırlayan bir arkadaş grubu için hangi deyim uygundur?",
+  "secenekler": [
+   "Pabucu dama atılmak",
+   "Hapı yutmak",
+   "Ağzında bakla ıslanmamak",
+   "Saman altından su yürütmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Kimseye sezdirmeden gizlice iş çevirmeyi anlatır.",
+  "konu": "Doğa ve tarım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Burun kıvırmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Hapşırmak",
+   "Sevinmek",
+   "Koku almak",
+   "Bir şeyi beğenmeyip küçümsemek"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir şeyi beğenmediğini, hor gördüğünü belli etmeyi anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok kalabalık ve gürültülü bir şehre ilk kez gelen köylü bir gencin şaşkınlığı hangi deyimle anlatılır?",
+  "secenekler": [
+   "Sudan çıkmış balığa dönmek",
+   "Turp gibi olmak",
+   "Ayvayı yemek",
+   "Küplere binmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Alışık olmadığı bir ortamda bunalıp şaşırmayı anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Fakirlik ayıp değil, tembellik ayıp' ne anlatır?",
+  "secenekler": [
+   "Fakirler hep tembeldir",
+   "Yoksulluk utanılacak bir şey değil ama çalışmamak kusurdur",
+   "Çalışmak insanı yorar",
+   "Zengin olmak için tembellik gerekir"
+  ],
+  "dogru": 1,
+  "aciklama": "Yoksulluğun kişinin elinde olmayabileceğini, asıl kusurun çalışmamak olduğunu anlatır.",
+  "konu": "Çalışma ve emek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Pire için yorgan yakmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Ev temizliği yapmak",
+   "Küçük bir zarar yüzünden çok daha büyük bir zarara katlanmak",
+   "Kış hazırlığı yapmak",
+   "Hayvanlardan korkmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Önemsiz bir sıkıntıdan kurtulmak için çok değerli bir şeyi feda etmeyi anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atasözünü tamamlayın: 'Bir mıh bir nal kurtarır, bir nal bir ... kurtarır.'",
+  "secenekler": [
+   "araba",
+   "yolcu",
+   "at",
+   "yük"
+  ],
+  "dogru": 2,
+  "aciklama": "Küçük bir önlemin zincirleme olarak büyük kayıpları önleyebileceğini anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Futbol maçında son dakikaya kadar berabere biten bir karşılaşmada 'Asıl an şimdi geldi' demek için hangi deyim kullanılır?",
+  "secenekler": [
+   "Pire için yorgan yakmak",
+   "Arpacı kumrusu gibi düşünmek",
+   "Dananın kuyruğu kopmak",
+   "Kuş uçurmamak"
+  ],
+  "dogru": 2,
+  "aciklama": "Beklenen kritik anın gelip işin sonuçlanacağını anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pazardan aldığı en ucuz şemsiyesi ilk rüzgârda kırılan birine hangi atasözü hatırlatılır?",
+  "secenekler": [
+   "Kimse ayranım ekşi demez",
+   "Ucuz alan pahalı alır",
+   "Bin ölç bir biç",
+   "Hamama giren terler"
+  ],
+  "dogru": 1,
+  "aciklama": "Ucuz diye alınan kalitesiz malın sonunda daha pahalıya geldiğini anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Gelir olmadan sürekli harcanan servet ne kadar büyük olsa da biter' anlamına gelen atasözü hangisidir?",
+  "secenekler": [
+   "Her çok azdan olur",
+   "Hazıra dağ dayanmaz",
+   "Para parayı çeker",
+   "Mal canın yongasıdır"
+  ],
+  "dogru": 1,
+  "aciklama": "Üzerine eklenmeden yenen hazır malın, dağ kadar da olsa tükeneceğini anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sıkıntıya, darlığa düşmek' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Baş göz etmek",
+   "Başı dara düşmek",
+   "Başını dinlemek",
+   "Başı bulutlara ermek"
+  ],
+  "dogru": 1,
+  "aciklama": "Paraya ya da yardıma şiddetle muhtaç kalmayı anlatır.",
+  "konu": "Dert ve acı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Suçlu olduğu hâlde suçsuzmuş gibi bağırıp çağıran kişi' için hangi söz kullanılır?",
+  "secenekler": [
+   "Eden bulur",
+   "Hem suçlu hem güçlü",
+   "Kendi düşen ağlamaz",
+   "Ateş düştüğü yeri yakar"
+  ],
+  "dogru": 1,
+  "aciklama": "Haksız olduğu hâlde karşısındakine üstünlük taslayan kişileri anlatır.",
+  "konu": "Adalet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sahip olduğu küçük işletmeyi iyi yönetip yavaş yavaş büyüten bir esnafa hangi atasözü söylenir?",
+  "secenekler": [
+   "Her çok azdan olur",
+   "Ateş düştüğü yeri yakar",
+   "Atı alan Üsküdar'ı geçti",
+   "Dinsizin hakkından imansız gelir"
+  ],
+  "dogru": 0,
+  "aciklama": "Küçük birikimlerin zamanla büyük bir bütün oluşturacağını anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimi tamamlayın: 'Dut yemiş ... gibi' (susup kalmak)",
+  "secenekler": [
+   "serçe",
+   "karga",
+   "kanarya",
+   "bülbül"
+  ],
+  "dogru": 3,
+  "aciklama": "'Dut yemiş bülbül gibi' deyimi, normalde konuşkan birinin hiç sesini çıkarmamasını anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hasta yatağından kalkıp birkaç gün içinde eskisi gibi dinç görünen dedesi için torunun söylediği deyim hangisidir?",
+  "secenekler": [
+   "Pamuk ipliğine bağlı",
+   "Ateş pahası",
+   "Çantada keklik",
+   "Turp gibi"
+  ],
+  "dogru": 3,
+  "aciklama": "Çok sağlıklı ve dinç görünmeyi anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimi tamamlayın: 'Göze ...' (birinin sevgisini ve güvenini kazanmak)",
+  "secenekler": [
+   "girmek",
+   "kaçmak",
+   "batmak",
+   "çarpmak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Göze girmek' bir kimsenin beğenisini ve güvenini kazanmayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kör dövüşü' deyimi neyi anlatır?",
+  "secenekler": [
+   "Adil bir yarışmayı",
+   "Gece yapılan savaşı",
+   "Plansız, hedefsiz ve düzensiz yürütülen çekişmeyi",
+   "Gözü bağlı oynanan oyunu"
+  ],
+  "dogru": 2,
+  "aciklama": "Tarafların ne yaptığını bilmeden rastgele mücadele etmesini anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kendisini tanımadan önce çekingen davranan yeni komşusuyla ilk görüşmede hemen kaynaşan biri için hangi deyim kullanılır?",
+  "secenekler": [
+   "Yaka silkmek",
+   "Burun kıvırmak",
+   "Kanı kaynamak",
+   "Kuyruk acısı"
+  ],
+  "dogru": 2,
+  "aciklama": "Tanımadığı birine karşı içten bir yakınlık duymayı anlatır.",
+  "konu": "Duygular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ummadık taş baş yarar' ne anlatır?",
+  "secenekler": [
+   "Kafaya kask takılmalıdır",
+   "Hiç beklenmedik kişi ya da şey büyük zarar verebilir",
+   "Küçük taşlar zararsızdır",
+   "Taş yollar tehlikelidir"
+  ],
+  "dogru": 1,
+  "aciklama": "Önemsenmeyen kişi ya da şeylerden de beklenmedik büyük zarar gelebileceğini anlatır.",
+  "konu": "Dert ve acı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimi tamamlayın: 'Eli ... olmak' (bir şeyin olmak üzere olması)",
+  "secenekler": [
+   "yağda",
+   "cebinde",
+   "ayağında",
+   "kulağında"
+  ],
+  "dogru": 3,
+  "aciklama": "'Eli kulağında' deyimi, beklenen bir şeyin çok yakında gerçekleşeceğini anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tuzu kuru' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Hasta olan",
+   "Yemeği tuzsuz yapan",
+   "Cimri olan",
+   "Durumu iyi olan, sıkıntısı olmayan"
+  ],
+  "dogru": 3,
+  "aciklama": "Hiçbir sıkıntısı olmayan, rahat ve varlıklı kişiler için kullanılır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atasözünü tamamlayın: 'Boş gezenin boş ...'",
+  "secenekler": [
+   "ustası",
+   "kalfası",
+   "kesesi",
+   "dükkânı"
+  ],
+  "dogru": 1,
+  "aciklama": "Hiçbir iş yapmadan dolaşan kişinin hiçbir şey elde edemeyeceğini anlatır.",
+  "konu": "Çalışma ve emek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gemi azıya almak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Söz dinlemez hâle gelip denetimden çıkmak",
+   "Gemide çalışmak",
+   "Bir işe hızla başlamak",
+   "Denize açılmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Atın gemi dişleriyle tutup kontrolden çıkmasından gelen deyim, başına buyruk olmayı anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Gözü yolda kalmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Yolculuktan korkmak",
+   "Birinin yolunu sürekli ve özlemle beklemek",
+   "Yolda kaybolmak",
+   "Gözü bozulmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Gelmesi beklenen birini uzun süre ve özlemle gözlemeyi anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Oyuna gelmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Bir maçı kazanmak",
+   "Tiyatroya gitmek",
+   "Oyun oynamaya davet edilmek",
+   "Kandırılmak, tuzağa düşmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Birinin kurduğu hileye kanmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elindeki iyi işi bırakıp çok daha kazançlı bir iş peşine düşen ama sonunda ikisinden de olan biri için hangi deyim uygundur?",
+  "secenekler": [
+   "Dimyat'a pirince giderken evdeki bulgurdan olmak",
+   "Kırk fırın ekmek yemek",
+   "Çorbada tuzu bulunmak",
+   "Kalıbını basmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Daha fazlasını isterken elindekini de kaybetmeyi anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Suyu getiren de bir, testiyi kıran da bir' ne anlatır?",
+  "secenekler": [
+   "Emek verenle zarar verene aynı davranmak haksızlıktır",
+   "Testiler dikkatli taşınmalıdır",
+   "Herkes eşit miktarda su içmelidir",
+   "Kazalar kimsenin suçu değildir"
+  ],
+  "dogru": 0,
+  "aciklama": "Hizmet edenle zarar vereni ayırt etmeden aynı muameleyi yapmanın adaletsizliğini anlatır.",
+  "konu": "Adalet"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Can kulağıyla dinlemek' deyimi ne demektir?",
+  "secenekler": [
+   "Laf arasında dinlemek",
+   "Müziği yüksek sesle dinlemek",
+   "Büyük bir dikkat ve ilgiyle dinlemek",
+   "Kulak ağrısı çekmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Söyleneni pür dikkat, büyük bir istekle dinlemeyi anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Çenesi düşük' deyimi nasıl birini anlatır?",
+  "secenekler": [
+   "Az konuşan kişiyi",
+   "Çok ve gereksiz konuşan kişiyi",
+   "Yorgun kişiyi",
+   "Şaşkın kişiyi"
+  ],
+  "dogru": 1,
+  "aciklama": "Durmadan konuşan, gevezelik eden kişiler için kullanılır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dağ ne kadar yüksek olsa, yol onun üstünden aşar' ne anlatır?",
+  "secenekler": [
+   "Dağ yolları tehlikelidir",
+   "Hiçbir engel aşılamayacak kadar büyük değildir",
+   "Dağcılık cesaret ister",
+   "Yüksek yerlerde yaşamak zordur"
+  ],
+  "dogru": 1,
+  "aciklama": "İnsan iradesi ve çabasıyla en büyük güçlüklerin bile aşılabileceğini anlatır.",
+  "konu": "Sabır ve zaman"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaçan balık büyük olur' sözü hangi türe girer?",
+  "secenekler": [
+   "Bilmece",
+   "İkileme",
+   "Deyim",
+   "Atasözü"
+  ],
+  "dogru": 3,
+  "aciklama": "Herkes için geçerli bir yargı bildirdiği için atasözüdür.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Birine gizlice tuzak kurmak, kötülük hazırlamak' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Çanak tutmak",
+   "Başına çorap örmek",
+   "Ağzına bir parmak bal çalmak",
+   "Kol kanat germek"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir kimseyi zor duruma düşürmek için el altından düzen kurmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Yuvayı dişi ... yapar.'",
+  "secenekler": [
+   "kadın",
+   "serçe",
+   "kuş",
+   "ana"
+  ],
+  "dogru": 2,
+  "aciklama": "Evi ve aileyi bir arada tutan, onu yuva yapan kişinin kadın olduğunu anlatır.",
+  "konu": "Aile ve ev"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atasözünü tamamlayın: 'Hayır dile komşuna, hayır gele ...'",
+  "secenekler": [
+   "yoluna",
+   "başına",
+   "evine",
+   "kapına"
+  ],
+  "dogru": 1,
+  "aciklama": "Başkasına iyilik dileyenin kendisinin de iyilik bulacağını anlatır.",
+  "konu": "Komşuluk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kedi uzanamadığı ciğere mundar der' ne anlatır?",
+  "secenekler": [
+   "Elde edemediği şeyi kötüleyen kişiyi",
+   "Ciğerin sağlıksız olduğunu",
+   "Kedilerin seçici beslendiğini",
+   "Hayvanların sahibine bağlılığını"
+  ],
+  "dogru": 0,
+  "aciklama": "Ulaşamadığı şeyi değersizmiş gibi gösteren kişinin tutumunu anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaz gelecek yerden tavuk esirgenmez' ne anlatır?",
+  "secenekler": [
+   "Elde olan, gelecek olandan daha değerlidir",
+   "Büyük bir kazanç için küçük bir fedakârlıktan kaçınılmamalı",
+   "Misafire en iyi yemek ikram edilmeli",
+   "Kümes hayvanları birbirinden ayrı beslenmeli"
+  ],
+  "dogru": 1,
+  "aciklama": "Daha büyük bir yarar beklenen yerde küçük bir harcamadan çekinilmemesi gerektiğini anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sessiz duran bir tehlikeyi kışkırtmamak gerekir' anlamına gelen atasözü hangisidir?",
+  "secenekler": [
+   "Ava giden avlanır",
+   "Yılanın başı küçükken ezilir",
+   "Kurt dumanlı havayı sever",
+   "Uyuyan yılanın kuyruğuna basma"
+  ],
+  "dogru": 3,
+  "aciklama": "Zararsız görünen ama tehlikeli olan bir durumu kendi elinle uyandırmamak gerektiğini anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Korkunun ecele faydası yok' ne anlatır?",
+  "secenekler": [
+   "Olacak bir şeyden korkmak onu engellemez",
+   "Korkmak insanı korur",
+   "Cesur olan uzun yaşar",
+   "Tehlikeden kaçmak gerekir"
+  ],
+  "dogru": 0,
+  "aciklama": "Kaçınılmaz bir durum karşısında korkmanın hiçbir işe yaramayacağını anlatır.",
+  "konu": "İnsan doğası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çok rahat ve bolluk içinde yaşamak' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Bir eli yağda bir eli balda",
+   "Sinek avlamak",
+   "Ekmeğini taştan çıkarmak",
+   "Avucunu yalamak"
+  ],
+  "dogru": 0,
+  "aciklama": "Hiçbir sıkıntısı olmadan, refah içinde yaşamayı anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Sora sora ... bulunur.'",
+  "secenekler": [
+   "İstanbul",
+   "Bağdat",
+   "Mekke",
+   "Bursa"
+  ],
+  "dogru": 1,
+  "aciklama": "'Sora sora Bağdat bulunur' atasözü, soran ve araştıranın zor işi de başaracağını anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atasözünü tamamlayın: 'Az veren candan, çok veren ...'",
+  "secenekler": [
+   "elden",
+   "yürekten",
+   "maldan",
+   "borçtan"
+  ],
+  "dogru": 2,
+  "aciklama": "'Az veren candan, çok veren maldan' atasözü, imkânı kısıtlı olanın küçük hediyesinin daha içten olduğunu anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Beş parmak bir ...'",
+  "secenekler": [
+   "eldir",
+   "olmaz",
+   "değil",
+   "sayılmaz"
+  ],
+  "dogru": 2,
+  "aciklama": "'Beş parmak bir değil' atasözü, aynı aileden ya da topluluktan insanların bile birbirinden farklı olduğunu anlatır.",
+  "konu": "İnsan doğası"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kimsenin yardımı olmadan kendi işini kendi görmek' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Kendi göbeğini kendi kesmek",
+   "Kendi düşen ağlamaz",
+   "Kendini dev aynasında görmek",
+   "Kendi kuyusunu kazmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir işi başkasından yardım beklemeden tek başına halletmeyi anlatır.",
+  "konu": "Çalışma ve emek"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kuzu postuna bürünmüş kurt' sözü kimi anlatır?",
+  "secenekler": [
+   "Zararsız görünen ama kötü niyetli kişiyi",
+   "Çoban köpeğini",
+   "Kışın sıcak giyinen kişiyi",
+   "Uysal ve iyi kalpli kişiyi"
+  ],
+  "dogru": 0,
+  "aciklama": "Masum görünüşünün ardında kötü niyet saklayan kişiler için söylenir.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Çok sevip kendini bir aşka kaptırmak' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Ateşle oynamak",
+   "Etekleri tutuşmak",
+   "Abayı yakmak",
+   "Kanı kaynamak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Abayı yakmak' birine gönül vermek, çok sevmek anlamında kullanılır.",
+  "konu": "Sevgi ve gönül"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kimseyi incitmeden, iki tarafı da memnun edecek bir çözüm bulmak' anlamına gelen söz hangisidir?",
+  "secenekler": [
+   "Ne şiş yansın ne kebap",
+   "Sen ağa ben ağa bu ineği kim sağa",
+   "Pire için yorgan yakmak",
+   "Kurunun yanında yaş da yanar"
+  ],
+  "dogru": 0,
+  "aciklama": "İki tarafın da zarar görmeyeceği orta yolu bulmayı anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bin bilsen de bir bilene danış' atasözü ne öğütler?",
+  "secenekler": [
+   "Ne kadar bilgili olursan ol, işin uzmanına da danışmayı",
+   "Bilgini kimseyle paylaşmamayı",
+   "Kalabalığın fikrine göre karar vermeyi",
+   "Danışmanın zaman kaybı olduğunu"
+  ],
+  "dogru": 0,
+  "aciklama": "Atasözü, bilgili kişinin bile bir konuyu bilen başkasının görüşünü alması gerektiğini söyler.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çantada keklik' deyimi neyi anlatır?",
+  "secenekler": [
+   "Avda yakalanan kuşu",
+   "Gizlenmiş bir hediyeyi",
+   "Elde edilmesi kesin gibi görünen şeyi",
+   "Çanta taşımanın zorluğunu"
+  ],
+  "dogru": 2,
+  "aciklama": "Kazanılması ya da elde edilmesi garanti sayılan durumlar için kullanılır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kendinden güçlü birine karşı gelmek, ona boyun eğmemek' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Elinden tutmak",
+   "Kafa kafaya vermek",
+   "Kafa tutmak",
+   "Baş göz etmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir kişiye ya da otoriteye açıkça karşı çıkmayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Laf ebesi' deyimi nasıl birini anlatır?",
+  "secenekler": [
+   "Hiç konuşmayan kişiyi",
+   "Ebelik yapan kişiyi",
+   "Yalan söyleyen kişiyi",
+   "Konuşmada çok usta, her söze karşılık bulan kişiyi"
+  ],
+  "dogru": 3,
+  "aciklama": "Lafı çabuk ve ustaca bulup herkese yanıt veren, çok konuşan kişiler için söylenir.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ye kürküm ye' sözü neyi eleştirir?",
+  "secenekler": [
+   "Misafirin ikramı reddetmesini",
+   "İnsana kılık kıyafetine göre değer verilmesini",
+   "Kürk giymenin pahalılığını",
+   "Fazla yemek yemeyi"
+  ],
+  "dogru": 1,
+  "aciklama": "Nasreddin Hoca fıkrasından gelen bu söz, kişiye giyimine göre değer veren anlayışı eleştirir.",
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hatasız kul olmaz' sözü ne anlatır?",
+  "secenekler": [
+   "Her insan hata yapabilir",
+   "Hata yapan cezalandırılmalıdır",
+   "Hatalar hiç unutulmaz",
+   "Usta kişi hiç yanılmaz"
+  ],
+  "dogru": 0,
+  "aciklama": "Kusursuz insan bulunmadığını, herkesin yanılabileceğini belirtir.",
+  "konu": "İnsan doğası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Baltayı taşa vurmak' deyimi ne anlatır?",
+  "secenekler": [
+   "Ormanda odun kesmek",
+   "Yanlış aletle iş yapmak",
+   "Çok çalışkan olmak",
+   "Bilmeden karşısındakini kıracak bir söz söylemek ya da pot kırmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Farkında olmadan uygunsuz söz söyleyip karşıdakini incitmeyi anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tüyleri diken diken olmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Kirpi gibi olmak",
+   "Soğuktan hasta olmak",
+   "Saçları dağılmak",
+   "Korku ya da büyük heyecanla ürpermek"
+  ],
+  "dogru": 3,
+  "aciklama": "Korku, dehşet ya da coşku karşısında ürpermeyi anlatır.",
+  "konu": "Duygular"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zaman sana uymazsa sen zamana uy' ne öğütler?",
+  "secenekler": [
+   "Koşullar değişmiyorsa insanın kendini koşullara uydurmasını",
+   "Saatleri doğru ayarlamayı",
+   "Hiçbir koşulda fikir değiştirmemeyi",
+   "Eski geleneklere bağlı kalmayı"
+  ],
+  "dogru": 0,
+  "aciklama": "Değiştiremediğin durumlara uyum sağlamanın akıllıca olduğunu öğütler.",
+  "konu": "Sabır ve zaman"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Deyimi tamamlayın: 'Kaş yapayım derken ... çıkarmak'",
+  "secenekler": [
+   "göz",
+   "burun",
+   "diş",
+   "yüz"
+  ],
+  "dogru": 0,
+  "aciklama": "'Kaş yapayım derken göz çıkarmak' bir şeyi düzeltmeye çalışırken daha da bozmayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kuru gürültü' deyimi ne anlatır?",
+  "secenekler": [
+   "Kuru yaprakların hışırtısı",
+   "Sessiz bir ortam",
+   "Fırtına öncesi sesler",
+   "Sonuçsuz, boş yere çıkarılan patırtı"
+  ],
+  "dogru": 3,
+  "aciklama": "Hiçbir yararı olmayan, boş yere yapılan gürültü ve tartışmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kaşgarlı Mahmud'un Divanü Lügati't-Türk'ünde atasözü karşılığı olarak geçen sözcük hangisidir?",
+  "secenekler": [
+   "Sav",
+   "Bitig",
+   "Ögüt",
+   "Koşuk"
+  ],
+  "dogru": 0,
+  "aciklama": "Divanü Lügati't-Türk'te atasözlerine 'sav' denir ve eserde çok sayıda sav örneği yer alır.",
+  "konu": "Dil tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Para ... çeker.'",
+  "secenekler": [
+   "parayı",
+   "dostu",
+   "dertleri",
+   "borcu"
+  ],
+  "dogru": 0,
+  "aciklama": "'Para parayı çeker' atasözü, sermayesi olanın daha kolay kazanç elde edeceğini anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tartışmada haksız olduğu hâlde konuşmayı ustaca çevirip haklı duruma geçen biri için hangi deyim kullanılır?",
+  "secenekler": [
+   "Dikiş tutturamamak",
+   "Zeytinyağı gibi üste çıkmak",
+   "Tıpış tıpış gitmek",
+   "Taş kesilmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Haksızken bile kendini haklı göstermeyi başarmayı anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İçine kurt düşmek' deyimi ne demektir?",
+  "secenekler": [
+   "Bir şeyden kuşkulanmaya başlamak",
+   "Midesi ağrımak",
+   "Meyvenin çürümesi",
+   "Çok korkmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir konuda şüpheye kapılıp huzursuz olmayı anlatır.",
+  "konu": "Duygular"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Birini en duyarlı yerinden, derinden yaralamak' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Bağrına taş basmak",
+   "Damarına basmak",
+   "Kulağını çekmek",
+   "Can evinden vurmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir kimseyi en çok acı duyacağı noktadan etkilemeyi anlatır.",
+  "konu": "Dert ve acı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Haftalardır aradığı anahtarını en son bakacağı yerde, kendi cebinde bulan biri için hangi deyim kullanılır?",
+  "secenekler": [
+   "Gökte ararken yerde bulmak",
+   "Kılını kıpırdatmamak",
+   "Sinek avlamak",
+   "Havanda su dövmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Çok aranan bir şeyi beklenmedik bir anda ve yerde bulmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çok sevinmek, mutluluktan uçacak gibi olmak' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Buz kesmek",
+   "Küplere binmek",
+   "Başı bulutlara ermek",
+   "Başına çorap örmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Büyük bir sevinç ve gurur duymayı anlatır.",
+  "konu": "Duygular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Herkesin içinde, çekinmeden, uygunsuz biçimde' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Ulu orta",
+   "Kaşla göz arasında",
+   "İki arada bir derede",
+   "Sıcağı sıcağına"
+  ],
+  "dogru": 0,
+  "aciklama": "Söylenmemesi gereken şeyleri herkesin içinde açıkça söylemeyi anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Taşı gediğine koymak' deyimi ne anlatır?",
+  "secenekler": [
+   "Duvar örmek",
+   "Yeri gelince yerinde ve etkili bir söz söylemek",
+   "Yol yapımında çalışmak",
+   "Bir işi bozmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Tam zamanında, karşısındakini susturacak uygun bir söz söylemeyi anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kul sıkışmayınca Hızır yetişmez' ne anlatır?",
+  "secenekler": [
+   "Hızlı olan her zaman kazanır",
+   "Acele eden zarar görür",
+   "Yardım, çoğu zaman insan en çaresiz kaldığında gelir",
+   "Yardım istemek ayıptır"
+  ],
+  "dogru": 2,
+  "aciklama": "Kurtuluşun ve yardımın genellikle en sıkışık anda ortaya çıktığını anlatır.",
+  "konu": "Sabır ve zaman"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sonunda zarar görebileceği tehlikeli bir işe girişmek' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Yangından mal kaçırır gibi",
+   "Ateşle oynamak",
+   "Ateş pahası",
+   "Abayı yakmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Kendisini zor duruma düşürebilecek riskli işlerle uğraşmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Başlanan bir işi beceriksizce yürütüp berbat etmek' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Alnının akıyla çıkmak",
+   "Yüzüne gözüne bulaştırmak",
+   "Kalıbını basmak",
+   "Şeytanın bacağını kırmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir işi yapamayıp sonucunu bozmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atasözünü tamamlayın: 'İnsan yedisinde ne ise ... de odur.'",
+  "secenekler": [
+   "yetmişinde",
+   "otuzunda",
+   "kırkında",
+   "ellisinde"
+  ],
+  "dogru": 0,
+  "aciklama": "Çocuklukta edinilen huyların yaşlılıkta da sürdüğünü anlatır.",
+  "konu": "İnsan doğası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dil dökmek' deyimi ne demektir?",
+  "secenekler": [
+   "Bağırarak konuşmak",
+   "Birini ikna etmek için tatlı sözlerle uzun uzun konuşmak",
+   "Yabancı dil öğrenmek",
+   "Ağzından kaçırmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir isteği kabul ettirmek ya da birini yatıştırmak için çok konuşmayı anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Doğru söyleyeni dokuz köyden kovarlar' ne anlatır?",
+  "secenekler": [
+   "Doğruluk her zaman ödüllendirilir",
+   "Köylerde yalancılara yer yoktur",
+   "Dürüst insanlar çok gezer",
+   "Gerçeği açıkça söyleyen kişi çoğu zaman sevilmez"
+  ],
+  "dogru": 3,
+  "aciklama": "Acı gerçekleri söyleyenlerin insanların hoşuna gitmediğini ve dışlandığını anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kötülüğe kötülükle karşılık vermek sorunu çözmez' anlamına gelen atasözü hangisidir?",
+  "secenekler": [
+   "Kan kanla yunmaz",
+   "Çivi çiviyi söker",
+   "Eden bulur",
+   "Dinsizin hakkından imansız gelir"
+  ],
+  "dogru": 0,
+  "aciklama": "Kanın kanla temizlenemeyeceği gibi kötülüğün kötülükle giderilemeyeceğini anlatır.",
+  "konu": "Adalet"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Topa tutmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Bir şeyi elden ele vermek",
+   "Futbol oynamak",
+   "Birini ağır sözlerle, art arda eleştirmek",
+   "Topu havada yakalamak"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir kimseyi ya da bir şeyi sert biçimde ve sürekli eleştirmeyi anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Öfke ya da hırstan ne yaptığını bilmez hâle gelmek' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Gözünden sakınmak",
+   "Gözüne kestirmek",
+   "Göze girmek",
+   "Gözü dönmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Aşırı öfke ya da tutku nedeniyle doğruyu yanlışı ayırt edemez olmayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tatil planını en ince ayrıntısına kadar yapan ama yerine varınca her şey farklı çıkan bir aile hangi atasözünü hatırlar?",
+  "secenekler": [
+   "Komşu komşunun külüne muhtaçtır",
+   "Ateşle barut bir arada durmaz",
+   "Bin bilsen de bir bilene danış",
+   "Evdeki hesap çarşıya uymaz"
+  ],
+  "dogru": 3,
+  "aciklama": "Önceden yapılan planların uygulamada tutmayabileceğini anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yaptığı bir yanlış yüzünden işinden olan birinin 'Başkasını suçlayamam' demesi hangi atasözüyle anlatılır?",
+  "secenekler": [
+   "Kendi düşen ağlamaz",
+   "Dost başa düşman ayağa bakar",
+   "Bal tutan parmağını yalar",
+   "Her horoz kendi çöplüğünde öter"
+  ],
+  "dogru": 0,
+  "aciklama": "Kendi kusuru yüzünden zarar görenin şikâyet edemeyeceğini anlatır.",
+  "konu": "Dert ve acı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çok dinle, az konuş' anlamına gelen atasözü hangisidir?",
+  "secenekler": [
+   "Söz ağızdan bir kere çıkar",
+   "Sağır duymaz uydurur",
+   "İki dinle, bir söyle",
+   "Dost acı söyler"
+  ],
+  "dogru": 2,
+  "aciklama": "İnsanın iki kulağı bir dili olduğu için iki dinleyip bir konuşması gerektiğini öğütler.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hapı yutmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Bir şeye kolayca inanmak",
+   "Çaresiz bir duruma düşmek, işi bitmek",
+   "Bir sırrı saklamak",
+   "İlacını düzenli almak"
+  ],
+  "dogru": 1,
+  "aciklama": "Kurtuluşu olmayan kötü bir duruma düşmeyi anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atasözünü tamamlayın: 'Ateşle ... bir arada durmaz.'",
+  "secenekler": [
+   "odun",
+   "barut",
+   "su",
+   "kibrit"
+  ],
+  "dogru": 1,
+  "aciklama": "Birbirine zarar verecek ya da çatışacak şeylerin yan yana tutulmaması gerektiğini anlatır.",
+  "konu": "Doğa ve tarım"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bel bağlamak' deyimi ne demektir?",
+  "secenekler": [
+   "Sırt ağrısı çekmek",
+   "Kemer takmak",
+   "Bir işten vazgeçmek",
+   "Birine ya da bir şeye güvenip ondan medet ummak"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir kişiye ya da bir şeye umut ve güven bağlamayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Bağrına taş basmak' deyimi ne demektir?",
+  "secenekler": [
+   "Birini kucaklamak",
+   "Yemin etmek",
+   "Göğüs ağrısı çekmek",
+   "Acıya ya da üzüntüye sabırla katlanmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Büyük bir dert karşısında acısını içine atıp dayanmayı anlatır.",
+  "konu": "Duygular"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Nabzına göre şerbet vermek' deyimi ne demektir?",
+  "secenekler": [
+   "İkramda cömert olmak",
+   "Nabız ölçmek",
+   "Hastaya ilaç vermek",
+   "Karşısındakinin hoşuna gidecek biçimde davranıp konuşmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Kişinin isteklerine, ruh hâline uygun davranarak onu idare etmeyi anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Paçayı kurtarmak' deyimi ne anlatır?",
+  "secenekler": [
+   "Bir tehlikeden ya da zor durumdan güçlükle kurtulmak",
+   "Pantolonu temizletmek",
+   "Birine yardım etmek",
+   "Yağmurda ıslanmamak"
+  ],
+  "dogru": 0,
+  "aciklama": "Zor bir durumdan ucuz atlatarak sıyrılmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Değeri az, gönülden verilen küçük hediye' için kullanılan söz hangisidir?",
+  "secenekler": [
+   "Sudan ucuz",
+   "Ateş pahası",
+   "Çam sakızı çoban armağanı",
+   "Aslan payı"
+  ],
+  "dogru": 2,
+  "aciklama": "Gönderenin imkânı ölçüsünde verilmiş mütevazı hediyeyi anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dilinde tüy bitmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Çok sessiz durmak",
+   "Yabancı dil konuşamamak",
+   "Aynı şeyi defalarca söylemekten bıkmak",
+   "Sürekli yalan söylemek"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir şeyi tekrar tekrar söyleyip yorulmayı, söyleye söyleye usanmayı anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Elin ağzı torba değil ki büzesin' ne anlatır?",
+  "secenekler": [
+   "Ağız sağlığı önemlidir",
+   "Torbalar sıkıca bağlanmalıdır",
+   "Herkes sır saklayabilir",
+   "İnsanların konuşmasını engelleyemezsin"
+  ],
+  "dogru": 3,
+  "aciklama": "Başkalarının dedikodu yapmasını ya da konuşmasını durdurmanın mümkün olmadığını anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atasözünü tamamlayın: 'Yarım hekim candan, yarım hoca ... eder.'",
+  "secenekler": [
+   "imandan",
+   "yoldan",
+   "akıldan",
+   "dinden"
+  ],
+  "dogru": 3,
+  "aciklama": "İşini tam bilmeyen kişinin yarardan çok zarar vereceğini anlatır.",
+  "konu": "Akıl ve bilgi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Her horoz kendi çöplüğünde öter' ne anlatır?",
+  "secenekler": [
+   "Herkes her yerde sözünü geçirir",
+   "Çöplükler temiz tutulmalıdır",
+   "Herkes kendi çevresinde, kendi alanında güçlüdür",
+   "Horozlar sabah erken öter"
+  ],
+  "dogru": 2,
+  "aciklama": "Kişinin ancak kendi bildiği, egemen olduğu ortamda sesini yükseltebildiğini anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kılı kırk yarmak' deyimi ne demektir?",
+  "secenekler": [
+   "Saç kestirmek",
+   "Bir işi kabaca yapmak",
+   "Çok titiz davranmak, en ince ayrıntıyı bile gözetmek",
+   "Kumaş dokumak"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir işte aşırı titizlik gösterip ince ayrıntılarla uğraşmayı anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Eli açık' deyimi ne tür bir kişi için kullanılır?",
+  "secenekler": [
+   "Cömert, eli bol kişi",
+   "Savurgan ve borçlu kişi",
+   "Çok çalışkan kişi",
+   "Hırsızlık yapan kişi"
+  ],
+  "dogru": 0,
+  "aciklama": "Para harcamaktan ve vermekten kaçınmayan cömert kişiyi anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Deyimi tamamlayın: 'Kırk tarakta ... olmak' (birçok işle uğraşmak)",
+  "secenekler": [
+   "gözü",
+   "eli",
+   "parası",
+   "bezi"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kırk tarakta bezi olmak' aynı anda pek çok işle uğraşmayı anlatır.",
+  "konu": "Çalışma ve emek"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sudan çıkmış balığa dönmek' deyimi ne anlatır?",
+  "secenekler": [
+   "Alışık olmadığı ortamda bunalmak, şaşırıp kalmak",
+   "Çok sevinmek",
+   "Yüzme bilmemek",
+   "Çok terlemek"
+  ],
+  "dogru": 0,
+  "aciklama": "Kişinin kendine yabancı bir ortamda ne yapacağını bilemeyip sıkılmasını anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Göz boyamak' deyimi ne demektir?",
+  "secenekler": [
+   "Gözlerini dinlendirmek",
+   "Makyaj yapmak",
+   "Aldatıcı görünüşle insanları kandırmak",
+   "Resim yapmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Gerçeği gizleyip yapılmış gibi gösterilerek başkalarını aldatmayı anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İki gönül bir olunca samanlık seyran olur' ne anlatır?",
+  "secenekler": [
+   "Köy hayatı şehir hayatından iyidir",
+   "Birbirini seven insanlar en yoksul ortamda bile mutlu olur",
+   "Samanlıklar gezilecek yerlerdir",
+   "Evlilik için zengin olmak gerekir"
+  ],
+  "dogru": 1,
+  "aciklama": "Gönülleri bir olan kişilerin kötü koşulları bile güzel kılacağını anlatır.",
+  "konu": "Sevgi ve gönül"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Sabah ola, ... ola.'",
+  "secenekler": [
+   "kolay",
+   "neşe",
+   "hayrola",
+   "bayram"
+  ],
+  "dogru": 2,
+  "aciklama": "Sorunların ertesi güne bırakılıp iyi bir sonuç umulmasını dile getirir.",
+  "konu": "Sabır ve zaman"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bir çuval inciri berbat etmek' deyimi ne anlatır?",
+  "secenekler": [
+   "Küçük bir hatayla emek verilmiş büyük bir işi bozmak",
+   "Bahçe işlerini aksatmak",
+   "Bir yemeği yakmak",
+   "Kuru meyve satmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Son anda yapılan bir yanlışla o ana kadar iyi giden işin tamamını mahvetmeyi anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kırk yıllık Kani, olur mu Yani?' ne anlatır?",
+  "secenekler": [
+   "Eski dostlar zamanla yabancılaşır",
+   "Uzun yıllar boyunca kazanılmış huy ve kimlik kolayca değişmez",
+   "İsim değiştirmek yasaktır",
+   "Kırk yaşından sonra insan yenilenir"
+  ],
+  "dogru": 1,
+  "aciklama": "Köklü alışkanlıkları ve kimliği olan birinin bir anda başka biri olamayacağını söyler.",
+  "konu": "İnsan doğası"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Yel değirmenlerine savaş açmak' sözü hangi edebiyat eserinden dilimize geçmiştir?",
+  "secenekler": [
+   "Robinson Crusoe",
+   "Don Kişot",
+   "Sefiller",
+   "Güliver'in Gezileri"
+  ],
+  "dogru": 1,
+  "aciklama": "Cervantes'in Don Kişot'unda kahramanın yel değirmenlerini dev sanıp saldırması bu sözün kaynağıdır.",
+  "konu": "Söz kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ucu bucağı olmamak' deyimi ne anlatır?",
+  "secenekler": [
+   "Yarım kalmak",
+   "Küçük ve dar olmak",
+   "Çok geniş, sonsuz gibi olmak",
+   "Çok sivri olmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Sınırı görülmeyecek kadar geniş ve uçsuz bucaksız olmayı anlatır.",
+  "konu": "Doğa ve tarım"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'İsteyenin bir yüzü kara, vermeyenin iki yüzü' ne anlatır?",
+  "secenekler": [
+   "İsteğe olanak varken yardım etmemek, istemekten daha ayıptır",
+   "Dilencilik yasaktır",
+   "Kimseden bir şey istenmemelidir",
+   "Vermek kadar almak da güzeldir"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir şey istemek mahcubiyet verse de imkânı olduğu hâlde vermemenin iki kat ayıp olduğunu anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Zurnanın son deliği' deyimi neyi anlatır?",
+  "secenekler": [
+   "Müziğin en tiz sesini",
+   "Bir işin en önemli kısmını",
+   "En sona kalan kişiyi ödüllendirmeyi",
+   "Sözü edilenler içinde en kötü, en değersiz olanı"
+  ],
+  "dogru": 3,
+  "aciklama": "Kötüler arasında da en kötüsü sayılan kişi ya da şey için kullanılır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Buz kesmek' deyimi ne demektir?",
+  "secenekler": [
+   "Kayak yapmak",
+   "Buzdolabını temizlemek",
+   "Çok üşümek ya da şaşırıp donakalmak",
+   "Soğuk içecek içmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Çok üşümeyi ya da beklenmedik bir olay karşısında donup kalmayı anlatır.",
+  "konu": "Duygular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atasözünü tamamlayın: 'Su küçüğün, sofra ...'",
+  "secenekler": [
+   "büyüğün",
+   "misafirin",
+   "babanın",
+   "herkesin"
+  ],
+  "dogru": 0,
+  "aciklama": "Su içerken küçükten, sofraya otururken büyükten başlanması gerektiğini belirten görgü atasözüdür.",
+  "konu": "Aile ve ev"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşeğe altın semer vursalar yine eşektir' ne anlatır?",
+  "secenekler": [
+   "Hayvanlara iyi bakılmalıdır",
+   "Altın en değerli madendir",
+   "Pahalı eşya insana itibar kazandırır",
+   "Dış görünüşü süslemek, kişinin özünü değiştirmez"
+  ],
+  "dogru": 3,
+  "aciklama": "Niteliksiz birinin gösterişli giyinmekle ya da makamla değerli olmayacağını anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Nasreddin Hoca fıkrasından doğduğu bilinen söz hangisidir?",
+  "secenekler": [
+   "Sel gider kum kalır",
+   "Ağır kazan geç kaynar",
+   "Kaz gelecek yerden tavuk esirgenmez",
+   "Ye kürküm ye"
+  ],
+  "dogru": 3,
+  "aciklama": "Hoca'nın eski kıyafetle hor görülüp kürkle ağırlanması üzerine söylediği 'Ye kürküm ye' sözü fıkradan doğmuştur.",
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deyimler sözlüklerde çoğunlukla hangi biçimde yer alır?",
+  "secenekler": [
+   "Soru cümlesi biçiminde",
+   "Sayı sıfatıyla başlayarak",
+   "Emir kipinde, ikinci çoğul kişiyle",
+   "Mastar (-mak/-mek) biçiminde"
+  ],
+  "dogru": 3,
+  "aciklama": "Deyimlerin çoğu 'kulak asmamak', 'göz yummak' gibi mastar hâlinde verilir.",
+  "konu": "Dil bilgisi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Deveye boynun eğri demişler, nerem doğru ki demiş' ne anlatır?",
+  "secenekler": [
+   "Develer uzun boyunlu hayvanlardır",
+   "Pek çok kusuru olan kişide tek bir kusuru eleştirmek anlamsızdır",
+   "Eleştiriye her zaman katlanmak gerekir",
+   "Doğru söyleyen dışlanır"
+  ],
+  "dogru": 1,
+  "aciklama": "Her yanı kusurlu olan birinin yalnızca bir kusurunu dile getirmenin boşuna olduğunu anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kurt kocayınca köpeklerin maskarası olur' ne anlatır?",
+  "secenekler": [
+   "Yaşlı hayvanlar korunmalıdır",
+   "Güçlü kişi gücünü yitirince eskiden korkanların alayına uğrar",
+   "Kurtlar sürü hâlinde yaşar",
+   "Köpekler kurtlardan cesurdur"
+  ],
+  "dogru": 1,
+  "aciklama": "Gücünü kaybeden kişinin, daha önce ondan çekinenlerce hor görüldüğünü anlatır.",
+  "konu": "Hayvanlı sözler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Ocağına incir dikmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Mutfağı yenilemek",
+   "Bahçeye ağaç dikmek",
+   "Birini çok sevindirmek",
+   "Birinin evini barkını yıkıp mahvetmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir kimsenin ailesini ve yuvasını dağıtıp yok etmeyi anlatır.",
+  "konu": "Aile ve ev"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Ağzının payını vermek' deyimi ne demektir?",
+  "secenekler": [
+   "Herkese eşit söz hakkı tanımak",
+   "Birine borcunu ödemek",
+   "Yemeği paylaştırmak",
+   "Haddini aşan birine sert ve yerinde cevap vermek"
+  ],
+  "dogru": 3,
+  "aciklama": "Saygısızca konuşan kişiyi susturacak biçimde karşılık vermeyi anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tek kanatla kuş uçmaz' ne anlatır?",
+  "secenekler": [
+   "Kuşlar sürüyle uçar",
+   "Tek başına çalışan daha hızlıdır",
+   "Bir iş için yardımlaşma ve dayanışma gerekir",
+   "Yaralı kuş iyileştirilmelidir"
+  ],
+  "dogru": 2,
+  "aciklama": "Başarı için tek başına yetinmeyip el birliği gerektiğini anlatır.",
+  "konu": "Dostluk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Gözünü budaktan sakınmamak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Gözlük takmadan çalışmak",
+   "Ormanda dikkatli yürümek",
+   "Hiçbir tehlikeden çekinmeden atılmak, çok cesur olmak",
+   "Her şeyden korkmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Tehlikeyi umursamayıp cesurca davranan kişiler için kullanılır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'İşten artmaz, dişten artar' ne anlatır?",
+  "secenekler": [
+   "Fazla çalışmak sağlığı bozar",
+   "Kazanç kısıtlıysa birikim ancak tutumlu harcamayla yapılır",
+   "Çok yemek dişlere zarar verir",
+   "İş hayatında para birikmez"
+  ],
+  "dogru": 1,
+  "aciklama": "Birikimin çoğu zaman gelirden değil, harcamadan, özellikle yiyecekten kısarak sağlandığını anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Eline su dökememek' deyimi ne anlatır?",
+  "secenekler": [
+   "Kimseye hizmet etmemek",
+   "Bir işi beceriksizce yapmak",
+   "Birinin yanında çok değersiz kalmak, onunla kıyaslanamamak",
+   "Ellerini yıkamamak"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir kişinin bir başkasının değeri yanında onun hizmetçisi bile olamayacak kadar geride kalmasını anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sıfırı tüketmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Parasını biriktirmek",
+   "Yeniden başlamak",
+   "Matematik sınavında başarısız olmak",
+   "Gücünü ya da umudunu tamamen yitirmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Elindeki tüm imkânları ve gücü bitirmeyi anlatır.",
+  "konu": "Günlük deyimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Havanda su dövmek' deyimi ne anlatır?",
+  "secenekler": [
+   "Yemek hazırlamak",
+   "Su tasarrufu yapmak",
+   "Çok verimli çalışmak",
+   "Sonuç alınamayacak boş bir işle uğraşmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Hiçbir yarar sağlamayacak bir uğraşla zaman harcamayı anlatır.",
+  "konu": "Yemek ve mutfak"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atasözünü tamamlayın: 'Sağır duymaz, ...'",
+  "secenekler": [
+   "bağırır",
+   "uydurur",
+   "sorar",
+   "anlamaz"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir şeyi tam duymayan ya da bilmeyenin kendi kafasından yorum ekleyeceğini anlatır.",
+  "konu": "Söz ve dil"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Taban tepmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Koşu yarışı kazanmak",
+   "Uzun yolu yaya yürümek",
+   "Dans etmek",
+   "Ayakkabı yapmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir yere araçsız, uzun süre yürüyerek gitmeyi anlatır.",
+  "konu": "Beden deyimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Küplere binmek' deyimi ne anlatır?",
+  "secenekler": [
+   "Yükseklik korkusu yaşamak",
+   "Çok öfkelenmek",
+   "Çok sevinmek",
+   "Saklanmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir şeye aşırı derecede kızıp öfkelenmeyi anlatır.",
+  "konu": "Duygular"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Zenginin malı, züğürdün çenesini yorar' ne anlatır?",
+  "secenekler": [
+   "Para insanı yorar",
+   "Yoksullar zenginlerin varlığı hakkında boş yere konuşup durur",
+   "Zenginler çok konuşur",
+   "Yoksullar zenginlerden borç alır"
+  ],
+  "dogru": 1,
+  "aciklama": "Kendi işine yaramayacağı hâlde başkasının servetini dilinden düşürmeyenleri anlatır.",
+  "konu": "Ticaret ve kazanç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Misafir umduğunu değil, bulduğunu yer' ne anlatır?",
+  "secenekler": [
+   "Ev sahibi misafirden önce yemelidir",
+   "Misafire her istediği verilmelidir",
+   "Konuk, evde ne sunulursa onunla yetinmelidir",
+   "Misafirlik uzun sürmemelidir"
+  ],
+  "dogru": 2,
+  "aciklama": "Konuğun ev sahibinin imkânına göre ikram edilene razı olması gerektiğini anlatır.",
+  "konu": "Aile ve ev"
+ }
+]

@@ -1,0 +1,902 @@
+[
+ {
+  "soru": "Argoda 'keriz' kime denir?",
+  "cevap": "Saf, kolay kandırılan kişi",
+  "sahte": [
+   "Kumarhane bekçisi",
+   "Yaşlı kabadayı",
+   "Mahalle muhtarı",
+   "Sokak satıcısı",
+   "Hapishane aşçısı"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Kabadayı dilinde 'racon' ne demektir?",
+  "cevap": "Kabadayılığın yazısız kuralları",
+  "sahte": [
+   "Hapishane ekmeği",
+   "Kumar borcu",
+   "Sustalı bıçak",
+   "Polis baskını",
+   "Ucuz rakı"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "Argoda 'kodes' neresidir?",
+  "cevap": "Hapishane",
+  "sahte": [
+   "Kumarhane",
+   "Genelev",
+   "Meyhane",
+   "Mezarlık",
+   "Hamam"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "Argoda 'zula' ne demektir?",
+  "cevap": "Gizli saklama yeri",
+  "sahte": [
+   "Kumar masası",
+   "Bıçak yarası",
+   "Sahte kimlik",
+   "Polis telsizi",
+   "Hapishane koğuşu"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "Eski argoda 'aynasız' kime denir?",
+  "cevap": "Polis",
+  "sahte": [
+   "Kör adam",
+   "Hırsız",
+   "Kumarbaz",
+   "Muhbir",
+   "Dilenci"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "Argoda 'kafa kâğıdı' nedir?",
+  "cevap": "Nüfus cüzdanı",
+  "sahte": [
+   "Diploma",
+   "Röntgen filmi",
+   "Ehliyet",
+   "Tapu",
+   "Sigara kâğıdı"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "Argoda 'tüymek' ne demektir?",
+  "cevap": "Gizlice kaçmak",
+  "sahte": [
+   "Üşümek",
+   "Korkmak",
+   "Kumarda kaybetmek",
+   "Sarhoş olmak",
+   "Yalan söylemek"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Hapishane argosunda 'ötmek' ne demektir?",
+  "cevap": "İtiraf edip ele vermek",
+  "sahte": [
+   "Hapisten kaçmak",
+   "Koğuşta şarkı söylemek",
+   "Kavga çıkarmak",
+   "Rüşvet vermek",
+   "Gardiyanı tehdit etmek"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "Kabadayı argosunda 'şişlemek' ne demektir?",
+  "cevap": "Bıçaklamak",
+  "sahte": [
+   "Kandırmak",
+   "Dövmek",
+   "Soymak",
+   "Kovmak",
+   "Hapse atmak"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "Argoda 'torbacı' kimdir?",
+  "cevap": "Uyuşturucu satıcısı",
+  "sahte": [
+   "Yankesici",
+   "Hurdacı",
+   "Dilenci",
+   "Kapkaççı",
+   "Tefeci"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "Zorla para sızdırmak anlamında 'haraç ___' deyiminin eksik kelimesi?",
+  "cevap": "kesmek",
+  "sahte": [
+   "çekmek",
+   "basmak",
+   "sürmek",
+   "koymak",
+   "yazmak"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "Gözdağı vermek anlamında 'posta ___' deyiminin eksik kelimesi?",
+  "cevap": "koymak",
+  "sahte": [
+   "atmak",
+   "kesmek",
+   "çekmek",
+   "basmak",
+   "kurmak"
+  ],
+  "konu": "hapishane-kabadayı argosu"
+ },
+ {
+  "soru": "'Külhanbeyi' sözündeki 'külhan' nedir?",
+  "cevap": "Hamamın ocağı",
+  "sahte": [
+   "Mahalle kahvesi",
+   "Kale burcu",
+   "Hapishane avlusu",
+   "Han odası",
+   "Kömür deposu"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "Hile yapmak anlamında 'dümen ___' deyiminin eksik kelimesi?",
+  "cevap": "çevirmek",
+  "sahte": [
+   "sürmek",
+   "atmak",
+   "kesmek",
+   "sallamak",
+   "bozmak"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Kandırılmak anlamında 'dolma ___' deyiminin eksik kelimesi?",
+  "cevap": "yutmak",
+  "sahte": [
+   "yemek",
+   "sarmak",
+   "pişirmek",
+   "kapmak",
+   "çekmek"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Başı belaya girmek anlamında 'ayvayı ___' deyiminin eksik kelimesi?",
+  "cevap": "yemek",
+  "sahte": [
+   "toplamak",
+   "soymak",
+   "sıkmak",
+   "atmak",
+   "koklamak"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Mahvolmak anlamında 'hapı ___' deyiminin eksik kelimesi?",
+  "cevap": "yutmak",
+  "sahte": [
+   "içmek",
+   "atmak",
+   "kırmak",
+   "almak",
+   "bölmek"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Kaba dille ölmek anlamında 'nalları ___' deyiminin eksik kelimesi?",
+  "cevap": "dikmek",
+  "sahte": [
+   "çakmak",
+   "sökmek",
+   "atmak",
+   "kesmek",
+   "sallamak"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'Tahtalıköy' neresidir?",
+  "cevap": "Mezarlık",
+  "sahte": [
+   "Hapishane",
+   "Kumarhane",
+   "Genelev",
+   "Gecekondu mahallesi",
+   "Meyhane"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'zom olmak' ne demektir?",
+  "cevap": "Çok sarhoş olmak",
+  "sahte": [
+   "Çok yorulmak",
+   "Çok acıkmak",
+   "Çok korkmak",
+   "Çok zenginleşmek",
+   "Çok öfkelenmek"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "'Çakır keyif' olan kişi nasıldır?",
+  "cevap": "Hafif sarhoş",
+  "sahte": [
+   "Mavi gözlü",
+   "Çok neşeli",
+   "Uykulu",
+   "Yorgun",
+   "Aç"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "'Kafayı bulmak' ne demektir?",
+  "cevap": "Sarhoş olmak",
+  "sahte": [
+   "Fikir üretmek",
+   "Delirmek",
+   "Akıllanmak",
+   "Baş ağrısı çekmek",
+   "Kavga etmek"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'papelci' kimdir?",
+  "cevap": "Üç kâğıtla dolandıran kişi",
+  "sahte": [
+   "Kâğıt toplayıcı",
+   "Sahte para basan",
+   "Kırtasiyeci",
+   "Gazete satıcısı",
+   "Kumarhane kasiyeri"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Kumar argosunda 'ütmek' ne demektir?",
+  "cevap": "Oyunda parasını kazanmak",
+  "sahte": [
+   "Hile yapmak",
+   "Borç ödemek",
+   "Masa kurmak",
+   "Zar atmak",
+   "Oyundan çekilmek"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Tavlada 'mars etmek' ne demektir?",
+  "cevap": "Rakip taş toplamadan yenmek",
+  "sahte": [
+   "Zarları üst üste atmak",
+   "Pul kırmak",
+   "Oyunu terk etmek",
+   "Hile yapmak",
+   "Taşları geri dizmek"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Tavlada çift altıya ne denir?",
+  "cevap": "Düşeş",
+  "sahte": [
+   "Şeşbeş",
+   "Dübeş",
+   "Hep yek",
+   "Dubara",
+   "Dü se"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Tavlada çift beşe ne denir?",
+  "cevap": "Dübeş",
+  "sahte": [
+   "Düşeş",
+   "Şeşbeş",
+   "Hep yek",
+   "Dubara",
+   "Dü se"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Tavlada çift ikinin adı olan 'dubara' argoda ne demektir?",
+  "cevap": "Hile, dolap",
+  "sahte": [
+   "Kavga",
+   "İkiz kardeş",
+   "Yarım ekmek",
+   "Bedava içki",
+   "Çifte maaş"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "'Barbut' nedir?",
+  "cevap": "Zarla oynanan kumar",
+  "sahte": [
+   "Kâğıtla oynanan kumar",
+   "Bir tür bıçak",
+   "Kahvehane çayı",
+   "Hapishane yatağı",
+   "Ucuz şarap"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Kahvehane ağzında iskambildeki 'bacak' hangi karttır?",
+  "cevap": "Vale (J)",
+  "sahte": [
+   "Kız (Q)",
+   "Papaz (K)",
+   "As",
+   "Joker",
+   "Onlu"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Kahvehane ağzında iskambildeki 'kız' hangi karttır?",
+  "cevap": "Kraliçe (Q)",
+  "sahte": [
+   "Vale (J)",
+   "Papaz (K)",
+   "As",
+   "Joker",
+   "Dokuzlu"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Günlük dilde 'pişti olmak' ne demektir?",
+  "cevap": "Aynı kıyafetle karşılaşmak",
+  "sahte": [
+   "Kumarda batmak",
+   "Biriyle kavga etmek",
+   "Sevgiliden ayrılmak",
+   "Sınavdan kalmak",
+   "Partiye davetsiz gitmek"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Pokerden gelen 'rest çekmek' ne demektir?",
+  "cevap": "Kesin tavırla meydan okumak",
+  "sahte": [
+   "Dinlenmeye çekilmek",
+   "Hesabı ödemek",
+   "Masadan kaçmak",
+   "Pes etmek",
+   "Kartları karıştırmak"
+  ],
+  "konu": "kumar argosu"
+ },
+ {
+  "soru": "Genelev anlamındaki 'kerhane' Farsçada aslen ne demekti?",
+  "cevap": "İşyeri, atölye",
+  "sahte": [
+   "Kadınlar evi",
+   "Gece sarayı",
+   "Eğlence bahçesi",
+   "Han odası",
+   "Hamam"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "Kenar mahalle anlamındaki 'varoş' hangi dilden gelir?",
+  "cevap": "Macarca",
+  "sahte": [
+   "Rumca",
+   "Ermenice",
+   "İtalyanca",
+   "Arapça",
+   "Farsça"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "'Kerata' sözü Rumcada ne demektir?",
+  "cevap": "Boynuzlar",
+  "sahte": [
+   "Keçi",
+   "Şeytan",
+   "Haylaz çocuk",
+   "Çoban",
+   "Sakal"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "Kayırma anlamındaki 'torpil' aslında nedir?",
+  "cevap": "Su altı mermisi",
+  "sahte": [
+   "Mektup zarfı",
+   "Ağır çekiç",
+   "Kumar fişi",
+   "Rütbe nişanı",
+   "Posta güvercini"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "'İspiyon' kelimesi hangi dilden gelir?",
+  "cevap": "İtalyanca",
+  "sahte": [
+   "Rumca",
+   "Arapça",
+   "Farsça",
+   "Almanca",
+   "Ermenice"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "'Yavşak' sözcüğünün asıl anlamı nedir?",
+  "cevap": "Bit yavrusu",
+  "sahte": [
+   "Sokak köpeği",
+   "Çürük meyve",
+   "Kurtlu peynir",
+   "Tahta kurusu",
+   "Sülük"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "Argoda 'ahmak' demek olan 'angut' aslında nedir?",
+  "cevap": "Bir yaban ördeği",
+  "sahte": [
+   "Bir köpek ırkı",
+   "Bir balık türü",
+   "Bir Osmanlı sikkesi",
+   "Bir dağ keçisi",
+   "Bir kumar oyunu"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "'Yarak' kelimesinin eski Türkçedeki anlamı nedir?",
+  "cevap": "Silah, teçhizat",
+  "sahte": [
+   "Dal, ağaç",
+   "Ayak, bacak",
+   "At, binek",
+   "Kuyu",
+   "Ateş"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "Argoda para demek olan 'mangır' aslında neydi?",
+  "cevap": "Küçük bakır sikke",
+  "sahte": [
+   "Altın bilezik",
+   "Gümüş madalya",
+   "Kâğıt senet",
+   "Tuz torbası",
+   "Kumar fişi"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "'Lan' ünlemi hangi kelimeden kısalmıştır?",
+  "cevap": "Oğlan",
+  "sahte": [
+   "Ulema",
+   "Alan",
+   "Yalan",
+   "İlan",
+   "Hayvan"
+  ],
+  "konu": "argo köken"
+ },
+ {
+  "soru": "Gençlik argosundaki 'kanka' neyin kısaltmasıdır?",
+  "cevap": "Kan kardeşi",
+  "sahte": [
+   "Kanarya",
+   "Kanepe arkadaşı",
+   "Kanun kaçağı",
+   "Kanaat önderi",
+   "Kanlı bıçaklı"
+  ],
+  "konu": "gençlik argosu"
+ },
+ {
+  "soru": "Argoda 'kelepir' nedir?",
+  "cevap": "Değerinden ucuza alınmış mal",
+  "sahte": [
+   "Bozuk mal",
+   "Çalıntı mal",
+   "Kaçak mal",
+   "Ortak mal",
+   "Eski mal"
+  ],
+  "konu": "esnaf argosu"
+ },
+ {
+  "soru": "Esnaf dilinde 'siftah' nedir?",
+  "cevap": "Günün ilk satışı",
+  "sahte": [
+   "Dükkânın kapanışı",
+   "Veresiye defteri",
+   "İndirim günü",
+   "Kâr payı",
+   "Esnaf sadakası"
+  ],
+  "konu": "esnaf argosu"
+ },
+ {
+  "soru": "Müşterisiz beklemek anlamında 'sinek ___' deyiminin eksik kelimesi?",
+  "cevap": "avlamak",
+  "sahte": [
+   "kovmak",
+   "saymak",
+   "beslemek",
+   "yakalamak",
+   "öldürmek"
+  ],
+  "konu": "esnaf argosu"
+ },
+ {
+  "soru": "Esnaf dilinde 'hanutçu' kimdir?",
+  "cevap": "Dükkân önünde müşteri çeken",
+  "sahte": [
+   "Seyyar satıcı",
+   "Toptancı",
+   "Kasa memuru",
+   "Bekçi",
+   "Muhasebeci"
+  ],
+  "konu": "esnaf argosu"
+ },
+ {
+  "soru": "Argoda 'kakalamak' ne demektir?",
+  "cevap": "Kötü malı birine yutturmak",
+  "sahte": [
+   "Dövmek",
+   "Kirletmek",
+   "Saklamak",
+   "İndirim yapmak",
+   "Borç takmak"
+  ],
+  "konu": "esnaf argosu"
+ },
+ {
+  "soru": "Argoda 'kaytarmak' ne demektir?",
+  "cevap": "İşten kaçmak",
+  "sahte": [
+   "Çalmak",
+   "Yalan söylemek",
+   "Kavga etmek",
+   "Korkmak",
+   "Bağırmak"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'araklamak' ne demektir?",
+  "cevap": "Çalmak",
+  "sahte": [
+   "Rakı içmek",
+   "Arkadan konuşmak",
+   "Saklanmak",
+   "Kaçmak",
+   "Dövmek"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Birini kandırmak anlamında 'kafese ___' deyiminin eksik kelimesi?",
+  "cevap": "koymak",
+  "sahte": [
+   "atmak",
+   "sokmak",
+   "almak",
+   "kapatmak",
+   "tıkmak"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Kahkahayla gülmek anlamında 'makaraları ___' deyiminin eksik kelimesi?",
+  "cevap": "koyvermek",
+  "sahte": [
+   "sarmak",
+   "çözmek",
+   "kırmak",
+   "atmak",
+   "kesmek"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Gösteriş yapmak anlamında 'caka ___' deyiminin eksik kelimesi?",
+  "cevap": "satmak",
+  "sahte": [
+   "yapmak",
+   "atmak",
+   "kesmek",
+   "basmak",
+   "çekmek"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Kibir anlamındaki 'afra ___' ikilemesinin eksik kelimesi?",
+  "cevap": "tafra",
+  "sahte": [
+   "kafra",
+   "zafra",
+   "hafra",
+   "safra",
+   "mafra"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Önemsiz şey anlamındaki 'fasa ___' ikilemesinin eksik kelimesi?",
+  "cevap": "fiso",
+  "sahte": [
+   "faso",
+   "fisa",
+   "fosa",
+   "fişo",
+   "miso"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Sık sık, uygunsuz zamanda anlamındaki 'zırt ___' ikilemesinin eksik kelimesi?",
+  "cevap": "pırt",
+  "sahte": [
+   "zort",
+   "fırt",
+   "kırt",
+   "hırt",
+   "mırt"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'kılıbık' kime denir?",
+  "cevap": "Karısına boyun eğen erkek",
+  "sahte": [
+   "Kıllı erkek",
+   "Bekâr erkek",
+   "Kavgacı erkek",
+   "Cimri erkek",
+   "Çapkın erkek"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'zampara' kime denir?",
+  "cevap": "Kadın peşinde koşan erkek",
+  "sahte": [
+   "Kumarbaz",
+   "Ayyaş",
+   "Kabadayı",
+   "Tefeci",
+   "Hırsız"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'kalantor' kime denir?",
+  "cevap": "Zengin, varlıklı kişi",
+  "sahte": [
+   "Hapishane gardiyanı",
+   "Sahte para basan",
+   "Ayakkabı boyacısı",
+   "Kahvehane garsonu",
+   "Mahalle bekçisi"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'deyyus' kime denir?",
+  "cevap": "Karısının aldatmasına göz yuman",
+  "sahte": [
+   "Dinsiz kişi",
+   "Cimri tüccar",
+   "Kavgacı sarhoş",
+   "Yalancı şahit",
+   "Sahte derviş"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'zibidi' kime denir?",
+  "cevap": "Tuhaf kılıklı, densiz kişi",
+  "sahte": [
+   "Çok cimri kişi",
+   "Yaşlı bekâr",
+   "Usta zanaatkâr",
+   "Gizli muhbir",
+   "Kumarbaz"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'fırlama' kime denir?",
+  "cevap": "Yaramaz, yılışık genç",
+  "sahte": [
+   "Fırıncı çırağı",
+   "Kaçak mahkûm",
+   "Uçurtmacı",
+   "Atlet",
+   "Sarhoş"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'muhallebi çocuğu' kimdir?",
+  "cevap": "Nazlı, dayanıksız kişi",
+  "sahte": [
+   "Tatlıcı çırağı",
+   "Obur kişi",
+   "Yetim çocuk",
+   "Mahalle kabadayısı",
+   "Uykucu kişi"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'kıytırık' ne demektir?",
+  "cevap": "Değersiz, önemsiz",
+  "sahte": [
+   "Çok pahalı",
+   "Çok eski",
+   "Gizli",
+   "Kırık",
+   "Kaçak"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Mastürbasyon anlamında 'otuz bir ___' kalıbının eksik kelimesi?",
+  "cevap": "çekmek",
+  "sahte": [
+   "atmak",
+   "vurmak",
+   "kesmek",
+   "sallamak",
+   "basmak"
+  ],
+  "konu": "küfürlü argo"
+ },
+ {
+  "soru": "'Sike sike yapmak' ne demektir?",
+  "cevap": "İstemeye istemeye yapmak",
+  "sahte": [
+   "Seve seve yapmak",
+   "Hızlıca yapmak",
+   "Gizlice yapmak",
+   "Bağıra bağıra yapmak",
+   "Gülerek yapmak"
+  ],
+  "konu": "küfürlü argo"
+ },
+ {
+  "soru": "'Götten bacaklı' kime denir?",
+  "cevap": "Kısa bacaklı kişiye",
+  "sahte": [
+   "Uzun bacaklı kişiye",
+   "Hızlı koşana",
+   "Korkak kişiye",
+   "Şişman kişiye",
+   "Tembel kişiye"
+  ],
+  "konu": "küfürlü argo"
+ },
+ {
+  "soru": "'Amcık ağızlı' kime denir?",
+  "cevap": "Boşboğaz, laf taşıyan kişiye",
+  "sahte": [
+   "Çok küfredene",
+   "Çok yiyene",
+   "Sessiz kişiye",
+   "Dalkavuğa",
+   "Dişsiz kişiye"
+  ],
+  "konu": "küfürlü argo"
+ },
+ {
+  "soru": "Argodaki 'pezo' hangi kelimenin kısaltmasıdır?",
+  "cevap": "Pezevenk",
+  "sahte": [
+   "Peşkir",
+   "Peştamal",
+   "Peşrev",
+   "Pestil",
+   "Pezük"
+  ],
+  "konu": "küfürlü argo"
+ },
+ {
+  "soru": "Argoda 'gacı' ne demektir?",
+  "cevap": "Kız, kadın",
+  "sahte": [
+   "Polis",
+   "Para",
+   "Bıçak",
+   "Hapishane",
+   "Esrar"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Argoda 'manita' ne demektir?",
+  "cevap": "Sevgili",
+  "sahte": [
+   "Bıçak",
+   "Polis",
+   "Kumar borcu",
+   "Esrar",
+   "Gardiyan"
+  ],
+  "konu": "sokak argosu"
+ },
+ {
+  "soru": "Gençlik argosunda 'tilt olmak' ne demektir?",
+  "cevap": "Sinirden kontrolü kaybetmek",
+  "sahte": [
+   "Uyuyakalmak",
+   "Oyunu kazanmak",
+   "Bağlantısı kopmak",
+   "Sarhoş olmak",
+   "Âşık olmak"
+  ],
+  "konu": "gençlik argosu"
+ },
+ {
+  "soru": "Gençlik argosunda 'tırt' ne demektir?",
+  "cevap": "Berbat, kötü",
+  "sahte": [
+   "Çok komik",
+   "Çok pahalı",
+   "Çok uzun",
+   "Çok korkunç",
+   "Çok yeni"
+  ],
+  "konu": "gençlik argosu"
+ },
+ {
+  "soru": "Öğrenci argosunda 'inek' kime denir?",
+  "cevap": "Çok ders çalışan öğrenciye",
+  "sahte": [
+   "Tembel öğrenciye",
+   "Kopya çekene",
+   "Sınıfın şişmanına",
+   "Öğretmenin gözdesine",
+   "Okulu asana"
+  ],
+  "konu": "gençlik argosu"
+ }
+]

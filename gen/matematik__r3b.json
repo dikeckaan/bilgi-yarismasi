@@ -1,0 +1,1302 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "Türk matematikçi Cahit Arf'ın portresi hangi Türk lirası banknotun arka yüzünde yer almıştır?",
+  "secenekler": [
+   "100 TL",
+   "50 TL",
+   "10 TL",
+   "20 TL"
+  ],
+  "dogru": 2,
+  "aciklama": "2009'da dolaşıma giren E9 emisyonu 10 TL banknotun arka yüzünde Cahit Arf ve bir Arf formülü yer alır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kar tanesi ve eğrelti otu gibi parçaları bütüne benzeyen, kendini tekrar eden şekillere matematikte ne ad verilir?",
+  "secenekler": [
+   "Vektör",
+   "Matris",
+   "Fraktal",
+   "Asimptot"
+  ],
+  "dogru": 2,
+  "aciklama": "Fraktallar, büyütüldükçe benzer desenleri tekrar eden kendine benzer şekillerdir.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Roma rakam sisteminde hangi sayıyı gösteren bir simge yoktur?",
+  "secenekler": [
+   "Beş yüz",
+   "Bin",
+   "Elli",
+   "Sıfır"
+  ],
+  "dogru": 3,
+  "aciklama": "Roma rakamlarında sıfır kavramı ve simgesi bulunmaz.",
+  "konu": "Roma rakamları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1 metrekare kaç santimetrekaredir?",
+  "secenekler": [
+   "10.000",
+   "1000",
+   "100.000",
+   "100"
+  ],
+  "dogru": 0,
+  "aciklama": "1 m² = 100 cm × 100 cm = 10.000 cm²'dir.",
+  "konu": "birimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir havuzu A musluğu tek başına 3 saatte, B musluğu tek başına 6 saatte dolduruyor. İkisi birlikte açılırsa havuz kaç saatte dolar?",
+  "secenekler": [
+   "1,5",
+   "3",
+   "4,5",
+   "2"
+  ],
+  "dogru": 3,
+  "aciklama": "Saatte 1/3 + 1/6 = 1/2 havuz dolar, yani havuz 2 saatte dolar.",
+  "konu": "bulmaca"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "250'nin yarısı kaçtır?",
+  "secenekler": [
+   "115",
+   "125",
+   "120",
+   "150"
+  ],
+  "dogru": 1,
+  "aciklama": "250 ÷ 2 = 125'tir.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sayfaları 1'den 100'e kadar numaralanmış bir kitapta sayfa numaraları için toplam kaç rakam kullanılmıştır?",
+  "secenekler": [
+   "189",
+   "200",
+   "190",
+   "192"
+  ],
+  "dogru": 3,
+  "aciklama": "9 tek basamaklı (9 rakam), 90 iki basamaklı (180 rakam) ve 100 (3 rakam): 9 + 180 + 3 = 192.",
+  "konu": "bulmaca"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Roma rakamlarında 'D' hangi sayıyı gösterir?",
+  "secenekler": [
+   "5000",
+   "500",
+   "1000",
+   "50"
+  ],
+  "dogru": 1,
+  "aciklama": "Roma rakamlarında D beş yüzü gösterir.",
+  "konu": "Roma rakamları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "2, 3, 5, 7, 11, ? dizisinde soru işareti yerine hangi sayı gelmelidir?",
+  "secenekler": [
+   "15",
+   "17",
+   "12",
+   "13"
+  ],
+  "dogru": 3,
+  "aciklama": "Dizi asal sayılardan oluşur; 11'den sonraki asal 13'tür.",
+  "konu": "örüntüler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Altın oran' olarak bilinen sayı yaklaşık kaçtır?",
+  "secenekler": [
+   "1,618",
+   "1,414",
+   "2,718",
+   "3,142"
+  ],
+  "dogru": 0,
+  "aciklama": "Altın oran (1 + √5) / 2 ≈ 1,618'dir.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Akıl Oyunları' (A Beautiful Mind) filmi hangi matematikçinin hayatını anlatır?",
+  "secenekler": [
+   "Alan Turing",
+   "Srinivasa Ramanujan",
+   "John Nash",
+   "Kurt Gödel"
+  ],
+  "dogru": 2,
+  "aciklama": "Film, oyun kuramına katkılarıyla Nobel Ekonomi Ödülü alan John Nash'in hayatından esinlenmiştir.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "48 × 25 işleminin sonucu kaçtır?",
+  "secenekler": [
+   "1200",
+   "960",
+   "1100",
+   "1250"
+  ],
+  "dogru": 0,
+  "aciklama": "25 ile çarpmak 100 ile çarpıp 4'e bölmektir: 4800 ÷ 4 = 1200.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir koşu yarışında ikinci sıradaki koşucuyu geçen kişi kaçıncı sıraya yükselir?",
+  "secenekler": [
+   "İkinci",
+   "Sonuncu",
+   "Birinci",
+   "Üçüncü"
+  ],
+  "dogru": 0,
+  "aciklama": "İkinciyi geçen koşucu onun yerini alır, yani ikinci olur.",
+  "konu": "mantık"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Saati 60 dakikaya, dakikayı 60 saniyeye bölmemiz hangi uygarlığın 60 tabanlı sayı sistemine dayanır?",
+  "secenekler": [
+   "Maya",
+   "Roma",
+   "Babil",
+   "Çin"
+  ],
+  "dogru": 2,
+  "aciklama": "Babilliler 60 tabanlı bir sayı sistemi kullanmış, bu gelenek zaman ve açı ölçümünde günümüze ulaşmıştır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Boyutları 2 cm, 3 cm ve 4 cm olan dikdörtgenler prizmasının hacmi kaç cm³'tür?",
+  "secenekler": [
+   "52",
+   "9",
+   "26",
+   "24"
+  ],
+  "dogru": 3,
+  "aciklama": "Hacim üç boyutun çarpımıdır: 2 × 3 × 4 = 24 cm³; 52 ise yüzey alanıdır.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İkili (binary) sayı sisteminde yazılan 101 sayısı onluk sistemde kaça eşittir?",
+  "secenekler": [
+   "6",
+   "101",
+   "3",
+   "5"
+  ],
+  "dogru": 3,
+  "aciklama": "101₂ = 1 × 4 + 0 × 2 + 1 × 1 = 5'tir.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Rivayete göre Tales, Mısır piramitlerinden birinin yüksekliğini nasıl ölçmüştür?",
+  "secenekler": [
+   "Su doldurarak",
+   "İple tepesine tırmanarak",
+   "Taşlarını tek tek sayarak",
+   "Gölgesini kendi gölgesiyle karşılaştırarak"
+  ],
+  "dogru": 3,
+  "aciklama": "Kendi gölgesinin boyuna eşit olduğu anda piramidin gölgesini ölçerek benzer üçgenlerden yararlanmıştır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir silindirin kaç tane düz (daire biçimli) tabanı vardır?",
+  "secenekler": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "dogru": 3,
+  "aciklama": "Silindirin altta ve üstte birer daire tabanı ile bunları birleştiren eğri bir yan yüzü vardır.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir günde (24 saatte) akrep ile yelkovan kaç kez tam üst üste gelir?",
+  "secenekler": [
+   "24",
+   "23",
+   "12",
+   "22"
+  ],
+  "dogru": 3,
+  "aciklama": "Yelkovan 12 saatte akrebi 11 kez yakalar; 24 saatte bu 22 kez olur.",
+  "konu": "bulmaca"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir dörtgenin iç açıları toplamı kaç derecedir?",
+  "secenekler": [
+   "360",
+   "540",
+   "270",
+   "180"
+  ],
+  "dogru": 0,
+  "aciklama": "Her dörtgen bir köşegenle iki üçgene ayrılabildiği için iç açıları toplamı 2 × 180 = 360°'dir.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bütün kuğular beyazdır' önermesinin yanlış olduğunu göstermek için ne yeterlidir?",
+  "secenekler": [
+   "Beyaz olmayan tek bir kuğu göstermek",
+   "Çok sayıda beyaz kuğu göstermek",
+   "Beyaz bir kaz göstermek",
+   "Kuğuların çoğunun beyaz olduğunu kanıtlamak"
+  ],
+  "dogru": 0,
+  "aciklama": "Genel bir önermeyi çürütmek için tek bir karşı örnek yeterlidir.",
+  "konu": "mantık"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "52 kartlık standart bir iskambil destesinden rastgele çekilen bir kartın as olma olasılığı kaçtır?",
+  "secenekler": [
+   "1/52",
+   "1/13",
+   "1/4",
+   "1/12"
+  ],
+  "dogru": 1,
+  "aciklama": "Destede 4 as vardır: 4/52 = 1/13.",
+  "konu": "olasılık"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1900'deki Uluslararası Matematikçiler Kongresi'nde ünlü çözülmemiş problemler listesini sunan matematikçi kimdir?",
+  "secenekler": [
+   "Georg Cantor",
+   "Henri Poincaré",
+   "Kurt Gödel",
+   "David Hilbert"
+  ],
+  "dogru": 3,
+  "aciklama": "Hilbert'in 23 problemi 20. yüzyıl matematiğine yön vermiştir.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Paskal üçgeninde her sayı nasıl elde edilir?",
+  "secenekler": [
+   "Soldaki sayının iki katı alınarak",
+   "Hemen üstündeki iki sayının toplanmasıyla",
+   "Satır numarasının karesi alınarak",
+   "Üstündeki iki sayının çarpılmasıyla"
+  ],
+  "dogru": 1,
+  "aciklama": "Kenarlardaki 1'ler dışında her sayı üstündeki iki komşunun toplamıdır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "0! (sıfır faktöriyel) kaçtır?",
+  "secenekler": [
+   "0",
+   "Tanımsızdır",
+   "1",
+   "Sonsuz"
+  ],
+  "dogru": 2,
+  "aciklama": "Boş çarpım kuralı ve n! = n × (n−1)! uyumu gereği 0! = 1 kabul edilir.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir göldeki nilüfer yaprakları her gün iki katına çıkıyor ve gölü 48. günde tamamen kaplıyor. Göl kaçıncı günde yarı yarıya kaplanmıştır?",
+  "secenekler": [
+   "47",
+   "46",
+   "24",
+   "36"
+  ],
+  "dogru": 0,
+  "aciklama": "Yapraklar her gün ikiye katlandığına göre tam kaplanmadan bir gün önce göl yarı yarıya doludur.",
+  "konu": "bulmaca"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir ürüne önce %50, ardından yeni fiyat üzerinden bir %50 indirim daha yapılıyor. Toplam indirim yüzde kaçtır?",
+  "secenekler": [
+   "50",
+   "100",
+   "80",
+   "75"
+  ],
+  "dogru": 3,
+  "aciklama": "100 → 50 → 25 olur; fiyat dörtte birine indiği için toplam indirim %75'tir.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2, 5, 10, 17, 26, ? dizisinde soru işareti yerine hangi sayı gelmelidir?",
+  "secenekler": [
+   "37",
+   "36",
+   "35",
+   "38"
+  ],
+  "dogru": 0,
+  "aciklama": "Terimler n² + 1 kuralıyla oluşur; 6² + 1 = 37.",
+  "konu": "örüntüler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir pizzayı 3 düz kesimle (dilimleri üst üste koymadan) en fazla kaç parçaya ayırabilirsiniz?",
+  "secenekler": [
+   "9",
+   "6",
+   "8",
+   "7"
+  ],
+  "dogru": 3,
+  "aciklama": "Her yeni kesim önceki tüm kesimleri farklı noktalarda keserse parça sayısı 2, 4, 7 diye artar.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bütün yüzleri eş düzgün çokgenlerden oluşan 'Platon cisimleri'nden toplam kaç tane vardır?",
+  "secenekler": [
+   "5",
+   "6",
+   "7",
+   "4"
+  ],
+  "dogru": 0,
+  "aciklama": "Düzgün dörtyüzlü, küp, sekizyüzlü, onikiyüzlü ve yirmiyüzlü olmak üzere yalnızca 5 Platon cismi vardır.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir sofrada 2 anne ve 2 kız oturuyor. Sofradaki kişi sayısı en az kaç olabilir?",
+  "secenekler": [
+   "5",
+   "3",
+   "4",
+   "2"
+  ],
+  "dogru": 1,
+  "aciklama": "Büyükanne, anne ve kız: anne hem anne hem kızdır, böylece 3 kişi yeterlidir.",
+  "konu": "mantık"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Merdiven basamaklarının her biri 15 cm ise 3 metre yüksekliğe çıkmak için kaç basamak gerekir?",
+  "secenekler": [
+   "15",
+   "30",
+   "25",
+   "20"
+  ],
+  "dogru": 3,
+  "aciklama": "3 m = 300 cm ve 300 ÷ 15 = 20 basamak eder.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "90 dereceden büyük, 180 dereceden küçük açıya ne ad verilir?",
+  "secenekler": [
+   "Dik açı",
+   "Geniş açı",
+   "Tam açı",
+   "Dar açı"
+  ],
+  "dogru": 1,
+  "aciklama": "90° ile 180° arasındaki açılar geniş açıdır.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fermat'nın Son Teoremi'ni 1990'larda kanıtlayan İngiliz matematikçi kimdir?",
+  "secenekler": [
+   "Andrew Wiles",
+   "Grigori Perelman",
+   "Terence Tao",
+   "Alan Turing"
+  ],
+  "dogru": 0,
+  "aciklama": "Wiles kanıtını 1994'te tamamlamış, 1995'te yayımlamıştır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "91 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "secenekler": [
+   "7 × 13'e eşit olduğu için asal değildir",
+   "3'e tam bölünür",
+   "Asal sayıdır",
+   "Bir tam kare sayıdır"
+  ],
+  "dogru": 0,
+  "aciklama": "Asal gibi görünse de 91 = 7 × 13 olduğu için bileşik bir sayıdır.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Goldbach sanısı neyi öne sürer?",
+  "secenekler": [
+   "Sonsuz sayıda asal sayı olduğunu",
+   "Ardışık asal sayılar arasındaki farkın hep 2 olduğunu",
+   "2'den büyük her çift sayının iki asal sayının toplamı olarak yazılabileceğini",
+   "Her tek sayının asal olduğunu"
+  ],
+  "dogru": 2,
+  "aciklama": "Goldbach sanısı 1742'den beri kanıtlanmayı bekleyen ünlü bir sayılar kuramı problemidir.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Aşağıdakilerden hangisi irrasyonel bir sayıdır?",
+  "secenekler": [
+   "√9",
+   "0,5",
+   "√2",
+   "22/7"
+  ],
+  "dogru": 2,
+  "aciklama": "√2 iki tam sayının oranı olarak yazılamaz; √9 = 3 ve 22/7 ise rasyoneldir.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yıllık %10 bileşik faizle bankaya yatırılan 1000 lira, 2 yıl sonra kaç lira olur?",
+  "secenekler": [
+   "1221",
+   "1100",
+   "1210",
+   "1200"
+  ],
+  "dogru": 2,
+  "aciklama": "İlk yıl 1100 olur, ikinci yıl 1100'ün %10'u eklenerek 1210 lira olur.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tellere dizili boncuklarla hesap yapmaya yarayan eski hesaplama aracına ne ad verilir?",
+  "secenekler": [
+   "Pergel",
+   "Usturlap",
+   "Abaküs",
+   "İletki"
+  ],
+  "dogru": 2,
+  "aciklama": "Abaküs binlerce yıldır kullanılan ve bugün de zihinden hesap eğitiminde yararlanılan bir araçtır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir sopa ile bir top birlikte 110 liradır. Sopa toptan 100 lira pahalıysa top kaç liradır?",
+  "secenekler": [
+   "10",
+   "1",
+   "5",
+   "15"
+  ],
+  "dogru": 2,
+  "aciklama": "Top 5 lira, sopa 105 lira olursa toplam 110, fark 100 olur.",
+  "konu": "bulmaca"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "125 × 8 işleminin sonucu kaçtır?",
+  "secenekler": [
+   "1250",
+   "800",
+   "1100",
+   "1000"
+  ],
+  "dogru": 3,
+  "aciklama": "125 sekizde bir binlik olduğundan 125 × 8 = 1000'dir.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "π ≈ 3,14 alınırsa yarıçapı 10 cm olan bir dairenin alanı yaklaşık kaç cm²'dir?",
+  "secenekler": [
+   "314",
+   "62,8",
+   "628",
+   "31,4"
+  ],
+  "dogru": 0,
+  "aciklama": "Alan π × r² = 3,14 × 100 = 314 cm²'dir.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanıtlanmadan doğru kabul edilen ve diğer önermelerin dayandığı temel önermelere ne ad verilir?",
+  "secenekler": [
+   "Teorem",
+   "Lemma",
+   "Hipotez",
+   "Aksiyom"
+  ],
+  "dogru": 3,
+  "aciklama": "Aksiyomlar (belitler) bir matematik kuramının kanıtsız kabul edilen başlangıç noktalarıdır.",
+  "konu": "mantık"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rivayete göre küçük yaşta 1'den 100'e kadar olan sayıları kısa yoldan toplayarak öğretmenini şaşırtan matematikçi kimdir?",
+  "secenekler": [
+   "Gottfried Leibniz",
+   "Carl Friedrich Gauss",
+   "Isaac Newton",
+   "Leonhard Euler"
+  ],
+  "dogru": 1,
+  "aciklama": "Gauss sayıları 1+100, 2+99 gibi eşleyerek 50 × 101 = 5050 sonucuna hızla ulaşmıştır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir milyar kaç milyon eder?",
+  "secenekler": [
+   "1000",
+   "10.000",
+   "100",
+   "1.000.000"
+  ],
+  "dogru": 0,
+  "aciklama": "1 milyar = 1.000.000.000 = 1000 × 1.000.000'dur.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir dakikanın %10'u kaç saniyedir?",
+  "secenekler": [
+   "10",
+   "0,6",
+   "6",
+   "1"
+  ],
+  "dogru": 2,
+  "aciklama": "60 saniyenin onda biri 6 saniyedir.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir kilo pamuk mu daha ağırdır, yoksa bir kilo demir mi?",
+  "secenekler": [
+   "Pamuk",
+   "İkisi de eşit ağırlıktadır",
+   "Demir",
+   "Bulunduğu yere göre değişir"
+  ],
+  "dogru": 1,
+  "aciklama": "Her ikisi de 1 kilogramdır; yalnızca hacimleri farklıdır.",
+  "konu": "mantık"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1,5 saat kaç dakikadır?",
+  "secenekler": [
+   "105",
+   "150",
+   "75",
+   "90"
+  ],
+  "dogru": 3,
+  "aciklama": "1 saat 60 dakika, yarım saat 30 dakika olduğundan 1,5 saat 90 dakikadır.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dışbükey bir çokgenin her köşesinden birer dış açı alınırsa bu dış açıların toplamı kaç derecedir?",
+  "secenekler": [
+   "360",
+   "720",
+   "180",
+   "Kenar sayısına bağlıdır"
+  ],
+  "dogru": 0,
+  "aciklama": "Kenar sayısı ne olursa olsun dışbükey çokgenin dış açıları toplamı 360°'dir.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aynı düzlemdeki iki paralel doğru kaç noktada kesişir?",
+  "secenekler": [
+   "Sonsuz noktada",
+   "1",
+   "Hiçbir noktada",
+   "2"
+  ],
+  "dogru": 2,
+  "aciklama": "Paralel doğrular aralarındaki uzaklığı koruyarak uzanır ve hiç kesişmez.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1 metreküp su kaç litredir?",
+  "secenekler": [
+   "1000",
+   "10.000",
+   "100",
+   "1"
+  ],
+  "dogru": 0,
+  "aciklama": "1 litre 1 dm³ olduğundan 1 m³ = 1000 dm³ = 1000 litredir.",
+  "konu": "birimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "30 kişilik bir sınıfta 18 kız öğrenci vardır. Kızların sınıfa oranı yüzde kaçtır?",
+  "secenekler": [
+   "60",
+   "55",
+   "65",
+   "45"
+  ],
+  "dogru": 0,
+  "aciklama": "18 ÷ 30 = 0,6 yani %60'tır.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Matematikte karesi −1 olan sanal birim hangi harfle gösterilir?",
+  "secenekler": [
+   "e",
+   "i",
+   "φ",
+   "π"
+  ],
+  "dogru": 1,
+  "aciklama": "Sanal birim i, i² = −1 eşitliğini sağlayan sayı olarak tanımlanır.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1729 sayısının 'Hardy-Ramanujan sayısı' olarak ünlenmesinin nedeni nedir?",
+  "secenekler": [
+   "Bir mükemmel sayı olması",
+   "En büyük dört basamaklı asal sayı olması",
+   "Rakamları toplamının 1729'u bölmemesi",
+   "İki küpün toplamı olarak iki farklı biçimde yazılabilen en küçük sayı olması"
+  ],
+  "dogru": 3,
+  "aciklama": "1729 = 1³ + 12³ = 9³ + 10³'tür.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Düzgün bir sekizgenin her bir iç açısı kaç derecedir?",
+  "secenekler": [
+   "140",
+   "120",
+   "135",
+   "150"
+  ],
+  "dogru": 2,
+  "aciklama": "İç açılar toplamı (8 − 2) × 180 = 1080° olup 8'e bölününce 135° çıkar.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Standart bir zar atıldığında çift sayı gelme olasılığı kaçtır?",
+  "secenekler": [
+   "1/3",
+   "1/2",
+   "1/6",
+   "2/3"
+  ],
+  "dogru": 1,
+  "aciklama": "Altı yüzün üçü (2, 4, 6) çift olduğundan olasılık 3/6 = 1/2'dir.",
+  "konu": "olasılık"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "2'nin 5. kuvveti (2⁵) kaçtır?",
+  "secenekler": [
+   "10",
+   "64",
+   "32",
+   "25"
+  ],
+  "dogru": 2,
+  "aciklama": "2 × 2 × 2 × 2 × 2 = 32'dir.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Algoritma' kelimesi hangi matematikçinin adından türemiştir?",
+  "secenekler": [
+   "Ömer Hayyam",
+   "El-Biruni",
+   "Harezmi",
+   "İbn-i Sina"
+  ],
+  "dogru": 2,
+  "aciklama": "Harezmi'nin adının Latince 'Algoritmi' biçimi zamanla 'algoritma' kelimesine dönüşmüştür.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir ürüne %25 zam yapıldıktan sonra eski fiyatına dönmesi için yüzde kaç indirim yapılmalıdır?",
+  "secenekler": [
+   "30",
+   "25",
+   "15",
+   "20"
+  ],
+  "dogru": 3,
+  "aciklama": "100 → 125 olur; 25 liralık düşüş 125'in %20'sidir.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Saat 2:30'da akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+  "secenekler": [
+   "120",
+   "90",
+   "105",
+   "100"
+  ],
+  "dogru": 2,
+  "aciklama": "Yelkovan 180°'de, akrep ise 2,5 × 30 = 75°'dedir; aradaki fark 105°'dir.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çeyrek kilo kaç gramdır?",
+  "secenekler": [
+   "200",
+   "400",
+   "250",
+   "125"
+  ],
+  "dogru": 2,
+  "aciklama": "1 kilogram 1000 gram olduğundan çeyreği 250 gramdır.",
+  "konu": "birimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İlk iki sınavdan 70 ve 80 alan bir öğrencinin, üç sınavın ortalamasının 80 olması için üçüncü sınavdan kaç alması gerekir?",
+  "secenekler": [
+   "85",
+   "90",
+   "80",
+   "100"
+  ],
+  "dogru": 1,
+  "aciklama": "Ortalama 80 için toplam 240 olmalı; 240 − 150 = 90.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir çiftlikte tavuk ve ineklerin toplam baş sayısı 10, toplam ayak sayısı 28'dir. Çiftlikte kaç inek vardır?",
+  "secenekler": [
+   "6",
+   "5",
+   "3",
+   "4"
+  ],
+  "dogru": 3,
+  "aciklama": "Hepsi tavuk olsa 20 ayak olurdu; fazladan 8 ayak, her ineğin 2 fazla ayağı olduğundan 4 ineği gösterir.",
+  "konu": "bulmaca"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Satranç efsanesine göre ilk kareye 1, sonrakilere bir öncekinin iki katı buğday konuyor. 64. karede kaç buğday tanesi olur?",
+  "secenekler": [
+   "128",
+   "2⁶³",
+   "2⁶⁴",
+   "64²"
+  ],
+  "dogru": 1,
+  "aciklama": "n. karede 2^(n−1) tane buğday vardır; 64. karede 2⁶³ tane olur.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bütün kediler memelidir' ve 'Tekir bir kedidir' önermeleri doğruysa hangisi kesinlikle doğrudur?",
+  "secenekler": [
+   "Tekir bir kedi değildir",
+   "Tekir bir memelidir",
+   "Bütün memeliler kedidir",
+   "Bazı kediler memeli değildir"
+  ],
+  "dogru": 1,
+  "aciklama": "Tekir kediler kümesinde, kediler de memeliler kümesinde olduğundan Tekir memelidir.",
+  "konu": "mantık"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Diferansiyel ve integral hesabı Newton'dan bağımsız olarak geliştiren ve bugün kullanılan 'dx' gösterimini getiren matematikçi kimdir?",
+  "secenekler": [
+   "Gottfried Leibniz",
+   "Carl Friedrich Gauss",
+   "René Descartes",
+   "Leonhard Euler"
+  ],
+  "dogru": 0,
+  "aciklama": "Leibniz'in geliştirdiği dx ve ∫ gösterimleri bugün de standarttır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "8 dilimlik bir pizzadan 3 kişi ikişer dilim yerse geriye pizzanın ne kadarı kalır?",
+  "secenekler": [
+   "1/2",
+   "3/8",
+   "1/3",
+   "1/4"
+  ],
+  "dogru": 3,
+  "aciklama": "6 dilim yenir, 2 dilim kalır: 2/8 = 1/4.",
+  "konu": "kesirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "4 kişilik bir kek tarifinde 300 gram un kullanılıyor. Aynı tarif 6 kişilik yapılırsa kaç gram un gerekir?",
+  "secenekler": [
+   "450",
+   "400",
+   "500",
+   "600"
+  ],
+  "dogru": 0,
+  "aciklama": "Kişi başı 75 gram düşer; 6 kişi için 450 gram gerekir.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Her hanesi 0-9 arası bir rakam olabilen 3 haneli bir şifre kilidinde kaç farklı şifre vardır?",
+  "secenekler": [
+   "720",
+   "30",
+   "1000",
+   "999"
+  ],
+  "dogru": 2,
+  "aciklama": "Her hane için 10 seçenek vardır: 10 × 10 × 10 = 1000 (000'dan 999'a).",
+  "konu": "olasılık"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "3 gömleği ve 4 pantolonu olan biri kaç farklı gömlek-pantolon kombini yapabilir?",
+  "secenekler": [
+   "12",
+   "7",
+   "24",
+   "9"
+  ],
+  "dogru": 0,
+  "aciklama": "Her gömlek 4 pantolonla eşleşebilir: 3 × 4 = 12 kombin.",
+  "konu": "olasılık"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir sayının 4'e tam bölünebilmesi için aşağıdakilerden hangisi yeterlidir?",
+  "secenekler": [
+   "Son rakamının çift olması",
+   "Son rakamının 4 olması",
+   "Rakamları toplamının 4'e bölünmesi",
+   "Son iki basamağının oluşturduğu sayının 4'e bölünmesi"
+  ],
+  "dogru": 3,
+  "aciklama": "100, 4'e bölündüğünden bir sayının 4'e bölünüp bölünmediğini son iki basamağı belirler.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rivayete göre Arşimet banyoda kaldırma kuvvetini fark edince hangi sözü haykırmıştır?",
+  "secenekler": [
+   "Cogito ergo sum",
+   "Veni, vidi, vici",
+   "Carpe diem",
+   "Eureka"
+  ],
+  "dogru": 3,
+  "aciklama": "Yunanca 'Eureka', 'Buldum!' anlamına gelir.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Standart 8 × 8'lik bir satranç tahtasında her boyuttan toplam kaç kare vardır?",
+  "secenekler": [
+   "64",
+   "256",
+   "204",
+   "128"
+  ],
+  "dogru": 2,
+  "aciklama": "1×1'den 8×8'e kadar kareler sayılınca 1² + 2² + ... + 8² = 204 bulunur.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdaki çokgenlerden hangisinin hiç köşegeni yoktur?",
+  "secenekler": [
+   "Altıgen",
+   "Kare",
+   "Üçgen",
+   "Beşgen"
+  ],
+  "dogru": 2,
+  "aciklama": "Üçgende her köşe diğer iki köşeye zaten kenarla bağlı olduğundan köşegen çizilemez.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "200 liralık bir restoran hesabına %10 bahşiş eklenirse toplam kaç lira ödenir?",
+  "secenekler": [
+   "240",
+   "220",
+   "210",
+   "202"
+  ],
+  "dogru": 1,
+  "aciklama": "200'ün %10'u 20 lira olduğundan toplam 220 liradır.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Roma rakamlarında 'M' hangi sayıyı gösterir?",
+  "secenekler": [
+   "500",
+   "1.000.000",
+   "1000",
+   "100"
+  ],
+  "dogru": 2,
+  "aciklama": "Roma rakamlarında M bini gösterir; Latince 'mille' (bin) sözcüğüyle ilişkilidir.",
+  "konu": "Roma rakamları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir çemberin içine çizilebilecek en uzun kirişe ne ad verilir?",
+  "secenekler": [
+   "Çap",
+   "Yarıçap",
+   "Yay",
+   "Teğet"
+  ],
+  "dogru": 0,
+  "aciklama": "Merkezden geçen kiriş olan çap, çemberdeki en uzun kiriştir.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir üçgenin üç kenarortayının kesiştiği noktaya ne ad verilir?",
+  "secenekler": [
+   "Ağırlık merkezi",
+   "Çevrel çemberin merkezi",
+   "Diklik merkezi",
+   "İç teğet çemberin merkezi"
+  ],
+  "dogru": 0,
+  "aciklama": "Kenarortaylar ağırlık merkezinde kesişir; üçgen bu noktadan tutulursa dengede durur.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir tavla zarında birbirinin karşısındaki iki yüzdeki sayıların toplamı her zaman kaçtır?",
+  "secenekler": [
+   "12",
+   "7",
+   "8",
+   "6"
+  ],
+  "dogru": 1,
+  "aciklama": "Standart zarda 1-6, 2-5 ve 3-4 karşılıklı yüzlerdedir; her çiftin toplamı 7'dir.",
+  "konu": "bulmaca"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Königsberg'in yedi köprüsü problemini çözerek graf kuramının temellerini atan matematikçi kimdir?",
+  "secenekler": [
+   "Bernhard Riemann",
+   "Leonhard Euler",
+   "David Hilbert",
+   "Carl Friedrich Gauss"
+  ],
+  "dogru": 1,
+  "aciklama": "Euler 1736'da yedi köprünün her birinden bir kez geçen bir yürüyüşün mümkün olmadığını göstermiştir.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir kütüğü 4 parçaya kesmek 12 dakika sürüyor. Aynı hızla 8 parçaya kesmek kaç dakika sürer?",
+  "secenekler": [
+   "24",
+   "28",
+   "21",
+   "32"
+  ],
+  "dogru": 1,
+  "aciklama": "4 parça için 3 kesim yapılır (kesim başı 4 dk); 8 parça için 7 kesim gerekir: 7 × 4 = 28 dakika.",
+  "konu": "bulmaca"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "37 × 3 işleminin sonucu kaçtır?",
+  "secenekler": [
+   "101",
+   "111",
+   "113",
+   "121"
+  ],
+  "dogru": 1,
+  "aciklama": "37 × 3 = 111'dir; bu yüzden 37'nin 3'ün katlarıyla çarpımı 222, 333 gibi sayılar verir.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "20'den küçük kaç tane asal sayı vardır?",
+  "secenekler": [
+   "8",
+   "7",
+   "9",
+   "10"
+  ],
+  "dogru": 0,
+  "aciklama": "2, 3, 5, 7, 11, 13, 17 ve 19 olmak üzere 8 asal sayı vardır.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tüm kenarları eşit olan ama açıları dik olmak zorunda olmayan dörtgene ne ad verilir?",
+  "secenekler": [
+   "Deltoid",
+   "Eşkenar dörtgen",
+   "Yamuk",
+   "Dikdörtgen"
+  ],
+  "dogru": 1,
+  "aciklama": "Eşkenar dörtgenin dört kenarı eşittir; açıları da dikse bu şekil kare olur.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Henüz 20 yaşındayken bir düelloda ölen, grup kuramının öncülerinden Fransız matematikçi kimdir?",
+  "secenekler": [
+   "Augustin-Louis Cauchy",
+   "Niels Henrik Abel",
+   "Blaise Pascal",
+   "Évariste Galois"
+  ],
+  "dogru": 3,
+  "aciklama": "Galois 1832'de düelloya girmeden önceki gece fikirlerini aceleyle kâğıda dökmüştür.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kenar uzunlukları 5, 12 ve 13 cm olan üçgenin alanı kaç cm²'dir?",
+  "secenekler": [
+   "30",
+   "39",
+   "65",
+   "60"
+  ],
+  "dogru": 0,
+  "aciklama": "5² + 12² = 13² olduğundan üçgen diktir; alan 5 × 12 ÷ 2 = 30 cm²'dir.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1:100.000 ölçekli bir haritada 3 cm'lik mesafe gerçekte kaç kilometredir?",
+  "secenekler": [
+   "30 km",
+   "3 km",
+   "300 km",
+   "0,3 km"
+  ],
+  "dogru": 1,
+  "aciklama": "3 cm × 100.000 = 300.000 cm = 3 km eder.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Saat tam 3:00'te akrep ile yelkovan arasındaki açı kaç derecedir?",
+  "secenekler": [
+   "180",
+   "90",
+   "45",
+   "120"
+  ],
+  "dogru": 1,
+  "aciklama": "Saat kadranında her saat aralığı 30° olduğundan 3 saatlik aralık 90°'dir.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir kitabın sayfa kenarına 'Bunun için harika bir kanıt buldum ama bu kenar onu içermeye yetmez' notunu düşen matematikçi kimdir?",
+  "secenekler": [
+   "René Descartes",
+   "Blaise Pascal",
+   "Pierre de Fermat",
+   "Leonhard Euler"
+  ],
+  "dogru": 2,
+  "aciklama": "Fermat'nın Son Teoremi bu not nedeniyle 350 yılı aşkın süre kanıt beklemiştir.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Arşimet mezar taşına hangi şeklin çizilmesini istemiştir?",
+  "secenekler": [
+   "Dik üçgen",
+   "Çemberin içine çizilmiş kare",
+   "Silindirin içine yerleştirilmiş küre",
+   "Beş köşeli yıldız"
+  ],
+  "dogru": 2,
+  "aciklama": "Arşimet, kürenin hacminin onu çevreleyen silindirin hacminin 2/3'ü olduğunu bulmayı en büyük başarısı saymıştır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "En küçük üç basamaklı asal sayı hangisidir?",
+  "secenekler": [
+   "100",
+   "101",
+   "103",
+   "107"
+  ],
+  "dogru": 1,
+  "aciklama": "100 bileşik sayıdır; 101 ise yalnızca 1'e ve kendisine bölünür.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fiyatı 40 liradan 50 liraya çıkan bir kitaba yüzde kaç zam yapılmıştır?",
+  "secenekler": [
+   "20",
+   "25",
+   "10",
+   "50"
+  ],
+  "dogru": 1,
+  "aciklama": "10 liralık artış eski fiyat olan 40'ın dörtte biri, yani %25'idir.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "15 × 6 işleminin sonucu kaçtır?",
+  "secenekler": [
+   "90",
+   "96",
+   "80",
+   "75"
+  ],
+  "dogru": 0,
+  "aciklama": "15 × 6 = 10 × 6 + 5 × 6 = 60 + 30 = 90'dır.",
+  "konu": "zihinden işlem"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "0,999... (dokuzları sonsuza dek süren) sayısı neye eşittir?",
+  "secenekler": [
+   "1'den çok az küçük bir sayıya",
+   "0,9'a",
+   "Tanımsızdır",
+   "1"
+  ],
+  "dogru": 3,
+  "aciklama": "1/3 = 0,333... olduğundan 3/3 = 0,999... = 1'dir; aralarında hiçbir sayı yoktur.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir sayının %50'si 40 ise aynı sayının %25'i kaçtır?",
+  "secenekler": [
+   "30",
+   "20",
+   "80",
+   "10"
+  ],
+  "dogru": 1,
+  "aciklama": "Sayı 80'dir; %25'i 20 eder.",
+  "konu": "oran-yüzde"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Uzunluğu 8 cm, genişliği 5 cm olan bir dikdörtgenin çevresi kaç cm'dir?",
+  "secenekler": [
+   "13",
+   "40",
+   "26",
+   "30"
+  ],
+  "dogru": 2,
+  "aciklama": "Çevre 2 × (8 + 5) = 26 cm'dir; 40 ise alandır.",
+  "konu": "geometri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir sayının 5'e tam bölünebilmesi için birler basamağındaki rakam ne olmalıdır?",
+  "secenekler": [
+   "Çift bir rakam",
+   "Yalnızca 5",
+   "0 veya 5",
+   "Yalnızca 0"
+  ],
+  "dogru": 2,
+  "aciklama": "10, 5'in katı olduğundan birler basamağı 0 ya da 5 olan sayılar 5'e bölünür.",
+  "konu": "sayılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Roma rakamlarıyla yazılmış XIV sayısı kaçtır?",
+  "secenekler": [
+   "16",
+   "19",
+   "9",
+   "14"
+  ],
+  "dogru": 3,
+  "aciklama": "X = 10, IV = 4 olduğundan XIV = 14'tür.",
+  "konu": "Roma rakamları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Charles Babbage'ın Analitik Makinesi üzerine yazdığı notlarla 'ilk bilgisayar programcısı' sayılan matematikçi kimdir?",
+  "secenekler": [
+   "Ada Lovelace",
+   "Grace Hopper",
+   "Emmy Noether",
+   "Hypatia"
+  ],
+  "dogru": 0,
+  "aciklama": "Lovelace, makinenin Bernoulli sayılarını hesaplaması için bir algoritma tasarlamıştır.",
+  "konu": "matematik tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "100 metrelik düz bir yolun iki ucuna da direk dikilmek şartıyla 10'ar metre arayla kaç direk dikilir?",
+  "secenekler": [
+   "9",
+   "11",
+   "10",
+   "12"
+  ],
+  "dogru": 1,
+  "aciklama": "100 m'de 10 aralık oluşur; aralık sayısının bir fazlası kadar, yani 11 direk gerekir.",
+  "konu": "bulmaca"
+ }
+]

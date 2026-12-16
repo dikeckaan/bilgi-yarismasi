@@ -1,0 +1,1952 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "'Sikimde değil' ifadesi hangi durumda söylenir?",
+  "secenekler": [
+   "Bir sırrı saklarken",
+   "Bir şeyi kaybettiğini fark edince",
+   "Birine teşekkür ederken",
+   "Bir şeyi hiç umursamadığını belirtirken"
+  ],
+  "dogru": 3,
+  "aciklama": "Kaba biçimde 'umurumda değil, hiç takmıyorum' demektir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sikimde değil' ifadesinin kibar karşılığı hangisidir?",
+  "secenekler": [
+   "Elimde değil",
+   "Aklımda değil",
+   "Umurumda değil",
+   "Haberim yok"
+  ],
+  "dogru": 2,
+  "aciklama": "Aynı umursamazlığı küfürsüz anlatan karşılığı 'umurumda değil'dir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Amına koyayım' kalıbı gündelik konuşmada çoğunlukla ne işlev görür?",
+  "secenekler": [
+   "Öfke, bıkkınlık ya da şaşkınlık ünlemi",
+   "Özür dileme kalıbı",
+   "Onay verme sözü",
+   "Selamlaşma sözü"
+  ],
+  "dogru": 0,
+  "aciklama": "Gerçek bir eylem bildirmez; duyguyu patlatan bir ünlem gibi kullanılır.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Maç sonrası 'Rakibin amına koyduk!' diyen taraftar ne demek ister?",
+  "secenekler": [
+   "Rakibi farklı yendiklerini",
+   "Rakibe yenildiklerini",
+   "Rakiple berabere kaldıklarını",
+   "Rakiple barıştıklarını"
+  ],
+  "dogru": 0,
+  "aciklama": "'Amına koymak' mecazen ezip geçmek, perişan etmek demektir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Amına kadar haklısın' cümlesinde 'amına kadar' ne anlam katar?",
+  "secenekler": [
+   "Kısmen, biraz",
+   "Sonuna kadar, tamamen",
+   "Belki, şüpheli",
+   "Geçici olarak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Amına kadar' kaba dilde 'sonuna kadar, tam anlamıyla' demektir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kaba dilde 'sonuna kadar, tamamen' yerine kullanılan kalıp hangisidir?",
+  "secenekler": [
+   "Kodumuna kadar",
+   "Taşağına kadar",
+   "Amına kadar",
+   "Götüne kadar"
+  ],
+  "dogru": 2,
+  "aciklama": "'Amına kadar haklısın' gibi kullanımlarda 'tamamen' anlamı verir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnternet yazışmalarında sık görülen 'amk' neyin kısaltmasıdır?",
+  "secenekler": [
+   "Aynen, mantıklı kanka",
+   "Amına koyayım",
+   "Anladım, müsaitim kanka",
+   "Ama mecburum kardeşim"
+  ],
+  "dogru": 1,
+  "aciklama": "'amk', öfke ya da şaşkınlık ünlemi olan 'amına koyayım'ın kısaltmasıdır.",
+  "konu": "argo kısaltma"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kodumun' sözü hangi küfür kalıbının yumuşatılmış/kısaltılmış hâlidir?",
+  "secenekler": [
+   "Amına koduğumun",
+   "Kod adımın",
+   "Kodese girdiğimin",
+   "Kodamanımın"
+  ],
+  "dogru": 0,
+  "aciklama": "'Kodumun dünyası' gibi kullanımlar 'amına koduğumun'dan kısalmıştır.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kodumun dünyasında adalet mi kaldı!' cümlesinde 'kodumun' ne işlev görür?",
+  "secenekler": [
+   "Zaman bildirir",
+   "Yer bildirir",
+   "Söz konusu şeyi lanetleyip küçümser",
+   "Övgü bildirir"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kodumun', önüne geldiği sözcüğü 'kahrolası' anlamında aşağılar.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kodumun oğlu' nasıl bir sözdür?",
+  "secenekler": [
+   "Bir övgü",
+   "Yumuşatılmış bir hakaret",
+   "Bir akrabalık unvanı",
+   "Resmî bir hitap"
+  ],
+  "dogru": 1,
+  "aciklama": "'Amına koduğumun oğlu' küfrünün kırpılmış, hafifletilmiş biçimidir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yarrağı yemek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Piyango vurmak",
+   "Başı büyük belaya girmek, yanmak",
+   "Çok acıkmak",
+   "Birini dolandırmak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Yedik yarrağı' gibi kullanımlar işin kötü bittiğini, yandığını anlatır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yarrağı yemek' ifadesinin örtmeceli, daha kibar karşılığı olarak kullanılan deyim hangisidir?",
+  "secenekler": [
+   "Pekmezi yemek",
+   "Narı yemek",
+   "Kayısıyı yemek",
+   "Ayvayı yemek"
+  ],
+  "dogru": 3,
+  "aciklama": "'Ayvayı yemek', aynı 'başı belaya girmek' anlamının ayıp kaçmayan biçimidir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ayvayı yedik!' diyen biri neyi anlatır?",
+  "secenekler": [
+   "Başlarının belada olduğunu",
+   "Hasta olduklarını",
+   "Karınlarının doyduğunu",
+   "Kazandıklarını"
+  ],
+  "dogru": 0,
+  "aciklama": "'Ayvayı yemek', kaba bir deyimin örtmecesi olup 'yanmak, mahvolmak' demektir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Siktir git!' ne demektir?",
+  "secenekler": [
+   "Selametle git",
+   "Defol git",
+   "Hemen geri gel",
+   "Yavaş git"
+  ],
+  "dogru": 1,
+  "aciklama": "Birini kaba biçimde kovmak için söylenir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Boş ver, siktir et!' tavsiyesinde 'siktir etmek' ne anlama gelir?",
+  "secenekler": [
+   "Kavga etmek",
+   "Önemsememek, aklından çıkarmak",
+   "Şikâyet etmek",
+   "Peşini bırakmamak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Siktir etmek' bir şeyi umursamayıp bir kenara atmak demektir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Boş ver, aldırma' anlamında kullanılan kaba kalıp hangisidir?",
+  "secenekler": [
+   "Amına koy",
+   "Siktir et",
+   "Göte gel",
+   "Taşak geç"
+  ],
+  "dogru": 1,
+  "aciklama": "'Siktir et' = boş ver, kafana takma.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Siktiri boylamak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Terfi almak",
+   "Boyunu ölçtürmek",
+   "Uzun bir yolculuğa çıkmak",
+   "Aşağılanarak kovulmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir yerden kaba biçimde kapı dışarı edilmeyi anlatır.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kaba dilde 'kapı dışarı edilmek, kovulmak' anlamına gelen deyim hangisidir?",
+  "secenekler": [
+   "Sikine takmamak",
+   "Siktiri boylamak",
+   "Göte gelmek",
+   "Taşak geçmek"
+  ],
+  "dogru": 1,
+  "aciklama": "'Siktiri boyladı' = kovuldu, defedildi.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Siktir çekmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Birini ya da bir şeyi kaba biçimde başından savmak",
+   "Acı çekmek",
+   "Fotoğraf çekmek",
+   "Birini kucaklamak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Ona bir siktir çektim' = onu terslayıp başımdan savdım.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hassiktir!' ünlemi en çok hangi duyguyu anlatır?",
+  "secenekler": [
+   "Sevinçle kutlama",
+   "Teşekkür",
+   "Ani şaşkınlık ya da dehşet",
+   "Rahatlama"
+  ],
+  "dogru": 2,
+  "aciklama": "Beklenmedik, çoğu zaman kötü bir durum karşısında ağızdan kaçan ünlemdir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'sikko' sözü neyi niteler?",
+  "secenekler": [
+   "Değersiz, kalitesiz şeyi",
+   "Çok güzel kadını",
+   "Sert içkiyi",
+   "Çok pahalı şeyi"
+  ],
+  "dogru": 0,
+  "aciklama": "'Sikko bir telefon' = kalitesiz, boktan bir telefon.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kalitesiz, boktan' anlamında kullanılan argo sıfat hangisidir?",
+  "secenekler": [
+   "Sikko",
+   "Dalyarak",
+   "Taşaklı",
+   "Zampara"
+  ],
+  "dogru": 0,
+  "aciklama": "'Sikko' değersiz ve kalitesiz şeyler için kullanılır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sikindirik bir iş' ne tür bir iştir?",
+  "secenekler": [
+   "Çok kazançlı",
+   "Gizli, yasa dışı",
+   "Çok tehlikeli",
+   "Önemsiz, kayda değmez"
+  ],
+  "dogru": 3,
+  "aciklama": "'Sikindirik' değersiz, ufak tefek anlamındadır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Sikim sonik' ifadesi neyi niteler?",
+  "secenekler": [
+   "Gürültülü şeyleri",
+   "Önemsiz, saçma sapan şeyleri",
+   "Çok hızlı şeyleri",
+   "Yabancı malları"
+  ],
+  "dogru": 1,
+  "aciklama": "'Sikim sonik şeyler' = ıvır zıvır, saçma sapan şeyler.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bu ne sikik telefon!' cümlesinde 'sikik' ne anlama gelir?",
+  "secenekler": [
+   "Pahalı",
+   "Çalıntı",
+   "Bozuk, berbat, işe yaramaz",
+   "Yepyeni"
+  ],
+  "dogru": 2,
+  "aciklama": "'Sikik' kırık dökük, berbat durumdaki şey için söylenir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kafamı sikme!' diyen biri ne istemektedir?",
+  "secenekler": [
+   "Kafasına vurulmamasını",
+   "Rahat bırakılmayı, başının ütülenmemesini",
+   "Kendisine akıl verilmesini",
+   "Saçının kesilmesini"
+  ],
+  "dogru": 1,
+  "aciklama": "'Kafa sikmek' birini laf ya da dertle bunaltmak demektir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Birinin başının etini yemek, onu bunaltmak anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Kafa çekmek",
+   "Kafa sikmek",
+   "Kafayı yemek",
+   "Kafayı sıyırmak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Kafa sikmek' = kafa ütülemek; diğerleri delirmek ya da içmek anlamındadır.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Öyle bir şey yaparsan adamı sikerler!' uyarısı ne anlatır?",
+  "secenekler": [
+   "Seni ödüllendirirler",
+   "Seni işe alırlar",
+   "Başın çok büyük belaya girer",
+   "Kimse fark etmez"
+  ],
+  "dogru": 2,
+  "aciklama": "Ağır bir cezaya, başa gelecek büyük belaya işaret eden kaba uyarıdır.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Sik gibi kalmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Zengin olmak",
+   "Çaresiz ve aptal durumda ortada kalmak",
+   "Dimdik ayakta durmak",
+   "Çok gururlanmak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Sik gibi kaldık' = elimiz kolumuz bağlı, rezil biçimde ortada kaldık.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dalyarak' sözü kime söylenir?",
+  "secenekler": [
+   "Uzun boylu kişiye",
+   "Çok çalışkan kişiye",
+   "Aptal, salak kişiye",
+   "Yaşlı kişiye"
+  ],
+  "dogru": 2,
+  "aciklama": "'Dalyarak' aptal kişiye söylenen kaba bir hakarettir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Dalyarak' sözünün küfürsüz yakın karşılığı hangisidir?",
+  "secenekler": [
+   "Ahmak",
+   "Cimri",
+   "Cesur",
+   "Kurnaz"
+  ],
+  "dogru": 0,
+  "aciklama": "Kaba bir 'ahmak, salak' hakaretidir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'taşaklı' denen kişi nasıldır?",
+  "secenekler": [
+   "Cesur, yürekli",
+   "Korkak",
+   "Şişman",
+   "Cimri"
+  ],
+  "dogru": 0,
+  "aciklama": "'Taşaklı adam' = gözü kara, cesur adam.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Cesur, gözü kara' anlamında kullanılan kaba argo sıfat hangisidir?",
+  "secenekler": [
+   "Sikko",
+   "Dalyarak",
+   "Taşaklı",
+   "Yavşak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Taşaklı' cesaret anlatır; diğerleri hakarettir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Taşağa almak' ne demektir?",
+  "secenekler": [
+   "Bir işi üstlenmek",
+   "Birini işe almak",
+   "Biriyle alay etmek, dalgaya almak",
+   "Birini korumak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Beni taşağa mı alıyorsun?' = benimle dalga mı geçiyorsun?",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Adamın götüne koydular' sözü ne anlatır?",
+  "secenekler": [
+   "Adamı hastaneye kaldırdılar",
+   "Adamı işe aldılar",
+   "Adamı fena kazıkladılar",
+   "Adamı ödüllendirdiler"
+  ],
+  "dogru": 2,
+  "aciklama": "'Götüne koymak' mecazen birini dolandırıp kazık atmak demektir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Göte gelmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Kavgaya karışmak",
+   "Kandırılmak, oyuna gelmek",
+   "Şanslı çıkmak",
+   "Geç kalmak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Göte geldik' = kazıklandık, enayi yerine konduk.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kandırılmak, enayi yerine konmak' anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Götü kalkmak",
+   "Götünü kollamak",
+   "Göt yalamak",
+   "Göte gelmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Diğerleri yaltaklanmak, şımarmak ve kendini korumak anlamındadır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Toplantıda fena göt olduk' diyen biri ne anlatır?",
+  "secenekler": [
+   "Rezil olduklarını, mahcup düştüklerini",
+   "Geç kaldıklarını",
+   "Çok yorulduklarını",
+   "Çok övüldüklerini"
+  ],
+  "dogru": 0,
+  "aciklama": "'Göt olmak' rezil olmak, gülünç duruma düşmek demektir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Argoda 'domaltmak' mecazen ne anlama gelir?",
+  "secenekler": [
+   "Birini ezip boyun eğdirmek, kazıklamak",
+   "Birini güldürmek",
+   "Birini terfi ettirmek",
+   "Birini kucaklamak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Adamı domalttılar' = adamı ezdiler, ağır bir kazık attılar.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aferin, iyi becerdin!' sözü alaylı söylenince ne anlatır?",
+  "secenekler": [
+   "İşi çok iyi yaptığını",
+   "İşi devrettiğini",
+   "İşi henüz bitirmediğini",
+   "İşi berbat ettiğini"
+  ],
+  "dogru": 3,
+  "aciklama": "Cinsel çağrışımı da olan 'becermek', alayla 'batırmak' anlamında kullanılır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Öğrenci argosunda 'dersten çakmak' ne demektir?",
+  "secenekler": [
+   "Dersten kaçmak",
+   "Derste uyumak",
+   "Dersten kalmak",
+   "Dersi birincilikle geçmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Argo 'çakmak' fiilinin okul dilindeki anlamı sınıfta kalmaktır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Boynuzlamak' ne demektir?",
+  "secenekler": [
+   "Eşini ya da sevgilisini aldatmak",
+   "Hayvan gütmek",
+   "Birini dolandırmak",
+   "Biriyle kavga etmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Aldatılan kişinin 'boynuz takması' benzetmesinden gelir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşini aldatmak' anlamındaki argo fiil hangisidir?",
+  "secenekler": [
+   "Taşağa almak",
+   "Boynuzlamak",
+   "Siktir etmek",
+   "Kazıklamak"
+  ],
+  "dogru": 1,
+  "aciklama": "Kazıklamak dolandırmak demektir; aldatmak 'boynuzlamak'tır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Halk ağzında eşi tarafından aldatılan erkeğe ne denir?",
+  "secenekler": [
+   "Kuyruklu",
+   "Sakallı",
+   "Boynuzlu",
+   "Toynaklı"
+  ],
+  "dogru": 2,
+  "aciklama": "'Boynuzlu' aldatılmış koca için kullanılan kaba bir sözdür.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Zampara' kime denir?",
+  "secenekler": [
+   "Sarhoşa",
+   "Hırsıza",
+   "Kadın peşinde koşan çapkın erkeğe",
+   "Kumarbaza"
+  ],
+  "dogru": 2,
+  "aciklama": "'Zampara' kadın düşkünü, çapkın erkek demektir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kadın peşinde koşan erkek için kullanılan eski argo sözcük hangisidir?",
+  "secenekler": [
+   "Haydut",
+   "Zampara",
+   "Pezevenk",
+   "Kabadayı"
+  ],
+  "dogru": 1,
+  "aciklama": "Pezevenk aracılık eden kişidir; çapkın erkek 'zampara'dır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaşarlanmak' ne anlama gelir?",
+  "secenekler": [
+   "Şişmanlamak",
+   "Utangaçlaşmak",
+   "Pişkinleşmek, deneyimle yüzsüzleşmek",
+   "Peynir yapmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Sürekli aynı şeyleri yaşayıp duyarsızlaşmayı, pişkinleşmeyi anlatır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Amcık' hakareti argoda genellikle hangi tür kişiye söylenir?",
+  "secenekler": [
+   "Cömert kişiye",
+   "Uzun boylu kişiye",
+   "Çalışkan kişiye",
+   "Korkak, sinsi, ödlek kişiye"
+  ],
+  "dogru": 3,
+  "aciklama": "Kaba dilde korkak, kaypak ve sinsi kişileri aşağılamak için kullanılır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Amcıklık yapmak' ne demektir?",
+  "secenekler": [
+   "Sinsilik edip kaypaklık, korkaklık etmek",
+   "Cömertlik yapmak",
+   "Fazla mesai yapmak",
+   "Kahramanlık yapmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Sözünden dönmek, kaytarmak, sinsice davranmak için kullanılır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'malafat' neyi ifade eder?",
+  "secenekler": [
+   "Kalabalık bir ziyafeti",
+   "Eski püskü eşyayı",
+   "Erkeklik organını",
+   "Bir tür bıçağı"
+  ],
+  "dogru": 2,
+  "aciklama": "Penis için kullanılan argo sözcüklerden biridir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Döl israfı' hakareti kime söylenir?",
+  "secenekler": [
+   "Çok çocuklu kişiye",
+   "Hiçbir işe yaramayan kişiye",
+   "Fazla şişman kişiye",
+   "Aşırı cimri kişiye"
+  ],
+  "dogru": 1,
+  "aciklama": "Dünyaya gelmesi boşa gitmiş sayılan işe yaramaz kişiyi aşağılar.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sokarım böyle işe!' diyen biri ne hissetmektedir?",
+  "secenekler": [
+   "Mutluluk",
+   "Minnet",
+   "Heyecan",
+   "Öfke ve bıkkınlık; işi umursamıyor"
+  ],
+  "dogru": 3,
+  "aciklama": "'Sokarım' kaba bir reddetme ve umursamazlık ifadesidir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Anasını satayım!' ünlemi ne anlatır?",
+  "secenekler": [
+   "Bir selamlaşma",
+   "Şaşkınlık ya da bıkkınlık bildiren yumuşatılmış küfür",
+   "Bir dua",
+   "Ticari bir teklif"
+  ],
+  "dogru": 1,
+  "aciklama": "Ağır bir küfrün yerine geçen, hafifletilmiş bir ünlemdir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Anasının gözü' kime denir?",
+  "secenekler": [
+   "Çok saf kişiye",
+   "Anasına çok düşkün kişiye",
+   "Kıskanç kişiye",
+   "Kurnaz, açıkgöz, düzenbaz kişiye"
+  ],
+  "dogru": 3,
+  "aciklama": "'Anasının gözüdür o' = çok kurnaz, üçkâğıtçıdır.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Siktiğimin işi' gibi kullanımlarda 'siktiğimin' sözcüğü ne işlev görür?",
+  "secenekler": [
+   "Soru sorma",
+   "Övgü",
+   "'Kahrolası' anlamında aşağılayıcı vurgu",
+   "Sayı bildirme"
+  ],
+  "dogru": 2,
+  "aciklama": "Önüne geldiği adı lanetleyip küçümser.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnternet argosunda 'sg' kısaltması ne demektir?",
+  "secenekler": [
+   "Sevgiler gönderiyorum",
+   "Selam gençler",
+   "Sağ ol gardaş",
+   "Siktir git"
+  ],
+  "dogru": 3,
+  "aciklama": "Yazışmalarda birini kovmak için 'siktir git' yerine 'sg' yazılır.",
+  "konu": "argo kısaltma"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Orospu çocukluğu yapmak' kaba deyimi ne anlama gelir?",
+  "secenekler": [
+   "Evden kaçmak",
+   "Yaramazlık yapmak",
+   "Kalleşlik edip birine kazık atmak",
+   "Annesine çekmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Birine sinsice kötülük, alçaklık yapmak anlamında kullanılır.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bu işi piç ettin!' cümlesinde 'piç etmek' ne demektir?",
+  "secenekler": [
+   "Ucuza satmak",
+   "Bitirmek, tamamlamak",
+   "Bozmak, heba etmek",
+   "Gizlemek"
+  ],
+  "dogru": 2,
+  "aciklama": "'Piç etmek' bir şeyi berbat edip boşa harcamaktır.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'İşi piç ___' (berbat etmek) deyiminin eksik kelimesi nedir?",
+  "secenekler": [
+   "etmek",
+   "vermek",
+   "atmak",
+   "çekmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Doğru kalıp 'piç etmek'tir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Göt yalamak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Yaptığından pişman olmak",
+   "Çok aç olmak",
+   "Biriyle alay etmek",
+   "Çıkarı için birine yaltaklanmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Kibar karşılığı 'yağ çekmek, yaltaklanmak'tır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Götünü kollamak' ne demektir?",
+  "secenekler": [
+   "Birine sırt çevirmek",
+   "Hasta numarası yapmak",
+   "Tembellik etmek",
+   "Kendini riske atmamak, kendini korumak"
+  ],
+  "dogru": 3,
+  "aciklama": "İngilizcedeki 'cover your ass'e benzer biçimde kendini sağlama almaktır.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Götüne kına yakmak' ne demektir?",
+  "secenekler": [
+   "Düğün masrafı yapmak",
+   "Kızmak",
+   "Çok sevinmek",
+   "Utanmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Çoğu zaman başkasının zararına sevinen kişi için 'götüne kına yakar' denir.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kıçı kırık' sıfatı ne anlatır?",
+  "secenekler": [
+   "Tembel",
+   "Yaşlı",
+   "Değersiz, önemsiz, beş paralık",
+   "Yaralı"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kıçı kırık bir memur' = önemsiz, sözü geçmeyen bir memur.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kıçı başı ayrı oynamak' kimin için söylenir?",
+  "secenekler": [
+   "Hoppa, kıpır kıpır, ciddiyetsiz kişi için",
+   "Çok ağırbaşlı kişi için",
+   "Çok yaşlı kişi için",
+   "Dans hocası için"
+  ],
+  "dogru": 0,
+  "aciklama": "Yerinde duramayan, hafifmeşrep, ciddiyetsiz kişiyi anlatır.",
+  "konu": "argo kalıp"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'hıyar' denen kişi nasıldır?",
+  "secenekler": [
+   "Çok sağlıklı",
+   "Çok zayıf",
+   "Sebze satıcısı",
+   "Kaba, anlayışsız, aptal"
+  ],
+  "dogru": 3,
+  "aciklama": "Şeklinden ötürü kaba çağrışımlı 'hıyar', anlayışsız kişiye söylenir.",
+  "konu": "cinsel argo"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Eşek şakası' ne demektir?",
+  "secenekler": [
+   "Çok komik fıkra",
+   "Hayvanlarla yapılan gösteri",
+   "Masum bir takılma",
+   "Kaba, can yakan ağır şaka"
+  ],
+  "dogru": 3,
+  "aciklama": "Karşıdakini inciten, kaba saba şakalara 'eşek şakası' denir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Can yakan kaba şakaya ne ad verilir?",
+  "secenekler": [
+   "Kurt şakası",
+   "Ayı şakası",
+   "Eşek şakası",
+   "Köpek şakası"
+  ],
+  "dogru": 2,
+  "aciklama": "Kalıplaşmış ad 'eşek şakası'dır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşekten düşmüş karpuza dönmek' ne anlama gelir?",
+  "secenekler": [
+   "Çok şişmanlamak",
+   "Yolda kalmak",
+   "Darmadağın, perişan olmak",
+   "Kızarıp utanmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Eşekten düşüp parçalanan karpuz gibi darmadağın olmayı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Eşek gibi çalışmak' ne demektir?",
+  "secenekler": [
+   "Yavaş çalışmak",
+   "Gece çalışmak",
+   "Tembellik etmek",
+   "Çok ağır ve yorucu çalışmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Yük hayvanı gibi durmadan, ağır işte çalışmayı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Durmadan, yük altında didinmek' anlamındaki hayvanlı deyim hangisidir?",
+  "secenekler": [
+   "Kuzu gibi çalışmak",
+   "Tilki gibi çalışmak",
+   "Kuş gibi çalışmak",
+   "Eşek gibi çalışmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Yük hayvanı eşek, ağır çalışmanın simgesidir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşeğe ters bindirmek' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Birine iyilik etmek",
+   "Yolunu şaşırtmak",
+   "Yarışmada geride bırakmak",
+   "Herkesin önünde rezil etmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Eskiden suçlular eşeğe ters bindirilip teşhir edilirdi.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşeğin aklına karpuz kabuğu düşürmek' ne demektir?",
+  "secenekler": [
+   "Birinin aklına hiç yokken (zararlı) bir fikir sokmak",
+   "Aptal birine ders vermek",
+   "Birine yemek ısmarlamak",
+   "Birini kızdırmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Akla gelmeyecek bir şeyi düşündürüp başa iş açmaktır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşeğini sağlam kazığa bağlamak' ne anlama gelir?",
+  "secenekler": [
+   "Malını satmak",
+   "İşini, çıkarını garantiye almak",
+   "İnatçılık etmek",
+   "Evlenmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Önlemini alıp çıkarını sağlama bağlamayı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Eşek ölür kalır semeri, insan ölür kalır ___' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "borcu",
+   "malı",
+   "evi",
+   "eseri"
+  ],
+  "dogru": 3,
+  "aciklama": "İnsan ardında yaptığı işlerle anılır: 'eseri'.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Eşek kuyruğu gibi ne uzar ne kısalır' sözü neyi anlatır?",
+  "secenekler": [
+   "Hiç gelişmeyen, hep aynı kalan şeyi",
+   "Kısa ömürlüyü",
+   "Sürekli değişeni",
+   "Çok hızlı büyüyeni"
+  ],
+  "dogru": 0,
+  "aciklama": "Yerinde sayan durumlar için söylenir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ben burada eşek başı mıyım?' diye çıkışan kişi neden şikâyet eder?",
+  "secenekler": [
+   "Aç bırakılmasından",
+   "Çok övülmesinden",
+   "Çok çalıştırılmasından",
+   "Söz ve yetkisinin hiçe sayılmasından"
+  ],
+  "dogru": 3,
+  "aciklama": "'Eşek başı' sözü geçmeyen, değersiz konumdaki kişi demektir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Burada benim hiç sözüm geçmez mi?' anlamında çıkışırken kullanılan kalıp hangisidir?",
+  "secenekler": [
+   "Ben burada köpek başı mıyım?",
+   "Ben burada eşek başı mıyım?",
+   "Ben burada öküz müyüm?",
+   "Ben burada kuzu muyum?"
+  ],
+  "dogru": 1,
+  "aciklama": "Kalıplaşmış söz 'eşek başı mıyım?'dır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşekliğe vurmak' ne demektir?",
+  "secenekler": [
+   "Bilmezlikten, anlamazlıktan gelmek",
+   "Kavga çıkarmak",
+   "Birini dövmek",
+   "Çok çalışmak"
+  ],
+  "dogru": 0,
+  "aciklama": "İşine gelmeyeni anlamıyormuş gibi yapmaktır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Eşşoğlu eşek' nasıl bir sözdür?",
+  "secenekler": [
+   "Sevgi sözcüğü",
+   "Hayvancılık terimi",
+   "Soyağacı terimi",
+   "Aptallığı vurgulayan hakaret"
+  ],
+  "dogru": 3,
+  "aciklama": "'Eşek oğlu eşek' kalıbıyla aptallık iki katına çıkarılır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Eşeği saldım çayıra, otlaya karnın ___' tekerlemesinin eksik kelimesi nedir?",
+  "secenekler": [
+   "yayıla",
+   "dolaşa",
+   "doyura",
+   "büyüye"
+  ],
+  "dogru": 2,
+  "aciklama": "Tekerlemenin bilinen biçimi 'otlaya karnın doyura'dır.",
+  "konu": "tekerleme"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Ölmüş eşek kurttan korkmaz' atasözü neyi anlatır?",
+  "secenekler": [
+   "Güçlü olan her zaman kazanır",
+   "Ölüler konuşmaz",
+   "Kaybedecek şeyi kalmayan hiçbir şeyden korkmaz",
+   "Hayvanlar ölümü sezer"
+  ],
+  "dogru": 2,
+  "aciklama": "Durumu zaten en kötü olan, tehditten yılmaz.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaybedecek şeyi olmayanın korkusu da olmaz' anlamındaki atasözü hangisidir?",
+  "secenekler": [
+   "Kurt kocayınca köpeğin maskarası olur",
+   "İt ürür kervan yürür",
+   "Havlayan köpek ısırmaz",
+   "Ölmüş eşek kurttan korkmaz"
+  ],
+  "dogru": 3,
+  "aciklama": "Ölmüş eşeğin kurttan kaybedecek bir şeyi yoktur.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Eşek yükü kadar' ifadesi ne anlatır?",
+  "secenekler": [
+   "Tam yarısı",
+   "Yetersiz",
+   "Çok az",
+   "Çok fazla, yığınla"
+  ],
+  "dogru": 3,
+  "aciklama": "'Eşek yükü kadar ödev' = yığınla ödev.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İt kopuk' kimlere denir?",
+  "secenekler": [
+   "Serseri, ayaktakımı takımına",
+   "Çobanlara",
+   "Asker kaçaklarına",
+   "Av köpeklerine"
+  ],
+  "dogru": 0,
+  "aciklama": "Başıboş, değersiz serseriler için kullanılan aşağılayıcı sözdür.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İti an, çomağı hazırla' atasözü ne zaman söylenir?",
+  "secenekler": [
+   "Köpek görünce",
+   "Lafı edilen (sevilmeyen) kişi çıkagelince",
+   "Kavga başlayınca",
+   "Yemek hazırlanırken"
+  ],
+  "dogru": 1,
+  "aciklama": "Kötü bir kişiden söz edilirken o kişi gelince söylenir.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hakkında konuşulan kişinin tam o anda çıkıp gelmesi üzerine söylenen hayvanlı söz hangisidir?",
+  "secenekler": [
+   "İt ürür, kervan yürür",
+   "Köpeksiz köy bulmuş, değneksiz geziyor",
+   "Kurt kocayınca köpeğin maskarası olur",
+   "İti an, çomağı hazırla"
+  ],
+  "dogru": 3,
+  "aciklama": "'Lafı geçen çıkageldi' anlamında, biraz da iğneleyici bir sözdür.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İt ürür, kervan yürür' ne anlatır?",
+  "secenekler": [
+   "Yolculuk tehlikelidir",
+   "Boş laflar, yoluna devam edeni durduramaz",
+   "Köpekler kervanları korur",
+   "Gürültü yapan haklıdır"
+  ],
+  "dogru": 1,
+  "aciklama": "Arkadan konuşanlara aldırmadan yola devam etmeyi anlatır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Laf eden çok olsa da yoluna devam eden durmaz' anlamındaki atasözü hangisidir?",
+  "secenekler": [
+   "İt ürür, kervan yürür",
+   "Havlayan köpek ısırmaz",
+   "İti an, çomağı hazırla",
+   "İtle yatan bitle kalkar"
+  ],
+  "dogru": 0,
+  "aciklama": "Ürüyenler (laf edenler) kervanı durduramaz.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İte atsan yemez' sözü neyi niteler?",
+  "secenekler": [
+   "Diyet yemeğini",
+   "Köpek mamasını",
+   "Çok kötü, yenmeyecek yemeği",
+   "Çok pahalı yemeği"
+  ],
+  "dogru": 2,
+  "aciklama": "Köpeğin bile yüz çevireceği kadar kötü yemek için söylenir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İtin duası kabul olsa gökten ___ yağardı' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "yağmur",
+   "ekmek",
+   "et",
+   "kemik"
+  ],
+  "dogru": 3,
+  "aciklama": "Kötü niyetlilerin dilekleri gerçekleşmez demektir.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kötü niyetli kişinin dileğinin gerçekleşmeyeceğini anlatan atasözü hangisidir?",
+  "secenekler": [
+   "İtle yatan bitle kalkar",
+   "Havlayan köpek ısırmaz",
+   "İt ürür, kervan yürür",
+   "İtin duası kabul olsa gökten kemik yağardı"
+  ],
+  "dogru": 3,
+  "aciklama": "İtin dileği kabul olsaydı her yere kemik yağardı.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'İt dişi domuz derisi' deyimi kimler için söylenir?",
+  "secenekler": [
+   "Evlenecek iki genç",
+   "Avcı ile avı",
+   "Çok güçlü iki dost",
+   "Birbirinden aşağı kalmayan iki kötü kişi"
+  ],
+  "dogru": 3,
+  "aciklama": "İkisi de kötü olduğundan birbirlerine ettikleri umursanmaz.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İtle yatan ___ kalkar' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "kanla",
+   "dertle",
+   "bitle",
+   "korkuyla"
+  ],
+  "dogru": 2,
+  "aciklama": "Kötüyle düşüp kalkan onun kötülüğüne bulaşır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kötüyle düşüp kalkan onun kusuruna bulaşır' anlamındaki atasözü hangisidir?",
+  "secenekler": [
+   "Havlayan köpek ısırmaz",
+   "İt ürür, kervan yürür",
+   "İtle yatan bitle kalkar",
+   "Kedi uzanamadığı ciğere mundar der"
+  ],
+  "dogru": 2,
+  "aciklama": "İtle yatanın üstüne bit geçer.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İt canlı' denen kişi nasıldır?",
+  "secenekler": [
+   "Kolay kolay ölmeyen, çok dayanıklı",
+   "Köpek sever",
+   "Çok açgözlü",
+   "Hırçın ve saldırgan"
+  ],
+  "dogru": 0,
+  "aciklama": "Hastalığa, zorluğa direnen dayanıklı kişiyi anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İtliği tuttu' sözü ne anlatır?",
+  "secenekler": [
+   "Huysuzluğu, kötülüğü depreşti",
+   "Uykusu geldi",
+   "Acıktı",
+   "Hastalandı"
+  ],
+  "dogru": 0,
+  "aciklama": "Birinin yine kötü huyunu göstermeye başladığını anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'İt ile dalaşmaktansa ___ dolaşmak yeğdir' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "yolu",
+   "köyü",
+   "çalıyı",
+   "dağı"
+  ],
+  "dogru": 2,
+  "aciklama": "Kötü kişiyle uğraşmaktansa yolu uzatmak daha iyidir.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İt oğlu it' sözü nedir?",
+  "secenekler": [
+   "Soysuzluğu vurgulayan hakaret",
+   "Övgü sözü",
+   "Av terimi",
+   "Köpek cinsi adı"
+  ],
+  "dogru": 0,
+  "aciklama": "Kişinin de soyunun da kötü olduğunu söyleyen kaba bir hakarettir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Köpek gibi pişman olmak' ne demektir?",
+  "secenekler": [
+   "Pişmanlığını saklamak",
+   "Kısa süre üzülmek",
+   "Yaptığından çok büyük pişmanlık duymak",
+   "Hiç pişman olmamak"
+  ],
+  "dogru": 2,
+  "aciklama": "Pişmanlığın derecesini vurgulayan bir benzetmedir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Havlayan köpek ___' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "uyumaz",
+   "susmaz",
+   "doymaz",
+   "ısırmaz"
+  ],
+  "dogru": 3,
+  "aciklama": "Çok bağırıp çağıran genellikle bir şey yapmaz.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Çok tehdit savuran genellikle bir şey yapmaz' anlamındaki atasözü hangisidir?",
+  "secenekler": [
+   "Kurt kocayınca köpeğin maskarası olur",
+   "İt ürür, kervan yürür",
+   "İtle yatan bitle kalkar",
+   "Havlayan köpek ısırmaz"
+  ],
+  "dogru": 3,
+  "aciklama": "Havlayan köpek ısırmaz.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Köpeksiz köy bulmuş, ___ geziyor' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "korkusuz",
+   "çıplak",
+   "değneksiz",
+   "yalınayak"
+  ],
+  "dogru": 2,
+  "aciklama": "Engel görmeyince rahatça dolaşan kişiyi anlatır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Köpeksiz köy bulmuş, değneksiz geziyor' kimin için söylenir?",
+  "secenekler": [
+   "Evsiz bir serseri için",
+   "Engel görmeyince keyfince at koşturan kişi için",
+   "Hayvanlardan korkan kişi için",
+   "Yolunu kaybeden gezgin için"
+  ],
+  "dogru": 1,
+  "aciklama": "Kendisine karşı çıkacak kimse olmayınca dilediğini yapan kişiyi anlatır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Köpekleşmek' ne demektir?",
+  "secenekler": [
+   "Yalnızlaşmak",
+   "Saldırganlaşmak",
+   "Onursuzca yaltaklanmak",
+   "Vahşileşmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Birine aşağılanacak ölçüde boyun eğip yaltaklanmayı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda kaba, anlayışsız erkeğe hangi hayvan adıyla hakaret edilir?",
+  "secenekler": [
+   "Bülbül",
+   "Tilki",
+   "Ceylan",
+   "Öküz"
+  ],
+  "dogru": 3,
+  "aciklama": "'Öküz' kaba, duygusuz ve anlayışsız erkek için kullanılır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir kadın sevgilisine 'Tam bir öküzsün!' derse neyi kastetmiş olur?",
+  "secenekler": [
+   "Çok kıskanç olduğunu",
+   "Çok şişman olduğunu",
+   "Çok çalışkan olduğunu",
+   "Duygusuz, anlayışsız ve kaba olduğunu"
+  ],
+  "dogru": 3,
+  "aciklama": "'Öküz' incelikten yoksun, düşüncesiz erkek demektir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Öküz altında buzağı aramak' ne demektir?",
+  "secenekler": [
+   "Çok çalışkan olmak",
+   "Kayıp eşyayı bulmak",
+   "Hayvan ticareti yapmak",
+   "Olmayacak yerde olmayacak şeyi aramak"
+  ],
+  "dogru": 3,
+  "aciklama": "Genellikle olmayan bir suçu birine yıkmaya çalışmayı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Öküzün trene baktığı gibi bakmak' ne anlatır?",
+  "secenekler": [
+   "Uzaktan bakmak",
+   "Hiçbir şey anlamadan boş boş bakmak",
+   "Hayranlıkla bakmak",
+   "Kızgınlıkla bakmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Olan biteni kavrayamadan bön bön bakmayı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Anlamadan, bön bön bakmak' anlamındaki hayvan benzetmesi hangisidir?",
+  "secenekler": [
+   "Öküzün trene baktığı gibi bakmak",
+   "Baykuş gibi bakmak",
+   "Kartal gibi bakmak",
+   "Kedinin ciğere baktığı gibi bakmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Kedi-ciğer benzetmesi göz dikmeyi anlatır; boş bakış öküzle anlatılır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Öküz öldü, ortaklık bozuldu' ne zaman söylenir?",
+  "secenekler": [
+   "Miras paylaşılırken",
+   "Birine taziye dilerken",
+   "Ortak çıkar bitince ilişki de bitince",
+   "Bir yas sırasında"
+  ],
+  "dogru": 2,
+  "aciklama": "Çıkara dayalı ilişkilerin çıkar bitince sona erdiğini anlatır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'ayı' denen kişi nasıldır?",
+  "secenekler": [
+   "Kaba, nezaketsiz, hantal",
+   "Narin",
+   "Cimri",
+   "Kurnaz"
+  ],
+  "dogru": 0,
+  "aciklama": "'Ayı' görgüsüz, kaba saba kişiye söylenir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ayılık etmek' ne demektir?",
+  "secenekler": [
+   "Kabalık, düşüncesizlik etmek",
+   "Kış uykusuna yatmak",
+   "Dans etmek",
+   "Bal yemek"
+  ],
+  "dogru": 0,
+  "aciklama": "Nezaketsizce, kaba davranmayı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ayıya dayı demek' ne anlama gelir?",
+  "secenekler": [
+   "Akrabalarını tanımamak",
+   "Mecburiyetten kötü birine yaltaklanmak",
+   "Birine hakaret etmek",
+   "Bir hayvanı evcilleştirmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Zorda kalınca sevilmeyen birini el üstünde tutmaktır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Ayının kırk türküsü varmış, kırkı da ___ üstüne' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "dağ",
+   "elma",
+   "bal",
+   "armut"
+  ],
+  "dogru": 3,
+  "aciklama": "Hep aynı konuyu döndürüp dolaştıran kişi için söylenir.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dağ ayısı' kime denir?",
+  "secenekler": [
+   "Dağcıya",
+   "Görgüsüz, kaba saba kişiye",
+   "Çobana",
+   "Çok güçlü sporcuya"
+  ],
+  "dogru": 1,
+  "aciklama": "İncelikten nasibini almamış, hoyrat kişiyi anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kaba, görgüsüz kişi için kullanılan hayvanlı söz hangisidir?",
+  "secenekler": [
+   "Dağ ayısı",
+   "Ev kedisi",
+   "Dağ kartalı",
+   "Su kuşu"
+  ],
+  "dogru": 0,
+  "aciklama": "'Dağ ayısı' görgüsüz kişiyi anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bunu domuzuna yaptı' cümlesinde 'domuzuna' ne demektir?",
+  "secenekler": [
+   "Bile bile, inadına",
+   "Kazara",
+   "Gizlice",
+   "Hızlıca"
+  ],
+  "dogru": 0,
+  "aciklama": "'Domuzuna' kasıtlı olarak, inat uğruna demektir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Domuzdan bir kıl kopar, kârdır' atasözü neyi anlatır?",
+  "secenekler": [
+   "Hayvan beslemek kârlıdır",
+   "Cimri ya da kötü kişiden ne koparılsa kârdır",
+   "Az kazanç insanı doyurmaz",
+   "Her işten zarar çıkar"
+  ],
+  "dogru": 1,
+  "aciklama": "Hiçbir şey vermeyecek kişiden alınan az şey bile kazançtır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Öğrenci argosunda 'inek' kime denir?",
+  "secenekler": [
+   "Tembel öğrenciye",
+   "Sürekli ders çalışan öğrenciye",
+   "Sınıf başkanına",
+   "Çok yemek yiyene"
+  ],
+  "dogru": 1,
+  "aciklama": "Sürekli ezberleyen, dersten başını kaldırmayan öğrenciye takılır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Öğrenci argosunda 'ineklemek' ne demektir?",
+  "secenekler": [
+   "Ezberleyerek yoğun çalışmak",
+   "Kopya çekmek",
+   "Derste uyumak",
+   "Okulu kırmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Özellikle sınav öncesi geviş getirir gibi ezber yapmaktır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Keçileri kaçırmak' ne demektir?",
+  "secenekler": [
+   "Sürüyü kaybetmek",
+   "Aklını oynatmak",
+   "Sinirlenmek",
+   "Hırsızlık yapmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Birinin çıldırdığını anlatan esprili bir deyimdir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok inatçı biri için 'X gibi inatçı' kalıbında en çok hangi hayvan kullanılır?",
+  "secenekler": [
+   "Katır",
+   "Kuzu",
+   "Serçe",
+   "Tavşan"
+  ],
+  "dogru": 0,
+  "aciklama": "'Katır gibi inatçı' kalıplaşmış bir benzetmedir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Katırlık etmek' ne demektir?",
+  "secenekler": [
+   "Hızlı koşmak",
+   "Yük taşımak",
+   "İnatçılık etmek",
+   "Gürültü yapmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Katırın inadına gönderme yapar.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tavuk beyinli' kime denir?",
+  "secenekler": [
+   "Aklı kıt, unutkan kişiye",
+   "Erken kalkana",
+   "Korkak kişiye",
+   "Çok yiyen kişiye"
+  ],
+  "dogru": 0,
+  "aciklama": "Zekâsı kıt kişiler için kullanılan bir hakarettir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaz kafalı' sözü kimi niteler?",
+  "secenekler": [
+   "Gürültücü kişiyi",
+   "Uzun boyunlu kişiyi",
+   "Çok yürüyen kişiyi",
+   "Aptal, kalın kafalı kişiyi"
+  ],
+  "dogru": 3,
+  "aciklama": "Anlayışı kıt kişiye söylenir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sığır' hakareti kime söylenir?",
+  "secenekler": [
+   "Kalın kafalı, anlayışsız kişiye",
+   "Çok şişman kişiye",
+   "Kasaba",
+   "Çok terleyen kişiye"
+  ],
+  "dogru": 0,
+  "aciklama": "'Sığır gibi bakmak' da bön bön bakmayı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Maymun iştahlı' kime denir?",
+  "secenekler": [
+   "Ağaca tırmanana",
+   "Her şeye heveslenip çabucak vazgeçene",
+   "Çok yemek yiyene",
+   "Taklitçiye"
+  ],
+  "dogru": 1,
+  "aciklama": "Hevesi çabuk gelip çabuk geçen kişiyi anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'çakal' kime denir?",
+  "secenekler": [
+   "Kurnaz, fırsatçı, düzenbaz kişiye",
+   "Gece çalışana",
+   "Yalnız yaşayana",
+   "Çok gülene"
+  ],
+  "dogru": 0,
+  "aciklama": "Fırsat kollayan üçkâğıtçılar için kullanılır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kılavuzu karga olanın burnu ___ kurtulmaz' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "kandan",
+   "boktan",
+   "dertten",
+   "çamurdan"
+  ],
+  "dogru": 1,
+  "aciklama": "Kötüye uyan sonunda pisliğe bulaşır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kılavuzu karga olanın burnu boktan kurtulmaz' neyi anlatır?",
+  "secenekler": [
+   "Kötü kişiye uyan sonunda pisliğe bulaşır",
+   "Burnu büyük olan cezasını çeker",
+   "Kargalar çöplükte yaşar",
+   "Rehbersiz yola çıkılmaz"
+  ],
+  "dogru": 0,
+  "aciklama": "Karga çöplüğe götürür; kötü rehber kötü yere götürür.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Sıçan deliğe sığmamış, bir de kuyruğuna ___ bağlamış' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "taş",
+   "ip",
+   "kabak",
+   "çan"
+  ],
+  "dogru": 2,
+  "aciklama": "Kendi derdi yetmezken yeni yük alanı anlatır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Sıçan deliğe sığmamış, kuyruğuna kabak bağlamış' kimin için söylenir?",
+  "secenekler": [
+   "Küçük eve taşınan için",
+   "Hırsız için",
+   "Kendi derdi yetmezken başına yeni yük alan için",
+   "Çok cimri olan için"
+  ],
+  "dogru": 2,
+  "aciklama": "Kendini zor geçindirirken bir de başkalarını yüklenen kişiyi anlatır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yediği kaba sıçmak' deyimi ne anlatır?",
+  "secenekler": [
+   "Çok yemek yemek",
+   "Sofrada görgüsüzlük etmek",
+   "Bulaşık yıkamamak",
+   "İyilik gördüğü yere nankörlük etmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Ekmeğini yediği yere ihanet eden nankörü anlatan kaba bir deyimdir.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kedi uzanamadığı ciğere ___ der' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "bayat",
+   "acı",
+   "zehir",
+   "mundar"
+  ],
+  "dogru": 3,
+  "aciklama": "Elde edemediğini kötüleyen kişiyi anlatır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ulaşamadığı şeyi kötüleyen kişi için hangi atasözü söylenir?",
+  "secenekler": [
+   "Horoz ölür, gözü çöplükte kalır",
+   "Kedi olalı bir fare tuttu",
+   "Kaz gelecek yerden tavuk esirgenmez",
+   "Kedi uzanamadığı ciğere mundar der"
+  ],
+  "dogru": 3,
+  "aciklama": "Elde edemeyince 'zaten kötüydü' demek.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kurt kocayınca ___ maskarası olur' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "köpeğin",
+   "kuzunun",
+   "kargaların",
+   "tilkinin"
+  ],
+  "dogru": 0,
+  "aciklama": "Gücünü yitiren kişiyle bir zamanlar korkanlar dalga geçer.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Lağım faresi' hakareti kime söylenir?",
+  "secenekler": [
+   "Tesisatçıya",
+   "Pis işler çeviren aşağılık kişiye",
+   "Çok zayıf kişiye",
+   "Madenciye"
+  ],
+  "dogru": 1,
+  "aciklama": "Alçak ve sinsi kişiyi aşağılayan bir sözdür.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mecazen 'akbaba' kime denir?",
+  "secenekler": [
+   "Gezgine",
+   "Keskin gözlü kişiye",
+   "Yaşlı adama",
+   "Başkasının felaketinden çıkar sağlayan kişiye"
+  ],
+  "dogru": 3,
+  "aciklama": "Leşe üşüşen akbaba gibi fırsat kollayanı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Horozlanmak' ne demektir?",
+  "secenekler": [
+   "Kabadayılık taslayıp meydan okumak",
+   "Erken kalkmak",
+   "Saçını dikmek",
+   "Şarkı söylemek"
+  ],
+  "dogru": 0,
+  "aciklama": "Kavga eden horoz gibi diklenmeyi anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hindi gibi kabarmak' ne anlatır?",
+  "secenekler": [
+   "Korkup büzülmek",
+   "Kurumlanmak, böbürlenmek",
+   "Şişmanlamak",
+   "Üşüyüp titremek"
+  ],
+  "dogru": 1,
+  "aciklama": "Tüylerini kabartan hindi gibi kibirlenmeyi anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Deveye boynun eğri demişler, ___ demiş' — eksik söz nedir?",
+  "secenekler": [
+   "sizinki düz mü",
+   "yük yüzünden",
+   "nerem doğru ki",
+   "doğuştan böyle"
+  ],
+  "dogru": 2,
+  "aciklama": "Her yanı kusurlu olanın tek kusuru konuşulmaz.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hayvan herif' nasıl bir hakarettir?",
+  "secenekler": [
+   "Kaba, düşüncesiz, görgüsüz adam",
+   "Çiftçi",
+   "Veteriner",
+   "Hayvansever adam"
+  ],
+  "dogru": 0,
+  "aciklama": "İnsanca davranmayı bilmeyen kaba adamı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaz gelecek yerden tavuk esirgenmez' ne anlatır?",
+  "secenekler": [
+   "Misafire tavuk kesilir",
+   "Büyük kazanç için küçük fedakârlık yapılır",
+   "Az olan çoğa değişilmez",
+   "Kümes hayvanı beslemek kârlıdır"
+  ],
+  "dogru": 1,
+  "aciklama": "Büyük çıkar umulan yere küçük bir şey vermekten kaçınılmaz.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Tilkinin dönüp dolaşıp geleceği yer ___ dükkânıdır' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "tavukçu",
+   "kasap",
+   "terzi",
+   "kürkçü"
+  ],
+  "dogru": 3,
+  "aciklama": "Kurnaz da olsa suçlu sonunda yakalanır.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kedi olalı bir fare tuttu' sözü kimin için alayla söylenir?",
+  "secenekler": [
+   "Çok başarılı kişi için",
+   "Tembelliği bırakan için",
+   "Uzun zamanda bir başarı gösterip övünen için",
+   "Hayvanları seven için"
+  ],
+  "dogru": 2,
+  "aciklama": "Tek bir başarısıyla böbürlenen kişiye takılmak için söylenir.",
+  "konu": "kaba atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kene gibi yapışmak' ne demektir?",
+  "secenekler": [
+   "Sessizce beklemek",
+   "Birinin yakasından hiç düşmemek",
+   "Hastalık bulaştırmak",
+   "Yerde sürünmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Kurtulunamayan, peşi bırakılmayan yapışkan kişiyi anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kurtlarını dökmek' ne demektir?",
+  "secenekler": [
+   "Kusmak",
+   "İçindeki isteği doyasıya gidermek",
+   "İntikam almak",
+   "Sırrını açmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Uzun süre bastırılmış hevesi, isteği doyurmayı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Tavşana kaç, tazıya tut demek' ne anlatır?",
+  "secenekler": [
+   "Avcılıkta ustalığı",
+   "İki tarafa da yaranmaya çalışan ikiyüzlülüğü",
+   "Zayıfı korumayı",
+   "Kararsızlıktan kaçmayı"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir yandan kaçana, öbür yandan kovalayana destek vermektir.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kuzu postuna bürünmüş kurt' kimdir?",
+  "secenekler": [
+   "Kılık değiştiren çoban",
+   "Masum görünen tehlikeli kişi",
+   "Kışın üşüyen kişi",
+   "Saf ve zararsız kişi"
+  ],
+  "dogru": 1,
+  "aciklama": "Zararsız görünüp kötülük peşinde olanı anlatır.",
+  "konu": "hayvan deyimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Horoz ölür, gözü ___ kalır' atasözünün eksik kelimesi nedir?",
+  "secenekler": [
+   "yemde",
+   "kümeste",
+   "çöplükte",
+   "tavukta"
+  ],
+  "dogru": 2,
+  "aciklama": "Kötü alışkanlığından ölene dek vazgeçmeyeni anlatır.",
+  "konu": "kaba atasözü"
+ }
+]

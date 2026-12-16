@@ -1,0 +1,2732 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "Bataklıkları kurutmak amacıyla dikilmesiyle bilinen, çok su çeken ağaç hangisidir?",
+  "secenekler": [
+   "Sedir",
+   "Çam",
+   "Okaliptüs",
+   "Zeytin"
+  ],
+  "dogru": 2,
+  "aciklama": "Hızlı büyüyen ve çok su çeken okaliptüs, Türkiye'de de bataklık kurutmak için dikilmiştir.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tavuk yavrusuna ne ad verilir?",
+  "secenekler": [
+   "Civciv",
+   "Kuzu",
+   "Palaz",
+   "Enik"
+  ],
+  "dogru": 0,
+  "aciklama": "Yumurtadan yeni çıkan tavuk yavrusuna civciv denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avına dalış sırasında saatte 300 kilometreyi aşabilen kuş hangisidir?",
+  "secenekler": [
+   "Gökdoğan",
+   "Kırlangıç",
+   "Baykuş",
+   "Martı"
+  ],
+  "dogru": 0,
+  "aciklama": "Gökdoğan (Peregrine şahini) dalışta hayvanlar âleminin en hızlı canlısıdır.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kargalar hangi yetenekleriyle bilinir?",
+  "secenekler": [
+   "Kış uykusuna yatma",
+   "Su altında nefes alma",
+   "Alet kullanma ve problem çözme",
+   "Renk değiştirme"
+  ],
+  "dogru": 2,
+  "aciklama": "Kargalar, dallardan alet yapabilen ve bulmaca çözebilen zeki kuşlardır.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uçan balıklar nasıl \"uçar\"?",
+  "secenekler": [
+   "Kanat çırparak yükselirler",
+   "Dalgalara binerek sıçrarlar",
+   "Hava keseleriyle havalanırlar",
+   "Büyük yüzgeçleriyle sudan çıkıp süzülürler"
+  ],
+  "dogru": 3,
+  "aciklama": "Uçan balıklar hızla sudan fırlayıp kanat gibi açtıkları yüzgeçleriyle süzülür.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mercan ağarması (beyazlaması) en çok neyle ilişkilidir?",
+  "secenekler": [
+   "Deniz suyu sıcaklığının artmasıyla",
+   "Gel-gitin durmasıyla",
+   "Balık sayısının artmasıyla",
+   "Ay tutulmasıyla"
+  ],
+  "dogru": 0,
+  "aciklama": "Sıcaklık artınca mercanlar ortak yaşadıkları algleri atar ve beyazlar.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuşların kemikleri uçmaya uygun olarak nasıl bir yapıdadır?",
+  "secenekler": [
+   "Kıkırdaktan",
+   "İçleri boşluklu ve hafif",
+   "Esnek ve lastik gibi",
+   "Çok kalın ve dolu"
+  ],
+  "dogru": 1,
+  "aciklama": "Birçok kuş kemiği hava boşlukları içerir; bu da vücudu hafifletir.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Balon balığı tehlike anında ne yapar?",
+  "secenekler": [
+   "Kuma gömülür",
+   "Su yutarak şişer",
+   "Rengini değiştirir",
+   "Mürekkep püskürtür"
+  ],
+  "dogru": 1,
+  "aciklama": "Balon balığı su yutarak birkaç kat büyür ve avcıların onu yutmasını zorlaştırır.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kediler eşyaları tırmalayarak neler yapar?",
+  "secenekler": [
+   "Su arar",
+   "Tırnak bakımı yapar ve koku bırakır",
+   "Isınır",
+   "Diş temizler"
+  ],
+  "dogru": 1,
+  "aciklama": "Tırmalama eski tırnak kılıflarını atmaya ve pati bezlerinden koku bırakarak bölge işaretlemeye yarar.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Muğla'daki İztuzu Plajı hangi canlının yuvalama alanı olmasıyla ünlüdür?",
+  "secenekler": [
+   "Akdeniz foku",
+   "Kelaynak",
+   "Flamingo",
+   "Caretta caretta deniz kaplumbağası"
+  ],
+  "dogru": 3,
+  "aciklama": "İztuzu, iribaş deniz kaplumbağası Caretta caretta'nın önemli yuvalama kumsallarındandır.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aksolotl (Meksika semenderi) hangi özelliğiyle ünlüdür?",
+  "secenekler": [
+   "Çölde yaşamasıyla",
+   "Kopan uzuvlarını yeniden oluşturabilmesiyle",
+   "Uçabilmesiyle",
+   "Zehir tükürmesiyle"
+  ],
+  "dogru": 1,
+  "aciklama": "Aksolotl bacak, kuyruk ve hatta bazı organlarını yeniden oluşturabilir.",
+  "konu": "amfibiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Balon balığı neden tehlikeli bir yiyecek sayılır?",
+  "secenekler": [
+   "Eti çok sert ve sindirilemez",
+   "Radyoaktif madde biriktirir",
+   "Tetrodotoksin adlı güçlü bir zehir içerir",
+   "Çok fazla kılçığı vardır"
+  ],
+  "dogru": 2,
+  "aciklama": "Balon balığının bazı organlarındaki tetrodotoksin ölümcül olabilir.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir canlının yarar sağlarken diğerine zarar verdiği ilişkiye ne denir?",
+  "secenekler": [
+   "Fotosentez",
+   "Parazitlik",
+   "Kommensalizm",
+   "Mutualizm"
+  ],
+  "dogru": 1,
+  "aciklama": "Pire ve kene gibi parazitler konaklarından beslenirken onlara zarar verir.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Keçi yavrusuna ne ad verilir?",
+  "secenekler": [
+   "Kuzu",
+   "Oğlak",
+   "Buzağı",
+   "Tay"
+  ],
+  "dogru": 1,
+  "aciklama": "Keçi yavrusuna oğlak denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yılanlar deri değiştirirken ne olur?",
+  "secenekler": [
+   "Pulları tek tek dökülür ve çıkmaz",
+   "Eski derilerini genellikle tek parça halinde atarlar",
+   "Kabuk bağlarlar",
+   "Derileri tüye dönüşür"
+  ],
+  "dogru": 1,
+  "aciklama": "Yılanlar büyüdükçe eski derilerini çoğunlukla bir çorap gibi tek parça halinde atar.",
+  "konu": "sürüngenler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Buzağıdan büyük, henüz erginleşmemiş genç sığıra ne ad verilir?",
+  "secenekler": [
+   "Oğlak",
+   "Dana",
+   "Kuzu",
+   "Tay"
+  ],
+  "dogru": 1,
+  "aciklama": "Buzağı büyüyünce dana adını alır.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ayakta uyuyabilmesiyle bilinen evcil hayvan hangisidir?",
+  "secenekler": [
+   "Köpek",
+   "Kedi",
+   "At",
+   "Tavşan"
+  ],
+  "dogru": 2,
+  "aciklama": "Atlar bacaklarını kilitleyen özel bir yapı sayesinde ayakta hafif uyku uyuyabilir.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir baklagil bitkisidir?",
+  "secenekler": [
+   "Havuç",
+   "Patates",
+   "Nohut",
+   "Buğday"
+  ],
+  "dogru": 2,
+  "aciklama": "Nohut, fasulye ve mercimek baklagiller ailesindendir.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lale Hollanda'ya ilk olarak nereden götürülmüştür?",
+  "secenekler": [
+   "Hindistan'dan",
+   "Meksika'dan",
+   "Çin'den",
+   "Osmanlı İmparatorluğu'ndan"
+  ],
+  "dogru": 3,
+  "aciklama": "Lale 16. yüzyılda Osmanlı topraklarından Avrupa'ya götürülmüş ve Hollanda'da büyük ilgi görmüştür.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Develerin uzun ve çift sıra kirpikleri ne işe yarar?",
+  "secenekler": [
+   "Avlanmaya",
+   "Ses çıkarmaya",
+   "Serinlemeye",
+   "Gözlerini kumdan korumaya"
+  ],
+  "dogru": 3,
+  "aciklama": "Develerin kirpikleri kum fırtınalarında gözlerini korur.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yaprak yüzeyinde gaz alışverişini sağlayan küçük açıklıklara ne ad verilir?",
+  "secenekler": [
+   "Kök tüyü",
+   "Gözenek (stoma)",
+   "Polen tüpü",
+   "Kambiyum"
+  ],
+  "dogru": 1,
+  "aciklama": "Stomalar açılıp kapanarak karbondioksit girişini ve su kaybını ayarlar.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yaşam döngüsünü tersine çevirebildiği için \"ölümsüz\" olarak anılan canlı hangisidir?",
+  "secenekler": [
+   "Grönland köpekbalığı",
+   "Galapagos kaplumbağası",
+   "Turritopsis dohrnii denizanası",
+   "Deniz kestanesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu küçük denizanası, yaşlandığında ya da zarar gördüğünde polip evresine geri dönebilir.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir zamanlar Doğu Anadolu'da da yaşayan Hazar kaplanının bugünkü durumu nedir?",
+  "secenekler": [
+   "Yalnızca Van'da yaşar",
+   "Soyu tükenmiştir",
+   "Afrika'ya göç etmiştir",
+   "Sayısı artmaktadır"
+  ],
+  "dogru": 1,
+  "aciklama": "Hazar kaplanının soyu 20. yüzyılda tükenmiştir.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bukalemunun gözleri hangi özelliğe sahiptir?",
+  "secenekler": [
+   "Birbirinden bağımsız hareket edebilir",
+   "Gece parlar",
+   "Göz kapakları yoktur",
+   "Yalnızca siyah-beyaz görür"
+  ],
+  "dogru": 0,
+  "aciklama": "Bukalemun iki gözünü ayrı yönlere çevirerek neredeyse çevresinin tamamını görebilir.",
+  "konu": "sürüngenler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dil balığı ve kalkan gibi yassı balıklarda büyüme sırasında ne olur?",
+  "secenekler": [
+   "Solungaçları akciğere dönüşür",
+   "Pulları dökülüp kabuk oluşur",
+   "Gözlerden biri başın diğer tarafına geçer",
+   "Yüzgeçleri tamamen kaybolur"
+  ],
+  "dogru": 2,
+  "aciklama": "Yassı balıklar simetrik doğar; büyürken bir gözleri diğer tarafa geçer ve yan yatarak yaşarlar.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kırlangıçlar yuvalarını genellikle neyden yapar?",
+  "secenekler": [
+   "Kumdan",
+   "Çamurdan",
+   "Taştan",
+   "Yalnızca tüyden"
+  ],
+  "dogru": 1,
+  "aciklama": "Kırlangıçlar gagalarıyla taşıdıkları çamur topaklarını birleştirerek yuva yapar.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kara memelileri arasında en uzun gebelik süresine sahip hayvan hangisidir?",
+  "secenekler": [
+   "Gergedan",
+   "At",
+   "Fil",
+   "Zürafa"
+  ],
+  "dogru": 2,
+  "aciklama": "Fillerin gebeliği yaklaşık 22 ay sürer.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Besin zincirinde kendi besinini fotosentezle üreten canlılara ne denir?",
+  "secenekler": [
+   "Parazitler",
+   "Tüketiciler",
+   "Üreticiler",
+   "Ayrıştırıcılar"
+  ],
+  "dogru": 2,
+  "aciklama": "Bitkiler ve algler gibi üreticiler besin zincirinin ilk halkasını oluşturur.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ördeklerin ayak parmakları arasında yüzmeye yardım eden yapı nedir?",
+  "secenekler": [
+   "Perde (zar)",
+   "Diken",
+   "Tüy",
+   "Pul"
+  ],
+  "dogru": 0,
+  "aciklama": "Ördeklerin perdeli ayakları suda kürek gibi çalışır.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dodo kuşunun bugünkü durumu nedir?",
+  "secenekler": [
+   "Koruma altında artmaktadır",
+   "Avrupa'da yaygındır",
+   "Yalnızca hayvanat bahçelerinde yaşar",
+   "Soyu tükenmiştir"
+  ],
+  "dogru": 3,
+  "aciklama": "Dodo, insanların adaya gelmesinden sonra 17. yüzyılda yok olmuştur.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Zürafalar en çok hangi ağacın yapraklarıyla beslenir?",
+  "secenekler": [
+   "Çam",
+   "Bambu",
+   "Okaliptüs",
+   "Akasya"
+  ],
+  "dogru": 3,
+  "aciklama": "Zürafalar uzun dilleriyle dikenli akasya dallarındaki yaprakları toplar.",
+  "konu": "beslenme"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kelebek kanatlarına renk veren yapılar nelerdir?",
+  "secenekler": [
+   "Küçük pulcuklar",
+   "Boya bezleri",
+   "Yapraklardan alınan renk",
+   "Tüyler"
+  ],
+  "dogru": 0,
+  "aciklama": "Kelebek kanatları kiremit gibi dizilmiş binlerce mikroskobik pulla kaplıdır.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Midyeler denizlerde suyu nasıl temizlemeye yardım eder?",
+  "secenekler": [
+   "Suyu ısıtırlar",
+   "Tuzu emerler",
+   "Oksijen üretirler",
+   "Suyu süzerek beslenirler"
+  ],
+  "dogru": 3,
+  "aciklama": "Midyeler suyu süzerken içindeki küçük parçacıkları tutar.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Geyik boynuzları ile ilgili hangisi doğrudur?",
+  "secenekler": [
+   "Her yıl dökülüp yeniden çıkar",
+   "Ömür boyu hiç dökülmez",
+   "Yalnızca dişilerde bulunur",
+   "Keratinden oluşur"
+  ],
+  "dogru": 0,
+  "aciklama": "Geyik boynuzları kemikten oluşur ve her yıl dökülüp yeniden büyür.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bitkide suyu ve mineralleri kökten yapraklara taşıyan iletim dokusu hangisidir?",
+  "secenekler": [
+   "Kambiyum",
+   "Odun borusu (ksilem)",
+   "Soymuk borusu (floem)",
+   "Epidermis"
+  ],
+  "dogru": 1,
+  "aciklama": "Ksilem suyu yukarı taşırken floem yapraklarda üretilen besinleri dağıtır.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Su yüzeyinde batmadan koşabilen böceğin bunu başarmasını sağlayan şey nedir?",
+  "secenekler": [
+   "Ayaklarındaki küçük balonlar",
+   "Hafif zehri",
+   "Suyun yüzey gerilimi",
+   "Kanatlarıyla havada durması"
+  ],
+  "dogru": 2,
+  "aciklama": "Su kayıkçısı böcekleri, ayaklarındaki su itici kıllar ve yüzey gerilimi sayesinde batmaz.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Siyah-beyaz renkleriyle tanınan ve Çin'e özgü olan ayı hangisidir?",
+  "secenekler": [
+   "Boz ayı",
+   "Güneş ayısı",
+   "Dev panda",
+   "Kutup ayısı"
+  ],
+  "dogru": 2,
+  "aciklama": "Dev panda Çin'in orta kesimindeki dağ ormanlarına özgüdür.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kuşlar arasında en geniş kanat açıklığına sahip türü de içeren grup hangisidir?",
+  "secenekler": [
+   "Baykuşlar",
+   "Penguenler",
+   "Kolibriler",
+   "Albatroslar"
+  ],
+  "dogru": 3,
+  "aciklama": "Gezgin albatrosun kanat açıklığı 3 metreyi aşabilir.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Manda yavrusuna ne ad verilir?",
+  "secenekler": [
+   "Oğlak",
+   "Kulun",
+   "Köşek",
+   "Malak"
+  ],
+  "dogru": 3,
+  "aciklama": "Manda yavrusuna malak denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vücudu keratin pullarla kaplı olup tehlikede top gibi kıvrılan memeli hangisidir?",
+  "secenekler": [
+   "Kirpi",
+   "Armadillo",
+   "Pangolin",
+   "Karıncayiyen"
+  ],
+  "dogru": 2,
+  "aciklama": "Pangolin, pullarla kaplı tek memelidir ve kıvrılarak korunur.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Karadul örümceğinin karnında genellikle hangi işaret bulunur?",
+  "secenekler": [
+   "Kırmızı kum saati",
+   "Beyaz çarpı",
+   "Mavi nokta",
+   "Sarı halka"
+  ],
+  "dogru": 0,
+  "aciklama": "Dişi karadulların siyah karnındaki kırmızı kum saati deseni ayırt edici işaretidir.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atmosferdeki oksijenin yaklaşık yarısını hangi canlılar üretir?",
+  "secenekler": [
+   "Mantarlar",
+   "Tropikal yağmur ormanları",
+   "Okyanuslardaki fitoplanktonlar",
+   "Çöl bitkileri"
+  ],
+  "dogru": 2,
+  "aciklama": "Okyanus fitoplanktonu fotosentezle Dünya'daki oksijen üretiminin yaklaşık yarısını sağlar.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yalıçapkını nasıl avlanır?",
+  "secenekler": [
+   "Suya dalarak balık yakalar",
+   "Toprak kazarak solucan bulur",
+   "Çiçeklerden nektar emer",
+   "Havada sinek yakalar"
+  ],
+  "dogru": 0,
+  "aciklama": "Yalıçapkını bir daldan suya dalış yaparak küçük balıkları yakalar.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sığır ve manda hangi hayvan grubuna girer?",
+  "secenekler": [
+   "Kemirgenler",
+   "Küçükbaş",
+   "Kanatlılar",
+   "Büyükbaş"
+  ],
+  "dogru": 3,
+  "aciklama": "Sığır ve manda gibi iri çiftlik hayvanları büyükbaş olarak adlandırılır.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Lüfer balığının küçük boyuna verilen adlardan biri hangisidir?",
+  "secenekler": [
+   "İstavrit",
+   "Kefal",
+   "Torik",
+   "Çinekop"
+  ],
+  "dogru": 3,
+  "aciklama": "Lüfer büyüklüğüne göre defne yaprağı, çinekop, sarıkanat, lüfer ve kofana gibi adlar alır.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Oklu kirpi dikenlerini düşmanına nasıl batırır?",
+  "secenekler": [
+   "Dikenlerini ısırarak",
+   "Dikenlerini uzağa fırlatarak",
+   "Dikenlerinden zehir püskürterek",
+   "Temas edince kolayca kopan dikenlerle"
+  ],
+  "dogru": 3,
+  "aciklama": "Yaygın inanışın aksine oklu kirpi dikenlerini fırlatamaz; dokunan hayvana batıp kopar.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Erkek ata ne ad verilir?",
+  "secenekler": [
+   "Kısrak",
+   "Katır",
+   "Aygır",
+   "Tay"
+  ],
+  "dogru": 2,
+  "aciklama": "Damızlık erkek ata aygır denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Arı peteğindeki gözler hangi geometrik şekildedir?",
+  "secenekler": [
+   "Üçgen",
+   "Altıgen",
+   "Daire",
+   "Kare"
+  ],
+  "dogru": 1,
+  "aciklama": "Altıgen gözler en az balmumuyla en çok depolama alanı sağlar.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İmparator penguenlerde yumurtayı Antarktika kışında ayakları üzerinde kuluçkaya yatıran hangisidir?",
+  "secenekler": [
+   "Sürünün en yaşlısı",
+   "Erkek",
+   "Dişi",
+   "Bir önceki yılın yavrusu"
+  ],
+  "dogru": 1,
+  "aciklama": "Dişi denize beslenmeye giderken erkek, yumurtayı aylarca ayaklarının üzerinde sıcak tutar.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Afrika filini Asya filinden ayırt etmenin en kolay yolu hangisidir?",
+  "secenekler": [
+   "Asya fili daha uzundur",
+   "Afrika filinin kulakları çok daha büyüktür",
+   "Asya fili çizgilidir",
+   "Afrika filinin hortumu yoktur"
+  ],
+  "dogru": 1,
+  "aciklama": "Afrika fillerinin büyük kulakları, Afrika kıtasının şekline benzetilir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Puma hangi adla da bilinir?",
+  "secenekler": [
+   "Dağ aslanı",
+   "Bataklık kaplanı",
+   "Kar leoparı",
+   "Çöl kedisi"
+  ],
+  "dogru": 0,
+  "aciklama": "Amerika'da yaşayan pumaya dağ aslanı da denir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ankara keçisi hangi ürünü için yetiştirilir?",
+  "secenekler": [
+   "Süt tozu",
+   "Tiftik",
+   "Boynuz",
+   "Deri ayakkabı"
+  ],
+  "dogru": 1,
+  "aciklama": "Ankara keçisinin uzun, ipeksi kılı tiftik olarak bilinir.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Karadeniz'de \"deli bal\"a sarhoş edici etkisini veren bitki hangisidir?",
+  "secenekler": [
+   "Kestane",
+   "Ihlamur",
+   "Orman gülü",
+   "Lavanta"
+  ],
+  "dogru": 2,
+  "aciklama": "Orman gülü nektarındaki grayanotoksin, deli balın baş dönmesi yapan etkisinin kaynağıdır.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Göz kapağı olmayan birçok geko türü gözlerini nasıl temizler?",
+  "secenekler": [
+   "Su ile yıkayarak",
+   "Ayaklarıyla silerek",
+   "Dilleriyle yalayarak",
+   "Hiç temizlemez"
+  ],
+  "dogru": 2,
+  "aciklama": "Göz kapağı olmayan gekolar saydam göz pullarını dilleriyle yalayarak temizler.",
+  "konu": "sürüngenler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Avrupa'daki leylekler kışı geçirmek için genellikle nereye göç eder?",
+  "secenekler": [
+   "Afrika",
+   "Grönland",
+   "Sibirya",
+   "Kuzey Kutbu"
+  ],
+  "dogru": 0,
+  "aciklama": "Leylekler kışı Afrika'nın sıcak bölgelerinde geçirir.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Baharda İstanbul Boğazı'nı morumsu pembeye boyayan ağaç hangisidir?",
+  "secenekler": [
+   "Erguvan",
+   "Çınar",
+   "Kestane",
+   "Ihlamur"
+  ],
+  "dogru": 0,
+  "aciklama": "Erguvan, yapraklarından önce açan pembe-mor çiçekleriyle baharı müjdeler.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir canlının yaşadığı doğal ortama ne ad verilir?",
+  "secenekler": [
+   "Habitat",
+   "Biyom",
+   "Popülasyon",
+   "Koloni"
+  ],
+  "dogru": 0,
+  "aciklama": "Habitat, bir türün barınma, beslenme ve üreme ihtiyaçlarını karşıladığı yerdir.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Erkek keçiye ne ad verilir?",
+  "secenekler": [
+   "Boğa",
+   "Teke",
+   "Tosun",
+   "Koç"
+  ],
+  "dogru": 1,
+  "aciklama": "Erkek keçiye teke denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kurak bölgelerde bitki örtüsünün yok olup toprağın verimsizleşmesine ne ad verilir?",
+  "secenekler": [
+   "Çölleşme",
+   "Ağaçlandırma",
+   "Sulak alan oluşumu",
+   "Ötrofikasyon"
+  ],
+  "dogru": 0,
+  "aciklama": "Çölleşme, aşırı otlatma ve kuraklıkla toprakların çöle dönmesidir.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Örümcekler hangi hayvan sınıfında yer alır?",
+  "secenekler": [
+   "Kabuklular",
+   "Çok ayaklılar",
+   "Böcekler",
+   "Örümceğimsiler"
+  ],
+  "dogru": 3,
+  "aciklama": "Örümcekler sekiz bacaklıdır ve böcek değil, örümceğimsiler sınıfındadır.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kirpi tehlike anında kendini korumak için ne yapar?",
+  "secenekler": [
+   "Top gibi kıvrılır",
+   "Rengini değiştirir",
+   "Mürekkep püskürtür",
+   "Kuyruğunu koparır"
+  ],
+  "dogru": 0,
+  "aciklama": "Kirpi kıvrılarak dikenlerini her yöne çevirir ve yumuşak karnını saklar.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de doğal olarak yaşayan yabani kedigil hangisidir?",
+  "secenekler": [
+   "Çita",
+   "Aslan",
+   "Vaşak",
+   "Jaguar"
+  ],
+  "dogru": 2,
+  "aciklama": "Vaşak, Türkiye'nin ormanlık dağlarında yaşamını sürdüren bir yaban kedisidir.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kavak ağacının en belirgin özelliği nedir?",
+  "secenekler": [
+   "Kışın çiçek açması",
+   "Dikenli olması",
+   "Su altında yetişmesi",
+   "Uzun boylu ve hızlı büyümesi"
+  ],
+  "dogru": 3,
+  "aciklama": "Kavaklar hızlı büyüyen, uzun boylu ağaçlardır ve kerestesi için yetiştirilir.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yengeçler genellikle hangi yöne doğru yürür?",
+  "secenekler": [
+   "Yana doğru",
+   "Yalnızca ileriye",
+   "Yalnızca geriye",
+   "Yukarı zıplayarak"
+  ],
+  "dogru": 0,
+  "aciklama": "Yengeçlerin bacak eklemleri yana doğru yürümeye daha uygundur.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mercanların içinde yaşayıp onlara renk ve besin sağlayan alglere ne ad verilir?",
+  "secenekler": [
+   "Diatom",
+   "Liken",
+   "Kril",
+   "Zooksantel"
+  ],
+  "dogru": 3,
+  "aciklama": "Zooksanteller fotosentezle mercana besin sağlar; sıcaklıkla ayrılınca mercan ağarır.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hayvanlar âleminin en büyük gözlerine sahip canlılardan biri hangisidir?",
+  "secenekler": [
+   "Fil",
+   "Dev kalamar",
+   "Balina köpekbalığı",
+   "Mavi balina"
+  ],
+  "dogru": 1,
+  "aciklama": "Dev ve kolossal kalamarların gözleri bir futbol topu büyüklüğüne ulaşabilir.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ağaçkakan ağaç gövdelerine neden gagasıyla vurur?",
+  "secenekler": [
+   "Böcek aramak ve yuva oymak için",
+   "Su bulmak için",
+   "Taşları kırmak için",
+   "Tüylerini temizlemek için"
+  ],
+  "dogru": 0,
+  "aciklama": "Ağaçkakan gagasıyla ağacı oyarak böcek larvalarına ulaşır ve yuva yapar.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir yırtıcı kuştur?",
+  "secenekler": [
+   "Şahin",
+   "Güvercin",
+   "Serçe",
+   "Tavuk"
+  ],
+  "dogru": 0,
+  "aciklama": "Şahinler keskin gaga ve pençeleriyle avlanan yırtıcı kuşlardır.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Van Gölü'nün sodalı suyuna uyum sağlamış endemik balık hangisidir?",
+  "secenekler": [
+   "Levrek",
+   "Alabalık",
+   "İnci kefali",
+   "Sazan"
+  ],
+  "dogru": 2,
+  "aciklama": "İnci kefali (darekh) Van Gölü havzasına özgü tek balık türüdür.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yüzündeki parlak kırmızı ve mavi renklerle tanınan maymun hangisidir?",
+  "secenekler": [
+   "Şempanze",
+   "Orangutan",
+   "Mandril",
+   "Gibon"
+  ],
+  "dogru": 2,
+  "aciklama": "Erkek mandrillerin burnu kırmızı, yanakları mavidir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Likenler hangi iki canlının ortak yaşamından oluşur?",
+  "secenekler": [
+   "Böcek ve bitki",
+   "Yosun ve bakteri",
+   "Eğrelti ve mantar",
+   "Mantar ve alg"
+  ],
+  "dogru": 3,
+  "aciklama": "Likende mantar koruma ve su sağlar, alg fotosentezle besin üretir.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İbibik kuşunun en belirgin özelliği nedir?",
+  "secenekler": [
+   "Perdeli ayakları",
+   "Başındaki açılıp kapanan ibik tüyleri",
+   "Uçamaması",
+   "Bembeyaz rengi"
+  ],
+  "dogru": 1,
+  "aciklama": "İbibiğin başındaki yelpaze gibi açılan ibik onu kolayca tanınır kılar.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Katır hangi iki hayvanın melezidir?",
+  "secenekler": [
+   "Erkek eşek ve dişi at",
+   "Zebra ve at",
+   "Erkek at ve dişi eşek",
+   "Deve ve at"
+  ],
+  "dogru": 0,
+  "aciklama": "Katır, erkek eşek ile kısrağın çiftleşmesinden doğar ve genellikle kısırdır.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Boz ayılar beslenme biçimine göre nasıl sınıflandırılır?",
+  "secenekler": [
+   "Hepçil",
+   "Leşçil",
+   "Yalnızca etçil",
+   "Yalnızca otçul"
+  ],
+  "dogru": 0,
+  "aciklama": "Boz ayılar meyve, kök, böcek, balık ve et dahil çok çeşitli besinler tüketir.",
+  "konu": "beslenme"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Köpekbalıklarının canlıların elektrik alanını algılamasını sağlayan organlara ne denir?",
+  "secenekler": [
+   "Lorenzini ampulleri",
+   "Malpighi tüpleri",
+   "Solungaç kapakları",
+   "Yan çizgi pulları"
+  ],
+  "dogru": 0,
+  "aciklama": "Lorenzini ampulleri, köpekbalıklarının kumun altına saklanmış avı bile algılamasını sağlar.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'den geçen leylek ve yırtıcı kuş göçlerinin en önemli darboğazlarından biri hangisidir?",
+  "secenekler": [
+   "İstanbul Boğazı",
+   "Tuz Gölü",
+   "Kapadokya",
+   "Pamukkale"
+  ],
+  "dogru": 0,
+  "aciklama": "Süzülerek uçan kuşlar denizden kaçındıkları için göçte İstanbul Boğazı üzerinden geçer.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kara yosunlarını diğer bitkilerden ayıran özellik hangisidir?",
+  "secenekler": [
+   "Etçildirler",
+   "Gerçek kök, gövde ve iletim dokuları yoktur",
+   "Çiçekleri çok büyüktür",
+   "Yalnızca çölde yaşarlar"
+  ],
+  "dogru": 1,
+  "aciklama": "Kara yosunlarında iletim dokusu bulunmaz; bu yüzden nemli ortamlarda alçak boylu kalırlar.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kurtlar neden uluyabilir?",
+  "secenekler": [
+   "Yalnızca acıktıklarında",
+   "Ay'a tapındıkları için",
+   "Sürüyle iletişim kurmak ve bölgelerini bildirmek için",
+   "Avlarını uyutmak için"
+  ],
+  "dogru": 2,
+  "aciklama": "Uluma, dağılmış sürü üyelerini toplamaya ve diğer sürülere bölge sınırlarını duyurmaya yarar.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Doğal kauçuk ağacın hangi salgısından elde edilir?",
+  "secenekler": [
+   "Yaprak suyundan",
+   "Reçineden",
+   "Lateks denen sütümsü özsudan",
+   "Kabuk tozundan"
+  ],
+  "dogru": 2,
+  "aciklama": "Kauçuk ağacının kabuğu çizildiğinde akan beyaz lateks işlenerek kauçuk yapılır.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Deniz samurları deniz kestanesi ve midye gibi kabuklu avlarını açmak için ne kullanır?",
+  "secenekler": [
+   "Kuyruklarını",
+   "Ayak tırnaklarını",
+   "Zehirli salgılarını",
+   "Taşları alet olarak"
+  ],
+  "dogru": 3,
+  "aciklama": "Deniz samurları göğüslerine koydukları taşa kabukluları vurarak kırar; alet kullanan az sayıdaki memeliden biridir.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kervan yolunda art arda yürüyen deve topluluğuna ne ad verilir?",
+  "secenekler": [
+   "Yılkı",
+   "Oğul",
+   "Kervan",
+   "Koloni"
+  ],
+  "dogru": 2,
+  "aciklama": "Yük taşıyan develerin oluşturduğu diziye kervan denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çıyan ve kırkayaklar hangi grupta yer alır?",
+  "secenekler": [
+   "Kabuklular",
+   "Örümceğimsiler",
+   "Böcekler",
+   "Çok ayaklılar"
+  ],
+  "dogru": 3,
+  "aciklama": "Çok sayıda bacak taşıyan bu canlılar eklembacaklıların çok ayaklılar grubundadır.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Uğur böceğinin kırmızı sırtında genellikle ne bulunur?",
+  "secenekler": [
+   "Beyaz çizgiler",
+   "Siyah benekler",
+   "Mavi lekeler",
+   "Sarı halkalar"
+  ],
+  "dogru": 1,
+  "aciklama": "Uğur böceklerinin parlak renkleri ve benekleri avcılara kötü tadını haber verir.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Vombat hangi ilginç özelliğiyle bilinir?",
+  "secenekler": [
+   "Işık saçmasıyla",
+   "Uçabilmesiyle",
+   "Zehirli olmasıyla",
+   "Küp şeklinde dışkı bırakmasıyla"
+  ],
+  "dogru": 3,
+  "aciklama": "Avustralya'ya özgü vombatın bağırsak yapısı küp şeklinde dışkı oluşturur.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dev kaplumbağalarıyla ünlü Galapagos Adaları hangi ülkeye aittir?",
+  "secenekler": [
+   "Meksika",
+   "Peru",
+   "Şili",
+   "Ekvador"
+  ],
+  "dogru": 3,
+  "aciklama": "Galapagos Adaları Pasifik Okyanusu'nda Ekvador'a bağlıdır.",
+  "konu": "sürüngenler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kangal köpeği adını hangi ilimizin ilçesinden alır?",
+  "secenekler": [
+   "Erzurum",
+   "Sivas",
+   "Kars",
+   "Ankara"
+  ],
+  "dogru": 1,
+  "aciklama": "Kangal, Sivas'ın bir ilçesidir ve bu çoban köpeği adını oradan alır.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Posta güvercinleri hangi yetenekleriyle bilinir?",
+  "secenekler": [
+   "Uzak yerlerden yuvalarına dönebilmeleriyle",
+   "Konuşmayı taklit etmeleriyle",
+   "Su altında yüzmeleriyle",
+   "Geceleri avlanmalarıyla"
+  ],
+  "dogru": 0,
+  "aciklama": "Posta güvercinleri yüzlerce kilometre uzaktan yuvalarını bulabilir.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dinozorlar çağından kalan \"yaşayan fosil\" tuatara hangi ülkeye özgüdür?",
+  "secenekler": [
+   "Avustralya",
+   "Endonezya",
+   "Madagaskar",
+   "Yeni Zelanda"
+  ],
+  "dogru": 3,
+  "aciklama": "Tuatara kertenkeleye benzese de ayrı bir sürüngen grubunun tek yaşayan temsilcisidir ve Yeni Zelanda'ya özgüdür.",
+  "konu": "sürüngenler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yeni bir kraliçeyle kovandan ayrılan arı topluluğuna ne ad verilir?",
+  "secenekler": [
+   "Sürü",
+   "Koloni",
+   "Oğul",
+   "Kervan"
+  ],
+  "dogru": 2,
+  "aciklama": "Kovan kalabalıklaşınca bir grup arı kraliçeyle ayrılır; buna oğul verme denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ahtapotun sinir hücrelerinin çoğu nerede bulunur?",
+  "secenekler": [
+   "Beyninde",
+   "Gözlerinde",
+   "Kalplerinde",
+   "Kollarında"
+  ],
+  "dogru": 3,
+  "aciklama": "Ahtapot nöronlarının yaklaşık üçte ikisi kollarındadır; kollar adeta kendi başına karar verebilir.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tohumdan yeni bir bitkinin filizlenmesine ne ad verilir?",
+  "secenekler": [
+   "Terleme",
+   "Döllenme",
+   "Tozlaşma",
+   "Çimlenme"
+  ],
+  "dogru": 3,
+  "aciklama": "Su, uygun sıcaklık ve oksijen bulan tohum çimlenerek filizlenir.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kivi kuşunun burun delikleri gagasının neresindedir?",
+  "secenekler": [
+   "Dibinde",
+   "Hiç burun deliği yoktur",
+   "Ucunda",
+   "Ortasında"
+  ],
+  "dogru": 2,
+  "aciklama": "Kivi, gagasının ucundaki burun delikleriyle toprak altındaki solucanları koklayarak bulur.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Akbabalar ekosistemde nasıl bir görev üstlenir?",
+  "secenekler": [
+   "Çiçekleri tozlaştırır",
+   "Leş yiyerek doğayı temizler",
+   "Böcekleri kontrol eder",
+   "Tohumları gömer"
+  ],
+  "dogru": 1,
+  "aciklama": "Akbabalar ölü hayvanları yiyerek hastalıkların yayılmasını azaltır.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Havuç bitkinin hangi kısmıdır?",
+  "secenekler": [
+   "Meyvesi",
+   "Yaprağı",
+   "Kökü",
+   "Gövdesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Havucun yediğimiz kısmı besin depolayan kazık köküdür.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ördek yavrusuna ne ad verilir?",
+  "secenekler": [
+   "Malak",
+   "Civciv",
+   "Palaz",
+   "Köşek"
+  ],
+  "dogru": 2,
+  "aciklama": "Ördek ve kaz yavrularına palaz denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kunduz dişlerinin turuncu renkte olmasının nedeni nedir?",
+  "secenekler": [
+   "Yedikleri havuçlar",
+   "Çürük olmaları",
+   "Diş minesinde demir bulunması",
+   "Kan damarlarının görünmesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Kunduz dişlerindeki demir içerikli mine dişleri hem turuncu hem daha dayanıklı yapar.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Keşiş yengeci yumuşak karnını korumak için ne kullanır?",
+  "secenekler": [
+   "Deniz yosunlarını",
+   "Boş salyangoz kabuklarını",
+   "Kendi ördüğü ipeği",
+   "Mercan parçalarını"
+  ],
+  "dogru": 1,
+  "aciklama": "Keşiş yengeci büyüdükçe daha büyük boş kabuklara taşınır.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Toros Dağları'nda ormanlar oluşturan ve Lübnan bayrağında da yer alan ağaç hangisidir?",
+  "secenekler": [
+   "Kavak",
+   "Zeytin",
+   "Sedir",
+   "Çınar"
+  ],
+  "dogru": 2,
+  "aciklama": "Uzun ömürlü ve dayanıklı sedir ağacı Toroslar'ın simgelerindendir.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Keneler hangi hayvan sınıfında yer alır?",
+  "secenekler": [
+   "Kabuklular",
+   "Örümceğimsiler",
+   "Solucanlar",
+   "Böcekler"
+  ],
+  "dogru": 1,
+  "aciklama": "Keneler sekiz bacaklıdır ve örümceklerle aynı sınıftadır.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yarasalar gündüzleri genellikle nasıl dinlenir?",
+  "secenekler": [
+   "Suda yüzerek",
+   "Baş aşağı asılarak",
+   "Toprak altında yuvada yatarak",
+   "Ağaç dalında dik oturarak"
+  ],
+  "dogru": 1,
+  "aciklama": "Yarasalar arka ayaklarıyla tutunup baş aşağı asılı halde dinlenir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aslan sürüsünde avlanmayı çoğunlukla kimler üstlenir?",
+  "secenekler": [
+   "Yalnızca yaşlı erkekler",
+   "Dişi aslanlar",
+   "Erkek aslanlar",
+   "Yavrular"
+  ],
+  "dogru": 1,
+  "aciklama": "Aslan sürülerinde avın büyük bölümünü dişiler birlikte çalışarak yapar.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nesli tehlikedeki türleri değerlendiren IUCN'nin listesi hangi adla bilinir?",
+  "secenekler": [
+   "Kırmızı Liste",
+   "Yeşil Defter",
+   "Kara Liste",
+   "Mavi Kitap"
+  ],
+  "dogru": 0,
+  "aciklama": "IUCN Kırmızı Listesi türlerin tehlike düzeyini sınıflandıran en kapsamlı listedir.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kral kelebeği (monark) tırtılları hangi bitkiyle beslenir?",
+  "secenekler": [
+   "Isırgan",
+   "İpek otu (süt otu)",
+   "Dut",
+   "Lahana"
+  ],
+  "dogru": 1,
+  "aciklama": "Monark tırtılları ipek otunun zehrini depolayarak kendilerini avcılara karşı korur.",
+  "konu": "beslenme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Timsahlar hangi hayvan grubuna aittir?",
+  "secenekler": [
+   "Sürüngenler",
+   "Balıklar",
+   "Memeliler",
+   "Amfibiler"
+  ],
+  "dogru": 0,
+  "aciklama": "Timsahlar pullu derili, yumurtlayan sürüngenlerdir.",
+  "konu": "sürüngenler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Baklagillerin kökleri toprağa hangi açıdan yarar sağlar?",
+  "secenekler": [
+   "Bakteriler sayesinde havadaki azotu toprağa bağlar",
+   "Toprağa demir ekler",
+   "Toprağı asitlendirip kurutur",
+   "Toprağı tuzlandırır"
+  ],
+  "dogru": 0,
+  "aciklama": "Baklagil köklerindeki nodüllerde yaşayan bakteriler azotu bitkilerin kullanabileceği hale getirir.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Erkek koyuna ne ad verilir?",
+  "secenekler": [
+   "Boğa",
+   "Koç",
+   "Aygır",
+   "Teke"
+  ],
+  "dogru": 1,
+  "aciklama": "Erkek koyuna koç denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tuz Gölü çevresinde büyük koloniler halinde üreyen pembe kuş hangisidir?",
+  "secenekler": [
+   "Leylek",
+   "Kelaynak",
+   "Turna",
+   "Flamingo"
+  ],
+  "dogru": 3,
+  "aciklama": "Tuz Gölü, flamingoların Türkiye'deki en önemli üreme alanlarından biridir.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sürahi şeklindeki tuzağıyla böcek yakalayan bitki hangisidir?",
+  "secenekler": [
+   "Sürahi bitkisi (Nepenthes)",
+   "Sarmaşık",
+   "Küstüm otu",
+   "Ayçiçeği"
+  ],
+  "dogru": 0,
+  "aciklama": "Böcekler sürahi bitkisinin kaygan ağzından içerideki sindirim sıvısına düşer.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir keseli memelidir?",
+  "secenekler": [
+   "Maymun",
+   "Koala",
+   "Panda",
+   "Ayı"
+  ],
+  "dogru": 1,
+  "aciklama": "Koala yavrusunu kesesinde taşıyan bir keseli memelidir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Edebiyatımızda gülle birlikte anılan, ötüşüyle ünlü kuş hangisidir?",
+  "secenekler": [
+   "Baykuş",
+   "Bülbül",
+   "Karga",
+   "Martı"
+  ],
+  "dogru": 1,
+  "aciklama": "Bülbül ile gül, Divan edebiyatında âşık ve sevgilinin simgesidir.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Van kedisinin en bilinen özelliği hangisidir?",
+  "secenekler": [
+   "Kuyruğunun olmaması",
+   "Gözlerinin çoğu zaman farklı renkte olması",
+   "Çok küçük olması",
+   "Tüysüz olması"
+  ],
+  "dogru": 1,
+  "aciklama": "Beyaz Van kedileri sıklıkla bir mavi bir kehribar gözüyle ve suyu sevmesiyle tanınır.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İncir çiçeklerinin tozlaşmasını hangi canlı sağlar?",
+  "secenekler": [
+   "Kelebek",
+   "İncir arısı",
+   "Yarasa",
+   "Bal arısı"
+  ],
+  "dogru": 1,
+  "aciklama": "İncirin çiçekleri meyvenin içinde olduğundan tozlaşmayı yalnızca içeri giren minik incir arıları yapabilir.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Su akıntılarıyla sürüklenen küçük canlıların genel adı nedir?",
+  "secenekler": [
+   "Sünger",
+   "Mercan",
+   "Alg kökü",
+   "Plankton"
+  ],
+  "dogru": 3,
+  "aciklama": "Plankton, kendi başına akıntıya karşı yüzemeyen küçük canlıların genel adıdır.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir bölgeye dışarıdan gelip yerli türlere zarar veren türlere ne denir?",
+  "secenekler": [
+   "İstilacı tür",
+   "Öncü tür",
+   "Endemik tür",
+   "Kilit tür"
+  ],
+  "dogru": 0,
+  "aciklama": "İstilacı türler doğal düşmanları olmadığı için hızla çoğalıp ekosistemi bozabilir.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kargagiller ailesinden, siyah-beyaz tüyleri ve uzun kuyruğuyla tanınan kuş hangisidir?",
+  "secenekler": [
+   "Saksağan",
+   "Serçe",
+   "Kumru",
+   "Leylek"
+  ],
+  "dogru": 0,
+  "aciklama": "Saksağan, siyah-beyaz tüyleri ve uzun kuyruğuyla kolay tanınan zeki bir kargagildir.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Akdeniz kıyılarımızda en yaygın orman ağaçlarından olan çam türü hangisidir?",
+  "secenekler": [
+   "Sedir",
+   "Karaçam",
+   "Kızılçam",
+   "Sarıçam"
+  ],
+  "dogru": 2,
+  "aciklama": "Kızılçam, Akdeniz ve Ege kıyılarındaki ormanların ana ağacıdır.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Lale hangi yapıdan her yıl yeniden sürer?",
+  "secenekler": [
+   "Yumru kök",
+   "Soğan",
+   "Tohum",
+   "Kök sap"
+  ],
+  "dogru": 1,
+  "aciklama": "Lale, toprak altındaki soğanında besin depolayarak her bahar yeniden çiçek açar.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kaplanlar doğal olarak hangi kıtada yaşar?",
+  "secenekler": [
+   "Güney Amerika",
+   "Asya",
+   "Avustralya",
+   "Afrika"
+  ],
+  "dogru": 1,
+  "aciklama": "Kaplanlar yalnızca Asya'da doğal olarak bulunur.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arıların ağaç reçinelerinden yapıp kovandaki çatlakları kapattığı maddeye ne ad verilir?",
+  "secenekler": [
+   "Arı sütü",
+   "Propolis",
+   "Nektar",
+   "Polen"
+  ],
+  "dogru": 1,
+  "aciklama": "Propolis, kovanın yapıştırıcısı ve mikroplara karşı koruyucusudur.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mısır koçanındaki her bir tane botanik olarak nedir?",
+  "secenekler": [
+   "Bir kök",
+   "Bir yaprak",
+   "Bir çiçek tozu",
+   "Bir tohum (meyve)"
+  ],
+  "dogru": 3,
+  "aciklama": "Mısır taneleri bitkinin tohumlarıdır ve ekildiğinde yeni mısır bitkisi verir.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mürekkep balığının iç kabuğu (sepya kemiği) kafes kuşlarına ne amaçla verilir?",
+  "secenekler": [
+   "Tüy boyası olarak",
+   "Oyuncak olarak",
+   "Kalsiyum kaynağı olarak",
+   "Su kabı olarak"
+  ],
+  "dogru": 2,
+  "aciklama": "Sepya kemiği kafes kuşları için kalsiyum ve gaga bakımı sağlar.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kaplumbağaların kabuğu ne işe yarar?",
+  "secenekler": [
+   "Isı üretir",
+   "Su depolar",
+   "Uçmalarını sağlar",
+   "Vücutlarını korur"
+  ],
+  "dogru": 3,
+  "aciklama": "Kaplumbağalar tehlikede başlarını ve bacaklarını kabuklarına çekerek korunur.",
+  "konu": "sürüngenler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Patates bitkinin hangi kısmıdır?",
+  "secenekler": [
+   "Meyvesi",
+   "Tohumu",
+   "Toprak altı gövdesi (yumru)",
+   "Kökü"
+  ],
+  "dogru": 2,
+  "aciklama": "Patates, besin depolayan toprak altı gövdesidir; üzerindeki \"gözler\" tomurcuklardır.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mersin balığı hangi ürünüyle ünlüdür?",
+  "secenekler": [
+   "İnci",
+   "Sünger",
+   "Amber",
+   "Havyar"
+  ],
+  "dogru": 3,
+  "aciklama": "Pahalı havyar, mersin balığının tuzlanmış yumurtalarıdır.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Opossum tehlike anında hangi davranışıyla ünlüdür?",
+  "secenekler": [
+   "Ağaç tepesine uçmasıyla",
+   "Renk değiştirmesiyle",
+   "Ölü taklidi yapmasıyla",
+   "Suya dalmasıyla"
+  ],
+  "dogru": 2,
+  "aciklama": "Opossum hareketsiz kalıp ölü taklidi yaparak avcının ilgisini kaybetmesini sağlar.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İki canlının da yarar sağladığı ortak yaşam ilişkisine ne denir?",
+  "secenekler": [
+   "Mutualizm",
+   "Avcılık",
+   "Parazitlik",
+   "Rekabet"
+  ],
+  "dogru": 0,
+  "aciklama": "Arı ile çiçek arasındaki ilişki, iki tarafın da kazandığı mutualizme örnektir.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vaşak hangi özelliğiyle kolayca tanınır?",
+  "secenekler": [
+   "Benekli yelesiyle",
+   "Uzun boynuyla",
+   "Kulak uçlarındaki siyah püsküllerle",
+   "Çizgili kuyruğuyla"
+  ],
+  "dogru": 2,
+  "aciklama": "Vaşağın kısa kuyruğu ve kulak uçlarındaki tüy püskülleri ayırt edicidir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi bitkinin kökü kalın ve kırmızı renklidir?",
+  "secenekler": [
+   "Pırasa",
+   "Soğan",
+   "Patates",
+   "Pancar"
+  ],
+  "dogru": 3,
+  "aciklama": "Pancarın derin kırmızı rengi betanin pigmentinden gelir.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tarantulalar kendilerini savunmak için ne yapabilir?",
+  "secenekler": [
+   "Işık saçar",
+   "Ölü taklidi yaparak kokar",
+   "Ağ fırlatır",
+   "Karınlarındaki kaşındırıcı kılları fırlatır"
+  ],
+  "dogru": 3,
+  "aciklama": "Birçok tarantula karnındaki batıcı kılları arka bacaklarıyla düşmana doğru savurur.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fillerin hortumlarıyla yaptığı işlerden biri hangisidir?",
+  "secenekler": [
+   "Su çekip ağızlarına ya da üzerlerine püskürtmek",
+   "Yumurta kuluçkalamak",
+   "Uçmak",
+   "Ağ örmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Filler hortumlarıyla su içer, yıkanır, yiyecek toplar ve birbirine dokunur.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kuşlarda yiyecekleri öğütmeye yarayan kaslı mide bölümüne ne denir?",
+  "secenekler": [
+   "Safra kesesi",
+   "Kursak",
+   "Taşlık",
+   "Gaga"
+  ],
+  "dogru": 2,
+  "aciklama": "Taşlık, kuşların yuttuğu küçük taşlarla birlikte besinleri ezen kaslı mide bölümüdür.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Böcekler solunumu hangi sistemle yapar?",
+  "secenekler": [
+   "Akciğerlerle",
+   "Trake borularıyla",
+   "Solungaçlarla",
+   "Yalnızca deriyle"
+  ],
+  "dogru": 1,
+  "aciklama": "Böceklerde vücut yüzeyindeki deliklerden başlayan trake boruları havayı doğrudan dokulara taşır.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tundrada hangi tür bitki örtüsü görülür?",
+  "secenekler": [
+   "Yosun, liken ve bodur çalılar",
+   "Yüksek palmiyeler",
+   "Kaktüsler",
+   "Sık tropikal ağaçlar"
+  ],
+  "dogru": 0,
+  "aciklama": "Tundranın donmuş toprağı ve kısa yazı yalnızca alçak boylu bitkilere izin verir.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Boş arazilere bilinçli olarak fidan dikilmesine ne ad verilir?",
+  "secenekler": [
+   "Erozyon",
+   "Ormansızlaşma",
+   "Tozlaşma",
+   "Ağaçlandırma"
+  ],
+  "dogru": 3,
+  "aciklama": "Ağaçlandırma, toprağı korur ve karbonu bağlar.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Halfeti ilçesi hangi renkteki gülüyle ünlüdür?",
+  "secenekler": [
+   "Yeşil",
+   "Beyaz",
+   "Siyah",
+   "Mavi"
+  ],
+  "dogru": 2,
+  "aciklama": "Şanlıurfa'nın Halfeti ilçesinde yetişen gül, çok koyu renginden dolayı siyah gül olarak anılır.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Su kenarlarında yetişen, dalları aşağı sarkan ağaç hangisidir?",
+  "secenekler": [
+   "Meşe",
+   "Sedir",
+   "Salkım söğüt",
+   "Çam"
+  ],
+  "dogru": 2,
+  "aciklama": "Salkım söğüdün ince dalları suya doğru sarkar.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ergin evresi çoğu zaman yalnızca bir gün kadar süren böcek grubu hangisidir?",
+  "secenekler": [
+   "Mayıs sinekleri",
+   "Yusufçuklar",
+   "Ağustos böcekleri",
+   "Hamamböcekleri"
+  ],
+  "dogru": 0,
+  "aciklama": "Mayıs sineklerinin erginleri beslenmez; yalnızca çiftleşip yumurtlamak için kısa süre yaşar.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dev cüssesine rağmen balina köpekbalığı neyle beslenir?",
+  "secenekler": [
+   "Plankton ve küçük balıklarla",
+   "Foklarla",
+   "Yunuslarla",
+   "Deniz kuşlarıyla"
+  ],
+  "dogru": 0,
+  "aciklama": "Balina köpekbalığı suyu süzerek plankton ve küçük canlılarla beslenir.",
+  "konu": "beslenme"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kedi gözlerinin karanlıkta parlamasına yol açan yansıtıcı tabakaya ne denir?",
+  "secenekler": [
+   "Kornea",
+   "İris",
+   "Tapetum lucidum",
+   "Retina sinir tabakası"
+  ],
+  "dogru": 2,
+  "aciklama": "Tapetum lucidum ışığı retinaya geri yansıtarak gece görüşünü güçlendirir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fare ve sıçanların ön dişleri ile ilgili hangisi doğrudur?",
+  "secenekler": [
+   "Hiç uzamaz",
+   "Yılda bir dökülür",
+   "Ömür boyu uzamaya devam eder",
+   "Yalnızca yavruyken vardır"
+  ],
+  "dogru": 2,
+  "aciklama": "Kemirgenler sürekli uzayan kesici dişlerini kemirerek aşındırır.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bitkiler suyu topraktan esas olarak hangi organlarıyla alır?",
+  "secenekler": [
+   "Çiçekleriyle",
+   "Meyveleriyle",
+   "Yapraklarıyla",
+   "Kökleriyle"
+  ],
+  "dogru": 3,
+  "aciklama": "Kökler ve kök tüyleri topraktaki suyu ve mineralleri emer.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kral kelebeği (monark) hangi özelliğiyle ünlüdür?",
+  "secenekler": [
+   "Kuzey Amerika'da binlerce kilometrelik göçüyle",
+   "Hiç uçamamasıyla",
+   "Su altında yaşamasıyla",
+   "Işık saçmasıyla"
+  ],
+  "dogru": 0,
+  "aciklama": "Monark kelebekleri her yıl Kanada ve ABD'den Meksika'ya kadar göç eder.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Karıncayiyen besinini nasıl toplar?",
+  "secenekler": [
+   "Ağ kurarak",
+   "Suya dalarak",
+   "Pençeleriyle yakalayarak",
+   "Uzun ve yapışkan diliyle"
+  ],
+  "dogru": 3,
+  "aciklama": "Karıncayiyen dakikada yüzlerce kez dilini yuvaya sokup karınca toplar.",
+  "konu": "beslenme"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Göçmen kuşların yön bulmak için kullandığı şeylerden biri hangisidir?",
+  "secenekler": [
+   "Dünyanın manyetik alanı",
+   "Bulutların şekli",
+   "Rüzgârın kokusu",
+   "Ay'ın rengi"
+  ],
+  "dogru": 0,
+  "aciklama": "Göçmen kuşlar Güneş, yıldızlar ve Dünya'nın manyetik alanından yararlanarak yön bulur.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Safranıyla ünlü olup adını da bu bitkiden alan ilçemiz hangisidir?",
+  "secenekler": [
+   "Cumalıkızık",
+   "Kemaliye",
+   "Şirince",
+   "Safranbolu"
+  ],
+  "dogru": 3,
+  "aciklama": "Karabük'ün Safranbolu ilçesi tarihte safran yetiştiriciliğiyle anılmıştır.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Biyolojik çeşitliliğin en yoğun olduğu kara ekosistemi hangisidir?",
+  "secenekler": [
+   "Kutup buzulları",
+   "Çöller",
+   "Tundralar",
+   "Tropikal yağmur ormanları"
+  ],
+  "dogru": 3,
+  "aciklama": "Tropikal yağmur ormanları kara türlerinin büyük kısmına ev sahipliği yapar.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Isparta hangi çiçeğin yetiştiriciliği ve yağıyla ünlüdür?",
+  "secenekler": [
+   "Menekşe",
+   "Gül",
+   "Papatya",
+   "Lale"
+  ],
+  "dogru": 1,
+  "aciklama": "Isparta, yağ gülü üretimiyle ünlüdür ve \"Güller Şehri\" olarak anılır.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en büyük balığı hangisidir?",
+  "secenekler": [
+   "Balina köpekbalığı",
+   "Büyük beyaz köpekbalığı",
+   "Mavi balina",
+   "Ay balığı"
+  ],
+  "dogru": 0,
+  "aciklama": "Balina köpekbalığı en büyük balıktır; mavi balina ise balık değil memelidir.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya'nın armasında kanguruyla birlikte yer alan kuş hangisidir?",
+  "secenekler": [
+   "Kivi",
+   "Emu",
+   "Devekuşu",
+   "Kazuar"
+  ],
+  "dogru": 1,
+  "aciklama": "Avustralya armasında kanguru ve emu birlikte bulunur.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "And Dağları'nda yaşayan, kanat açıklığı çok geniş leşçil kuş hangisidir?",
+  "secenekler": [
+   "Kızıl şahin",
+   "Kel kartal",
+   "Albatros",
+   "And kondoru"
+  ],
+  "dogru": 3,
+  "aciklama": "And kondoru en ağır uçabilen kuşlar arasında sayılır ve leşle beslenir.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tazmanya canavarı hangi memeli grubundadır?",
+  "secenekler": [
+   "Yarasalar",
+   "Kedigiller",
+   "Kemirgenler",
+   "Keseliler"
+  ],
+  "dogru": 3,
+  "aciklama": "Tazmanya canavarı yaşayan en büyük etçil keseli memelidir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tsetse sineğinin bulaştırdığı hastalık hangisidir?",
+  "secenekler": [
+   "Veba",
+   "Kuduz",
+   "Sıtma",
+   "Uyku hastalığı"
+  ],
+  "dogru": 3,
+  "aciklama": "Afrika'daki tsetse sineği uyku hastalığına yol açan paraziti taşır.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lemurlar doğal olarak yalnızca nerede yaşar?",
+  "secenekler": [
+   "Galapagos Adaları",
+   "Madagaskar",
+   "Borneo",
+   "Avustralya"
+  ],
+  "dogru": 1,
+  "aciklama": "Lemurlar Madagaskar'a özgü primatlardır.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Denizyıldızı kopan kolu için ne yapabilir?",
+  "secenekler": [
+   "Başka bir hayvandan alır",
+   "Kabukla kapatır",
+   "Yeniden oluşturabilir",
+   "Hiçbir şey yapamaz, ölür"
+  ],
+  "dogru": 2,
+  "aciklama": "Denizyıldızları kaybettikleri kollarını yeniden oluşturabilir.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Gergedan boynuzu esas olarak hangi maddeden oluşur?",
+  "secenekler": [
+   "Keratin",
+   "Kemik",
+   "Fildişi",
+   "Kireç taşı"
+  ],
+  "dogru": 0,
+  "aciklama": "Gergedan boynuzu, saç ve tırnaklarımızdaki keratin proteininden yapılmıştır.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Damla sakızı hangi ağacın reçinesinden elde edilir?",
+  "secenekler": [
+   "Kauçuk ağacı",
+   "Sakız ağacı",
+   "Okaliptüs",
+   "Çam"
+  ],
+  "dogru": 1,
+  "aciklama": "Damla sakızı, özellikle Çeşme ve Sakız Adası'nda yetişen sakız ağacının kabuğundan sızan reçinedir.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çift hörgüçlü deve türü hangi adla bilinir?",
+  "secenekler": [
+   "Alpaka",
+   "Baktriya devesi",
+   "Arap devesi",
+   "Lama"
+  ],
+  "dogru": 1,
+  "aciklama": "Baktriya devesi iki hörgüçlüdür; tek hörgüçlü olan ise Arap devesidir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tukan hangi özelliğiyle tanınır?",
+  "secenekler": [
+   "Büyük ve renkli gagasıyla",
+   "Uzun bacaklarıyla",
+   "Beyaz rengiyle",
+   "Uçamamasıyla"
+  ],
+  "dogru": 0,
+  "aciklama": "Tukanın iri ve renkli gagası, hafif bir yapıya sahiptir.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Şişe tıpası yapılan mantar hangi ağacın kabuğundan elde edilir?",
+  "secenekler": [
+   "Söğüt",
+   "Mantar meşesi",
+   "Kayın",
+   "Çam"
+  ],
+  "dogru": 1,
+  "aciklama": "Mantar meşesinin kalın kabuğu ağaca zarar vermeden belirli aralıklarla soyulabilir.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir kaplanın tüyleri tıraşlansa derisinde ne görülür?",
+  "secenekler": [
+   "Benekler",
+   "Düz turuncu bir deri",
+   "Düz siyah bir deri",
+   "Çizgi deseni"
+  ],
+  "dogru": 3,
+  "aciklama": "Kaplanların çizgileri yalnızca tüylerinde değil, derilerinin pigmentasyonunda da bulunur.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çekiç başlı köpekbalığı adını neden alır?",
+  "secenekler": [
+   "Kayaları kırmasından",
+   "Avını çekiç gibi vurmasından",
+   "Başının yassı ve çekiç şeklinde olmasından",
+   "Ses çıkarmasından"
+  ],
+  "dogru": 2,
+  "aciklama": "Başının iki yana uzanan şekli bu köpekbalığına adını verir.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mavi balina esas olarak neyle beslenir?",
+  "secenekler": [
+   "Kril",
+   "Köpekbalığı",
+   "Ahtapot",
+   "Fok"
+  ],
+  "dogru": 0,
+  "aciklama": "Dünyanın en büyük hayvanı, kril denen küçük kabukluları süzerek beslenir.",
+  "konu": "beslenme"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Morslar uzun dişlerini başka hangi amaçla kullanır?",
+  "secenekler": [
+   "Ağaç kemirmek için",
+   "Buz üzerine tutunup kendilerini çekmek için",
+   "Uçmak için",
+   "Yumurta kırmak için"
+  ],
+  "dogru": 1,
+  "aciklama": "Morslar uzun dişlerini buzu kavrayıp sudan çıkmak için de kullanır.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bazı karınca türleri yaprak bitlerinden ne elde eder?",
+  "secenekler": [
+   "Yumurta",
+   "Zehir",
+   "İpek",
+   "Tatlı bir salgı"
+  ],
+  "dogru": 3,
+  "aciklama": "Karıncalar yaprak bitlerini korur ve onlardan bal özü denen tatlı salgıyı \"sağar\".",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya'ya getirildikten sonra ciddi bir ekolojik soruna dönüşen zehirli kurbağa hangisidir?",
+  "secenekler": [
+   "Ağaç kurbağası",
+   "Su kurbağası",
+   "Kamış kurbağası",
+   "Ok kurbağası"
+  ],
+  "dogru": 2,
+  "aciklama": "Kamış kurbağası zararlıları yemesi için getirilmiş, ancak yerli yırtıcıları zehirleyerek yayılmıştır.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir böceğin vücudu kaç ana bölümden oluşur?",
+  "secenekler": [
+   "2",
+   "5",
+   "3",
+   "4"
+  ],
+  "dogru": 2,
+  "aciklama": "Böceklerin vücudu baş, göğüs ve karın olmak üzere üç bölümdür.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Okapi hangi hayvanın en yakın akrabasıdır?",
+  "secenekler": [
+   "Zürafa",
+   "Zebra",
+   "Antilop",
+   "At"
+  ],
+  "dogru": 0,
+  "aciklama": "Bacakları zebra gibi çizgili olsa da okapi zürafagiller ailesindendir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kivi kuşu hangi ülkenin simgesidir?",
+  "secenekler": [
+   "Avustralya",
+   "Yeni Zelanda",
+   "Güney Afrika",
+   "Şili"
+  ],
+  "dogru": 1,
+  "aciklama": "Uçamayan kivi kuşu Yeni Zelanda'nın ulusal simgesidir.",
+  "konu": "kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kutup tilkisinin kürkü kışın genellikle hangi renge döner?",
+  "secenekler": [
+   "Beyaz",
+   "Kızıl",
+   "Turuncu",
+   "Siyah"
+  ],
+  "dogru": 0,
+  "aciklama": "Kutup tilkisi kışın beyazlaşarak karla kaplı ortamda kamufle olur.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi otçul bir hayvandır?",
+  "secenekler": [
+   "Sırtlan",
+   "Kurt",
+   "Leopar",
+   "Zebra"
+  ],
+  "dogru": 3,
+  "aciklama": "Zebralar otlarla beslenen otçul hayvanlardır.",
+  "konu": "beslenme"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ahtapot kanının rengi nedir?",
+  "secenekler": [
+   "Yeşil",
+   "Sarı",
+   "Mavi",
+   "Kırmızı"
+  ],
+  "dogru": 2,
+  "aciklama": "Ahtapot kanı, bakır içeren hemosiyanin pigmenti nedeniyle mavidir.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gündüz saklanıp gece etkin olan hayvanlara ne ad verilir?",
+  "secenekler": [
+   "Göçmen",
+   "Soğukkanlı",
+   "Gündüz canlısı",
+   "Gece canlısı (noktürnal)"
+  ],
+  "dogru": 3,
+  "aciklama": "Baykuş ve yarasa gibi noktürnal hayvanlar gece etkin olur.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kuşların toprak ya da toz içinde yuvarlanmasının başlıca amacı nedir?",
+  "secenekler": [
+   "Isınmak",
+   "Yumurtlamak",
+   "Tüylerindeki parazitlerden kurtulmak",
+   "Avlanmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Toz banyosu tüylerdeki fazla yağı ve parazitleri uzaklaştırır.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İpek böceği ergin olduğunda hangi tür canlıya dönüşür?",
+  "secenekler": [
+   "Bir tür arı",
+   "Bir tür güve (gece kelebeği)",
+   "Bir tür sinek",
+   "Bir tür böcek kurdu"
+  ],
+  "dogru": 1,
+  "aciklama": "İpek böceği tırtılı kozadan güve olarak çıkar.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yaprak kesen karıncalar taşıdıkları yaprak parçalarını ne için kullanır?",
+  "secenekler": [
+   "Üzerinde mantar yetiştirmek için",
+   "Yağmurdan korunmak için",
+   "Doğrudan yemek için",
+   "Yuva çatısı yapmak için"
+  ],
+  "dogru": 0,
+  "aciklama": "Yaprak kesen karıncalar yaprakları çiğneyip yuvadaki mantar bahçelerini besler.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Besin piramidinde üst basamaklara çıkıldıkça aktarılan enerji miktarı nasıl değişir?",
+  "secenekler": [
+   "Değişmez",
+   "Önce artar sonra azalır",
+   "Azalır",
+   "Artar"
+  ],
+  "dogru": 2,
+  "aciklama": "Her basamakta enerjinin büyük bölümü ısı olarak kaybolduğu için yukarı çıkıldıkça enerji azalır.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dingo hangi kıtada yaşayan yabani köpektir?",
+  "secenekler": [
+   "Avustralya",
+   "Asya",
+   "Güney Amerika",
+   "Afrika"
+  ],
+  "dogru": 0,
+  "aciklama": "Dingo, Avustralya'nın yabani köpeğidir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Zararsız bir türün zehirli ya da tehlikeli bir türe benzemesine ne denir?",
+  "secenekler": [
+   "Mimikri (taklit)",
+   "Kış uykusu",
+   "Göç",
+   "Kamuflaj"
+  ],
+  "dogru": 0,
+  "aciklama": "Zehirsiz sinek kuşlarının arılara benzemesi mimikriye örnektir.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fotosentez sırasında bitkiler havadan hangi gazı alır?",
+  "secenekler": [
+   "Oksijen",
+   "Azot",
+   "Helyum",
+   "Karbondioksit"
+  ],
+  "dogru": 3,
+  "aciklama": "Bitkiler karbondioksit ve suyu güneş enerjisiyle şekere dönüştürür.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kedilerin bıyıkları ne işe yarar?",
+  "secenekler": [
+   "Çevreyi dokunarak algılamaya",
+   "Isı üretmeye",
+   "Tat almaya",
+   "Koku almaya"
+  ],
+  "dogru": 0,
+  "aciklama": "Bıyıklar çok hassastır; kedinin dar yerlerden geçip geçemeyeceğini anlamasına yardımcı olur.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Şişe burunlu yunusların her bireye özgü ıslığı neye benzetilir?",
+  "secenekler": [
+   "Alarma",
+   "İsme",
+   "Şarkıya",
+   "Kahkahaya"
+  ],
+  "dogru": 1,
+  "aciklama": "Araştırmalar yunusların birbirine kendine özgü \"imza ıslıklarıyla\" seslendiğini göstermiştir.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Manatlar ve dugonglar halk arasında hangi adla anılır?",
+  "secenekler": [
+   "Deniz atları",
+   "Deniz kurtları",
+   "Deniz inekleri",
+   "Deniz kedileri"
+  ],
+  "dogru": 2,
+  "aciklama": "Otçul ve yavaş olan bu deniz memelileri \"deniz inekleri\" olarak bilinir.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en büyük tropikal yağmur ormanı hangisidir?",
+  "secenekler": [
+   "Kongo",
+   "Kara Orman",
+   "Amazon",
+   "Borneo"
+  ],
+  "dogru": 2,
+  "aciklama": "Amazon yağmur ormanı Güney Amerika'da dokuz ülkeye yayılır.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vampir yarasalar neyle beslenir?",
+  "secenekler": [
+   "Balıkla",
+   "Nektarla",
+   "Kanla",
+   "Meyveyle"
+  ],
+  "dogru": 2,
+  "aciklama": "Vampir yarasalar küçük bir kesik açarak hayvanların kanını yalayarak beslenir.",
+  "konu": "beslenme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sivrisinekler yumurtalarını nereye bırakır?",
+  "secenekler": [
+   "Kuru kuma",
+   "Durgun suya",
+   "Ağaç kabuğuna",
+   "Çiçek yapraklarına"
+  ],
+  "dogru": 1,
+  "aciklama": "Sivrisinek larvaları durgun suda gelişir; bu yüzden birikmiş sular üremeye uygundur.",
+  "konu": "böcekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Erkek kurbağalar ötüşlerini yükseltmek için hangi yapıyı şişirir?",
+  "secenekler": [
+   "Akciğerlerini dışarı çıkararak",
+   "Derilerini",
+   "Midelerini",
+   "Ses kesesini"
+  ],
+  "dogru": 3,
+  "aciklama": "Erkek kurbağalar gırtlak altındaki ses kesesini şişirerek sesi yükseltir.",
+  "konu": "amfibiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kalamar ve ahtapot hangi hayvan grubuna aittir?",
+  "secenekler": [
+   "Sölenterler",
+   "Kabuklular",
+   "Derisidikenliler",
+   "Kafadanbacaklılar"
+  ],
+  "dogru": 3,
+  "aciklama": "Kalamar, ahtapot ve mürekkep balığı yumuşakçaların kafadanbacaklılar sınıfındadır.",
+  "konu": "deniz canlıları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin ilk milli parkı hangisidir?",
+  "secenekler": [
+   "Olimpos-Beydağları",
+   "Yozgat Çamlığı",
+   "Uludağ",
+   "Kuşcenneti"
+  ],
+  "dogru": 1,
+  "aciklama": "Yozgat Çamlığı 1958'de Türkiye'nin ilk milli parkı ilan edilmiştir.",
+  "konu": "Türkiye'nin doğası"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Jaguarlar doğal olarak hangi kıtada yaşar?",
+  "secenekler": [
+   "Afrika",
+   "Avrupa",
+   "Asya",
+   "Amerika"
+  ],
+  "dogru": 3,
+  "aciklama": "Jaguar, Amerika kıtasının en büyük kedisidir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kestanenin dış kabuğu nasıldır?",
+  "secenekler": [
+   "Tüylü ve yumuşak",
+   "Pürüzsüz ve parlak",
+   "Pul pul",
+   "Dikenli"
+  ],
+  "dogru": 3,
+  "aciklama": "Kestane meyvesi dikenli bir kabuğun içinde gelişir.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Büyük kediler arasında sürü halinde yaşamasıyla bilinen tür hangisidir?",
+  "secenekler": [
+   "Aslan",
+   "Leopar",
+   "Kaplan",
+   "Jaguar"
+  ],
+  "dogru": 0,
+  "aciklama": "Aslanlar, büyük kediler içinde sürü halinde yaşayan tek sosyal türdür.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ayçiçeği ve papatya gibi çiçeklerin ortası aslında nedir?",
+  "secenekler": [
+   "Tek bir tohum",
+   "Bir yaprak",
+   "Çok sayıda küçük çiçek",
+   "Bir kök"
+  ],
+  "dogru": 2,
+  "aciklama": "Papatyagillerde göbek kısmı yüzlerce minik çiçekten oluşur.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deniz kaplumbağaları yumurtalarını nereye bırakır?",
+  "secenekler": [
+   "Mercanların içine",
+   "Deniz dibindeki kayalara",
+   "Yüzen yosunlara",
+   "Kumsallara kazdıkları çukurlara"
+  ],
+  "dogru": 3,
+  "aciklama": "Dişi deniz kaplumbağaları geceleri kumsala çıkıp kumu kazarak yumurtlar.",
+  "konu": "sürüngenler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kutup ayısının kalın yağ tabakası ve yoğun kürkü ne işe yarar?",
+  "secenekler": [
+   "Hızlı koşmaya",
+   "Su depolamaya",
+   "Uçmaya",
+   "Soğuktan korunmaya"
+  ],
+  "dogru": 3,
+  "aciklama": "Yağ tabakası ve kürk kutup ayısını dondurucu soğuktan korur.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Geniş yapraklı, uzun ömürlü ve kabuğu parça parça dökülen, şehirlerimizde ulu örnekleri bulunan ağaç hangisidir?",
+  "secenekler": [
+   "Çınar",
+   "Kavak",
+   "Selvi",
+   "Ardıç"
+  ],
+  "dogru": 0,
+  "aciklama": "Çınar ağaçları yüzyıllarca yaşayabilir ve kabuklarını levhalar halinde döker.",
+  "konu": "bitkiler ve ağaçlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Koalalar günde yaklaşık kaç saat uyur?",
+  "secenekler": [
+   "Hiç uyumaz",
+   "2-4 saat",
+   "8 saat",
+   "18-22 saat"
+  ],
+  "dogru": 3,
+  "aciklama": "Az besleyici okaliptüs yaprakları nedeniyle koalalar enerji korumak için günün çoğunu uyuyarak geçirir.",
+  "konu": "hayvan davranışları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Vanilya hangi bitki ailesinden elde edilir?",
+  "secenekler": [
+   "Baklagiller",
+   "Orkidegiller",
+   "Gülgiller",
+   "Turunçgiller"
+  ],
+  "dogru": 1,
+  "aciklama": "Vanilya, bir orkide türünün kapsül meyvelerinden elde edilir.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çitayı diğer büyük kedilerden ayıran özellik hangisidir?",
+  "secenekler": [
+   "Kış uykusuna yatar",
+   "Yalnızca balıkla beslenir",
+   "Hiç kuyruğu yoktur",
+   "Pençelerini tam olarak içeri çekemez"
+  ],
+  "dogru": 3,
+  "aciklama": "Çitanın pençeleri yarı açıktadır; bu, koşarken krampon gibi tutunmasını sağlar.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Göl ve denizlere aşırı besin tuzu karışmasıyla alglerin patlama yapıp oksijeni tüketmesine ne denir?",
+  "secenekler": [
+   "Fotosentez",
+   "Ötrofikasyon",
+   "Süksesyon",
+   "Erozyon"
+  ],
+  "dogru": 1,
+  "aciklama": "Gübre ve atıklarla gelen azot ve fosfor, ötrofikasyona yol açarak sudaki yaşamı boğar.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mercan kemirip öğüterek tropik kumsallara beyaz kum kazandıran balık hangisidir?",
+  "secenekler": [
+   "Ton balığı",
+   "Palyaço balığı",
+   "Pisi balığı",
+   "Papağan balığı"
+  ],
+  "dogru": 3,
+  "aciklama": "Papağan balıkları sindiremedikleri mercan kalıntılarını ince beyaz kum olarak atar.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ölü bitki ve hayvanları parçalayan bakteri ve mantarlara ne denir?",
+  "secenekler": [
+   "Otçullar",
+   "Ayrıştırıcılar",
+   "Etçiller",
+   "Üreticiler"
+  ],
+  "dogru": 1,
+  "aciklama": "Ayrıştırıcılar ölü maddeleri parçalayarak besinleri toprağa geri kazandırır.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kelebekler nektarı neyle emer?",
+  "secenekler": [
+   "Dişleriyle",
+   "Antenleriyle",
+   "Kıvrılabilen hortumlarıyla",
+   "Ayaklarıyla"
+  ],
+  "dogru": 2,
+  "aciklama": "Kelebeklerin hortumu kullanılmadığında sarmal halde kıvrılır.",
+  "konu": "beslenme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın en büyük mercan resifi sistemi hangisidir?",
+  "secenekler": [
+   "Büyük Set Resifi",
+   "Kızıldeniz Resifi",
+   "Maldiv Resifleri",
+   "Belize Resifi"
+  ],
+  "dogru": 0,
+  "aciklama": "Avustralya açıklarındaki Büyük Set Resifi uzaydan bile görülebilen en büyük resif sistemidir.",
+  "konu": "ekosistemler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dişi ata ne ad verilir?",
+  "secenekler": [
+   "Kısrak",
+   "Merkep",
+   "Kulun",
+   "Aygır"
+  ],
+  "dogru": 0,
+  "aciklama": "Dişi ata kısrak denir.",
+  "konu": "yavru ve grup adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Erkek ornitorenk arka ayaklarındaki mahmuzla ne salgılayabilir?",
+  "secenekler": [
+   "İpek",
+   "Süt",
+   "Zehir",
+   "Mürekkep"
+  ],
+  "dogru": 2,
+  "aciklama": "Erkek ornitorenk, arka bileklerindeki mahmuzlardan zehir salgılayabilen ender memelilerdendir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Lama ve alpaka doğal olarak hangi kıtada yaşar?",
+  "secenekler": [
+   "Güney Amerika",
+   "Asya",
+   "Avustralya",
+   "Afrika"
+  ],
+  "dogru": 0,
+  "aciklama": "Lama ve alpaka, Güney Amerika'daki And Dağları'nda evcilleştirilmiş devegillerdir.",
+  "konu": "memeliler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın en büyük tek çiçeğini açan bitki hangisidir?",
+  "secenekler": [
+   "Rafflesia arnoldii",
+   "Nilüfer",
+   "Manolya",
+   "Ayçiçeği"
+  ],
+  "dogru": 0,
+  "aciklama": "Endonezya'da yetişen Rafflesia'nın çiçeği bir metreye yakın çapa ulaşabilir.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ökse otu nasıl bir bitkidir?",
+  "secenekler": [
+   "Ağaç dallarında yaşayan yarı parazit bir bitki",
+   "Su altında yaşayan bir yosun",
+   "Toprak altında yaşayan bir mantar",
+   "Çölde yetişen bir kaktüs"
+  ],
+  "dogru": 0,
+  "aciklama": "Ökse otu üzerinde yaşadığı ağacın su ve minerallerini kullanır ama fotosentez de yapar.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Patates, domates ve biber hangi bitki ailesindendir?",
+  "secenekler": [
+   "Turpgiller",
+   "Patlıcangiller",
+   "Gülgiller",
+   "Buğdaygiller"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu sebzelerin hepsi Amerika kökenli patlıcangiller ailesindendir.",
+  "konu": "bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Piranalar doğal olarak nerede yaşar?",
+  "secenekler": [
+   "Kuzey Kutbu'nda",
+   "Afrika göllerinde",
+   "Güney Amerika nehirlerinde",
+   "Akdeniz'de"
+  ],
+  "dogru": 2,
+  "aciklama": "Piranalar Amazon başta olmak üzere Güney Amerika'nın tatlı sularında yaşar.",
+  "konu": "deniz canlıları"
+ }
+]
