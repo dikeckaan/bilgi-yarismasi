@@ -1,7 +1,7 @@
 {
   "name": "Bilgi Yarışması",
   "short_name": "Bilgi",
-  "description": "Arkadaşlarınla canlı oynayabileceğin bilgi yarışması ve Zarta.",
+  "description": "Arkadaşlarınla canlı oynayabileceğin bilgi yarışması ve Zortlama.",
   "lang": "tr",
   "id": "/",
   "start_url": "/?source=pwa",

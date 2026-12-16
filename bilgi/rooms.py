@@ -458,7 +458,7 @@ class RoomManager:
             if not picks:
                 room.state = "lobby"
                 await self.broadcast(room, {"type": "error",
-                    "message": "Zarta sorusu bulunamadı, birazdan tekrar deneyin."})
+                    "message": "Zortlama sorusu bulunamadı, birazdan tekrar deneyin."})
                 return
             room.z_total = len(picks)
             botpool = [str(x.get("answer", "")) for x in picks]  # botların sahte cevap kaynağı
