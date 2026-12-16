@@ -427,9 +427,6 @@ function handleRoom(m){
   else if(m.type==='z_vote'){ paintZartaVote(m); }
   else if(m.type==='z_progress'){ const b=$('#ans-count'); if(b) b.textContent=`${m.count}/${m.total}`; }
   else if(m.type==='z_result'){ paintZartaResult(m); }
-  else if(m.type==='z_joker'){ const jb=$('#z-joker'); if(jb) jb.disabled=false;
-    if(m.text){ const inp=$('#z-fake'); if(inp && !inp.disabled){ inp.value=m.text; inp.focus(); } toast('🤡 Joker bir blöf önerdi — dilediğin gibi değiştir'); }
-    else toast(m.error||'Joker şu an meşgul'); }
   else if(m.type==='end'){ paintPodium(m.podium); }
   else if(m.type==='error'){ toast(m.message); }
 }
@@ -449,18 +446,14 @@ function paintZartaWrite(m){
       <div class="q-text">${esc(m.question)}</div>
       <div class="z-write" id="zwrap">
         <input class="field" id="z-fake" maxlength="80" placeholder="İnandırıcı bir sahte cevap yaz…" autocomplete="off">
-        <div class="row" style="gap:10px;margin-top:10px">
-          <button class="btn primary" id="z-send" style="flex:1">Blöfü gönder</button>
-          <button class="btn ghost" id="z-joker" title="Joker: yapay zekâ sana inandırıcı bir blöf önersin">🤡 Joker</button>
-        </div>
+        <button class="btn primary block" id="z-send" style="margin-top:10px">Blöfü gönder</button>
         <div class="muted small" style="margin-top:10px">Cevabı bilmesen de olur — amaç arkadaşlarını gerçek sanıp oy versin. Gerçeği yazarsan da puan var 😏</div>
       </div></div>`;
-  const inp=$('#z-fake'), send=$('#z-send'), jok=$('#z-joker');
-  const lock=()=>{ inp.disabled=true; send.disabled=true; jok.disabled=true; send.textContent='Blöfün alındı ✓'; };
+  const inp=$('#z-fake'), send=$('#z-send');
+  const lock=()=>{ inp.disabled=true; send.disabled=true; send.textContent='Blöfün alındı ✓'; };
   const submit=()=>{ const v=inp.value.trim(); if(v.length<1){ toast('Önce bir cevap yaz'); return; } lock(); roomSend({type:'z_fake',text:v}); };
   send.onclick=submit;
   inp.addEventListener('keydown',e=>{ if(e.key==='Enter') submit(); });
-  jok.onclick=()=>{ jok.disabled=true; roomSend({type:'z_joker'}); toast('🤡 Joker düşünüyor…',1500); };
   startTimer(m.seconds);
   if(m.resume && m.your_fake){ inp.value=m.your_fake; lock(); }
   if(m.resume) toast('Oyuna geri döndün 👋',1600); else setTimeout(()=>inp.focus(),120);
