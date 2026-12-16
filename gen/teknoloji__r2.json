@@ -1,0 +1,402 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Elektrikli otomobilleriyle tanınan, Elon Musk'ın öncülük ettiği marka hangisidir?",
+    "secenekler": ["Tesla", "Toyota", "Ford", "Fiat"],
+    "dogru": 0,
+    "aciklama": "Tesla, elektrikli otomobilleriyle tanınan bir teknoloji şirketidir.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Film ve dizileri internet üzerinden izlemeyi sağlayan popüler akış platformu hangisidir?",
+    "secenekler": ["Spotify", "Netflix", "Zoom", "Dropbox"],
+    "dogru": 1,
+    "aciklama": "Netflix, film ve dizi akışı sunan popüler bir platformdur.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bilgisayar ekranındaki küçük resimli kısayollara ne denir?",
+    "secenekler": ["Fare", "Klavye", "Simge (ikon)", "Kablo"],
+    "dogru": 2,
+    "aciklama": "Programları temsil eden küçük resimlere simge (ikon) denir.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Online alışverişiyle ünlü, Jeff Bezos'un kurduğu şirket hangisidir?",
+    "secenekler": ["Apple", "Google", "Netflix", "Amazon"],
+    "dogru": 3,
+    "aciklama": "Amazon, dünyanın en büyük online alışveriş şirketlerinden biridir.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Müzik dinlemek için kullanılan popüler akış uygulaması hangisidir?",
+    "secenekler": ["Spotify", "Excel", "Chrome", "Paint"],
+    "dogru": 0,
+    "aciklama": "Spotify, müzik dinlemek için kullanılan popüler bir uygulamadır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bilgisayarda metin ya da dosya kopyalamak için kullanılan klavye kısayolu hangisidir?",
+    "secenekler": ["Ctrl+V", "Ctrl+C", "Ctrl+Z", "Ctrl+P"],
+    "dogru": 1,
+    "aciklama": "Ctrl+C kısayolu seçili içeriği kopyalar.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kısa video paylaşımıyla ünlü, dans ve akım videolarının popüler olduğu uygulama hangisidir?",
+    "secenekler": ["LinkedIn", "Zoom", "TikTok", "Slack"],
+    "dogru": 2,
+    "aciklama": "TikTok, kısa video paylaşımıyla ünlü bir uygulamadır.",
+    "konu": "sosyal medya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kopyalanan bir içeriği yapıştırmak için kullanılan klavye kısayolu hangisidir?",
+    "secenekler": ["Ctrl+C", "Ctrl+X", "Ctrl+A", "Ctrl+V"],
+    "dogru": 3,
+    "aciklama": "Ctrl+V kısayolu kopyalanan içeriği yapıştırır.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "PlayStation oyun konsolunu üreten şirket hangisidir?",
+    "secenekler": ["Sony", "Microsoft", "Nintendo", "Sega"],
+    "dogru": 0,
+    "aciklama": "PlayStation, Sony tarafından üretilen bir oyun konsoludur.",
+    "konu": "oyun"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Xbox oyun konsolu hangi şirkete aittir?",
+    "secenekler": ["Sony", "Microsoft", "Apple", "Nintendo"],
+    "dogru": 1,
+    "aciklama": "Xbox, Microsoft'un oyun konsolu markasıdır.",
+    "konu": "oyun"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Telefonla konum bulmak ve yol tarifi almak için kullanılan sistemin kısaltması nedir?",
+    "secenekler": ["USB", "RAM", "GPS", "CPU"],
+    "dogru": 2,
+    "aciklama": "GPS, küresel konumlandırma sistemiyle yer tespiti yapar.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Metin yazmak ve belge hazırlamak için kullanılan Microsoft programı hangisidir?",
+    "secenekler": ["Excel", "PowerPoint", "Paint", "Word"],
+    "dogru": 3,
+    "aciklama": "Microsoft Word, belge yazmak için kullanılan bir programdır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Tablolar ve hesaplamalar yapmak için kullanılan Microsoft programı hangisidir?",
+    "secenekler": ["Excel", "Word", "Chrome", "Zoom"],
+    "dogru": 0,
+    "aciklama": "Microsoft Excel, tablo ve hesaplamalar için kullanılan bir programdır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yazışmalarda duygu belirtmek için kullanılan küçük yüz ve sembollere ne denir?",
+    "secenekler": ["Virüs", "Emoji", "Piksel", "Kablo"],
+    "dogru": 1,
+    "aciklama": "Mesajlarda kullanılan küçük yüz ve simgelere emoji denir.",
+    "konu": "sosyal medya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yanlışlıkla yapılan son işlemi geri almak için kullanılan klavye kısayolu hangisidir?",
+    "secenekler": ["Ctrl+C", "Ctrl+V", "Ctrl+Z", "Ctrl+S"],
+    "dogru": 2,
+    "aciklama": "Ctrl+Z kısayolu son yapılan işlemi geri alır.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Google'ın e-posta hizmetinin adı nedir?",
+    "secenekler": ["Outlook", "Yahoo", "Hotmail", "Gmail"],
+    "dogru": 3,
+    "aciklama": "Gmail, Google'ın ücretsiz e-posta hizmetidir.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Sosyal medyada bir konuyu etiketlemek için kullanılan '#' işaretine ne denir?",
+    "secenekler": ["Etiket (hashtag)", "At işareti", "Yıldız", "Virgül"],
+    "dogru": 0,
+    "aciklama": "'#' ile başlayan etiketlere hashtag denir.",
+    "konu": "sosyal medya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kâğıttaki bir görüntüyü bilgisayara aktaran cihaz hangisidir?",
+    "secenekler": ["Yazıcı", "Tarayıcı", "Hoparlör", "Klavye"],
+    "dogru": 1,
+    "aciklama": "Tarayıcı, kâğıttaki görüntüyü dijital ortama aktarır.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Slayt sunumları hazırlamak için kullanılan Microsoft programı hangisidir?",
+    "secenekler": ["Word", "Excel", "PowerPoint", "Paint"],
+    "dogru": 2,
+    "aciklama": "Microsoft PowerPoint, sunum hazırlamak için kullanılır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Herkesin katkı yapabildiği, ücretsiz çevrim içi ansiklopedi hangisidir?",
+    "secenekler": ["Google", "YouTube", "Chrome", "Wikipedia"],
+    "dogru": 3,
+    "aciklama": "Wikipedia, gönüllülerle oluşturulan çevrim içi bir ansiklopedidir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Twitter uygulamasının sonradan aldığı yeni adı nedir?",
+    "secenekler": ["X", "Z", "Meta", "Bluesky"],
+    "dogru": 0,
+    "aciklama": "Twitter, marka değişikliğiyle 'X' adını almıştır.",
+    "konu": "sosyal medya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Fortnite' oyununu geliştiren şirket hangisidir?",
+    "secenekler": ["Nintendo", "Epic Games", "Sony", "Valve"],
+    "dogru": 1,
+    "aciklama": "Fortnite, Epic Games tarafından geliştirilmiştir.",
+    "konu": "oyun"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "1 gigabayt (GB) yaklaşık kaç megabayta (MB) eşittir?",
+    "secenekler": ["10", "100", "1000", "1"],
+    "dogru": 2,
+    "aciklama": "1 gigabayt yaklaşık 1000 megabayta karşılık gelir.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Web sayfalarının görünümünü ve stilini düzenlemek için kullanılan dil hangisidir?",
+    "secenekler": ["HTML", "Python", "Java", "CSS"],
+    "dogru": 3,
+    "aciklama": "CSS, web sayfalarının görsel stilini belirlemek için kullanılır.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İnternette kullanıcıları kandırıp şifre çalmaya çalışan sahte mesaj yöntemine ne denir?",
+    "secenekler": ["Oltalama (phishing)", "Yedekleme", "Güncelleme", "Biçimlendirme"],
+    "dogru": 0,
+    "aciklama": "Sahte mesajlarla bilgi çalmaya çalışan yönteme oltalama (phishing) denir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İstenmeyen, toplu olarak gönderilen reklam e-postalarına genel olarak ne denir?",
+    "secenekler": ["Cookie", "Spam", "Cache", "Piksel"],
+    "dogru": 1,
+    "aciklama": "İstenmeyen toplu e-postalara spam denir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Web sitelerinin, ziyaretçi bilgisini kısa süreli tutmak için tarayıcıya bıraktığı küçük dosyalara ne denir?",
+    "secenekler": ["Virüs", "Piksel", "Çerez (cookie)", "Modem"],
+    "dogru": 2,
+    "aciklama": "Sitelerin tarayıcıya bıraktığı küçük bilgi dosyalarına çerez denir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Web tarayıcılarında yaygın kullanılan, siteleri etkileşimli yapan programlama dili hangisidir?",
+    "secenekler": ["Python", "C", "Swift", "JavaScript"],
+    "dogru": 3,
+    "aciklama": "JavaScript, web sayfalarına etkileşim kazandıran bir dildir.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "2016'da telefonla gerçek dünyada karakter yakalama akımı başlatan oyun hangisidir?",
+    "secenekler": ["Pokemon Go", "Candy Crush", "Angry Birds", "Tetris"],
+    "dogru": 0,
+    "aciklama": "Pokemon Go, artırılmış gerçeklikle karakter yakalanan popüler bir oyundur.",
+    "konu": "oyun"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Photoshop' adlı fotoğraf düzenleme programını üreten şirket hangisidir?",
+    "secenekler": ["Microsoft", "Adobe", "Google", "Apple"],
+    "dogru": 1,
+    "aciklama": "Photoshop, Adobe şirketi tarafından geliştirilmiştir.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Kameralı telefonla okutularak bağlantı açan, kare şeklindeki noktalı koda ne denir?",
+    "secenekler": ["Barkod", "Piksel", "QR kod", "Çerez"],
+    "dogru": 2,
+    "aciklama": "Kare şeklindeki noktalı koda QR kod denir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bilgisayara giren zararlı yazılımları engellemek için kullanılan koruma yazılımına ne denir?",
+    "secenekler": ["Tarayıcı", "Oyun", "Sürücü", "Antivirüs"],
+    "dogru": 3,
+    "aciklama": "Zararlı yazılımlara karşı koruyan programa antivirüs denir.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mobil internette kullanılan en yeni nesil hücresel bağlantı teknolojisi hangisidir?",
+    "secenekler": ["5G", "3D", "HD", "FM"],
+    "dogru": 0,
+    "aciklama": "5G, mobil internette yüksek hız sunan yeni nesil bağlantı teknolojisidir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bilgisayarın tüm parçalarının bağlandığı ana devre kartına ne denir?",
+    "secenekler": ["Ekran kartı", "Anakart", "Klavye", "Monitör"],
+    "dogru": 1,
+    "aciklama": "Tüm bileşenlerin bağlandığı ana devre kartına anakart denir.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir programdaki hataya İngilizce olarak ne ad verilir?",
+    "secenekler": ["Code", "Byte", "Bug", "Chip"],
+    "dogru": 2,
+    "aciklama": "Yazılımdaki hataya İngilizcede 'bug' denir.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir kullanıcının gerçek insan olduğunu doğrulamak için çözülen görsel veya metin testine ne denir?",
+    "secenekler": ["Cookie", "Spam", "Firewall", "CAPTCHA"],
+    "dogru": 3,
+    "aciklama": "İnsan doğrulaması için çözülen teste CAPTCHA denir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bilgisayarların temelde kullandığı, yalnızca 0 ve 1'den oluşan sayı sistemine ne denir?",
+    "secenekler": ["İkili (binary)", "Ondalık", "Romen", "Üçlü"],
+    "dogru": 0,
+    "aciklama": "Bilgisayarlar verileri 0 ve 1'den oluşan ikili sistemle işler.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Sesli asistan 'Siri' hangi şirketin ürünüdür?",
+    "secenekler": ["Google", "Apple", "Amazon", "Microsoft"],
+    "dogru": 1,
+    "aciklama": "Siri, Apple cihazlarının sesli asistanıdır.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Alexa' adlı sesli asistan hangi şirkete aittir?",
+    "secenekler": ["Apple", "Google", "Amazon", "Samsung"],
+    "dogru": 2,
+    "aciklama": "Alexa, Amazon'un sesli asistanıdır.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir web sitesinin ana adresine (örneğin ornek.com) ne denir?",
+    "secenekler": ["Çerez", "Piksel", "Sunucu", "Alan adı (domain)"],
+    "dogru": 3,
+    "aciklama": "Bir sitenin ornek.com gibi adresine alan adı (domain) denir.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Microsoft'u Bill Gates ile birlikte kuran kişi kimdir?",
+    "secenekler": ["Paul Allen", "Steve Wozniak", "Sergey Brin", "Jack Dorsey"],
+    "dogru": 0,
+    "aciklama": "Microsoft, Bill Gates ve Paul Allen tarafından kurulmuştur.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Apple'ı Steve Jobs ile birlikte kuran mühendis kimdir?",
+    "secenekler": ["Bill Gates", "Steve Wozniak", "Jony Ive", "Jeff Bezos"],
+    "dogru": 1,
+    "aciklama": "Apple'ın kurucularından biri de mühendis Steve Wozniak'tır.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'C' programlama dilini geliştirmesiyle tanınan kişi kimdir?",
+    "secenekler": ["Linus Torvalds", "Guido van Rossum", "Dennis Ritchie", "James Gosling"],
+    "dogru": 2,
+    "aciklama": "C dili, Dennis Ritchie tarafından geliştirilmiştir.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'Python' programlama dilini oluşturan kişi kimdir?",
+    "secenekler": ["Dennis Ritchie", "Bjarne Stroustrup", "James Gosling", "Guido van Rossum"],
+    "dogru": 3,
+    "aciklama": "Python dili, Guido van Rossum tarafından oluşturulmuştur.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Veri biriminde en küçük birim olan, yalnızca 0 veya 1 değeri alan birime ne denir?",
+    "secenekler": ["Bit", "Bayt", "Kilobayt", "Megabayt"],
+    "dogru": 0,
+    "aciklama": "0 ya da 1 değeri taşıyan en küçük veri birimi bittir.",
+    "konu": "bilgisayar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Modern internetin atası sayılan, bilgisayarları birbirine bağlayan ilk ağ hangisidir?",
+    "secenekler": ["Wi-Fi", "ARPANET", "Bluetooth", "Ethernet"],
+    "dogru": 1,
+    "aciklama": "ARPANET, internetin temelini oluşturan ilk ağdır.",
+    "konu": "internet"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Android işletim sisteminin dayandığı açık kaynaklı çekirdek hangisidir?",
+    "secenekler": ["Windows", "macOS", "Linux", "DOS"],
+    "dogru": 2,
+    "aciklama": "Android, Linux çekirdeği üzerine kuruludur.",
+    "konu": "yazılım"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Amazon şirketini kuran kişi kimdir?",
+    "secenekler": ["Elon Musk", "Bill Gates", "Larry Page", "Jeff Bezos"],
+    "dogru": 3,
+    "aciklama": "Amazon, Jeff Bezos tarafından kurulmuştur.",
+    "konu": "markalar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Tarihin en çok oynanan oyunlarından 'Tetris' ilk olarak hangi ülkede geliştirilmiştir?",
+    "secenekler": ["Sovyetler Birliği (Rusya)", "Japonya", "ABD", "Almanya"],
+    "dogru": 0,
+    "aciklama": "Tetris, Sovyetler Birliği'nde Alexey Pajitnov tarafından geliştirilmiştir.",
+    "konu": "oyun"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Kaynak kodu herkese açık olan ve serbestçe geliştirilebilen yazılımlara ne denir?",
+    "secenekler": ["Ücretli yazılım", "Açık kaynaklı yazılım", "Kapalı yazılım", "Donanım"],
+    "dogru": 1,
+    "aciklama": "Kodu herkese açık olan yazılımlara açık kaynaklı yazılım denir.",
+    "konu": "yazılım"
+  }
+]

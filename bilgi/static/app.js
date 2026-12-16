@@ -384,7 +384,7 @@ function renderRooms(){
     </div>
     <button class="btn primary block" id="r-create" style="margin-top:12px">Oda kur</button>
     <div class="sec-h"><h3>Odaya katıl</h3></div>
-    <div class="row" style="gap:10px"><input class="field" id="r-code" placeholder="ODA KODU" maxlength="4" style="text-transform:uppercase;letter-spacing:6px;font-weight:800">
+    <div class="row" style="gap:10px"><input class="field" id="r-code" placeholder="ODA KODU" maxlength="10" autocapitalize="characters" style="text-transform:uppercase;letter-spacing:3px;font-weight:800">
       <button class="btn block" id="r-join" style="flex:0 0 120px">Katıl</button></div>`;
   v.appendChild(c);
   const sc=$('#r-cat'); sc.innerHTML='<option value="karisik">🎲 Karışık</option>'+S.cats.map(c=>`<option value="${c.key}">${c.icon} ${c.name}</option>`).join('');

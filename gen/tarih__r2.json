@@ -1,0 +1,394 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Mustafa Kemal Atatürk hangi şehirde doğmuştur?",
+    "secenekler": ["Selanik", "İstanbul", "İzmir", "Manastır"],
+    "dogru": 0,
+    "aciklama": "Atatürk 1881'de Selanik'te doğmuştur.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Atatürk hangi yıl hayatını kaybetmiştir?",
+    "secenekler": ["1935", "1938", "1940", "1923"],
+    "dogru": 1,
+    "aciklama": "Atatürk 10 Kasım 1938'de hayatını kaybetti.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Soyadı Kanunu hangi yıl kabul edildi?",
+    "secenekler": ["1924", "1929", "1934", "1938"],
+    "dogru": 2,
+    "aciklama": "Soyadı Kanunu 1934'te kabul edildi.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türkiye'nin ikinci cumhurbaşkanı kimdir?",
+    "secenekler": ["Celal Bayar", "Cemal Gürsel", "Fevzi Çakmak", "İsmet İnönü"],
+    "dogru": 3,
+    "aciklama": "Atatürk'ten sonra ikinci cumhurbaşkanı İsmet İnönü oldu.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İkinci Dünya Savaşı hangi yıl başladı?",
+    "secenekler": ["1939", "1914", "1941", "1945"],
+    "dogru": 0,
+    "aciklama": "İkinci Dünya Savaşı 1939'da başladı.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Ünlü yolcu gemisi Titanic hangi yıl battı?",
+    "secenekler": ["1905", "1912", "1920", "1898"],
+    "dogru": 1,
+    "aciklama": "Titanic 1912'de ilk seferinde bir buzdağına çarparak battı.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İlk motorlu uçağı yaparak uçmayı başaran kardeşler kimlerdir?",
+    "secenekler": ["Montgolfier Kardeşler", "Lumière Kardeşler", "Wright Kardeşler", "Grimm Kardeşler"],
+    "dogru": 2,
+    "aciklama": "Wright Kardeşler 1903'te ilk motorlu uçuşu gerçekleştirdi.",
+    "konu": "İcatlar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Uzaya çıkan ilk insan kimdir?",
+    "secenekler": ["Neil Armstrong", "Alan Shepard", "Buzz Aldrin", "Yuri Gagarin"],
+    "dogru": 3,
+    "aciklama": "Yuri Gagarin 1961'de uzaya çıkan ilk insan oldu.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Çin'deki binlerce kilometre uzunluğundaki ünlü savunma yapısı nedir?",
+    "secenekler": ["Çin Seddi", "Berlin Duvarı", "Hadrian Suru", "Babil Surları"],
+    "dogru": 0,
+    "aciklama": "Çin Seddi, Çin'i kuzeyden gelen akınlara karşı korumak için yapılmıştır.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Hindistan'ın bağımsızlık mücadelesinde şiddetsizlik ilkesiyle öne çıkan lider kimdir?",
+    "secenekler": ["Nehru", "Mahatma Gandhi", "Patel", "Bose"],
+    "dogru": 1,
+    "aciklama": "Mahatma Gandhi, pasif direniş ve şiddetsizlik ilkesiyle tanınır.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Amerikan İç Savaşı sırasında başkan olan ve köleliğin kaldırılmasıyla anılan kişi kimdir?",
+    "secenekler": ["George Washington", "Thomas Jefferson", "Abraham Lincoln", "Franklin Roosevelt"],
+    "dogru": 2,
+    "aciklama": "Abraham Lincoln, İç Savaş döneminde köleliğin kaldırılmasına öncülük etti.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Osmanlı Devleti'nin kurucusu Osman Bey'den sonra tahta geçen oğlu kimdir?",
+    "secenekler": ["I. Murat", "Süleyman Paşa", "Yıldırım Bayezid", "Orhan Bey"],
+    "dogru": 3,
+    "aciklama": "Osman Bey'den sonra oğlu Orhan Bey tahta geçmiştir.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türklerle Arapların birlikte Çinlilere karşı kazandığı, 751'deki ünlü savaş hangisidir?",
+    "secenekler": ["Talas Savaşı", "Malazgirt Savaşı", "Dandanakan Savaşı", "Pasinler Savaşı"],
+    "dogru": 0,
+    "aciklama": "751 Talas Savaşı, Türk-Arap yakınlaşmasında önemli bir dönüm noktasıdır.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Satuk Buğra Han ile İslamiyeti kabul eden ilk Türk-İslam devletlerinden biri hangisidir?",
+    "secenekler": ["Gazneliler", "Karahanlılar", "Selçuklular", "Harzemşahlar"],
+    "dogru": 1,
+    "aciklama": "Karahanlılar, İslamı resmen kabul eden ilk Türk devletlerinden sayılır.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Büyük Selçuklu Devleti'nin kurucusu kimdir?",
+    "secenekler": ["Alparslan", "Melikşah", "Tuğrul Bey", "Çağrı Bey"],
+    "dogru": 2,
+    "aciklama": "Büyük Selçuklu Devleti Tuğrul Bey tarafından kurulmuştur.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Fransız İhtilali'nde halkın 14 Temmuz 1789'da bastığı hapishane hangisidir?",
+    "secenekler": ["Louvre", "Versay", "Conciergerie", "Bastille"],
+    "dogru": 3,
+    "aciklama": "Bastille Hapishanesi'nin basılması Fransız İhtilali'nin simgesi oldu.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Rönesans döneminde 'Mona Lisa' ve 'Son Akşam Yemeği' tablolarını yapan sanatçı kimdir?",
+    "secenekler": ["Leonardo da Vinci", "Michelangelo", "Raffaello", "Donatello"],
+    "dogru": 0,
+    "aciklama": "Her iki eser de Leonardo da Vinci'ye aittir.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Antik Mısır'da kullanılan resim-yazı sistemine ne ad verilir?",
+    "secenekler": ["Çivi yazısı", "Hiyeroglif", "Runik yazı", "Fenike alfabesi"],
+    "dogru": 1,
+    "aciklama": "Hiyeroglif, Antik Mısır'ın resim temelli yazı sistemidir.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türkiye Büyük Millet Meclisi'nin kabul ettiği ilk anayasanın yılı hangisidir?",
+    "secenekler": ["1876", "1909", "1924", "1921"],
+    "dogru": 3,
+    "aciklama": "Teşkilat-ı Esasiye Kanunu (ilk anayasa) 1921'de kabul edildi.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Osmanlı ordusunu 1402 Ankara Savaşı'nda yenerek Yıldırım Bayezid'i esir alan hükümdar kimdir?",
+    "secenekler": ["Timur", "Cengiz Han", "Uzun Hasan", "Şah İsmail"],
+    "dogru": 0,
+    "aciklama": "Timur, 1402 Ankara Savaşı'nda Yıldırım Bayezid'i esir aldı.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Barbaros Hayreddin Paşa komutasında 1538'de kazanılan büyük deniz zaferi hangisidir?",
+    "secenekler": ["İnebahtı", "Preveze", "Çeşme", "Sinop"],
+    "dogru": 1,
+    "aciklama": "1538 Preveze Deniz Zaferi, Osmanlı'nın Akdeniz'deki üstünlüğünü pekiştirdi.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Osmanlı'nın Avrupa'da ilk kez büyük toprak kaybettiği kabul edilen 1699 antlaşması hangisidir?",
+    "secenekler": ["Pasarofça", "Küçük Kaynarca", "Karlofça", "Ziştovi"],
+    "dogru": 2,
+    "aciklama": "1699 Karlofça Antlaşması, Osmanlı'nın gerileme döneminin başlangıcı sayılır.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yeniçeri Ocağı'nı 1826'da kaldıran Osmanlı padişahı kimdir?",
+    "secenekler": ["III. Selim", "Abdülmecid", "Abdülaziz", "II. Mahmut"],
+    "dogru": 3,
+    "aciklama": "II. Mahmut, 1826'da Yeniçeri Ocağı'nı kaldırdı (Vaka-i Hayriye).",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Rus Çarlığı'nı yıkan ve Sovyetler Birliği'nin temelini atan 1917 devrimi hangisidir?",
+    "secenekler": ["Bolşevik (Ekim) Devrimi", "Fransız İhtilali", "Sanayi Devrimi", "Meiji Restorasyonu"],
+    "dogru": 0,
+    "aciklama": "1917 Bolşevik (Ekim) Devrimi, Rusya'da çarlığın sonunu getirdi.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "1215'te İngiltere'de kralın yetkilerini sınırlayan ünlü belge hangisidir?",
+    "secenekler": ["İnsan Hakları Bildirgesi", "Magna Carta", "Westphalia Barışı", "Nantes Fermanı"],
+    "dogru": 1,
+    "aciklama": "Magna Carta, kralın yetkilerini sınırlayan ilk önemli belgelerden sayılır.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Orta Çağ Avrupa'sında nüfusun büyük bölümünü yok eden büyük salgın hangisidir?",
+    "secenekler": ["Çiçek", "İspanyol Gribi", "Kara Veba (Kara Ölüm)", "Kolera"],
+    "dogru": 2,
+    "aciklama": "14. yüzyıldaki Kara Veba, Avrupa nüfusunun büyük bölümünü yok etti.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Çin'i birleştiren ilk imparatorun mezarında bulunan ünlü ordu hangisidir?",
+    "secenekler": ["Ölümsüzler", "Samuray ordusu", "Spartalılar", "Terracotta (Pişmiş Toprak) Ordusu"],
+    "dogru": 3,
+    "aciklama": "Qin Shi Huang'ın mezarındaki pişmiş toprak askerler 'Terracotta Ordusu' olarak bilinir.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Kaşgarlı Mahmud'un Türkçeyi Araplara öğretmek için yazdığı ünlü sözlük hangisidir?",
+    "secenekler": ["Divanü Lugati't-Türk", "Kutadgu Bilig", "Divan-ı Hikmet", "Atabetü'l-Hakayık"],
+    "dogru": 0,
+    "aciklama": "Divanü Lugati't-Türk, Türkçenin ilk büyük sözlüğüdür.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yusuf Has Hacib tarafından yazılan, 'mutluluk veren bilgi' anlamına gelen eser hangisidir?",
+    "secenekler": ["Divanü Lugati't-Türk", "Kutadgu Bilig", "Şecere-i Türk", "Muhakemetü'l-Lugateyn"],
+    "dogru": 1,
+    "aciklama": "Kutadgu Bilig, Yusuf Has Hacib'in siyasetname niteliğindeki eseridir.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Kanuni döneminde pek çok cami ve yapıya imza atan ünlü Osmanlı baş mimarı kimdir?",
+    "secenekler": ["Davud Ağa", "Sedefkar Mehmed Ağa", "Mimar Sinan", "Kemaleddin"],
+    "dogru": 2,
+    "aciklama": "Mimar Sinan, Süleymaniye ve Selimiye gibi yapıların mimarıdır.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "16. yüzyılda ünlü dünya haritasını çizen Osmanlı denizcisi ve kartografı kimdir?",
+    "secenekler": ["Barbaros Hayreddin", "Turgut Reis", "Seydi Ali Reis", "Piri Reis"],
+    "dogru": 3,
+    "aciklama": "Piri Reis, 1513 tarihli dünya haritasıyla tanınır.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Balkan Savaşları hangi yıllarda yaşandı?",
+    "secenekler": ["1912-1913", "1908-1909", "1897-1898", "1920-1922"],
+    "dogru": 0,
+    "aciklama": "Balkan Savaşları 1912-1913 yıllarında gerçekleşti.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Osmanlı Devleti'nin Birinci Dünya Savaşı'ndan çekilmek için imzaladığı ateşkes hangisidir?",
+    "secenekler": ["Sevr", "Mondros Mütarekesi", "Mudanya", "Londra Antlaşması"],
+    "dogru": 1,
+    "aciklama": "1918 Mondros Mütarekesi ile Osmanlı Birinci Dünya Savaşı'ndan çekildi.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Boğazların yönetimini Türkiye'ye bırakan 1936 antlaşması hangisidir?",
+    "secenekler": ["Lozan", "Ankara Antlaşması", "Montrö (Montreux) Sözleşmesi", "Kars Antlaşması"],
+    "dogru": 2,
+    "aciklama": "1936 Montrö Sözleşmesi, Boğazların yönetimini Türkiye'ye bıraktı.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Hatay'ın anavatana katılması hangi yıl gerçekleşti?",
+    "secenekler": ["1921", "1923", "1930", "1939"],
+    "dogru": 3,
+    "aciklama": "Hatay 1939'da Türkiye'ye katıldı.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Türkiye'de çok partili hayata geçişin ardından 1950 seçimlerini kazanan parti hangisidir?",
+    "secenekler": ["Demokrat Parti", "Cumhuriyet Halk Partisi", "Adalet Partisi", "Millet Partisi"],
+    "dogru": 0,
+    "aciklama": "1950 seçimlerini Demokrat Parti kazandı.",
+    "konu": "Cumhuriyet"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Amerika Birleşik Devletleri'nin ilk başkanı kimdir?",
+    "secenekler": ["Thomas Jefferson", "George Washington", "John Adams", "Benjamin Franklin"],
+    "dogru": 1,
+    "aciklama": "George Washington, ABD'nin ilk başkanıdır.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Güney Afrika'da ırk ayrımcılığına karşı mücadele eden ve sonradan cumhurbaşkanı olan lider kimdir?",
+    "secenekler": ["Desmond Tutu", "Kofi Annan", "Nelson Mandela", "Robert Mugabe"],
+    "dogru": 2,
+    "aciklama": "Nelson Mandela, apartheid'e karşı mücadelesiyle tanınır ve cumhurbaşkanı olmuştur.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Tarihî İpek Yolu temel olarak hangi iki bölgeyi birbirine bağlayan ticaret yoluydu?",
+    "secenekler": ["Afrika-Avrupa", "Amerika-Asya", "Avustralya-Asya", "Çin ile Akdeniz-Avrupa"],
+    "dogru": 3,
+    "aciklama": "İpek Yolu, Çin'i Orta Asya üzerinden Akdeniz ve Avrupa'ya bağlıyordu.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Büyük Selçukluların Gaznelilere karşı kazanıp bağımsızlıklarını ilan ettiği 1040 savaşı hangisidir?",
+    "secenekler": ["Dandanakan", "Pasinler", "Katvan", "Malazgirt"],
+    "dogru": 0,
+    "aciklama": "1040 Dandanakan Savaşı ile Büyük Selçuklu Devleti resmen kuruldu.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Osmanlı'nın 1396'da Haçlılara karşı kazandığı, Yıldırım Bayezid'in zaferiyle anılan savaş hangisidir?",
+    "secenekler": ["Varna", "Niğbolu", "Sırpsındığı", "Çirmen"],
+    "dogru": 1,
+    "aciklama": "1396 Niğbolu Savaşı, Yıldırım Bayezid'in Haçlılara karşı büyük zaferidir.",
+    "konu": "Osmanlı"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Antik Yunan'da MÖ 490'da Perslere karşı kazanılan ve bir koşu türüne adını veren savaş hangisidir?",
+    "secenekler": ["Thermopylae", "Salamis", "Marathon", "Plataea"],
+    "dogru": 2,
+    "aciklama": "Marathon Savaşı, maraton koşusuna adını veren zaferdir.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Fillerle Alpleri aşarak Roma'ya saldıran ünlü Kartacalı komutan kimdir?",
+    "secenekler": ["Scipio", "Sezar", "Pompey", "Hannibal"],
+    "dogru": 3,
+    "aciklama": "Hannibal, Pön Savaşları'nda fillerle Alpleri aşmasıyla ünlüdür.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Roma Cumhuriyeti'nin sonunu hazırlayan ve MÖ 44'te suikaste uğrayan ünlü Romalı devlet adamı kimdir?",
+    "secenekler": ["Julius Caesar", "Augustus", "Neron", "Marcus Aurelius"],
+    "dogru": 0,
+    "aciklama": "Julius Caesar, MÖ 44'te senatoda suikaste uğradı.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Tarihin en büyük kara imparatorluklarından birini kuran Moğol hükümdarı kimdir?",
+    "secenekler": ["Kubilay Han", "Cengiz Han", "Hülagü", "Batu Han"],
+    "dogru": 1,
+    "aciklama": "Cengiz Han, Moğol İmparatorluğu'nu kurmuştur.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Avrupa'yı titreten, 'Tanrı'nın Kırbacı' lakaplı Hun hükümdarı kimdir?",
+    "secenekler": ["Mete Han", "Bleda", "Attila", "Uldız"],
+    "dogru": 2,
+    "aciklama": "Attila, Avrupa Hun Devleti'nin ünlü hükümdarıdır.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "1071 Malazgirt'te Bizans imparatoru Romen Diyojen'i esir alan Büyük Selçuklu sultanı kimdir?",
+    "secenekler": ["Tuğrul Bey", "Melikşah", "Sultan Sencer", "Alparslan"],
+    "dogru": 3,
+    "aciklama": "Sultan Alparslan, 1071 Malazgirt'te Bizans ordusunu yendi.",
+    "konu": "Türk tarihi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yüz Yıl Savaşları'nda Fransa'ya önderlik eden ve sonradan aziz ilan edilen genç kadın kimdir?",
+    "secenekler": ["Jeanne d'Arc (Jan Dark)", "Marie Antoinette", "Katherine", "Eleanor"],
+    "dogru": 0,
+    "aciklama": "Jeanne d'Arc, Fransız direnişinin simgesi olmuş ve sonradan aziz ilan edilmiştir.",
+    "konu": "Dünya tarihi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Sovyetler Birliği hangi yıl dağılmıştır?",
+    "secenekler": ["1989", "1991", "1985", "1993"],
+    "dogru": 1,
+    "aciklama": "Sovyetler Birliği 1991'de dağıldı.",
+    "konu": "Dünya tarihi"
+  }
+]

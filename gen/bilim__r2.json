@@ -1,0 +1,402 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "İnsanda normalde kaç akciğer bulunur?",
+    "secenekler": ["2", "1", "3", "4"],
+    "dogru": 0,
+    "aciklama": "İnsanda biri sağda biri solda olmak üzere 2 akciğer bulunur.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir örümceğin kaç bacağı vardır?",
+    "secenekler": ["6", "8", "4", "10"],
+    "dogru": 1,
+    "aciklama": "Örümcekler sekiz bacaklı eklembacaklılardır.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Güneş Sistemi'nde yüzey sıcaklığı en yüksek olan gezegen hangisidir?",
+    "secenekler": ["Merkür", "Mars", "Venüs", "Jüpiter"],
+    "dogru": 2,
+    "aciklama": "Venüs, yoğun atmosferinin yarattığı sera etkisiyle en sıcak gezegendir.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Balonları havada uçuran, havadan hafif gaz hangisidir?",
+    "secenekler": ["Oksijen", "Azot", "Karbondioksit", "Helyum"],
+    "dogru": 3,
+    "aciklama": "Helyum havadan hafif olduğu için balonları yukarı kaldırır.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir böceğin kaç bacağı vardır?",
+    "secenekler": ["6", "8", "4", "2"],
+    "dogru": 0,
+    "aciklama": "Böcekler altı bacaklı canlılardır.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Normal bir insan kalbi kaç odacıktan oluşur?",
+    "secenekler": ["2", "4", "3", "6"],
+    "dogru": 1,
+    "aciklama": "Kalp iki kulakçık ve iki karıncık olmak üzere 4 odacıktan oluşur.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Pusulanın iğnesinin kırmızı ucu hangi yönü gösterir?",
+    "secenekler": ["Güney", "Doğu", "Kuzey", "Batı"],
+    "dogru": 2,
+    "aciklama": "Pusula iğnesi Dünya'nın manyetik alanıyla kuzeyi gösterir.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Ay'ın geceleri parlak görünmesi aslında neyin yansımasıdır?",
+    "secenekler": ["Yıldızların", "Dünya'nın", "Mars'ın", "Güneş'in"],
+    "dogru": 3,
+    "aciklama": "Ay kendi ışığını üretmez; Güneş ışığını yansıtarak parlar.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunus ve balina gibi hayvanlar hangi canlı grubundandır?",
+    "secenekler": ["Memeliler", "Balıklar", "Sürüngenler", "Kuşlar"],
+    "dogru": 0,
+    "aciklama": "Yunus ve balinalar akciğerle soluyan ve yavrularını sütle besleyen memelilerdir.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Tat alma duyusu en çok hangi organla ilgilidir?",
+    "secenekler": ["Burun", "Dil", "Göz", "Kulak"],
+    "dogru": 1,
+    "aciklama": "Dildeki tat tomurcukları tatları algılar.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Demirin nemli havada zamanla aşınıp kırmızımsı bir tabaka oluşturmasına ne denir?",
+    "secenekler": ["Erime", "Buharlaşma", "Paslanma (oksitlenme)", "Donma"],
+    "dogru": 2,
+    "aciklama": "Demir, oksijen ve nemle tepkimeye girerek paslanır.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Fizikte kuvvetin birimi nedir?",
+    "secenekler": ["Litre", "Metre", "Saniye", "Newton"],
+    "dogru": 3,
+    "aciklama": "Kuvvet, adını Isaac Newton'dan alan newton (N) birimiyle ölçülür.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Güneş Sistemi'nde Güneş'ten en uzak gezegen hangisidir?",
+    "secenekler": ["Neptün", "Satürn", "Uranüs", "Mars"],
+    "dogru": 0,
+    "aciklama": "Neptün, Güneş'e uzaklık bakımından en uzak gezegendir.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Penguen hangi tür bir hayvandır?",
+    "secenekler": ["Memeli", "Kuş", "Balık", "Sürüngen"],
+    "dogru": 1,
+    "aciklama": "Penguenler uçamayan ama yüzebilen kuşlardır.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Koku alma duyusu hangi organ sayesinde gerçekleşir?",
+    "secenekler": ["Dil", "Göz", "Burun", "Kulak"],
+    "dogru": 2,
+    "aciklama": "Burun içindeki koku alıcıları kokuları algılar.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İnsanın yaşamak için solunumla aldığı temel gaz hangisidir?",
+    "secenekler": ["Azot", "Helyum", "Karbondioksit", "Oksijen"],
+    "dogru": 3,
+    "aciklama": "Hücrelerimiz enerji üretmek için oksijene ihtiyaç duyar.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Işığın bir aynaya çarpıp geri dönmesine ne denir?",
+    "secenekler": ["Yansıma", "Kırılma", "Soğurulma", "Dağılma"],
+    "dogru": 0,
+    "aciklama": "Işığın yüzeyden geri dönmesine yansıma denir.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yarasalar hangi hayvan grubundandır?",
+    "secenekler": ["Kuş", "Memeli", "Böcek", "Sürüngen"],
+    "dogru": 1,
+    "aciklama": "Yarasalar, gerçek anlamda uçabilen tek memeli grubudur.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İçinde yaşadığımız galaksinin adı nedir?",
+    "secenekler": ["Andromeda", "Girdap", "Samanyolu", "Sombrero"],
+    "dogru": 2,
+    "aciklama": "Güneş Sistemi, Samanyolu galaksisinde yer alır.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yetişkin bir insanın iskeletinde yaklaşık kaç kemik bulunur?",
+    "secenekler": ["150", "180", "300", "206"],
+    "dogru": 3,
+    "aciklama": "Yetişkin bir insan iskeleti yaklaşık 206 kemikten oluşur.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Periyodik tabloyu düzenlemesiyle tanınan bilim insanı kimdir?",
+    "secenekler": ["Dmitri Mendeleyev", "Isaac Newton", "Charles Darwin", "Albert Einstein"],
+    "dogru": 0,
+    "aciklama": "Dmitri Mendeleyev, elementleri düzenlediği periyodik tabloyu oluşturmuştur.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünya yüzeyinde yerçekimi ivmesi yaklaşık kaç m/s²'dir?",
+    "secenekler": ["5", "9,8", "20", "100"],
+    "dogru": 1,
+    "aciklama": "Dünya'da yerçekimi ivmesi yaklaşık 9,8 m/s²'dir.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İnsan vücut hücrelerinde normalde kaç kromozom bulunur?",
+    "secenekler": ["23", "44", "46", "92"],
+    "dogru": 2,
+    "aciklama": "İnsan vücut hücrelerinde 23 çift, yani 46 kromozom bulunur.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Sodyumun element sembolü nedir?",
+    "secenekler": ["So", "Sd", "Sm", "Na"],
+    "dogru": 3,
+    "aciklama": "Sodyumun sembolü Latince 'natrium' kelimesinden gelen Na'dır.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Ay'a ayak basan ilk insan kimdir?",
+    "secenekler": ["Neil Armstrong", "Yuri Gagarin", "Buzz Aldrin", "Michael Collins"],
+    "dogru": 0,
+    "aciklama": "Neil Armstrong, 1969'da Ay'a ayak basan ilk insandır.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Suya batan cisimlere etki eden yukarı yönlü kaldırma kuvvetini açıklayan bilgin kimdir?",
+    "secenekler": ["Newton", "Arşimet", "Galileo", "Pascal"],
+    "dogru": 1,
+    "aciklama": "Arşimet, sıvıların kaldırma kuvvetini açıklayan ilkeyle tanınır.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bakırın element sembolü nedir?",
+    "secenekler": ["Ba", "Bk", "Cu", "Co"],
+    "dogru": 2,
+    "aciklama": "Bakırın sembolü Latince 'cuprum' kelimesinden gelen Cu'dur.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bitkiler su ve mineralleri topraktan hangi kısımlarıyla alır?",
+    "secenekler": ["Yaprak", "Çiçek", "Meyve", "Kök"],
+    "dogru": 3,
+    "aciklama": "Kökler, topraktan su ve mineral emilimini sağlar.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Vücuttaki kanı süzerek idrar oluşturan organ hangisidir?",
+    "secenekler": ["Böbrek", "Kalp", "Mide", "Akciğer"],
+    "dogru": 0,
+    "aciklama": "Böbrekler kanı süzerek atık maddeleri idrar hâlinde uzaklaştırır.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Uzaya giden ilk insan olarak tarihe geçen kişi kimdir?",
+    "secenekler": ["Neil Armstrong", "Yuri Gagarin", "John Glenn", "Alan Shepard"],
+    "dogru": 1,
+    "aciklama": "Yuri Gagarin, 1961'de uzaya çıkan ilk insandır.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Elektrik devrelerinde direnci ölçen birim nedir?",
+    "secenekler": ["Amper", "Volt", "Ohm", "Watt"],
+    "dogru": 2,
+    "aciklama": "Elektriksel direnç ohm birimiyle ölçülür.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Doğal gazın ana bileşeni olan en basit hidrokarbon hangisidir?",
+    "secenekler": ["Etan", "Propan", "Bütan", "Metan"],
+    "dogru": 3,
+    "aciklama": "Doğal gazın büyük kısmını metan (CH4) oluşturur.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Kurbağanın yumurtadan erişkine kadar geçirdiği büyük değişime ne denir?",
+    "secenekler": ["Başkalaşım (metamorfoz)", "Fotosentez", "Solunum", "Terleme"],
+    "dogru": 0,
+    "aciklama": "Kurbağalar iribaş hâlinden erişkine başkalaşım geçirerek ulaşır.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mars'ın kaç doğal uydusu vardır?",
+    "secenekler": ["1", "2", "0", "4"],
+    "dogru": 1,
+    "aciklama": "Mars'ın Phobos ve Deimos adlı 2 küçük uydusu vardır.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Sindirimde besinlerin emiliminin büyük kısmı hangi organda gerçekleşir?",
+    "secenekler": ["Mide", "Yemek borusu", "İnce bağırsak", "Kalın bağırsak"],
+    "dogru": 2,
+    "aciklama": "Besinlerin kana geçtiği emilimin çoğu ince bağırsakta olur.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "James Watt'ın adıyla anılan, güç birimi hangisidir?",
+    "secenekler": ["Joule", "Newton", "Amper", "Watt"],
+    "dogru": 3,
+    "aciklama": "Güç, watt (W) birimiyle ölçülür.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Potasyumun element sembolü nedir?",
+    "secenekler": ["K", "Po", "Pt", "Ka"],
+    "dogru": 0,
+    "aciklama": "Potasyumun sembolü Latince 'kalium' kelimesinden gelen K'dir.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Gözle görülemeyecek kadar küçük, tek hücreli canlılara genel olarak ne denir?",
+    "secenekler": ["Böcekler", "Mikroorganizmalar", "Memeliler", "Bitkiler"],
+    "dogru": 1,
+    "aciklama": "Bakteri gibi çıplak gözle görülemeyen küçük canlılara mikroorganizma denir.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünya çevresinde dönen insanlı araştırma istasyonunun kısaltması nedir?",
+    "secenekler": ["NASA", "ESA", "ISS", "UFO"],
+    "dogru": 2,
+    "aciklama": "ISS, Uluslararası Uzay İstasyonu'nun kısaltmasıdır.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Gözde ışığa duyarlı, görüntünün düştüğü tabaka hangisidir?",
+    "secenekler": ["Kornea", "İris", "Göz bebeği", "Retina"],
+    "dogru": 3,
+    "aciklama": "Retina (ağ tabaka), ışığı algılayarak sinir sinyaline çevirir.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir maddenin birim hacmindeki kütlesine ne ad verilir?",
+    "secenekler": ["Yoğunluk", "Hız", "Kuvvet", "Basınç"],
+    "dogru": 0,
+    "aciklama": "Yoğunluk, kütlenin hacme oranıdır.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Asitler mavi turnusol kâğıdını hangi renge çevirir?",
+    "secenekler": ["Yeşile", "Kırmızıya", "Maviye", "Sarıya"],
+    "dogru": 1,
+    "aciklama": "Asitler mavi turnusol kâğıdını kırmızıya dönüştürür.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Sinir sisteminin temel hücresine ne ad verilir?",
+    "secenekler": ["Alyuvar", "Osteosit", "Nöron", "Nefron"],
+    "dogru": 2,
+    "aciklama": "Sinir sinyallerini ileten temel hücre nörondur.",
+    "konu": "biyoloji"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Çok büyük yıldızların çökmesiyle oluşan, ışığın bile kaçamadığı gök cismi nedir?",
+    "secenekler": ["Kuyruklu yıldız", "Meteor", "Asteroit", "Kara delik"],
+    "dogru": 3,
+    "aciklama": "Kara deliğin çekim gücü o kadar büyüktür ki ışık bile kaçamaz.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Saç ve tırnakların yapısında bulunan temel protein hangisidir?",
+    "secenekler": ["Keratin", "Hemoglobin", "İnsülin", "Kolajen"],
+    "dogru": 0,
+    "aciklama": "Saç ve tırnaklar büyük ölçüde keratin proteininden oluşur.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Gökyüzünün gündüz mavi görünmesinin başlıca nedeni, ışığın havada ne yapmasıdır?",
+    "secenekler": ["Soğurulması", "Saçılması", "Yavaşlaması", "Durması"],
+    "dogru": 1,
+    "aciklama": "Mavi ışık atmosferde daha çok saçıldığı için gökyüzü mavi görünür.",
+    "konu": "fizik"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Atomun merkezindeki çekirdekte hangi parçacıklar bulunur?",
+    "secenekler": ["Sadece elektronlar", "Yalnızca fotonlar", "Proton ve nötron", "Sadece iyonlar"],
+    "dogru": 2,
+    "aciklama": "Atom çekirdeğinde proton ve nötronlar bulunur; elektronlar çevrede döner.",
+    "konu": "kimya"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Kan hücrelerinin büyük kısmı vücutta nerede üretilir?",
+    "secenekler": ["Karaciğer", "Dalak", "Böbrek", "Kemik iliği"],
+    "dogru": 3,
+    "aciklama": "Kan hücrelerinin çoğu kemik iliğinde üretilir.",
+    "konu": "insan vücudu"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "2006'dan beri gezegen değil 'cüce gezegen' olarak sınıflandırılan gök cismi hangisidir?",
+    "secenekler": ["Plüton", "Mars", "Titan", "Venüs"],
+    "dogru": 0,
+    "aciklama": "Plüton, 2006'da yeniden sınıflandırılarak cüce gezegen sayılmıştır.",
+    "konu": "astronomi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Soluk alıp vermemizi sağlayan, göğüs ile karın boşluğunu ayıran kas hangisidir?",
+    "secenekler": ["Kalp kası", "Diyafram", "Pazı kası", "Mide"],
+    "dogru": 1,
+    "aciklama": "Diyafram kasının kasılıp gevşemesi nefes alıp vermeyi sağlar.",
+    "konu": "insan vücudu"
+  }
+]
