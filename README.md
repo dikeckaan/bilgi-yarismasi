@@ -1,72 +1,133 @@
-# 🧠 EVREN Bilgi Yarışması
+# 🧠 Bilgi Yarışması
 
-Ekip arkadaşlarıyla oynanan, **EVREN LLM** ile soru üreten web tabanlı bilgi yarışması.
-Giriş e-posta OTP ile (docker-mailserver), sorular arka planda sürekli üretilir ve
-anlamsal olarak tekrar etmeyecek şekilde optimize edilir.
+Arkadaşlarınla canlı oynayabileceğin Türkçe bilgi yarışması ve **Zortlama** blöf oyunu.
+Tarayıcıda çalışır, telefona uygulama gibi kurulur (PWA).
 
 ## Özellikler
 
-- **E-posta ile giriş** — herkes kendi e-postasına gelen 6 haneli kodla girer (SMTP: mailserver).
-- **15 kategori × 3 zorluk** + Karışık + **Adaptif** (zorluk performansına göre uyarlanır).
-- **Soru havuzu (önden hazır + tüketildikçe arkada üretim):**
-  - Zorluğa göre model seçimi: kolay→`qwen3.8-flash-next`, orta→`deepseek-v4.1-flash`, zor→`glm-5.3`.
-  - **Anlamsal tekrar önleme:** her soru `qwen3-embedding-8b` ile vektörleştirilir; kosinüs
-    benzerliği eşiği aşan sorular havuza alınmaz (yakın tekrarları da eler).
-  - **İkinci-model doğrulaması:** üretilen her soru ayrı bir modelce denetlenir
-    (doğru şık, tek cevaplılık, netlik); geçmeyen atılır.
-  - **Düşük/yüksek su seviyesi:** her kova `LOW_WATER` altına inince arka plan işçisi
-    `HIGH_WATER`'a kadar doldurur. Oyun sırasında havuz azalınca üretim tetiklenir.
-  - **Kullanıcı bazlı tekrar önleme:** aynı soru aynı kişiye tekrar gelmez; az servis
-    edilmiş sorular öne alınır.
-  - **Şikayet/karantina:** oyuncu hatalı soruyu bildirir, N şikayette soru devre dışı kalır.
-- **Oyun modları:** Hızlı Oyun, Adaptif, Günün Sorusu (herkes aynı 10 soru + lider tablosu),
-  **Canlı Çok Oyunculu Oda** (Kahoot tarzı, WebSocket; oda kodu, eşzamanlı sorular, canlı
-  sıralama, podyum).
-- **Puanlama:** doğru + hız bonusu + seri çarpanı + zorluk çarpanı.
-- **Profil & rozetler, lider tabloları** (tüm zamanlar / hafta / günün).
-- Koyu temalı, animasyonlu, mobil uyumlu arayüz (çerçevesiz vanilla JS).
+- **20 kategori × 3 zorluk:** Karışık ve **Adaptif** seçenekleri de var. Adaptif mod zorluğu performansına göre ayarlar.
+  - Klasik soru havuzu ~9.700 soru: geniş kategorilerde en az 500, dar kategorilerde (başkentler, matematik, hukuk, Disney) en az 300.
+  - **Argo (18+)** kategorisi Karışık, Adaptif, günlük yarışma ve odalara girmez. Yalnızca adıyla seçilince oynanır.
+- **Soru sayısını sen seç:** tek kişilik oyunda, odada ve Zortlama'da 1, 5, 7, 14 ya da 21 soru/tur.
+- **Oyun modları:**
+  - **Hızlı Oyun** ve **Adaptif:** tek kişilik oynanır.
+  - **Günün Yarışması:** herkes aynı 10 soruyu çözer, ayrı bir lider tablosu var.
+  - **Canlı Oda:** Kahoot tarzı, WebSocket ile oynanır.
+    - Oda kodları kolay okunan Türkçe kelimelerden oluşur (KIRPI, SIMIT…).
+    - Herkes soruları aynı anda görür, sıralama canlı güncellenir, sonda podyum çıkar.
+    - Odaya **bot** eklenebilir.
+  - **Zortlama:** blöf modu, aşağıda anlatılıyor.
+- **Puanlama:** doğru cevap + hız bonusu + seri çarpanı + zorluk çarpanı.
+- **Profil, rozetler, lider tabloları:** tüm zamanlar, bu hafta ve günün yarışması için.
+- **Tekrar yok:** aynı soru aynı kişiye ikinci kez gelmez. Şıklar her oyuncuya farklı sırada gösterilir.
+- **Şikâyet/karantina:** oyuncular hatalı soruyu bildirebilir. Belli sayıda şikâyet alan soru oyundan çıkar.
+
+## 🤡 Zortlama (blöf modu)
+
+Odada oynanan blöf oyunu. Az bilinen bir soru gelir, cevap şıkları görünmez.
+
+1. **Yaz:** Herkes doğru cevap gibi görünecek **sahte bir cevap** uydurur.
+   - Doğru cevabı ya da başka birinin yazdığı cevabı yazarsan kabul edilmez.
+   - Büyük/küçük harf, "yaklaşık" gibi ekler ve "kırk" ile "40" farkı sayılmaz.
+2. **Seç:** Sahte cevaplar gerçek cevapla karıştırılıp herkese gösterilir. Herkes gerçeği bulmaya çalışır.
+3. **Sonuç:** Puan üç şekilde kazanılır:
+   - Gerçeği bulursan puan alırsın.
+   - Senin sahtene kanan her kişi için puan alırsın; o kişiyi **zortlamış** olursun.
+   - Uydurduğun cevap tesadüfen gerçeğe denk gelirse ödül alırsın.
+
+   Kanan kişi ekranda **"ZORT! Zortlatıldın!"** yazısını görür. Turun **zortçusu** ilan edilir.
+
+- **Soru havuzu:** ~3.800 soru. Hepsi açık uçlu; "X mi Y mi" ya da evet/hayır gibi cevabı birkaç seçenekle sınırlı sorular yok.
+- **Botlar:** Botlar da sahte cevap yazar ve oy verir. Her sorunun hazır, inandırıcı sahte cevapları var.
+
+## 📲 Uygulama olarak kurma (PWA)
+
+Site kurulabilir bir web uygulamasıdır. Kurulunca ana ekranda simgesi olur ve tam ekran açılır.
+
+- **Android (Chrome):** Profil → **📲 Uygulama olarak yükle** → **Yükle**. Chrome bazen adres çubuğunda da kurmayı teklif eder.
+- **iPhone/iPad (Safari):** **Paylaş** → **Ana Ekrana Ekle**.
+- **Masaüstü (Chrome/Edge):** adres çubuğundaki yükleme simgesi.
+
+Service worker (`static/sw.js`) uygulama kabuğunu önbelleğe alır, böylece uygulama hızlı açılır.
+
+- **Önbelleğe alınmayanlar:** `/api/*` ve `/ws/*`. Oyun verisi ve canlı odalar her zaman sunucudan gelir.
+- **Güncelleme:** Sayfa her açılışta önce ağdan istenir. Yeni sürüm yayınlanınca kurulu uygulama kendiliğinden güncellenir.
+
+İlgili dosyalar:
+- `static/manifest.webmanifest`
+- `static/sw.js`
+- `static/icons/`: 192 ve 512 piksel simgeler, maskable sürümleri ve `apple-touch-icon`.
+
+## Soru ekleme (deploy gerekmez)
+
+Sunucu `gen/` klasörünü 30 saniyede bir tarar. Buraya bırakılan JSON dosyaları otomatik olarak havuza eklenir; yeniden derleme ya da deploy gerekmez. Aynı soru iki kez eklenmez.
+
+| Dosya | Biçim |
+|---|---|
+| `gen/<kategori>__<etiket>.json` | Klasik: `[{"soru", "secenekler": [4 şık], "dogru": 0-3, "zorluk", "aciklama", "konu"}]` |
+| `gen/zarta/<kategori>__<etiket>.json` | Zortlama: `[{"soru", "cevap", "sahte": [≥3 sahte cevap], "konu"}]` |
+
+- Kategori dosya adının `__` öncesindeki kısmından okunur. Örnek: `tarih__r3a.json`.
+- Klasik sorularda doğru şıkkın yeri önemsizdir; şıklar sunucuda her oyuncu için karıştırılır.
+- Dosyayı önce başka bir yerde hazırlayıp sonra `mv` ile taşı. Yarım yazılmış bir dosya taranırsa eksik içe alınır.
 
 ## Mimari
 
 ```
-Tarayıcı ── /api/* (REST) + /ws/room/* (WebSocket) ──► FastAPI (bilgi.main:app)
-                                                         │
-                         SQLite (data/bilgi.db)  ◄───────┤  kullanıcı, skor, soru havuzu, embedding
-                                                         │
-                         EVREN router (OpenAI uyumlu) ◄──┘  üretim + doğrulama + embedding
-                         docker-mailserver (SMTP) ◄──────┘  giriş kodu e-postası
+Tarayıcı / PWA ── /api/* (REST) + /ws/room/* (WebSocket) ──► FastAPI (bilgi.main:app)
+                                                              │
+                          SQLite (data/bilgi.db)  ◄───────────┤  kullanıcı, skor, soru havuzları
+                          gen/*.json (salt okunur)  ──────────┤  dinamik soru içe alma
+                          OpenAI uyumlu LLM router (ops.) ◄───┤  soru üretimi + doğrulama + embedding
+                          SMTP (ops.) ◄───────────────────────┘  e-posta ile giriş kodu
 ```
 
-Dosyalar: `bilgi/config.py` ayarlar · `db.py` SQLite · `evren.py` router istemcisi ·
-`auth.py` OTP+oturum · `pool.py` üretim/dedup/işçi · `game.py` oyun mantığı ·
-`rooms.py` canlı oda · `main.py` API · `static/` arayüz.
+Dosyalar:
 
-## Çalıştırma (geliştirme, host üzerinde)
+| Dosya | İçerik |
+|---|---|
+| `bilgi/config.py` | ayarlar |
+| `db.py` | SQLite |
+| `auth.py` | giriş ve oturum |
+| `pool.py` | soru havuzu, tekrar önleme, `gen/` içe alma |
+| `game.py` | tek kişilik oyun |
+| `rooms.py` | canlı oda, Zortlama, botlar |
+| `wordcodes.py` | oda kodu kelimeleri |
+| `main.py` | API |
+| `static/` | arayüz ve PWA dosyaları |
+
+## Çalıştırma (geliştirme)
 
 ```bash
-cp .env.example .env    # EVREN_TOKEN (evren-army ARMY_TOKEN) ve BILGI_SECRET doldur
+cp .env.example .env    # en azından BILGI_SECRET'i uzun rastgele bir değerle doldur
 ./run-dev.sh            # http://127.0.0.1:8077
 ```
-`DEV_SHOW_OTP=1` iken e-posta gönderilemezse giriş kodu yanıtta/log'da görünür.
 
-## Yayın (Docker + mevcut Cloudflare tüneli)
+Giriş yöntemi `AUTH_MODE` ile seçilir:
+- `username` (varsayılan): kullanıcı adı + PIN.
+- `email`: e-postaya 6 haneli kod gelir. `DEV_SHOW_OTP=1` iken e-posta gönderilemezse kod log'a yazılır.
+
+## Yayın (Docker)
 
 ```bash
-cp .env.example .env    # SMTP_USER/PASS (bilgi@freeinternet.us.kg), PUBLIC_URL, BILGI_SECRET
+cp .env.example .env
 docker compose up -d --build
 ```
-- Uygulama `127.0.0.1:8080`'de. EVREN'e erişim için compose, `evren-army_edge` dış ağına
-  bağlanır (`EVREN_BASE_URL=http://router:8790/v1`). Ağ adını `docker network ls` ile doğrula.
-- `bilgi.kaandikec.com` için mevcut bir Cloudflare tüneline ingress + DNS CNAME eklenir
-  (deploy adımı ayrıca yapılır).
+
+- Uygulama konteynerde `:8080`'de çalışır, host'ta `127.0.0.1:8088`'e açılır.
+- `./gen` konteynere salt okunur bağlanır; dinamik soru içe alma bu yolla çalışır.
+- **Yeniden başlatma uyarısı:** Canlı odalar bellekte tutulur, yeniden başlatma devam eden oda oyunlarını bitirir. Tek kişilik oyunlar veritabanında olduğu için etkilenmez.
 
 ## Önemli ortam değişkenleri
 
 | Değişken | Açıklama |
 |---|---|
-| `EVREN_BASE_URL` | router kökü (`/v1`) |
-| `EVREN_TOKEN` | evren-army `ARMY_TOKEN` |
-| `BILGI_SECRET` | oturum imzası (uzun rastgele) |
-| `SMTP_*` | giriş kodu e-postası |
-| `ALLOW_EMAILS` / `ALLOW_DOMAINS` | boş = herkes girebilir |
-| `LOW_WATER`/`HIGH_WATER`/`GEN_BATCH`/`VERIFY_ENABLED` | havuz ayarları |
+| `BILGI_SECRET` | Oturum imzası, uzun ve rastgele olmalı. **Mutlaka ayarla.** Ayarlanmazsa her açılışta rastgele bir anahtar üretilir ve oturumlar düşer. |
+| `AUTH_MODE` | `username` veya `email` |
+| `SMTP_*` | E-posta ile giriş kodu (`AUTH_MODE=email` için) |
+| `EVREN_BASE_URL` / `EVREN_TOKEN` | İsteğe bağlı OpenAI uyumlu LLM router (arka planda soru üretimi) |
+| `POOL_EVREN_WORKER` | `0` olursa arka plan üretimi kapanır, sorular yalnızca `gen/`'den gelir |
+| `ALLOW_EMAILS` / `ALLOW_DOMAINS` | Boş bırakılırsa herkes girebilir |
+| `QUESTION_SECONDS` | Klasik soru süresi (sn) |
+| `ZARTA_WRITE_SECONDS` / `ZARTA_VOTE_SECONDS` | Zortlama yazma ve seçme süreleri (sn) |
+| `ZARTA_PTS_TRUTH` / `ZARTA_PTS_FOOL` / `ZARTA_PTS_MATCH` | Zortlama puanları |
