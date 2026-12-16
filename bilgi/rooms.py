@@ -151,7 +151,7 @@ class RoomManager:
         except asyncio.CancelledError:
             pass
         except Exception:  # noqa
-            pass
+            log.exception("bot cevap hatası")
 
     # --- zarta botları ---
     _BOT_FILLERS = ["Bilmiyorum valla", "Mavi", "Patates", "Kırk iki", "Atmasyon",
@@ -173,8 +173,16 @@ class RoomManager:
             p = room.players.get(uid)
             if not p or p.fake:
                 return
-            cands = list(botpool) + self._BOT_FILLERS
-            random.shuffle(cands)
+            # önce bu soruya özel hazır inandırıcı şıklar; yetmezse diğer cevaplar/dolgu
+            own = []
+            try:
+                own = json.loads((room.z_question or {}).get("fakes") or "[]")
+            except Exception:  # noqa
+                own = []
+            random.shuffle(own)
+            rest = list(botpool) + self._BOT_FILLERS
+            random.shuffle(rest)
+            cands = own + rest
             used = {pool._norm(pp.fake) for pp in room.players.values() if pp.fake}
             for c in cands:
                 cn = pool._norm(c)
@@ -188,7 +196,7 @@ class RoomManager:
             await self.broadcast(room, {"type": "z_progress", "phase": "write",
                 "count": sum(1 for pp in act if pp.fake), "total": len(act)})
         except Exception:  # noqa
-            pass
+            log.exception("bot sahte cevap hatası")
 
     def _schedule_bot_votes(self, room: Room, idx: int, real_oid: int) -> None:
         for p in list(room.players.values()):
@@ -224,7 +232,7 @@ class RoomManager:
             await self.broadcast(room, {"type": "z_progress", "phase": "vote",
                 "count": sum(1 for pp in act if pp.voted >= 0), "total": len(act)})
         except Exception:  # noqa
-            pass
+            log.exception("bot oy hatası")
 
     async def broadcast(self, room: Room, msg: dict) -> None:
         dead = []

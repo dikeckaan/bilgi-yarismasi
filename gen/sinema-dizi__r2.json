@@ -1,0 +1,652 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "'Örümcek Adam'ın kahramanının gerçek kimliği kimdir?",
+  "secenekler": [
+   "Bruce Wayne",
+   "Clark Kent",
+   "Tony Stark",
+   "Peter Parker"
+  ],
+  "dogru": 3,
+  "aciklama": "Örümcek Adam'ın gizli kimliği Peter Parker'dır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'The Simpsons' ne tür bir yapımdır?",
+  "secenekler": [
+   "Belgesel",
+   "Haber programı",
+   "Yarışma programı",
+   "Animasyon dizi"
+  ],
+  "dogru": 3,
+  "aciklama": "The Simpsons uzun soluklu bir animasyon dizisidir.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yüzüklerin Efendisi'nde yüzüğü yok etme görevini üstlenen hobbit kimdir?",
+  "secenekler": [
+   "Frodo",
+   "Aragorn",
+   "Legolas",
+   "Gimli"
+  ],
+  "dogru": 0,
+  "aciklama": "Yüzüğü Mordor'a götüren hobbit Frodo Baggins'tir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Batman' hangi kurgusal şehrin koruyucusudur?",
+  "secenekler": [
+   "Gotham",
+   "Metropolis",
+   "Central City",
+   "Star City"
+  ],
+  "dogru": 0,
+  "aciklama": "Batman, Gotham şehrini korur.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tom ve Jerry' çizgi filmi hangi iki hayvanı konu alır?",
+  "secenekler": [
+   "Köpek ve kedi",
+   "Kedi ve fare",
+   "Fare ve kuş",
+   "Köpek ve tavşan"
+  ],
+  "dogru": 1,
+  "aciklama": "Tom bir kedi, Jerry ise bir faredir.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Shrek' ne tür bir yaratıktır?",
+  "secenekler": [
+   "Ejderha",
+   "Troll",
+   "Dev (ogre)",
+   "Goblin"
+  ],
+  "dogru": 2,
+  "aciklama": "Shrek, bataklıkta yaşayan bir devdir (ogre).",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'The Walking Dead' dizisi hangi yaratıklarla mücadeleyi konu alır?",
+  "secenekler": [
+   "Vampirler",
+   "Zombiler",
+   "Uzaylılar",
+   "Robotlar"
+  ],
+  "dogru": 1,
+  "aciklama": "Dizi, zombi kıyametinde hayatta kalmayı anlatır.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Deadpool' karakteri hangi çizgi roman evrenine aittir?",
+  "secenekler": [
+   "DC",
+   "Marvel",
+   "Star Wars",
+   "Harry Potter"
+  ],
+  "dogru": 1,
+  "aciklama": "Deadpool bir Marvel karakteridir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Mr. Bean' karakteriyle ünlenen komedyen kimdir?",
+  "secenekler": [
+   "Jim Carrey",
+   "Charlie Chaplin",
+   "Rowan Atkinson",
+   "Robin Williams"
+  ],
+  "dogru": 2,
+  "aciklama": "Mr. Bean'i İngiliz komedyen Rowan Atkinson canlandırır.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çocuklar Duymasın' ne tür bir Türk dizisidir?",
+  "secenekler": [
+   "Aile komedisi",
+   "Korku",
+   "Polisiye",
+   "Belgesel"
+  ],
+  "dogru": 0,
+  "aciklama": "Çocuklar Duymasın, sevilen bir aile komedisidir.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'The Mandalorian' dizisi hangi evrende geçer?",
+  "secenekler": [
+   "Star Trek",
+   "Marvel",
+   "Dune",
+   "Star Wars"
+  ],
+  "dogru": 3,
+  "aciklama": "The Mandalorian, Star Wars evreninde geçer.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Harry Potter' kitap serisinin yazarı kimdir?",
+  "secenekler": [
+   "J.K. Rowling",
+   "J.R.R. Tolkien",
+   "Roald Dahl",
+   "C.S. Lewis"
+  ],
+  "dogru": 0,
+  "aciklama": "Harry Potter serisini J.K. Rowling yazmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Wednesday' dizisi hangi ünlü ailenin kızını konu alır?",
+  "secenekler": [
+   "Simpson Ailesi",
+   "Munster Ailesi",
+   "Griffin Ailesi",
+   "Addams Ailesi"
+  ],
+  "dogru": 3,
+  "aciklama": "Dizi, Addams Ailesi'nin kızı Wednesday'i anlatır.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Rocky' filmlerinde Rocky Balboa hangi sporla uğraşır?",
+  "secenekler": [
+   "Güreş",
+   "Karate",
+   "Boks",
+   "Futbol"
+  ],
+  "dogru": 2,
+  "aciklama": "Rocky, efsanevi bir boksörü anlatır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hızlı ve Öfkeli' (Fast & Furious) serisi ağırlıklı olarak neyi konu alır?",
+  "secenekler": [
+   "Uçaklar",
+   "Gemiler",
+   "Arabalar ve yarış",
+   "Atlar"
+  ],
+  "dogru": 2,
+  "aciklama": "Seri, hızlı arabalar ve yarışlar üzerine kuruludur.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Süpermen'in geldiği gezegen hangisidir?",
+  "secenekler": [
+   "Mars",
+   "Vulcan",
+   "Tatooine",
+   "Krypton"
+  ],
+  "dogru": 3,
+  "aciklama": "Süpermen, Krypton gezegeninden gelmiştir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sünger Bob' (SpongeBob) nerede yaşar?",
+  "secenekler": [
+   "Ormanda",
+   "Uzayda",
+   "Çölde",
+   "Denizin dibinde"
+  ],
+  "dogru": 3,
+  "aciklama": "Sünger Bob, deniz dibindeki Bikini Kasabası'nda yaşar.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Diriliş Ertuğrul' ne tür bir Türk dizisidir?",
+  "secenekler": [
+   "Bilim kurgu",
+   "Komedi",
+   "Tarihi dizi",
+   "Yarışma"
+  ],
+  "dogru": 2,
+  "aciklama": "Diriliş Ertuğrul, tarihi bir dönem dizisidir.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Jumanji' filminde kahramanlar nerede mahsur kalır?",
+  "secenekler": [
+   "Bir uzay gemisinde",
+   "Issız bir adada",
+   "Bir oyunun içinde",
+   "Bir mağarada"
+  ],
+  "dogru": 2,
+  "aciklama": "Kahramanlar sihirli bir oyunun dünyasına çekilir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kung Fu Panda' filminin kahramanı Po hangi hayvandır?",
+  "secenekler": [
+   "Kaplan",
+   "Maymun",
+   "Turna",
+   "Panda"
+  ],
+  "dogru": 3,
+  "aciklama": "Baş kahraman Po, kung fu öğrenen bir pandadır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Fight Club' (Dövüş Kulübü) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "David Lynch",
+   "David Fincher",
+   "Darren Aronofsky",
+   "Paul Thomas Anderson"
+  ],
+  "dogru": 1,
+  "aciklama": "Dövüş Kulübü'nü David Fincher yönetmiştir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Babam ve Oğlum' filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Çağan Irmak",
+   "Yılmaz Erdoğan",
+   "Ferzan Özpetek",
+   "Reha Erdem"
+  ],
+  "dogru": 0,
+  "aciklama": "Babam ve Oğlum'u Çağan Irmak yönetmiştir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Terminator' filminin yönetmeni kimdir?",
+  "secenekler": [
+   "James Cameron",
+   "Ridley Scott",
+   "Paul Verhoeven",
+   "John McTiernan"
+  ],
+  "dogru": 0,
+  "aciklama": "Terminator'ün yönetmeni James Cameron'dır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Peaky Blinders' dizisi hangi ülkede geçer?",
+  "secenekler": [
+   "İrlanda",
+   "İngiltere",
+   "ABD",
+   "İskoçya"
+  ],
+  "dogru": 1,
+  "aciklama": "Dizi, 1900'lerin başında İngiltere Birmingham'da geçer.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Léon: The Professional' filminde küçük kız Mathilda'yı kim oynamıştır?",
+  "secenekler": [
+   "Natalie Portman",
+   "Scarlett Johansson",
+   "Kirsten Dunst",
+   "Dakota Fanning"
+  ],
+  "dogru": 0,
+  "aciklama": "Mathilda rolünü genç Natalie Portman üstlenmiştir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Masumiyet' ve 'Kader' filmleriyle tanınan Türk yönetmen kimdir?",
+  "secenekler": [
+   "Zeki Demirkubuz",
+   "Nuri Bilge Ceylan",
+   "Reha Erdem",
+   "Semih Kaplanoğlu"
+  ],
+  "dogru": 0,
+  "aciklama": "Her iki film de Zeki Demirkubuz'a aittir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Truman Show' filminde başrolü kim oynamıştır?",
+  "secenekler": [
+   "Robin Williams",
+   "Jim Carrey",
+   "Adam Sandler",
+   "Ben Stiller"
+  ],
+  "dogru": 1,
+  "aciklama": "Truman rolünü Jim Carrey canlandırmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Money Heist' olarak bilinen İspanyol dizisinin orijinal adı nedir?",
+  "secenekler": [
+   "Narcos",
+   "La Casa de Papel",
+   "Elite",
+   "Vis a Vis"
+  ],
+  "dogru": 1,
+  "aciklama": "Dizinin orijinal İspanyolca adı La Casa de Papel'dir.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'G.O.R.A.' ve 'Pek Yakında' filmlerinin başrol oyuncusu ve yönetmeni kimdir?",
+  "secenekler": [
+   "Yılmaz Erdoğan",
+   "Şahan Gökbakar",
+   "Ata Demirer",
+   "Cem Yılmaz"
+  ],
+  "dogru": 3,
+  "aciklama": "Her iki film de Cem Yılmaz'a aittir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'No Country for Old Men' ve 'Fargo' filmlerini yöneten kardeşler kimlerdir?",
+  "secenekler": [
+   "Coen Kardeşler",
+   "Wachowski Kardeşler",
+   "Russo Kardeşler",
+   "Safdie Kardeşler"
+  ],
+  "dogru": 0,
+  "aciklama": "Her iki film de Coen Kardeşler imzalıdır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Whiplash' filmi hangi çalgıyı çalan hırslı bir öğrenciyi konu alır?",
+  "secenekler": [
+   "Davul (caz bateristi)",
+   "Keman",
+   "Piyano",
+   "Gitar"
+  ],
+  "dogru": 0,
+  "aciklama": "Film, hırslı bir caz davulcusu öğrenciyi anlatır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Zaman yolculuğunu konu alan 'Dark' dizisi hangi ülkenin yapımıdır?",
+  "secenekler": [
+   "Danimarka",
+   "Hollanda",
+   "Avusturya",
+   "Almanya"
+  ],
+  "dogru": 3,
+  "aciklama": "Dark bir Alman Netflix yapımıdır.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aşk-ı Memnu' hangi yazarın romanından uyarlanmıştır?",
+  "secenekler": [
+   "Reşat Nuri Güntekin",
+   "Halit Ziya Uşaklıgil",
+   "Yakup Kadri Karaosmanoğlu",
+   "Peyami Safa"
+  ],
+  "dogru": 1,
+  "aciklama": "Dizi, Halit Ziya Uşaklıgil'in romanından uyarlanmıştır.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Simetrik ve renkli görsel tarzıyla tanınan 'The Grand Budapest Hotel' yönetmeni kimdir?",
+  "secenekler": [
+   "Wes Anderson",
+   "Tim Burton",
+   "Terry Gilliam",
+   "Spike Jonze"
+  ],
+  "dogru": 0,
+  "aciklama": "Filmi, kendine has estetiğiyle ünlü Wes Anderson yönetti.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Joker' (2019) filminde Arthur Fleck'i canlandırıp Oscar kazanan oyuncu kimdir?",
+  "secenekler": [
+   "Jared Leto",
+   "Jake Gyllenhaal",
+   "Joaquin Phoenix",
+   "Christian Bale"
+  ],
+  "dogru": 2,
+  "aciklama": "Joaquin Phoenix bu rolüyle Oscar kazanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Vikings' dizisinin merkezindeki efsanevi Viking kimdir?",
+  "secenekler": [
+   "Rollo",
+   "Ragnar Lothbrok",
+   "Björn",
+   "Floki"
+  ],
+  "dogru": 1,
+  "aciklama": "Dizinin ana karakteri Ragnar Lothbrok'tur.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Issız Adam' filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Ömer Faruk Sorak",
+   "Mahsun Kırmızıgül",
+   "Yüksel Aksu",
+   "Çağan Irmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Issız Adam'ı Çağan Irmak yönetmiştir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Back to the Future' (Geleceğe Dönüş) filminde zaman yolculuğu yapılan araç nedir?",
+  "secenekler": [
+   "Bir tren",
+   "Bir telefon kulübesi",
+   "DeLorean otomobili",
+   "Bir uçak"
+  ],
+  "dogru": 2,
+  "aciklama": "Zaman makinesi, DeLorean marka bir otomobildir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Chernobyl' mini dizisi hangi tarihi olayı konu alır?",
+  "secenekler": [
+   "Bir deprem",
+   "Nükleer santral kazası",
+   "Bir savaş",
+   "Bir salgın"
+  ],
+  "dogru": 1,
+  "aciklama": "Dizi, 1986'daki Çernobil nükleer kazasını anlatır.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Fifth Element' ve 'Lucy' filmlerinin Fransız yönetmeni kimdir?",
+  "secenekler": [
+   "Jean-Pierre Jeunet",
+   "Luc Besson",
+   "François Ozon",
+   "Michel Gondry"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu filmlerin yönetmeni Luc Besson'dır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'8½' ve 'La Dolce Vita' filmleriyle tanınan İtalyan yönetmen kimdir?",
+  "secenekler": [
+   "Vittorio De Sica",
+   "Michelangelo Antonioni",
+   "Luchino Visconti",
+   "Federico Fellini"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu klasikler Federico Fellini'ye aittir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk sinemasının ilk renkli filmi olarak anılan yapım hangisidir?",
+  "secenekler": [
+   "Vurun Kahpeye",
+   "Halıcı Kız",
+   "Susuz Yaz",
+   "Kanun Namına"
+  ],
+  "dogru": 1,
+  "aciklama": "1953 yapımı Halıcı Kız, ilk renkli Türk filmi kabul edilir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Susuz Yaz' filmiyle 1964'te Berlin'de Altın Ayı kazanan yönetmen kimdir?",
+  "secenekler": [
+   "Lütfi Akad",
+   "Atıf Yılmaz",
+   "Metin Erksan",
+   "Halit Refiğ"
+  ],
+  "dogru": 2,
+  "aciklama": "Metin Erksan, Susuz Yaz ile Altın Ayı'yı kazandı.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Alfred Hitchcock'un kuşların insanlara saldırısını konu alan ünlü filmi hangisidir?",
+  "secenekler": [
+   "Psycho",
+   "Vertigo",
+   "Rear Window",
+   "The Birds (Kuşlar)"
+  ],
+  "dogru": 3,
+  "aciklama": "Hitchcock'un bu gerilim filmi 'The Birds'tür.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'The Hurt Locker' ile En İyi Yönetmen Oscar'ını kazanan ilk kadın kimdir?",
+  "secenekler": [
+   "Kathryn Bigelow",
+   "Sofia Coppola",
+   "Jane Campion",
+   "Greta Gerwig"
+  ],
+  "dogru": 0,
+  "aciklama": "Kathryn Bigelow bu ödülü kazanan ilk kadın oldu.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Akira Kurosawa'nın yedi savaşçının bir köyü savunmasını anlatan klasiği hangisidir?",
+  "secenekler": [
+   "Rashomon",
+   "Ran",
+   "Yedi Samuray",
+   "Yojimbo"
+  ],
+  "dogru": 2,
+  "aciklama": "Film 'Yedi Samuray' (Shichinin no Samurai) olarak bilinir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sürreal tarzıyla tanınan 'Twin Peaks' dizisinin yaratıcısı kimdir?",
+  "secenekler": [
+   "David Chase",
+   "David Lynch",
+   "David Simon",
+   "Vince Gilligan"
+  ],
+  "dogru": 1,
+  "aciklama": "Twin Peaks'i David Lynch yaratmıştır.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk sinemasında gerçekçiliğiyle dönüm noktası sayılan 1970 yapımı 'Umut' filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Lütfi Akad",
+   "Metin Erksan",
+   "Yılmaz Güney",
+   "Şerif Gören"
+  ],
+  "dogru": 2,
+  "aciklama": "Umut, Yılmaz Güney'in çığır açan filmidir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mafya draması 'The Sopranos' dizisinin yaratıcısı kimdir?",
+  "secenekler": [
+   "David Chase",
+   "David Simon",
+   "Matthew Weiner",
+   "Alan Ball"
+  ],
+  "dogru": 0,
+  "aciklama": "The Sopranos'u David Chase yaratmıştır.",
+  "konu": "Diziler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Charlie Chaplin'in diktatörlüğü hicveden 1940 yapımı ilk tam sesli filmi hangisidir?",
+  "secenekler": [
+   "Modern Times",
+   "City Lights",
+   "The Great Dictator (Büyük Diktatör)",
+   "The Kid"
+  ],
+  "dogru": 2,
+  "aciklama": "Chaplin'in ilk tam sesli filmi Büyük Diktatör'dür.",
+  "konu": "Dünya sineması"
+ }
+]

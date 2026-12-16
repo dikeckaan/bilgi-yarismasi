@@ -1,0 +1,402 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde Zeus'un eşi, evlilik ve tanrıçaların kraliçesi kimdir?",
+    "secenekler": ["Hera", "Demeter", "Hestia", "Afrodit"],
+    "dogru": 0,
+    "aciklama": "Hera, Zeus'un eşi ve evliliğin tanrıçasıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde demircilik, zanaat ve ateş tanrısı kimdir?",
+    "secenekler": ["Apollon", "Hephaistos", "Hermes", "Ares"],
+    "dogru": 1,
+    "aciklama": "Hephaistos, tanrıların silahlarını döven demirci tanrıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde zafer tanrıçası, adı ünlü bir spor markasına da ilham veren kimdir?",
+    "secenekler": ["İris", "Hebe", "Nike", "Tyche"],
+    "dogru": 2,
+    "aciklama": "Nike, zaferin tanrıçasıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde aşk oklarıyla bilinen, Afrodit'in oğlu kanatlı aşk tanrısı kimdir?",
+    "secenekler": ["Pan", "Hymenaios", "Himeros", "Eros"],
+    "dogru": 3,
+    "aciklama": "Eros, aşkı başlatan oklarıyla bilinen aşk tanrısıdır (Roma'da Cupido).",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Roma mitolojisinde denizlerin tanrısı, Yunan Poseidon'un karşılığı kimdir?",
+    "secenekler": ["Neptün", "Plüton", "Vulkan", "Merkür"],
+    "dogru": 0,
+    "aciklama": "Neptün, Poseidon'un Roma mitolojisindeki karşılığıdır.",
+    "konu": "Roma mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Roma mitolojisinde bilgelik tanrıçası, Yunan Athena'nın karşılığı kimdir?",
+    "secenekler": ["Juno", "Minerva", "Diana", "Vesta"],
+    "dogru": 1,
+    "aciklama": "Minerva, Athena'nın Roma mitolojisindeki karşılığıdır.",
+    "konu": "Roma mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İskandinav mitolojisinde aşk ve güzellik tanrıçası kimdir?",
+    "secenekler": ["Frigg", "Sif", "Freya", "Idun"],
+    "dogru": 2,
+    "aciklama": "Freya, İskandinav mitolojisinde aşk ve güzellik tanrıçasıdır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İskandinav mitolojisinde Odin'in bindiği sekiz bacaklı atın adı nedir?",
+    "secenekler": ["Fenrir", "Jörmungandr", "Grani", "Sleipnir"],
+    "dogru": 3,
+    "aciklama": "Sleipnir, Odin'in sekiz bacaklı atıdır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Mısır mitolojisinde kedi başıyla tasvir edilen ev, koruma ve bereket tanrıçası kimdir?",
+    "secenekler": ["Bastet", "Sekhmet", "Hathor", "Nut"],
+    "dogru": 0,
+    "aciklama": "Bastet, kedi biçimiyle anılan koruyucu tanrıçadır.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Mısır mitolojisinde yazının ve bilgeliğin, ibis kuşu başıyla gösterilen tanrısı kimdir?",
+    "secenekler": ["Horus", "Thoth", "Ptah", "Set"],
+    "dogru": 1,
+    "aciklama": "Thoth, yazının ve bilgeliğin tanrısıdır.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde ölüleri yeraltı ırmağından karşıya geçiren kayıkçı kimdir?",
+    "secenekler": ["Hades", "Hermes", "Kharon", "Thanatos"],
+    "dogru": 2,
+    "aciklama": "Kharon, ölüleri Styx/Akheron ırmağından geçiren kayıkçıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde kutusunu açınca kötülüklerin dünyaya yayıldığı anlatılan kadın kimdir?",
+    "secenekler": ["Helena", "Europa", "Kassandra", "Pandora"],
+    "dogru": 3,
+    "aciklama": "Pandora'nın kutusu açılınca dünyaya kötülükler yayılmış, geriye umut kalmıştır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde çobanların ve doğanın yarı keçi tanrısı kimdir?",
+    "secenekler": ["Pan", "Triton", "Hermes", "Dionysos"],
+    "dogru": 0,
+    "aciklama": "Pan, keçi bacaklı kır ve çoban tanrısıdır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Hinduizmde kutsal kabul edilen ve arınmayla ilişkilendirilen ünlü nehir hangisidir?",
+    "secenekler": ["Nil", "Ganj", "Fırat", "Tuna"],
+    "dogru": 1,
+    "aciklama": "Ganj Nehri, Hinduizmde kutsal kabul edilir.",
+    "konu": "Din kültürü"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Roma mitolojisinde av ve Ay tanrıçası, Yunan Artemis'in karşılığı kimdir?",
+    "secenekler": ["Juno", "Minerva", "Diana", "Ceres"],
+    "dogru": 2,
+    "aciklama": "Diana, Artemis'in Roma mitolojisindeki karşılığıdır.",
+    "konu": "Roma mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde kendi yansımasına âşık olup eriyip giden güzel genç kimdir?",
+    "secenekler": ["Adonis", "Hyakinthos", "Ganymedes", "Narkissos"],
+    "dogru": 3,
+    "aciklama": "Narkissos, suya yansıyan görüntüsüne âşık olmuş; 'narsizm' sözcüğü ona dayanır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Mezopotamya mitolojisinde aşk ve savaş tanrıçası (Sümer'de Inanna) kimdir?",
+    "secenekler": ["İştar", "Ninhursag", "Gula", "Ereşkigal"],
+    "dogru": 0,
+    "aciklama": "İştar (Sümer'de Inanna), aşk ve savaş tanrıçasıdır.",
+    "konu": "Mezopotamya mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İskandinav mitolojisinde Loki'nin çocuğu olan devasa kurdun adı nedir?",
+    "secenekler": ["Sleipnir", "Fenrir", "Nidhogg", "Garm"],
+    "dogru": 1,
+    "aciklama": "Fenrir, Loki'nin oğlu olan ve Ragnarök'te önemli rol oynayan devasa kurttur.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Birçok kültürde barışın simgesi kabul edilen, gagasında zeytin dalı taşıyan kuş hangisidir?",
+    "secenekler": ["Kartal", "Karga", "Güvercin", "Baykuş"],
+    "dogru": 2,
+    "aciklama": "Zeytin dalı taşıyan güvercin, yaygın bir barış simgesidir.",
+    "konu": "Din kültürü"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yunan mitolojisinde tanrıların içtiği, ölümsüzlük verdiğine inanılan içeceğe ne ad verilir?",
+    "secenekler": ["Ambrosia", "Kykeon", "Hidromel", "Nektar"],
+    "dogru": 3,
+    "aciklama": "Nektar tanrıların içeceği, ambrosia ise yiyeceği olarak anlatılır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde Truva Savaşı'nın başlamasına yol açan, güzelliğiyle ünlü kadın kimdir?",
+    "secenekler": ["Helena", "Kassandra", "Andromakhe", "Penelope"],
+    "dogru": 0,
+    "aciklama": "Truva'lı Paris'in kaçırdığı Helena, savaşın başlıca sebebi olarak anlatılır.",
+    "konu": "Truva efsanesi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Truva Savaşı'nda şehre gizlice asker sokmak için kullanılan ünlü hile nedir?",
+    "secenekler": ["Gordion düğümü", "Truva Atı", "Altın Post", "Pandora kutusu"],
+    "dogru": 1,
+    "aciklama": "Tahtadan devasa bir at içine saklanan askerler Truva'yı içeriden ele geçirdi.",
+    "konu": "Truva efsanesi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "On yıl süren dönüş yolculuğu 'Odysseia' destanına konu olan Yunan kahramanı kimdir?",
+    "secenekler": ["Akhilleus", "Agamemnon", "Odysseus", "Menelaos"],
+    "dogru": 2,
+    "aciklama": "Odysseus'un evine dönüş macerası Odysseia destanında anlatılır.",
+    "konu": "Kahramanlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde yeraltına inip karısı Eurydike'yi geri getirmeye çalışan müzisyen kimdir?",
+    "secenekler": ["Apollon", "Amphion", "Linos", "Orpheus"],
+    "dogru": 3,
+    "aciklama": "Orpheus, lir çalışıyla ünlü, karısını yeraltından çıkarmaya çalışan ozandır.",
+    "konu": "Kahramanlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde dokunduğu her şeyi altına çeviren kral kimdir?",
+    "secenekler": ["Midas", "Kroisos", "Tantalos", "Sisyphos"],
+    "dogru": 0,
+    "aciklama": "Kral Midas'ın dokunduğu her şeyin altına dönüşmesi, dileklerin tehlikesini anlatır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde bir kayayı tepeye çıkarıp sürekli yuvarlanmasıyla sonsuza dek cezalandırılan kral kimdir?",
+    "secenekler": ["Tantalos", "Sisyphos", "İksion", "Prometheus"],
+    "dogru": 1,
+    "aciklama": "Sisyphos'un bitmeyen kaya çilesi, boşuna çaba için simge olmuştur.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde sanat ve bilimlere ilham veren dokuz tanrıçaya ne ad verilir?",
+    "secenekler": ["Kharitler", "Horalar", "Musalar (Müz'ler)", "Nereidler"],
+    "dogru": 2,
+    "aciklama": "Dokuz Musa, farklı sanat ve bilim dallarına ilham veren tanrıçalardır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mısır mitolojisinde Osiris'in eşi, büyü ve annelik tanrıçası kimdir?",
+    "secenekler": ["Bastet", "Nut", "Hathor", "İsis"],
+    "dogru": 3,
+    "aciklama": "İsis, Osiris'in eşi ve güçlü büyü tanrıçası olarak bilinir.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde tek gözlü dev yaratıklara (örneğin Polyphemos) ne ad verilir?",
+    "secenekler": ["Kyklop (Tepegöz)", "Gigant", "Titan", "Hekatonkheir"],
+    "dogru": 0,
+    "aciklama": "Kykloplar, alınlarında tek göz bulunan dev yaratıklardır.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde bilmecesini çözemeyenleri yok eden, kadın başlı aslan gövdeli yaratık kimdir?",
+    "secenekler": ["Harpi", "Sfenks", "Lamia", "Empusa"],
+    "dogru": 1,
+    "aciklama": "Sfenks, yolcuların önüne bilmece çıkaran yaratıktır.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan tragedyasında Sfenks'in bilmecesini çözen, farkında olmadan kendi kaderini yaşayan kral kimdir?",
+    "secenekler": ["Agamemnon", "Kreon", "Oidipus", "Laios"],
+    "dogru": 2,
+    "aciklama": "Oidipus, Sfenks'in bilmecesini çözmesiyle ünlü trajik kraldır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Roma mitolojisinde biri geçmişe biri geleceğe bakan, kapıların ve başlangıçların iki yüzlü tanrısı kimdir?",
+    "secenekler": ["Saturnus", "Merkür", "Vulkan", "Janus"],
+    "dogru": 3,
+    "aciklama": "Janus iki yüzlüdür; Ocak ayı (January) adını ondan alır.",
+    "konu": "Roma mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İskandinav mitolojisinde ışık ve iyilik tanrısı olup ölümü Ragnarök'ü başlatan, Odin'in oğlu kimdir?",
+    "secenekler": ["Baldr", "Tyr", "Heimdall", "Vidar"],
+    "dogru": 0,
+    "aciklama": "Baldr'ın ölümü, kıyamet savaşı Ragnarök'ün habercisi sayılır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Budizmin kurucusu kabul edilen, 'aydınlanmış' anlamına gelen kişi kimdir?",
+    "secenekler": ["Konfüçyüs", "Buda (Siddhartha Gautama)", "Lao Tzu", "Mahavira"],
+    "dogru": 1,
+    "aciklama": "'Buda' aydınlanmış anlamına gelir; öğretisi Budizmin temelini oluşturur.",
+    "konu": "Din kültürü"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mezopotamya mitolojisinde kaos ve tuzlu suyu temsil eden, ejderha benzeri ilksel tanrıça kimdir?",
+    "secenekler": ["İnanna", "Ninlil", "Tiamat", "Gula"],
+    "dogru": 2,
+    "aciklama": "Tiamat, yaratılış öncesi kaosu temsil eden ilksel tanrıçadır.",
+    "konu": "Mezopotamya mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mezopotamya (Sümer) mitolojisinde su, bilgelik ve yaratılış tanrısı kimdir?",
+    "secenekler": ["Enlil", "Anu", "Utu", "Enki (Ea)"],
+    "dogru": 3,
+    "aciklama": "Enki (Akad'da Ea), tatlı su ve bilgeliğin tanrısıdır.",
+    "konu": "Mezopotamya mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Mısır mitolojisinde timsah başıyla gösterilen, Nil'in gücüyle ilişkilendirilen tanrı kimdir?",
+    "secenekler": ["Sobek", "Anubis", "Horus", "Thoth"],
+    "dogru": 0,
+    "aciklama": "Sobek, timsah biçimiyle anılan Nil ve güç tanrısıdır.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Yunan mitolojisinde yeraltına inip Hades'in eşi olan, mevsimlerle ilişkilendirilen tanrıça kimdir?",
+    "secenekler": ["Hekate", "Persephone", "Hebe", "Leto"],
+    "dogru": 1,
+    "aciklama": "Persephone'nin yeraltında geçirdiği aylar mevsimlerin oluşumuyla anlatılır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Roma mitolojisinde şarap ve coşku tanrısı, Yunan Dionysos'un karşılığı kimdir?",
+    "secenekler": ["Faunus", "Silvanus", "Bacchus", "Merkür"],
+    "dogru": 2,
+    "aciklama": "Bacchus, Dionysos'un Roma mitolojisindeki karşılığıdır.",
+    "konu": "Roma mitolojisi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İskandinav mitolojisinde savaşta ölenleri Valhalla'ya taşıyan kadın figürlere ne ad verilir?",
+    "secenekler": ["Norn", "Dis", "Fylgja", "Valkyrie (Valkür)"],
+    "dogru": 3,
+    "aciklama": "Valkürler, seçtikleri savaşçıları Odin'in salonu Valhalla'ya götürür.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde evrenin başındaki boşluktan sonra ortaya çıkan 'Toprak Ana' ilksel tanrıça kimdir?",
+    "secenekler": ["Gaia", "Rhea", "Nyx", "Themis"],
+    "dogru": 0,
+    "aciklama": "Gaia, yeryüzünü temsil eden ilksel ana tanrıçadır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde tanrılara meydan okuyan, çok başlı en korkunç canavar kimdir?",
+    "secenekler": ["Ladon", "Typhon", "Argus", "Geryon"],
+    "dogru": 1,
+    "aciklama": "Typhon, Zeus'un bile zor alt ettiği devasa canavardır.",
+    "konu": "Yaratıklar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde gecenin ilksel tanrıçası kimdir?",
+    "secenekler": ["Eos", "Selene", "Nyx", "Hemera"],
+    "dogru": 2,
+    "aciklama": "Nyx, geceyi temsil eden güçlü ilksel tanrıçadır.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde uyku tanrısı kimdir?",
+    "secenekler": ["Thanatos", "Morpheus", "Phobetor", "Hypnos"],
+    "dogru": 3,
+    "aciklama": "Hypnos uykunun tanrısıdır; oğlu Morpheus rüyalarla ilişkilendirilir.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Mısır mitolojisinde güneş tanrısı Ra'ya her gece saldırdığına inanılan kaos yılanı kimdir?",
+    "secenekler": ["Apophis (Apep)", "Sobek", "Wadjet", "Renenutet"],
+    "dogru": 0,
+    "aciklama": "Apophis, Ra'nın gece yolculuğunda savaştığı kaos yılanıdır.",
+    "konu": "Mısır mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İskandinav mitolojisinde Odin'in, hedefini asla şaşmayan mızrağının adı nedir?",
+    "secenekler": ["Mjölnir", "Gungnir", "Gram", "Tyrfing"],
+    "dogru": 1,
+    "aciklama": "Gungnir, Odin'in sihirli mızrağıdır.",
+    "konu": "İskandinav mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Mezopotamya mitolojisinde yeraltı dünyasının kraliçesi, İştar'ın kız kardeşi kimdir?",
+    "secenekler": ["İnanna", "Ninhursag", "Ereşkigal", "Gula"],
+    "dogru": 2,
+    "aciklama": "Ereşkigal, ölüler diyarının kraliçesidir.",
+    "konu": "Mezopotamya mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde dünyanın batısında altın elmaları koruyan bahçeye ne ad verilir?",
+    "secenekler": ["Elysium", "Arkadya", "Olimpos", "Hesperidler Bahçesi"],
+    "dogru": 3,
+    "aciklama": "Hesperidler Bahçesi'ndeki altın elmalar Herakles'in görevlerinden birine konu olur.",
+    "konu": "Yunan mitolojisi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Yunan mitolojisinde uyarıları asla inanılmayan, geleceği gören Truvalı prenses kimdir?",
+    "secenekler": ["Kassandra", "Hekabe", "Polyksena", "Kreusa"],
+    "dogru": 0,
+    "aciklama": "Kassandra'nın kehanetleri doğruydu ama kimse ona inanmazdı.",
+    "konu": "Truva efsanesi"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Mısır mitolojisinde çoğu kez koç ya da gizli güneşle anılan, Teb kentinin baş tanrısı kimdir?",
+    "secenekler": ["Ptah", "Amun (Amon)", "Khnum", "Montu"],
+    "dogru": 1,
+    "aciklama": "Amun, zamanla Ra ile birleşerek Amun-Ra olarak Teb'in baş tanrısı oldu.",
+    "konu": "Mısır mitolojisi"
+  }
+]

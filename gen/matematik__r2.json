@@ -1,0 +1,402 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Bir haftada kaç gün vardır?",
+    "secenekler": ["7", "5", "10", "12"],
+    "dogru": 0,
+    "aciklama": "Bir hafta 7 günden oluşur.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir yılda kaç ay vardır?",
+    "secenekler": ["10", "12", "6", "24"],
+    "dogru": 1,
+    "aciklama": "Bir yıl 12 aydan oluşur.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir destede kaç adet bulunur?",
+    "secenekler": ["5", "12", "10", "20"],
+    "dogru": 2,
+    "aciklama": "Bir deste 10 adet demektir.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "9 x 9 işleminin sonucu kaçtır?",
+    "secenekler": ["72", "90", "99", "81"],
+    "dogru": 3,
+    "aciklama": "9 çarpı 9, 81 eder.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir küpün kaç köşesi vardır?",
+    "secenekler": ["8", "6", "12", "4"],
+    "dogru": 0,
+    "aciklama": "Bir küpün 8 köşesi vardır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Top şeklindeki geometrik cisme ne denir?",
+    "secenekler": ["Küp", "Küre", "Koni", "Silindir"],
+    "dogru": 1,
+    "aciklama": "Top şeklindeki cisme küre denir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "En küçük iki basamaklı doğal sayı hangisidir?",
+    "secenekler": ["1", "100", "10", "99"],
+    "dogru": 2,
+    "aciklama": "İki basamaklı en küçük sayı 10'dur.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "En büyük iki basamaklı doğal sayı hangisidir?",
+    "secenekler": ["10", "100", "90", "99"],
+    "dogru": 3,
+    "aciklama": "İki basamaklı en büyük sayı 99'dur.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "6 x 7 işleminin sonucu kaçtır?",
+    "secenekler": ["42", "36", "48", "49"],
+    "dogru": 0,
+    "aciklama": "6 çarpı 7, 42 eder.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir bütünün çeyreği kesir olarak nasıl gösterilir?",
+    "secenekler": ["1/2", "1/4", "1/3", "3/4"],
+    "dogru": 1,
+    "aciklama": "Çeyrek, bir bütünün dörtte biridir ve 1/4 ile gösterilir.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir saat kaç saniyeden oluşur?",
+    "secenekler": ["60", "600", "3600", "360"],
+    "dogru": 2,
+    "aciklama": "Bir saat 60 dakika, yani 3600 saniyedir.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Roma rakamlarında 'X' hangi sayıyı gösterir?",
+    "secenekler": ["1", "5", "100", "10"],
+    "dogru": 3,
+    "aciklama": "Roma rakamlarında X, 10 sayısını ifade eder.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Dondurma külahına benzeyen, tabanı daire olan cisim hangisidir?",
+    "secenekler": ["Koni", "Küp", "Küre", "Prizma"],
+    "dogru": 0,
+    "aciklama": "Tabanı daire, tepesi sivri olan cisme koni denir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "12 x 12 işleminin sonucu kaçtır?",
+    "secenekler": ["124", "144", "122", "154"],
+    "dogru": 1,
+    "aciklama": "12 çarpı 12, 144 eder.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir dakika kaç saniyedir?",
+    "secenekler": ["30", "100", "60", "90"],
+    "dogru": 2,
+    "aciklama": "Bir dakika 60 saniyeden oluşur.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir dairenin kaç köşesi vardır?",
+    "secenekler": ["3", "4", "1", "0"],
+    "dogru": 3,
+    "aciklama": "Daire tamamen eğri bir çizgidir; hiç köşesi yoktur.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "'0' (sıfır) sayısı tek mi yoksa çift midir?",
+    "secenekler": ["Çifttir", "Tektir", "İkisi de", "Hiçbiri"],
+    "dogru": 0,
+    "aciklama": "Sıfır 2'ye kalansız bölündüğü için çift sayıdır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yarım elma ile bir yarım elma bir araya gelince kaç elma olur?",
+    "secenekler": ["Yarım", "Bir", "İki", "Çeyrek"],
+    "dogru": 1,
+    "aciklama": "İki yarım bir bütün eder, yani 1 elma olur.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Üç boyutlu, altı kare yüzü olan cisme ne denir?",
+    "secenekler": ["Küre", "Koni", "Küp", "Silindir"],
+    "dogru": 2,
+    "aciklama": "Altı eş kare yüzü olan cisme küp denir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "1000 sayısında kaç tane sıfır vardır?",
+    "secenekler": ["1", "2", "4", "3"],
+    "dogru": 3,
+    "aciklama": "1000 sayısı 1 ile 3 sıfırdan oluşur.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir çeyrek yüzyıl kaç yıldır?",
+    "secenekler": ["25", "50", "100", "10"],
+    "dogru": 0,
+    "aciklama": "Bir yüzyıl 100 yıl olduğundan çeyreği 25 yıldır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Roma rakamlarında 'L' hangi sayıyı gösterir?",
+    "secenekler": ["10", "50", "100", "500"],
+    "dogru": 1,
+    "aciklama": "Roma rakamlarında L, 50 sayısını ifade eder.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İki tek sayının toplamı her zaman nasıl bir sayı olur?",
+    "secenekler": ["Tek", "Asal", "Çift", "Negatif"],
+    "dogru": 2,
+    "aciklama": "İki tek sayının toplamı daima çift sayıdır (örneğin 3 + 5 = 8).",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir karenin kaç tane simetri (simetri ekseni) doğrusu vardır?",
+    "secenekler": ["1", "2", "3", "4"],
+    "dogru": 3,
+    "aciklama": "Karenin 2 köşegen ve 2 orta doğru olmak üzere 4 simetri ekseni vardır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir yüzyıl kaç yıldır?",
+    "secenekler": ["100", "10", "50", "1000"],
+    "dogru": 0,
+    "aciklama": "Bir yüzyıl 100 yıla eşittir.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "8 x 9 işleminin sonucu kaçtır?",
+    "secenekler": ["64", "72", "81", "63"],
+    "dogru": 1,
+    "aciklama": "8 çarpı 9, 72 eder.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir madeni paranın yazı-tura atışında tura gelme olasılığı kaçtır?",
+    "secenekler": ["1/4", "1/3", "1/2", "1"],
+    "dogru": 2,
+    "aciklama": "İki eşit olasılıktan biri olduğu için tura gelme olasılığı 1/2'dir.",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İki kenarı eşit uzunlukta olan üçgene ne denir?",
+    "secenekler": ["Eşkenar", "Çeşitkenar", "Dik", "İkizkenar"],
+    "dogru": 3,
+    "aciklama": "İki kenarı eşit olan üçgene ikizkenar üçgen denir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir milyon sayısının sonunda kaç tane sıfır vardır?",
+    "secenekler": ["6", "3", "9", "4"],
+    "dogru": 0,
+    "aciklama": "Bir milyon (1.000.000) sayısında 6 sıfır vardır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Karşılıklı kenarları paralel olan dörtgene genel olarak ne denir?",
+    "secenekler": ["Üçgen", "Paralelkenar", "Daire", "Koni"],
+    "dogru": 1,
+    "aciklama": "Karşılıklı kenarları paralel olan dörtgene paralelkenar denir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Standart bir zar atıldığında 7 gelme olasılığı nedir?",
+    "secenekler": ["1/6", "1/2", "0 (imkânsız)", "1"],
+    "dogru": 2,
+    "aciklama": "Zarda en büyük sayı 6 olduğu için 7 gelmesi imkânsızdır, olasılığı 0'dır.",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir sayının 0 ile çarpımı her zaman kaçtır?",
+    "secenekler": ["O sayının kendisi", "1", "Sonsuz", "0"],
+    "dogru": 3,
+    "aciklama": "Herhangi bir sayının sıfırla çarpımı daima 0'dır.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Roma rakamlarında 'C' hangi sayıyı gösterir?",
+    "secenekler": ["100", "50", "500", "1000"],
+    "dogru": 0,
+    "aciklama": "Roma rakamlarında C, 100 sayısını ifade eder.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "2, 4, 6, 8 örüntüsünde 8'den sonra gelmesi beklenen sayı kaçtır?",
+    "secenekler": ["9", "10", "11", "12"],
+    "dogru": 1,
+    "aciklama": "Sayılar ikişer arttığı için 8'den sonra 10 gelir.",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir düzine yumurtanın yarısı kaç yumurta eder?",
+    "secenekler": ["3", "12", "6", "9"],
+    "dogru": 2,
+    "aciklama": "Bir düzine 12 olduğundan yarısı 6 yumurtadır.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir eşkenar üçgenin kaç tane simetri ekseni vardır?",
+    "secenekler": ["0", "1", "2", "3"],
+    "dogru": 3,
+    "aciklama": "Eşkenar üçgenin her köşeden geçen 3 simetri ekseni vardır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "10, 20, 30, 40 örüntüsünde sayılar kaçar artmaktadır?",
+    "secenekler": ["10", "5", "20", "15"],
+    "dogru": 0,
+    "aciklama": "Her adımda sayı 10 artmaktadır.",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir odadaki 4 kişi birbirleriyle birer kez tokalaşırsa toplam kaç tokalaşma olur?",
+    "secenekler": ["4", "6", "8", "12"],
+    "dogru": 1,
+    "aciklama": "4 kişiden seçilebilecek ikili sayısı 6 olduğundan 6 tokalaşma olur.",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "3, 6, 9, 12 sayıları hangi sayının katlarıdır?",
+    "secenekler": ["2", "4", "3", "5"],
+    "dogru": 2,
+    "aciklama": "Bu sayıların hepsi 3'ün katıdır.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Tam bir dönüş (bir çember) kaç derecedir?",
+    "secenekler": ["90", "180", "270", "360"],
+    "dogru": 3,
+    "aciklama": "Tam bir dönüş 360 dereceye karşılık gelir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir sayının rakamları toplamı 9'a bölünüyorsa, sayının kendisi için ne söylenir?",
+    "secenekler": ["9'a tam bölünür", "Asaldır", "Tektir", "Negatiftir"],
+    "dogru": 0,
+    "aciklama": "Rakamları toplamı 9'a bölünen her sayı, 9'a tam bölünür.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Fibonacci dizisinde 1, 1, 2, 3, 5, 8'den sonra gelen sayı kaçtır?",
+    "secenekler": ["11", "13", "12", "16"],
+    "dogru": 1,
+    "aciklama": "Her sayı önceki ikisinin toplamıdır: 5 + 8 = 13.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Kenar uzunlukları 3, 4 ve 5 birim olan üçgen hangi tür üçgendir?",
+    "secenekler": ["Eşkenar", "Geniş açılı", "Dik üçgen", "Çember"],
+    "dogru": 2,
+    "aciklama": "3-4-5 kenarları Pisagor bağıntısını sağladığı için bu bir dik üçgendir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "2'nin 3. kuvveti (2³) kaçtır?",
+    "secenekler": ["4", "16", "6", "8"],
+    "dogru": 3,
+    "aciklama": "2³, 2 x 2 x 2 yani 8'dir.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "1'den 5'e kadar olan sayıların çarpımı (5!) kaçtır?",
+    "secenekler": ["120", "100", "60", "25"],
+    "dogru": 0,
+    "aciklama": "5! = 5 x 4 x 3 x 2 x 1 = 120'dir.",
+    "konu": "işlem"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Düzgün bir altıgenin iç açıları toplamı kaç derecedir?",
+    "secenekler": ["540", "720", "900", "360"],
+    "dogru": 1,
+    "aciklama": "Altıgenin iç açıları toplamı (6-2) x 180 = 720 derecedir.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İleri ve geri okunuşu aynı olan (örneğin 121) sayılara ne denir?",
+    "secenekler": ["Asal sayı", "Çift sayı", "Palindrom sayı", "Kare sayı"],
+    "dogru": 2,
+    "aciklama": "Soldan ve sağdan aynı okunan sayılara palindrom sayı denir.",
+    "konu": "sayılar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İçinde 2 kırmızı ve 2 mavi top olan bir torbadan çekilen topun kırmızı olma olasılığı kaçtır?",
+    "secenekler": ["1/4", "1/3", "3/4", "1/2"],
+    "dogru": 3,
+    "aciklama": "4 toptan 2'si kırmızı olduğu için olasılık 2/4, yani 1/2'dir.",
+    "konu": "mantık"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Bir küpün kaç ayrıtı (kenarı) vardır?",
+    "secenekler": ["12", "8", "6", "4"],
+    "dogru": 0,
+    "aciklama": "Bir küpün 12 ayrıtı vardır.",
+    "konu": "geometri"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Mutlak değer işlemi bir sayının neyini verir?",
+    "secenekler": ["İşaretini", "Sıfıra olan uzaklığını", "Karesini", "Tersini"],
+    "dogru": 1,
+    "aciklama": "Mutlak değer, bir sayının sıfıra olan uzaklığı olduğundan her zaman pozitiftir.",
+    "konu": "sayılar"
+  }
+]

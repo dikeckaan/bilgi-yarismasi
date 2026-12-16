@@ -1,0 +1,652 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Bir yılda yaklaşık kaç gün vardır?",
+    "secenekler": [
+      "365",
+      "360",
+      "400",
+      "300"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir yıl yaklaşık 365 gündür.",
+    "konu": "zaman"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir elde kaç parmak vardır?",
+    "secenekler": [
+      "4",
+      "5",
+      "6",
+      "10"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir elde beş parmak bulunur.",
+    "konu": "vücut"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Gözümüzle hangi duyuyu algılarız?",
+    "secenekler": [
+      "işitme",
+      "koklama",
+      "görme",
+      "tatma"
+    ],
+    "dogru": 2,
+    "aciklama": "Göz görme duyusunu sağlar.",
+    "konu": "vücut"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Beş duyu organından biri aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "kalp",
+      "mide",
+      "böbrek",
+      "burun"
+    ],
+    "dogru": 3,
+    "aciklama": "Burun, koklama duyusunu sağlayan bir duyu organıdır.",
+    "konu": "vücut"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Suyun katı hâline ne denir?",
+    "secenekler": [
+      "buz",
+      "buhar",
+      "çiy",
+      "sis"
+    ],
+    "dogru": 0,
+    "aciklama": "Su donunca buz olur.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Suyun gaz hâline ne denir?",
+    "secenekler": [
+      "buz",
+      "su buharı",
+      "kar",
+      "dolu"
+    ],
+    "dogru": 1,
+    "aciklama": "Su kaynayınca su buharına dönüşür.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Uzatmasız bir futbol maçı normalde kaç dakikadır?",
+    "secenekler": [
+      "60",
+      "120",
+      "90",
+      "45"
+    ],
+    "dogru": 2,
+    "aciklama": "Normal bir futbol maçı 90 dakikadır.",
+    "konu": "spor"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Klasik bir basketbol topu hangi renktedir?",
+    "secenekler": [
+      "beyaz",
+      "yeşil",
+      "mavi",
+      "turuncu"
+    ],
+    "dogru": 3,
+    "aciklama": "Basketbol topu klasik olarak turuncudur.",
+    "konu": "spor"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Satranç tahtasında toplam kaç kare vardır?",
+    "secenekler": [
+      "64",
+      "36",
+      "100",
+      "81"
+    ],
+    "dogru": 0,
+    "aciklama": "Satranç tahtası 8x8 yani 64 kareden oluşur.",
+    "konu": "oyun"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir haftada hafta sonu kaç gün vardır?",
+    "secenekler": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "dogru": 1,
+    "aciklama": "Cumartesi ve pazar olmak üzere hafta sonu iki gündür.",
+    "konu": "zaman"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türk alfabesinde kaç harf vardır?",
+    "secenekler": [
+      "26",
+      "28",
+      "29",
+      "33"
+    ],
+    "dogru": 2,
+    "aciklama": "Türk alfabesinde 29 harf bulunur.",
+    "konu": "dil"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir yılda kaç mevsim yaşanır?",
+    "secenekler": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir yılda dört mevsim yaşanır.",
+    "konu": "doğa"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Kış mevsiminden hemen sonra hangi mevsim gelir?",
+    "secenekler": [
+      "ilkbahar",
+      "yaz",
+      "sonbahar",
+      "kış"
+    ],
+    "dogru": 0,
+    "aciklama": "Kıştan sonra ilkbahar gelir.",
+    "konu": "doğa"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Saatin yelkovanı bir turunu kaç dakikada tamamlar?",
+    "secenekler": [
+      "30",
+      "60",
+      "24",
+      "12"
+    ],
+    "dogru": 1,
+    "aciklama": "Yelkovan bir saatte, yani 60 dakikada tam tur atar.",
+    "konu": "zaman"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir deste kaç adettir?",
+    "secenekler": [
+      "12",
+      "6",
+      "10",
+      "20"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir deste 10 adettir.",
+    "konu": "matematik"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Trafik ışıklarında 'geç' anlamına gelen renk hangisidir?",
+    "secenekler": [
+      "kırmızı",
+      "sarı",
+      "mavi",
+      "yeşil"
+    ],
+    "dogru": 3,
+    "aciklama": "Yeşil ışık geçebilirsin anlamına gelir.",
+    "konu": "günlük hayat"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Bir üçgenin kaç kenarı vardır?",
+    "secenekler": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "dogru": 0,
+    "aciklama": "Üçgenin üç kenarı vardır.",
+    "konu": "matematik"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Biz hangi gezegende yaşıyoruz?",
+    "secenekler": [
+      "Mars",
+      "Dünya",
+      "Venüs",
+      "Jüpiter"
+    ],
+    "dogru": 1,
+    "aciklama": "İnsanlık Dünya gezegeninde yaşar.",
+    "konu": "uzay"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Deniz seviyesinde buz kaç derecede erir?",
+    "secenekler": [
+      "10",
+      "-10",
+      "0",
+      "100"
+    ],
+    "dogru": 2,
+    "aciklama": "Buz deniz seviyesinde 0 derecede erir.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Güneş sistemindeki en büyük gezegen hangisidir?",
+    "secenekler": [
+      "Satürn",
+      "Dünya",
+      "Neptün",
+      "Jüpiter"
+    ],
+    "dogru": 3,
+    "aciklama": "Jüpiter Güneş sistemindeki en büyük gezegendir.",
+    "konu": "uzay"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Türkiye'nin resmi para birimi nedir?",
+    "secenekler": [
+      "Türk lirası",
+      "euro",
+      "dolar",
+      "dinar"
+    ],
+    "dogru": 0,
+    "aciklama": "Türkiye'nin para birimi Türk lirasıdır.",
+    "konu": "ekonomi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Japonya'nın para birimi nedir?",
+    "secenekler": [
+      "yuan",
+      "yen",
+      "won",
+      "ruble"
+    ],
+    "dogru": 1,
+    "aciklama": "Japonya'nın para birimi yendir.",
+    "konu": "ekonomi"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Türkiye Cumhuriyeti hangi yıl ilan edilmiştir?",
+    "secenekler": [
+      "1920",
+      "1938",
+      "1923",
+      "1919"
+    ],
+    "dogru": 2,
+    "aciklama": "Türkiye Cumhuriyeti 1923'te ilan edilmiştir.",
+    "konu": "tarih"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Türkiye Cumhuriyeti'nin kurucusu kimdir?",
+    "secenekler": [
+      "İsmet İnönü",
+      "Fevzi Çakmak",
+      "Kâzım Karabekir",
+      "Mustafa Kemal Atatürk"
+    ],
+    "dogru": 3,
+    "aciklama": "Türkiye Cumhuriyeti'nin kurucusu Mustafa Kemal Atatürk'tür.",
+    "konu": "tarih"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İstiklal Marşı'nın şairi kimdir?",
+    "secenekler": [
+      "Mehmet Akif Ersoy",
+      "Nâzım Hikmet",
+      "Yahya Kemal",
+      "Tevfik Fikret"
+    ],
+    "dogru": 0,
+    "aciklama": "İstiklal Marşı'nı Mehmet Akif Ersoy yazmıştır.",
+    "konu": "edebiyat"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Nota dizisinde 'do'dan hemen sonra hangi nota gelir?",
+    "secenekler": [
+      "mi",
+      "re",
+      "la",
+      "sol"
+    ],
+    "dogru": 1,
+    "aciklama": "Do-re-mi dizisinde do'dan sonra re gelir.",
+    "konu": "müzik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Temel müzik dizisinde kaç ana nota vardır?",
+    "secenekler": [
+      "5",
+      "8",
+      "7",
+      "12"
+    ],
+    "dogru": 2,
+    "aciklama": "Do-re-mi-fa-sol-la-si olmak üzere yedi ana nota vardır.",
+    "konu": "müzik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Klasik bir piyanonun tuşları hangi iki renktedir?",
+    "secenekler": [
+      "kırmızı ve mavi",
+      "yeşil ve sarı",
+      "gri ve siyah",
+      "siyah ve beyaz"
+    ],
+    "dogru": 3,
+    "aciklama": "Piyano tuşları siyah ve beyazdır.",
+    "konu": "müzik"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Romeo ve Juliet' oyununu yazan kimdir?",
+    "secenekler": [
+      "William Shakespeare",
+      "Charles Dickens",
+      "Victor Hugo",
+      "Lev Tolstoy"
+    ],
+    "dogru": 0,
+    "aciklama": "Romeo ve Juliet'i Shakespeare yazmıştır.",
+    "konu": "edebiyat"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Ünlü 'Çalıkuşu' romanının yazarı kimdir?",
+    "secenekler": [
+      "Halide Edib Adıvar",
+      "Reşat Nuri Güntekin",
+      "Yakup Kadri",
+      "Peyami Safa"
+    ],
+    "dogru": 1,
+    "aciklama": "Çalıkuşu'nu Reşat Nuri Güntekin yazmıştır.",
+    "konu": "edebiyat"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Resimde geleneksel üç ana renk hangileridir?",
+    "secenekler": [
+      "yeşil, mor ve turuncu",
+      "siyah, beyaz ve gri",
+      "kırmızı, sarı ve mavi",
+      "kırmızı, yeşil ve mavi"
+    ],
+    "dogru": 2,
+    "aciklama": "Boyada ana renkler kırmızı, sarı ve mavidir.",
+    "konu": "sanat"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Voleybolda bir takım sahada kaç oyuncuyla oynar?",
+    "secenekler": [
+      "5",
+      "7",
+      "11",
+      "6"
+    ],
+    "dogru": 3,
+    "aciklama": "Voleybolda sahada altı oyuncu bulunur.",
+    "konu": "spor"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Olimpiyat Oyunları kaç yılda bir düzenlenir?",
+    "secenekler": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "dogru": 0,
+    "aciklama": "Olimpiyatlar dört yılda bir yapılır.",
+    "konu": "spor"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir maraton koşusu yaklaşık kaç kilometredir?",
+    "secenekler": [
+      "10",
+      "42",
+      "21",
+      "100"
+    ],
+    "dogru": 1,
+    "aciklama": "Maraton yaklaşık 42 kilometredir.",
+    "konu": "spor"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir asır kaç yıldır?",
+    "secenekler": [
+      "10",
+      "50",
+      "100",
+      "1000"
+    ],
+    "dogru": 2,
+    "aciklama": "Bir asır 100 yıldır.",
+    "konu": "zaman"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir çeyrek saat kaç dakikadır?",
+    "secenekler": [
+      "20",
+      "30",
+      "45",
+      "15"
+    ],
+    "dogru": 3,
+    "aciklama": "Çeyrek saat 15 dakikadır.",
+    "konu": "zaman"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünyaca ünlü 'Harry Potter' serisinin yazarı kimdir?",
+    "secenekler": [
+      "J.K. Rowling",
+      "J.R.R. Tolkien",
+      "Roald Dahl",
+      "C.S. Lewis"
+    ],
+    "dogru": 0,
+    "aciklama": "Harry Potter serisini J.K. Rowling yazmıştır.",
+    "konu": "edebiyat"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "İnsanın geleneksel olarak kaç temel duyusu vardır?",
+    "secenekler": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "dogru": 1,
+    "aciklama": "İnsanın beş temel duyusu kabul edilir.",
+    "konu": "vücut"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Görelilik (izafiyet) teorisiyle anılan bilim insanı kimdir?",
+    "secenekler": [
+      "Isaac Newton",
+      "Galileo",
+      "Albert Einstein",
+      "Nikola Tesla"
+    ],
+    "dogru": 2,
+    "aciklama": "Görelilik teorisi Albert Einstein'a aittir.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bir düzine kaç eder... değil; bir tam gün kaç saattir diye sorulsa cevap kaçtır?",
+    "secenekler": [
+      "12",
+      "36",
+      "48",
+      "24"
+    ],
+    "dogru": 3,
+    "aciklama": "Bir tam gün 24 saattir.",
+    "konu": "zaman"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Ünlü besteci Mozart hangi ülkede doğmuştur?",
+    "secenekler": [
+      "Avusturya",
+      "Almanya",
+      "İtalya",
+      "Fransa"
+    ],
+    "dogru": 0,
+    "aciklama": "Mozart Avusturya'da doğmuştur.",
+    "konu": "müzik"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Ünlü 'Guernica' tablosunu yapan ressam kimdir?",
+    "secenekler": [
+      "Salvador Dali",
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Claude Monet"
+    ],
+    "dogru": 1,
+    "aciklama": "Guernica tablosu Pablo Picasso'ya aittir.",
+    "konu": "sanat"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Nobel ödüllerinin kaynağı olan vasiyetin sahibi kimdir?",
+    "secenekler": [
+      "Albert Einstein",
+      "Marie Curie",
+      "Alfred Nobel",
+      "Thomas Edison"
+    ],
+    "dogru": 2,
+    "aciklama": "Nobel ödülleri, Alfred Nobel'in vasiyetiyle kurulmuştur.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'Tutunamayanlar' romanının yazarı kimdir?",
+    "secenekler": [
+      "Yaşar Kemal",
+      "Orhan Pamuk",
+      "Sait Faik",
+      "Oğuz Atay"
+    ],
+    "dogru": 3,
+    "aciklama": "Tutunamayanlar'ı Oğuz Atay yazmıştır.",
+    "konu": "edebiyat"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Nobel Edebiyat Ödülü kazanan ilk Türk yazar kimdir?",
+    "secenekler": [
+      "Orhan Pamuk",
+      "Yaşar Kemal",
+      "Nâzım Hikmet",
+      "Aziz Nesin"
+    ],
+    "dogru": 0,
+    "aciklama": "Nobel Edebiyat Ödülü'nü ilk kazanan Türk, Orhan Pamuk'tur.",
+    "konu": "edebiyat"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Periyodik tabloda 'O' sembolü hangi elementi gösterir?",
+    "secenekler": [
+      "Altın",
+      "Oksijen",
+      "Gümüş",
+      "Karbon"
+    ],
+    "dogru": 1,
+    "aciklama": "'O' sembolü oksijen elementini gösterir.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Periyodik tabloda 'Fe' sembolü hangi elementi gösterir?",
+    "secenekler": [
+      "Flor",
+      "Fosfor",
+      "Demir",
+      "Kurşun"
+    ],
+    "dogru": 2,
+    "aciklama": "'Fe' sembolü demir elementini gösterir.",
+    "konu": "bilim"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Işığın bir yılda aldığı yola ne denir?",
+    "secenekler": [
+      "parsek",
+      "astronomi birimi",
+      "galaksi",
+      "ışık yılı"
+    ],
+    "dogru": 3,
+    "aciklama": "Işığın bir yılda aldığı mesafeye ışık yılı denir.",
+    "konu": "uzay"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "İnsan vücudundaki en uzun kemik hangisidir?",
+    "secenekler": [
+      "uyluk kemiği",
+      "kaval kemiği",
+      "kol kemiği",
+      "kaburga"
+    ],
+    "dogru": 0,
+    "aciklama": "Vücuttaki en uzun kemik uyluk kemiğidir (femur).",
+    "konu": "vücut"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "'Mona Lisa' tablosu bugün hangi müzede sergilenmektedir?",
+    "secenekler": [
+      "British Museum",
+      "Louvre",
+      "Prado",
+      "Uffizi"
+    ],
+    "dogru": 1,
+    "aciklama": "Mona Lisa, Paris'teki Louvre Müzesi'ndedir.",
+    "konu": "sanat"
+  }
+]

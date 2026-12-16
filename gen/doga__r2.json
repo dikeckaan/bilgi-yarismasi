@@ -1,0 +1,652 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Kanguru yavrusunu nerede taşır?",
+  "secenekler": [
+   "Karnındaki kesede",
+   "Sırtında",
+   "Ağzında",
+   "Kuyruğunda"
+  ],
+  "dogru": 0,
+  "aciklama": "Kanguru keseli bir memelidir ve yavrusunu karın kesesinde taşır.",
+  "konu": "Memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Panda temel olarak hangi bitkiyle beslenir?",
+  "secenekler": [
+   "Muz",
+   "Bambu",
+   "Çimen",
+   "Yosun"
+  ],
+  "dogru": 1,
+  "aciklama": "Dev pandalar beslenmelerinin büyük kısmını bambudan sağlar.",
+  "konu": "Beslenme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi hayvan çok yavaş hareket etmesiyle ünlüdür?",
+  "secenekler": [
+   "Tavşan",
+   "Çita",
+   "Tembel hayvan",
+   "Ceylan"
+  ],
+  "dogru": 2,
+  "aciklama": "Tembel hayvanlar (sloth) son derece yavaş hareket eder.",
+  "konu": "Hayvan gerçekleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deve hörgücünde ne depolar?",
+  "secenekler": [
+   "Su",
+   "Kemik",
+   "Kas",
+   "Yağ"
+  ],
+  "dogru": 3,
+  "aciklama": "Devenin hörgücünde su değil yağ depolanır.",
+  "konu": "Hayvan gerçekleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "En büyük ve uçamayan kuş hangisidir?",
+  "secenekler": [
+   "Devekuşu",
+   "Kartal",
+   "Kuğu",
+   "Flamingo"
+  ],
+  "dogru": 0,
+  "aciklama": "Devekuşu yaşayan en büyük kuştur ve uçamaz.",
+  "konu": "Kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi yumurtlayan bir memelidir?",
+  "secenekler": [
+   "Kedi",
+   "Ornitorenk",
+   "Fare",
+   "Yarasa"
+  ],
+  "dogru": 1,
+  "aciklama": "Ornitorenk, yumurtlayan ender memelilerden biridir.",
+  "konu": "Memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mantar canlılar dünyasında hangi gruba girer?",
+  "secenekler": [
+   "Bitkiler",
+   "Hayvanlar",
+   "Mantarlar (funguslar)",
+   "Bakteriler"
+  ],
+  "dogru": 2,
+  "aciklama": "Mantarlar bitki değildir; kendi alemleri olan funguslardır.",
+  "konu": "Sınıflandırma"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kaktüs suyu vücudunun neresinde depolar?",
+  "secenekler": [
+   "Dikenlerinde",
+   "Çiçeğinde",
+   "Tohumunda",
+   "Gövdesinde"
+  ],
+  "dogru": 3,
+  "aciklama": "Kaktüsler su depolamak için etli gövdelerini kullanır.",
+  "konu": "Bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yunus ve balinalar denizde nasıl nefes alır?",
+  "secenekler": [
+   "Su yüzeyine çıkıp akciğerle",
+   "Solungaçla",
+   "Deriyle",
+   "Nefes almazlar"
+  ],
+  "dogru": 0,
+  "aciklama": "Yunus ve balinalar memeli olduğundan akciğerle nefes alır.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yavruları erkeği taşıyan deniz canlısı hangisidir?",
+  "secenekler": [
+   "Yunus",
+   "Deniz atı",
+   "Köpekbalığı",
+   "Ahtapot"
+  ],
+  "dogru": 1,
+  "aciklama": "Deniz atlarında yavruları erkek birey taşır.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Flamingoların pembe rengi neyden kaynaklanır?",
+  "secenekler": [
+   "Güneşten",
+   "Sudan",
+   "Yedikleri besinlerden",
+   "Tüy boyasından"
+  ],
+  "dogru": 2,
+  "aciklama": "Flamingolar beslendikleri besinlerdeki pigmentlerden pembeleşir.",
+  "konu": "Kuşlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gerçek anlamda uçabilen tek memeli grubu hangisidir?",
+  "secenekler": [
+   "Sincaplar",
+   "Kuşlar",
+   "Böcekler",
+   "Yarasalar"
+  ],
+  "dogru": 3,
+  "aciklama": "Yarasalar kanatlarıyla gerçekten uçabilen tek memelilerdir.",
+  "konu": "Memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yıldırım ile gök gürültüsünden hangisini önce algılarız?",
+  "secenekler": [
+   "Işığı (şimşek)",
+   "Sesi (gürültü)",
+   "İkisini aynı anda",
+   "Hiçbirini"
+  ],
+  "dogru": 0,
+  "aciklama": "Işık sesten çok hızlı gittiği için şimşeği önce görürüz.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kar tanesi genellikle kaç köşeli bir yapıya sahiptir?",
+  "secenekler": [
+   "Dört",
+   "Altı",
+   "Beş",
+   "Sekiz"
+  ],
+  "dogru": 1,
+  "aciklama": "Kar kristalleri altı kollu simetrik yapılar oluşturur.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ağacın yaşını neye bakarak tahmin ederiz?",
+  "secenekler": [
+   "Yapraklarına",
+   "Köklerine",
+   "Gövdesindeki halkalara",
+   "Boyuna"
+  ],
+  "dogru": 2,
+  "aciklama": "Her yıl oluşan halkalar ağacın yaşını gösterir.",
+  "konu": "Bitkiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Arktik bölgede yaşayan beyaz kürklü ayı hangisidir?",
+  "secenekler": [
+   "Boz ayı",
+   "Panda",
+   "Koala",
+   "Kutup ayısı"
+  ],
+  "dogru": 3,
+  "aciklama": "Kutup ayısı Arktik bölgede yaşayan beyaz bir ayıdır.",
+  "konu": "Memeliler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Örümcek ağını neyden üretir?",
+  "secenekler": [
+   "İpek",
+   "Balmumu",
+   "Tükürük",
+   "Pamuk"
+  ],
+  "dogru": 0,
+  "aciklama": "Örümcekler vücutlarında ürettikleri ipekten ağ örer.",
+  "konu": "Eklembacaklılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Koala hangi ağacın yapraklarıyla beslenir?",
+  "secenekler": [
+   "Çam",
+   "Okaliptüs",
+   "Meşe",
+   "Kavak"
+  ],
+  "dogru": 1,
+  "aciklama": "Koalalar neredeyse yalnızca okaliptüs yaprağı yer.",
+  "konu": "Beslenme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Havanın soğumasıyla kışın görülen yağış türü hangisidir?",
+  "secenekler": [
+   "Gökkuşağı",
+   "Çiy",
+   "Kar",
+   "Sis"
+  ],
+  "dogru": 2,
+  "aciklama": "Kar, su buharının donarak yere inmesiyle oluşan kış yağışıdır.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bal arıları besin kaynağını arkadaşlarına nasıl tarif eder?",
+  "secenekler": [
+   "Şarkı söyleyerek",
+   "Renk değiştirerek",
+   "Yuva kurarak",
+   "Dans ederek"
+  ],
+  "dogru": 3,
+  "aciklama": "Arılar 'sallanma dansı' ile yön ve mesafeyi bildirir.",
+  "konu": "Eklembacaklılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "En büyük kertenkele olan Komodo ejderi nerede yaşar?",
+  "secenekler": [
+   "Endonezya",
+   "Avustralya",
+   "Brezilya",
+   "Madagaskar"
+  ],
+  "dogru": 0,
+  "aciklama": "Komodo ejderi Endonezya'nın bazı adalarında yaşayan en büyük kertenkeledir.",
+  "konu": "Sürüngenler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yılanlar kokuyu algılamak için en çok neyi kullanır?",
+  "secenekler": [
+   "Burnunu",
+   "Dilini",
+   "Gözünü",
+   "Kulağını"
+  ],
+  "dogru": 1,
+  "aciklama": "Yılanlar çatal dilleriyle havadaki molekülleri toplayıp koku alır.",
+  "konu": "Sürüngenler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bukalemunun en bilinen özelliği nedir?",
+  "secenekler": [
+   "Uçabilmesi",
+   "Suda yaşaması",
+   "Renk değiştirebilmesi",
+   "Kabuk taşıması"
+  ],
+  "dogru": 2,
+  "aciklama": "Bukalemunlar derilerinin rengini değiştirebilir.",
+  "konu": "Sürüngenler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Köpekbalıklarının iskeleti neyden oluşur?",
+  "secenekler": [
+   "Kemikten",
+   "Kabuktan",
+   "Kıldan",
+   "Kıkırdaktan"
+  ],
+  "dogru": 3,
+  "aciklama": "Köpekbalıklarının iskeleti kemik değil kıkırdaktır.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mercan resiflerini oluşturan mercanlar aslında nedir?",
+  "secenekler": [
+   "Hayvan",
+   "Bitki",
+   "Kaya",
+   "Mantar"
+  ],
+  "dogru": 0,
+  "aciklama": "Mercanlar koloni halinde yaşayan minik deniz hayvanlarıdır.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Somon balıkları üremek için ne yapar?",
+  "secenekler": [
+   "Okyanus dibine iner",
+   "Akıntıya karşı nehir yukarı yüzer",
+   "Karaya çıkar",
+   "Hiç göç etmez"
+  ],
+  "dogru": 1,
+  "aciklama": "Somonlar yumurtlamak için doğdukları tatlı sulara geri yüzer.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kaplumbağanın kabuğu vücudunun neyinin parçasıdır?",
+  "secenekler": [
+   "Derisinden ayrı bir evin",
+   "Kaslarının",
+   "İskeletinin",
+   "Tüylerinin"
+  ],
+  "dogru": 2,
+  "aciklama": "Kaplumbağa kabuğu iskeletle birleşik, canlı bir yapıdır.",
+  "konu": "Sürüngenler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Venüs sinekkapanı bitkisi neyle beslenmesiyle ünlüdür?",
+  "secenekler": [
+   "Sadece suyla",
+   "Taşla",
+   "Diğer bitkilerle",
+   "Böceklerle"
+  ],
+  "dogru": 3,
+  "aciklama": "Venüs sinekkapanı yaprak tuzağıyla böcek yakalayan etçil bir bitkidir.",
+  "konu": "Bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "En hızlı büyüyen, aslında bir ot türü olan bitki hangisidir?",
+  "secenekler": [
+   "Bambu",
+   "Meşe",
+   "Çam",
+   "Gül"
+  ],
+  "dogru": 0,
+  "aciklama": "Bambu, çok hızlı büyüyen dev bir ot (çimen) türüdür.",
+  "konu": "Bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en uzun boylu ağaç türü hangisidir?",
+  "secenekler": [
+   "Meşe",
+   "Sekoya (redwood)",
+   "Kavak",
+   "Palmiye"
+  ],
+  "dogru": 1,
+  "aciklama": "Kaliforniya sekoyaları yüz metreye yaklaşan en uzun ağaçlardır.",
+  "konu": "Bitkiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Deniz anemonuyla ortak yaşayan ünlü balık hangisidir?",
+  "secenekler": [
+   "Köpekbalığı",
+   "Kılıç balığı",
+   "Palyaço balığı",
+   "Yunus"
+  ],
+  "dogru": 2,
+  "aciklama": "Palyaço balığı anemonun içinde korunaklı şekilde yaşar.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Akrepler hangi ışık altında parlar?",
+  "secenekler": [
+   "Kızılötesi",
+   "Normal gün ışığı",
+   "Lazer",
+   "Morötesi (UV)"
+  ],
+  "dogru": 3,
+  "aciklama": "Akreplerin dış iskeleti UV ışık altında parlar.",
+  "konu": "Eklembacaklılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Büyük tsunamiler genellikle neyin sonucu oluşur?",
+  "secenekler": [
+   "Deniz altı depremi",
+   "Rüzgar",
+   "Sıcak hava",
+   "Ay tutulması"
+  ],
+  "dogru": 0,
+  "aciklama": "Büyük tsunamiler çoğunlukla deniz tabanındaki depremlerle oluşur.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kutup bölgelerinde gökyüzünde görülen renkli ışıklara ne denir?",
+  "secenekler": [
+   "Gökkuşağı",
+   "Kutup ışıkları (auroralar)",
+   "Şimşek",
+   "Hale"
+  ],
+  "dogru": 1,
+  "aciklama": "Güneş parçacıklarının atmosferle etkileşimi auroraları oluşturur.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mağaralarda tavandan aşağı doğru uzayan oluşumlara ne denir?",
+  "secenekler": [
+   "Dikit",
+   "Lav",
+   "Sarkıt (stalaktit)",
+   "Buzul"
+  ],
+  "dogru": 2,
+  "aciklama": "Tavandan sarkanlara sarkıt, yerden yükselenlere dikit denir.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ateşböceğinin ışık saçmasına ne ad verilir?",
+  "secenekler": [
+   "Fotosentez",
+   "Fosforlaşma",
+   "Yanma",
+   "Biyolüminesans"
+  ],
+  "dogru": 3,
+  "aciklama": "Canlıların kimyasal yolla ışık üretmesine biyolüminesans denir.",
+  "konu": "Eklembacaklılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sivrisineklerde kan emen hangisidir?",
+  "secenekler": [
+   "Dişi",
+   "Erkek",
+   "İkisi de",
+   "Hiçbiri"
+  ],
+  "dogru": 0,
+  "aciklama": "Yumurta için protein gereken dişi sivrisinekler kan emer.",
+  "konu": "Eklembacaklılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kelebekler tat almayı en çok neresiyle yapar?",
+  "secenekler": [
+   "Kanatlarıyla",
+   "Ayaklarıyla",
+   "Gözleriyle",
+   "Antenleriyle"
+  ],
+  "dogru": 1,
+  "aciklama": "Kelebeklerin ayaklarında tat alma duyusu bulunur.",
+  "konu": "Eklembacaklılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Solucanlar toprağa nasıl yarar sağlar?",
+  "secenekler": [
+   "Yaprakları boyayarak",
+   "Su üreterek",
+   "Toprağı havalandırarak",
+   "Taş taşıyarak"
+  ],
+  "dogru": 2,
+  "aciklama": "Solucanlar toprağı kazarak havalandırır ve besler.",
+  "konu": "Doğa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mevsimlerin oluşmasının temel nedeni nedir?",
+  "secenekler": [
+   "Güneş'e uzaklığın değişmesi",
+   "Ayın hareketi",
+   "Rüzgarlar",
+   "Dünya'nın eksen eğikliği"
+  ],
+  "dogru": 3,
+  "aciklama": "Mevsimler Dünya ekseninin eğik olmasından kaynaklanır.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Geko pürüzsüz yüzeylere tırmanmayı nasıl başarır?",
+  "secenekler": [
+   "Ayaklarındaki minik tüylerin moleküler çekimiyle",
+   "Vantuzla",
+   "Yapışkan salgıyla",
+   "Tırnaklarını batırarak"
+  ],
+  "dogru": 0,
+  "aciklama": "Geko ayaklarındaki setae adlı tüyler moleküler çekim kuvvetiyle tutunur.",
+  "konu": "İlginç gerçekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mavi balinanın kalbi yaklaşık ne büyüklüğündedir?",
+  "secenekler": [
+   "Yumruk kadar",
+   "Küçük bir otomobil kadar",
+   "Fındık kadar",
+   "Kibrit kutusu kadar"
+  ],
+  "dogru": 1,
+  "aciklama": "Mavi balinanın kalbi oldukça büyük, küçük bir araba boyutlarındadır.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Narval'ın başındaki uzun çıkıntı aslında nedir?",
+  "secenekler": [
+   "Kemik",
+   "Kıkırdak",
+   "Uzamış bir diş",
+   "Tüy"
+  ],
+  "dogru": 2,
+  "aciklama": "Narvalın spiral çıkıntısı aslında uzamış bir dişidir.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kutup ayısının derisi hangi renktedir?",
+  "secenekler": [
+   "Beyaz",
+   "Pembe",
+   "Mavi",
+   "Siyah"
+  ],
+  "dogru": 3,
+  "aciklama": "Kürkü beyaz görünse de kutup ayısının derisi siyahtır.",
+  "konu": "Memeliler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Elektrikli yılan balığı ürettiği elektriği ne için kullanır?",
+  "secenekler": [
+   "Avlanma ve savunma",
+   "Isınmak",
+   "Yüzmek",
+   "Görmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Elektrikli yılan balığı güçlü elektrik vererek avını etkisiz bırakır.",
+  "konu": "Deniz canlıları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tohumları rüzgarla paraşüt gibi yayılan tanıdık bitki hangisidir?",
+  "secenekler": [
+   "Meşe",
+   "Karahindiba",
+   "Nar",
+   "Elma"
+  ],
+  "dogru": 1,
+  "aciklama": "Karahindibanın tüylü tohumları rüzgarla uzaklara taşınır.",
+  "konu": "Bitkiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Denizlerdeki gel-git olayının temel nedeni nedir?",
+  "secenekler": [
+   "Rüzgar",
+   "Deniz akıntıları",
+   "Ay'ın çekim kuvveti",
+   "Güneş lekeleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Deniz seviyesindeki gel-git esasen Ay'ın çekim etkisiyle oluşur.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yüksek basınçtan alçak basınca hava hareketi neyi oluşturur?",
+  "secenekler": [
+   "Yağmuru",
+   "Depremi",
+   "Gökkuşağını",
+   "Rüzgarı"
+  ],
+  "dogru": 3,
+  "aciklama": "Basınç farkları havanın hareket etmesine, yani rüzgara yol açar.",
+  "konu": "Doğa olayları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çamların kozalağı bitkinin hangi işlevini üstlenir?",
+  "secenekler": [
+   "Tohumları barındırıp korumak",
+   "Su depolamak",
+   "Fotosentez yapmak",
+   "Kök oluşturmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Kozalaklar kozalaklı bitkilerin tohumlarını taşıyan yapılardır.",
+  "konu": "Bitkiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mantarların bitkilerden en temel farkı nedir?",
+  "secenekler": [
+   "Kök taşımaları",
+   "Fotosentez yapamamaları",
+   "Yeşil olmaları",
+   "Çiçek açmaları"
+  ],
+  "dogru": 1,
+  "aciklama": "Mantarlar klorofil taşımaz, bu yüzden fotosentez yapamaz.",
+  "konu": "Sınıflandırma"
+ }
+]

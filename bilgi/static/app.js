@@ -97,6 +97,9 @@ $('#me-btn').onclick=()=>go('profile');
 function go(view,arg){ stopTimer(); if(S.ws && view!=='room'){try{S.ws.close()}catch(e){} S.ws=null;}
   if(view==='home'||view==='rooms'){ localStorage.removeItem('bilgi_room'); }
   const v=$('#view'); v.innerHTML=''; v.classList.remove('fade'); void v.offsetWidth; v.classList.add('fade');
+  const navMap={home:'home',setup:'home',quiz:'home',result:'home',rooms:'home',room:'home',leaderboard:'leaderboard',profile:'profile'};
+  document.querySelectorAll('.tab-i').forEach(t=>t.classList.toggle('active', t.dataset.nav===navMap[view]));
+  document.body.classList.toggle('playing', view==='quiz'||view==='room');
   ({home:renderHome,setup:renderSetup,quiz:renderQuiz,result:renderResult,leaderboard:renderLeaderboard,profile:renderProfile,rooms:renderRooms,room:renderRoom}[view]||renderHome)(arg); }
 
 /* ===== HOME ===== */
@@ -127,8 +130,9 @@ async function renderHome(){
   const grid=el('div','grid-cat');
   S.cats.forEach(c=>{
     const card=el('div','cat');
+    card.style.setProperty('--cc', c.color||'#3b82f6');
     const nsfw=c.nsfw?'<span class="nsfw-tag">18+</span>':'';
-    card.innerHTML=`<i class="bar" style="background:${c.color}"></i>${nsfw}<div class="ic">${c.icon}</div>
+    card.innerHTML=`${nsfw}<div class="ic">${c.icon}</div>
       <div class="n">${esc(c.name)}</div><div class="c">${c.available} soru</div>`;
     card.onclick=()=>{ S.setup={cat:c.key,diff:'kolay',mode:'solo'}; go('setup'); };
     grid.appendChild(card);

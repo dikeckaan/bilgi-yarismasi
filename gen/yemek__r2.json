@@ -1,0 +1,652 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Mercimek çorbasının ana malzemesi nedir?",
+  "secenekler": [
+   "Mercimek",
+   "Nohut",
+   "Pirinç",
+   "Patates"
+  ],
+  "dogru": 0,
+  "aciklama": "Mercimek çorbası adından da anlaşılacağı gibi mercimekten yapılır.",
+  "konu": "Çorbalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi meyve kurutulunca 'kuru üzüm' olur?",
+  "secenekler": [
+   "Erik",
+   "Üzüm",
+   "İncir",
+   "Kayısı"
+  ],
+  "dogru": 1,
+  "aciklama": "Kuru üzüm, üzümün kurutulmasıyla elde edilir.",
+  "konu": "Kuru gıdalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Zeytinden elde edilen sıvı yağ hangisidir?",
+  "secenekler": [
+   "Ayçiçek yağı",
+   "Mısır yağı",
+   "Zeytinyağı",
+   "Tereyağı"
+  ],
+  "dogru": 2,
+  "aciklama": "Zeytinyağı zeytin meyvesinin sıkılmasıyla elde edilir.",
+  "konu": "Malzemeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ekmek hamurunu kabartan madde nedir?",
+  "secenekler": [
+   "Tuz",
+   "Şeker",
+   "Su",
+   "Maya"
+  ],
+  "dogru": 3,
+  "aciklama": "Maya, hamurun mayalanıp kabarmasını sağlar.",
+  "konu": "Malzemeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Izgara köftenin ekmek arasına konmasıyla yapılan lezzet hangisidir?",
+  "secenekler": [
+   "Ekmek arası köfte",
+   "Mantı",
+   "Pilav",
+   "Dolma"
+  ],
+  "dogru": 0,
+  "aciklama": "Ekmek arası köfte pratik ve sevilen bir Anadolu lezzetidir.",
+  "konu": "Anadolu yemekleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Patates kızartması hangi sebzeden yapılır?",
+  "secenekler": [
+   "Havuç",
+   "Patates",
+   "Soğan",
+   "Kabak"
+  ],
+  "dogru": 1,
+  "aciklama": "Patates kızartması dilimlenmiş patatesin yağda kızartılmasıdır.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir süt ürünüdür?",
+  "secenekler": [
+   "Zeytin",
+   "Bulgur",
+   "Yoğurt",
+   "Nohut"
+  ],
+  "dogru": 2,
+  "aciklama": "Yoğurt, sütün mayalanmasıyla yapılan bir süt ürünüdür.",
+  "konu": "Süt ürünleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi klasik bir dondurma tadı değildir?",
+  "secenekler": [
+   "Çikolata",
+   "Vanilya",
+   "Çilek",
+   "Mercimek çorbası"
+  ],
+  "dogru": 3,
+  "aciklama": "Çikolata, vanilya ve çilek klasik dondurma tatlarındandır.",
+  "konu": "Tatlılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çikolatanın temel hammaddesi nedir?",
+  "secenekler": [
+   "Kakao",
+   "Buğday",
+   "Mısır",
+   "Pirinç"
+  ],
+  "dogru": 0,
+  "aciklama": "Çikolata kakao çekirdeğinden üretilir.",
+  "konu": "Malzemeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir baklagildir?",
+  "secenekler": [
+   "Elma",
+   "Nohut",
+   "Marul",
+   "Salatalık"
+  ],
+  "dogru": 1,
+  "aciklama": "Nohut, fasulye ve mercimek gibi bir baklagildir.",
+  "konu": "Malzemeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kahvaltıda sıkça yenen, arı ürünü olan tatlı gıda nedir?",
+  "secenekler": [
+   "Reçel",
+   "Pekmez",
+   "Bal",
+   "Tahin"
+  ],
+  "dogru": 2,
+  "aciklama": "Bal, arıların ürettiği doğal bir tatlandırıcıdır.",
+  "konu": "Kahvaltı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Makarna hangi ülkenin mutfağıyla özdeşleşmiştir?",
+  "secenekler": [
+   "Japonya",
+   "Meksika",
+   "İsveç",
+   "İtalya"
+  ],
+  "dogru": 3,
+  "aciklama": "Makarna özellikle İtalyan mutfağının simgesidir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Turşu nasıl yapılır?",
+  "secenekler": [
+   "Sebzeleri tuzlu suda bekleterek",
+   "Sebzeleri kızartarak",
+   "Sebzeleri dondurarak",
+   "Sebzeleri fırınlayarak"
+  ],
+  "dogru": 0,
+  "aciklama": "Turşu, sebzelerin tuzlu su ve sirkede fermente edilmesiyle yapılır.",
+  "konu": "Malzemeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Portakaldan sıkılan içecek hangisidir?",
+  "secenekler": [
+   "Ayran",
+   "Portakal suyu",
+   "Kola",
+   "Çay"
+  ],
+  "dogru": 1,
+  "aciklama": "Portakal suyu taze portakalların sıkılmasıyla elde edilir.",
+  "konu": "İçecekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pizzanın üzerine en çok konan eriyen malzeme nedir?",
+  "secenekler": [
+   "Pirinç",
+   "Fındık",
+   "Peynir",
+   "Üzüm"
+  ],
+  "dogru": 2,
+  "aciklama": "Pizzanın üzerine genellikle eriyen peynir konur.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi salataya konan yeşil yapraklı bir malzemedir?",
+  "secenekler": [
+   "Patates",
+   "Bulgur",
+   "Pirinç",
+   "Marul"
+  ],
+  "dogru": 3,
+  "aciklama": "Marul salataların temel yeşil yapraklı malzemesidir.",
+  "konu": "Malzemeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Omlet hangi malzemeden yapılır?",
+  "secenekler": [
+   "Yumurta",
+   "Un",
+   "Pirinç",
+   "Patates"
+  ],
+  "dogru": 0,
+  "aciklama": "Omlet, çırpılmış yumurtanın tavada pişirilmesiyle yapılır.",
+  "konu": "Kahvaltı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Limon hangi tadı verir?",
+  "secenekler": [
+   "Tatlı",
+   "Ekşi",
+   "Acı",
+   "Tuzlu"
+  ],
+  "dogru": 1,
+  "aciklama": "Limon içeriğindeki asit nedeniyle ekşi bir tat verir.",
+  "konu": "Malzemeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi Türk kahvaltı sofrasının klasik peyniridir?",
+  "secenekler": [
+   "Parmesan",
+   "Cheddar",
+   "Beyaz peynir",
+   "Mozzarella"
+  ],
+  "dogru": 2,
+  "aciklama": "Beyaz peynir Türk kahvaltı sofrasının vazgeçilmezidir.",
+  "konu": "Süt ürünleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çoğu çorba nasıl servis edilir?",
+  "secenekler": [
+   "Dondurularak",
+   "Kızartılarak",
+   "Çiğ olarak",
+   "Sıcak ve sıvı olarak"
+  ],
+  "dogru": 3,
+  "aciklama": "Çoğu çorba sıcak ve sıvı halde servis edilir.",
+  "konu": "Çorbalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kore mutfağına ait fermente baharatlı lahana turşusu hangisidir?",
+  "secenekler": [
+   "Kimchi",
+   "Suşi",
+   "Taco",
+   "Paella"
+  ],
+  "dogru": 0,
+  "aciklama": "Kimchi, Kore mutfağının fermente edilmiş baharatlı lahanasıdır.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nohut ve tahinle yapılan, Orta Doğu kökenli ezme meze hangisidir?",
+  "secenekler": [
+   "Guacamole",
+   "Humus",
+   "Pesto",
+   "Tzatziki"
+  ],
+  "dogru": 1,
+  "aciklama": "Humus, nohut ve tahin ezmesiyle yapılan bir mezedir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yoğurt, salatalık ve sarımsakla yapılan Türk mezesi hangisidir?",
+  "secenekler": [
+   "Humus",
+   "Pesto",
+   "Cacık",
+   "Salsa"
+  ],
+  "dogru": 2,
+  "aciklama": "Cacık, yoğurt, salatalık ve sarımsakla yapılan serinletici bir mezedir.",
+  "konu": "Türk mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangisi İtalya'nın tuzlanıp kurutulmuş ince dilim jambonudur?",
+  "secenekler": [
+   "Chorizo",
+   "Pastırma",
+   "Sucuk",
+   "Prosciutto"
+  ],
+  "dogru": 3,
+  "aciklama": "Prosciutto, İtalya'nın tuzlanıp kurutulan jambonudur.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İnce bulgur, salça ve yeşilliklerle yapılan Türk salatası hangisidir?",
+  "secenekler": [
+   "Kısır",
+   "Piyaz",
+   "Haydari",
+   "Söğüş"
+  ],
+  "dogru": 0,
+  "aciklama": "Kısır, ince bulgur, salça ve yeşilliklerle yapılan bir salatadır.",
+  "konu": "Türk mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Piyaz salatasının temel malzemesi hangisidir?",
+  "secenekler": [
+   "Nohut",
+   "Kuru fasulye",
+   "Mercimek",
+   "Bulgur"
+  ],
+  "dogru": 1,
+  "aciklama": "Piyaz, haşlanmış kuru fasulye ve soğanla yapılan bir salatadır.",
+  "konu": "Türk mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Meksika mutfağında avokadodan yapılan ezme hangisidir?",
+  "secenekler": [
+   "Humus",
+   "Pesto",
+   "Guacamole",
+   "Tarator"
+  ],
+  "dogru": 2,
+  "aciklama": "Guacamole, ezilmiş avokadoyla yapılan Meksika mezesidir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fesleğen, çam fıstığı ve peynirle yapılan yeşil İtalyan sosu hangisidir?",
+  "secenekler": [
+   "Ketçap",
+   "Mayonez",
+   "Tartar",
+   "Pesto"
+  ],
+  "dogru": 3,
+  "aciklama": "Pesto, fesleğen temelli bir İtalyan sosudur.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Konya yöresiyle özdeşleşmiş, uzun ince hamurlu fırın lezzeti hangisidir?",
+  "secenekler": [
+   "Etli ekmek",
+   "Lahmacun",
+   "Gözleme",
+   "Bazlama"
+  ],
+  "dogru": 0,
+  "aciklama": "Etli ekmek, Konya'nın uzun ince hamurlu ünlü bir lezzetidir.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Şöbiyet ve bülbül yuvası hangi tatlı ailesinin üyeleridir?",
+  "secenekler": [
+   "Sütlü tatlılar",
+   "Baklava çeşitleri",
+   "Dondurmalar",
+   "Lokmalar"
+  ],
+  "dogru": 1,
+  "aciklama": "Şöbiyet ve bülbül yuvası şerbetli baklava ailesinin üyeleridir.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lokma tatlısının hamuru nasıl pişirilir?",
+  "secenekler": [
+   "Buharda",
+   "Izgarada",
+   "Yağda kızartılır",
+   "Haşlanır"
+  ],
+  "dogru": 2,
+  "aciklama": "Lokma, küçük hamur toplarının kızartılıp şerbetlenmesidir.",
+  "konu": "Türk tatlıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Karadeniz yöresinde mısır unundan yapılan ekmek hangisidir?",
+  "secenekler": [
+   "Pide",
+   "Simit",
+   "Kruvasan",
+   "Mısır ekmeği"
+  ],
+  "dogru": 3,
+  "aciklama": "Karadeniz'de mısır unundan yapılan ekmek yaygındır.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kuru kayısı üretiminin merkezi olan ilimiz hangisidir?",
+  "secenekler": [
+   "Malatya",
+   "Rize",
+   "Giresun",
+   "Isparta"
+  ],
+  "dogru": 0,
+  "aciklama": "Malatya, kuru kayısı üretiminde dünyaca ünlüdür.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gül yetiştiriciliği ve gül ürünleriyle ünlü ilimiz hangisidir?",
+  "secenekler": [
+   "Ordu",
+   "Isparta",
+   "Sinop",
+   "Edirne"
+  ],
+  "dogru": 1,
+  "aciklama": "Isparta gül reçeli ve gül yağı gibi ürünleriyle tanınır.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Antep fıstığı üretimiyle öne çıkan ilimiz hangisidir?",
+  "secenekler": [
+   "Rize",
+   "Trabzon",
+   "Gaziantep",
+   "Artvin"
+  ],
+  "dogru": 2,
+  "aciklama": "Antep fıstığı adını Gaziantep'ten alır.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fındık üretimiyle ünlü Karadeniz ilimiz hangisidir?",
+  "secenekler": [
+   "Konya",
+   "Nevşehir",
+   "Afyon",
+   "Giresun"
+  ],
+  "dogru": 3,
+  "aciklama": "Giresun, kaliteli fındığıyla tanınır.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hangisi bir Hint mutfağı baharat karışımıdır?",
+  "secenekler": [
+   "Köri",
+   "Sumak",
+   "Kekik",
+   "Nane"
+  ],
+  "dogru": 0,
+  "aciklama": "Köri, Hint mutfağında kullanılan bir baharat karışımıdır.",
+  "konu": "Baharatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Salata ve kebaplara ekşilik için serpilen kırmızımsı baharat hangisidir?",
+  "secenekler": [
+   "Tarçın",
+   "Sumak",
+   "Vanilya",
+   "Zencefil"
+  ],
+  "dogru": 1,
+  "aciklama": "Sumak, ekşi tadıyla salata ve kebaplara serpilir.",
+  "konu": "Baharatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kaymağı ve lokumuyla ünlü İç Anadolu ilimiz hangisidir?",
+  "secenekler": [
+   "Rize",
+   "Hatay",
+   "Afyonkarahisar",
+   "Çanakkale"
+  ],
+  "dogru": 2,
+  "aciklama": "Afyonkarahisar, kaymağı ve lokumuyla tanınır.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Doğu Anadolu'da yaygın, örgü biçiminde tuzlu peynir hangisidir?",
+  "secenekler": [
+   "Lor",
+   "Kaşar",
+   "Mozzarella",
+   "Örgü peyniri"
+  ],
+  "dogru": 3,
+  "aciklama": "Örgü peyniri, iplik gibi örülen tuzlu bir peynirdir.",
+  "konu": "Süt ürünleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fransız mutfağında salyangozdan yapılan ünlü yemek hangisidir?",
+  "secenekler": [
+   "Escargot",
+   "Ratatouille",
+   "Quiche",
+   "Bisküvi"
+  ],
+  "dogru": 0,
+  "aciklama": "Escargot, tereyağı ve sarımsakla pişirilen salyangoz yemeğidir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Japon mutfağında fermente soya ezmesiyle yapılan çorba malzemesi hangisidir?",
+  "secenekler": [
+   "Wasabi",
+   "Miso",
+   "Nori",
+   "Tofu"
+  ],
+  "dogru": 1,
+  "aciklama": "Miso, fermente soya ezmesidir ve miso çorbasının temelidir.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Haşlanmış yeşil mercimek ve ince bulgurla yapılan etsiz köfte hangisidir?",
+  "secenekler": [
+   "İnegöl köfte",
+   "Dalyan köfte",
+   "Mercimekli köfte",
+   "Sulu köfte"
+  ],
+  "dogru": 2,
+  "aciklama": "Mercimekli köfte, haşlanmış mercimek ve ince bulgurla yapılır.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İtalya'nın pirinçle yapılan, kremamsı kıvamlı yemeği hangisidir?",
+  "secenekler": [
+   "Lazanya",
+   "Gnocchi",
+   "Ravioli",
+   "Risotto"
+  ],
+  "dogru": 3,
+  "aciklama": "Risotto, pirincin yavaşça et suyuyla pişirilmesiyle yapılır.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yunan mutfağında yoğurt ve salatalıkla yapılan sos hangisidir?",
+  "secenekler": [
+   "Tzatziki",
+   "Guacamole",
+   "Salsa",
+   "Chutney"
+  ],
+  "dogru": 0,
+  "aciklama": "Tzatziki, yoğurt, salatalık ve sarımsakla yapılan Yunan sosudur.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İspanya'nın soğuk servis edilen domates çorbası hangisidir?",
+  "secenekler": [
+   "Minestrone",
+   "Gazpacho",
+   "Borş",
+   "Miso"
+  ],
+  "dogru": 1,
+  "aciklama": "Gazpacho, çiğ sebzelerle yapılan soğuk bir İspanyol çorbasıdır.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Doğu Avrupa'da pancardan yapılan kırmızı çorba hangisidir?",
+  "secenekler": [
+   "Gazpacho",
+   "Ramen",
+   "Borş",
+   "Pho"
+  ],
+  "dogru": 2,
+  "aciklama": "Borş, pancar temelli kırmızı renkli bir çorbadır.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Vietnam mutfağının erişteli, et sulu çorbası hangisidir?",
+  "secenekler": [
+   "Pad Thai",
+   "Suşi",
+   "Dim sum",
+   "Pho"
+  ],
+  "dogru": 3,
+  "aciklama": "Pho, Vietnam'ın erişte ve et suyuyla yapılan ünlü çorbasıdır.",
+  "konu": "Dünya mutfağı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Etin toprak fırında uzun süre yavaşça pişirildiği Anadolu yemeği hangisidir?",
+  "secenekler": [
+   "Tandır kebabı",
+   "Hamsili pilav",
+   "Midye dolma",
+   "Balık buğulama"
+  ],
+  "dogru": 0,
+  "aciklama": "Tandır kebabı, etin toprak fırında yavaşça pişirilmesidir.",
+  "konu": "Türk mutfağı yöreleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çiğdem çiçeğinden elde edilen, yemeklere sarı renk veren değerli baharat hangisidir?",
+  "secenekler": [
+   "Kimyon",
+   "Safran",
+   "Kakule",
+   "Yenibahar"
+  ],
+  "dogru": 1,
+  "aciklama": "Safran, bir çiğdem türünün tepeciklerinden elde edilen değerli bir baharattır.",
+  "konu": "Baharatlar"
+ }
+]

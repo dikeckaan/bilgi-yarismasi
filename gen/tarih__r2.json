@@ -152,6 +152,14 @@
     "konu": "Cumhuriyet"
   },
   {
+    "difficulty": "kolay",
+    "soru": "Antik Yunan'da 'tıbbın babası' kabul edilen hekim kimdir?",
+    "secenekler": ["Galen", "Aristoteles", "Hippokrates", "Pisagor"],
+    "dogru": 2,
+    "aciklama": "Hippokrates, tıbbın babası sayılır; Hipokrat yemini ona atfedilir.",
+    "konu": "Antik uygarlıklar"
+  },
+  {
     "difficulty": "orta",
     "soru": "Osmanlı ordusunu 1402 Ankara Savaşı'nda yenerek Yıldırım Bayezid'i esir alan hükümdar kimdir?",
     "secenekler": ["Timur", "Cengiz Han", "Uzun Hasan", "Şah İsmail"],

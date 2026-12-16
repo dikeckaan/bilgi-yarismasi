@@ -1,0 +1,717 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "'Tom Sawyer'ın Maceraları' kitabının yazarı kimdir?",
+  "secenekler": [
+   "Charles Dickens",
+   "Jack London",
+   "O. Henry",
+   "Mark Twain"
+  ],
+  "dogru": 3,
+  "aciklama": "Tom Sawyer, Amerikalı yazar Mark Twain'in eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Oliver Twist' ve 'David Copperfield' romanlarının yazarı kimdir?",
+  "secenekler": [
+   "Charles Dickens",
+   "Oscar Wilde",
+   "Thomas Hardy",
+   "Daniel Defoe"
+  ],
+  "dogru": 0,
+  "aciklama": "Bu romanlar İngiliz yazar Charles Dickens'a aittir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Düşünen Adam' (The Thinker) heykelinin heykeltıraşı kimdir?",
+  "secenekler": [
+   "Michelangelo",
+   "Donatello",
+   "Gian Lorenzo Bernini",
+   "Auguste Rodin"
+  ],
+  "dogru": 3,
+  "aciklama": "Düşünen Adam, Fransız heykeltıraş Auguste Rodin'in eseridir.",
+  "konu": "Heykel"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aşk-ı Memnu' romanının yazarı kimdir?",
+  "secenekler": [
+   "Mehmet Rauf",
+   "Recaizade Mahmut Ekrem",
+   "Halit Ziya Uşaklıgil",
+   "Hüseyin Rahmi Gürpınar"
+  ],
+  "dogru": 2,
+  "aciklama": "Aşk-ı Memnu, Halit Ziya Uşaklıgil'in ünlü romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Edirne'deki Selimiye Camii'nin mimarı kimdir?",
+  "secenekler": [
+   "Mimar Kemalettin",
+   "Sedefkar Mehmed Ağa",
+   "Mimar Hayrettin",
+   "Mimar Sinan"
+  ],
+  "dogru": 3,
+  "aciklama": "Selimiye Camii, Mimar Sinan'ın ustalık eseridir.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Frankenstein' romanını kim yazmıştır?",
+  "secenekler": [
+   "Bram Stoker",
+   "Mary Shelley",
+   "Edgar Allan Poe",
+   "Jane Austen"
+  ],
+  "dogru": 1,
+  "aciklama": "Frankenstein, İngiliz yazar Mary Shelley'nin eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türk halk edebiyatında saz eşliğinde şiir söyleyen halk şairlerine genel olarak ne denir?",
+  "secenekler": [
+   "Aşık (ozan)",
+   "Münşi",
+   "Hattat",
+   "Müzehhip"
+  ],
+  "dogru": 0,
+  "aciklama": "Saz eşliğinde şiir söyleyen halk şairlerine aşık ya da ozan denir.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Alice Harikalar Diyarında' kitabının yazarı kimdir?",
+  "secenekler": [
+   "J.M. Barrie",
+   "Roald Dahl",
+   "L. Frank Baum",
+   "Lewis Carroll"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu klasik, İngiliz yazar Lewis Carroll'a aittir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Marilyn Monroe portreleriyle tanınan pop art sanatçısı kimdir?",
+  "secenekler": [
+   "Andy Warhol",
+   "Roy Lichtenstein",
+   "Keith Haring",
+   "Jackson Pollock"
+  ],
+  "dogru": 0,
+  "aciklama": "Andy Warhol, pop art akımının öncü ismidir.",
+  "konu": "Sanat akımları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Vişne Bahçesi' ve 'Martı' oyunlarının yazarı kimdir?",
+  "secenekler": [
+   "Henrik Ibsen",
+   "Anton Çehov",
+   "Maksim Gorki",
+   "Nikolay Gogol"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu oyunlar Rus yazar Anton Çehov'a aittir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Zübük' gibi eserleriyle tanınan ünlü Türk mizah yazarı kimdir?",
+  "secenekler": [
+   "Rıfat Ilgaz",
+   "Muzaffer İzgü",
+   "Haldun Taner",
+   "Aziz Nesin"
+  ],
+  "dogru": 3,
+  "aciklama": "Aziz Nesin, Türk mizah edebiyatının önemli ismidir.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Drakula' romanının yazarı kimdir?",
+  "secenekler": [
+   "Mary Shelley",
+   "Edgar Allan Poe",
+   "Bram Stoker",
+   "Arthur Conan Doyle"
+  ],
+  "dogru": 2,
+  "aciklama": "Drakula, İrlandalı yazar Bram Stoker'ın eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İnci Küpeli Kız' tablosunu yapan Hollandalı ressam kimdir?",
+  "secenekler": [
+   "Johannes Vermeer",
+   "Rembrandt",
+   "Jan van Eyck",
+   "Pieter Bruegel"
+  ],
+  "dogru": 0,
+  "aciklama": "İnci Küpeli Kız, Johannes Vermeer'in ünlü eseridir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir kişinin kendi hayatını kendisinin anlattığı eser türüne ne denir?",
+  "secenekler": [
+   "Otobiyografi",
+   "Biyografi",
+   "Roman",
+   "Masal"
+  ],
+  "dogru": 0,
+  "aciklama": "Otobiyografi, kişinin kendi yaşamını anlattığı türdür.",
+  "konu": "Edebiyat terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Denizler Altında Yirmi Bin Fersah' romanının yazarı kimdir?",
+  "secenekler": [
+   "Jules Verne",
+   "H.G. Wells",
+   "Isaac Asimov",
+   "Arthur C. Clarke"
+  ],
+  "dogru": 0,
+  "aciklama": "Bu bilimkurgu klasiği Fransız yazar Jules Verne'e aittir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Venüs'ün Doğuşu' tablosunu yapan Rönesans ressamı kimdir?",
+  "secenekler": [
+   "Tiziano",
+   "Sandro Botticelli",
+   "Caravaggio",
+   "Raffaello"
+  ],
+  "dogru": 1,
+  "aciklama": "Venüs'ün Doğuşu, İtalyan ressam Sandro Botticelli'nin eseridir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Otuz Beş Yaş' şiiriyle tanınan şair kimdir?",
+  "secenekler": [
+   "Orhan Veli Kanık",
+   "Fazıl Hüsnü Dağlarca",
+   "Ahmet Muhip Dıranas",
+   "Cahit Sıtkı Tarancı"
+  ],
+  "dogru": 3,
+  "aciklama": "Otuz Beş Yaş, Cahit Sıtkı Tarancı'nın ünlü şiiridir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Masal ve efsaneler hangi edebiyat türüne örnektir?",
+  "secenekler": [
+   "Divan edebiyatı",
+   "Servet-i Fünun edebiyatı",
+   "Anonim halk edebiyatı",
+   "Tanzimat edebiyatı"
+  ],
+  "dogru": 2,
+  "aciklama": "Masal ve efsane, söyleyeni belli olmayan anonim halk edebiyatı ürünleridir.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Gulliver'in Gezileri' kitabının yazarı kimdir?",
+  "secenekler": [
+   "Daniel Defoe",
+   "Jonathan Swift",
+   "Jules Verne",
+   "Lewis Carroll"
+  ],
+  "dogru": 1,
+  "aciklama": "Gulliver'in Gezileri, İrlandalı yazar Jonathan Swift'in eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gülünç olayların anlatıldığı, güldürmeyi amaçlayan tiyatro türü hangisidir?",
+  "secenekler": [
+   "Trajedi",
+   "Komedi",
+   "Dram",
+   "Destan"
+  ],
+  "dogru": 1,
+  "aciklama": "Komedi, izleyiciyi güldürmeyi amaçlayan tiyatro türüdür.",
+  "konu": "Sahne sanatları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çanakkale Şehitlerine' şiiri hangi şaire aittir?",
+  "secenekler": [
+   "Yahya Kemal Beyatlı",
+   "Mehmet Akif Ersoy",
+   "Namık Kemal",
+   "Faruk Nafiz Çamlıbel"
+  ],
+  "dogru": 1,
+  "aciklama": "Çanakkale Şehitlerine, Mehmet Akif Ersoy'un şiiridir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ressamın üzerine resim yaptığı gergin bez yüzeye ne denir?",
+  "secenekler": [
+   "Palet",
+   "Şövale",
+   "Tuval",
+   "Spatula"
+  ],
+  "dogru": 2,
+  "aciklama": "Tuval, resmin yapıldığı gergin bez yüzeydir.",
+  "konu": "Resim teknikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İhtiyar Adam ve Deniz' romanının yazarı kimdir?",
+  "secenekler": [
+   "John Steinbeck",
+   "William Faulkner",
+   "F. Scott Fitzgerald",
+   "Ernest Hemingway"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu kısa roman Amerikalı yazar Ernest Hemingway'e aittir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yabancı' (L'Étranger) romanının yazarı kimdir?",
+  "secenekler": [
+   "Albert Camus",
+   "Jean-Paul Sartre",
+   "André Malraux",
+   "Simone de Beauvoir"
+  ],
+  "dogru": 0,
+  "aciklama": "Yabancı, Fransız yazar Albert Camus'nün eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kübizm akımını Picasso ile birlikte kuran ressam kimdir?",
+  "secenekler": [
+   "Georges Braque",
+   "Henri Matisse",
+   "Edgar Degas",
+   "Gustave Courbet"
+  ],
+  "dogru": 0,
+  "aciklama": "Kübizm, Pablo Picasso ve Georges Braque tarafından geliştirilmiştir.",
+  "konu": "Sanat akımları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yaban' romanının yazarı kimdir?",
+  "secenekler": [
+   "Halide Edib Adıvar",
+   "Reşat Nuri Güntekin",
+   "Yakup Kadri Karaosmanoğlu",
+   "Peyami Safa"
+  ],
+  "dogru": 2,
+  "aciklama": "Yaban, Yakup Kadri Karaosmanoğlu'nun romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kanagava'nın Büyük Dalgası' baskısını yapan Japon sanatçı kimdir?",
+  "secenekler": [
+   "Katsushika Hokusai",
+   "Utagawa Hiroshige",
+   "Qi Baishi",
+   "Hasegawa Tohaku"
+  ],
+  "dogru": 0,
+  "aciklama": "Büyük Dalga, Japon sanatçı Katsushika Hokusai'nin ünlü eseridir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ölü Canlar' ve 'Palto' eserlerinin yazarı kimdir?",
+  "secenekler": [
+   "Anton Çehov",
+   "Nikolay Gogol",
+   "İvan Turgenyev",
+   "Aleksandr Puşkin"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu eserler Rus yazar Nikolay Gogol'e aittir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dokuzuncu Hariciye Koğuşu' romanının yazarı kimdir?",
+  "secenekler": [
+   "Yakup Kadri Karaosmanoğlu",
+   "Halit Ziya Uşaklıgil",
+   "Peyami Safa",
+   "Reşat Nuri Güntekin"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu roman Peyami Safa'nın eseridir.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Balerin resimleriyle tanınan empresyonist ressam kimdir?",
+  "secenekler": [
+   "Paul Gauguin",
+   "Paul Cézanne",
+   "Edgar Degas",
+   "Georges Seurat"
+  ],
+  "dogru": 2,
+  "aciklama": "Edgar Degas, balerin ve dans sahneleriyle tanınır.",
+  "konu": "Sanat akımları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Divan edebiyatında 'Hüsn ü Aşk' mesnevisinin yazarı kimdir?",
+  "secenekler": [
+   "Fuzuli",
+   "Baki",
+   "Şeyh Galip",
+   "Nedim"
+  ],
+  "dogru": 2,
+  "aciklama": "Hüsn ü Aşk, Şeyh Galip'in tasavvufi mesnevisidir.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bülbülü Öldürmek' (To Kill a Mockingbird) romanının yazarı kimdir?",
+  "secenekler": [
+   "John Steinbeck",
+   "Toni Morrison",
+   "Harper Lee",
+   "Truman Capote"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu roman Amerikalı yazar Harper Lee'ye aittir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lale Devri'nin İstanbul'u ve zevk âlemlerini anlatan divan şairi kimdir?",
+  "secenekler": [
+   "Baki",
+   "Fuzuli",
+   "Nef'i",
+   "Nedim"
+  ],
+  "dogru": 3,
+  "aciklama": "Nedim, Lale Devri'nin en ünlü divan şairidir.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Amerikan Gotiği' (American Gothic) tablosunu yapan ressam kimdir?",
+  "secenekler": [
+   "Grant Wood",
+   "Edward Hopper",
+   "Norman Rockwell",
+   "Andrew Wyeth"
+  ],
+  "dogru": 0,
+  "aciklama": "American Gothic, Amerikalı ressam Grant Wood'un eseridir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Cesur Yeni Dünya' distopya romanının yazarı kimdir?",
+  "secenekler": [
+   "George Orwell",
+   "H.G. Wells",
+   "Jules Verne",
+   "Aldous Huxley"
+  ],
+  "dogru": 3,
+  "aciklama": "Cesur Yeni Dünya, Aldous Huxley'nin ünlü eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sinekli Bakkal' ve 'Ateşten Gömlek' romanlarının yazarı kimdir?",
+  "secenekler": [
+   "Halide Edib Adıvar",
+   "Reşat Nuri Güntekin",
+   "Yakup Kadri Karaosmanoğlu",
+   "Suat Derviş"
+  ],
+  "dogru": 0,
+  "aciklama": "Bu romanlar Halide Edib Adıvar'a aittir.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Soyut resmin öncülerinden sayılan Rus kökenli ressam kimdir?",
+  "secenekler": [
+   "Claude Monet",
+   "Edvard Munch",
+   "Gustav Klimt",
+   "Wassily Kandinsky"
+  ],
+  "dogru": 3,
+  "aciklama": "Wassily Kandinsky, soyut sanatın öncülerindendir.",
+  "konu": "Sanat akımları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Muhteşem Gatsby' romanının yazarı kimdir?",
+  "secenekler": [
+   "Ernest Hemingway",
+   "F. Scott Fitzgerald",
+   "John Steinbeck",
+   "William Faulkner"
+  ],
+  "dogru": 1,
+  "aciklama": "Muhteşem Gatsby, F. Scott Fitzgerald'ın eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaplumbağa Terbiyecisi' tablosu hangi Türk ressamına aittir?",
+  "secenekler": [
+   "İbrahim Çallı",
+   "Bedri Rahmi Eyüboğlu",
+   "Osman Hamdi Bey",
+   "Şeker Ahmed Paşa"
+  ],
+  "dogru": 2,
+  "aciklama": "Kaplumbağa Terbiyecisi, Osman Hamdi Bey'in ünlü tablosudur.",
+  "konu": "Türk resmi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Divan edebiyatının ünlü hiciv (yergi) ustası, 'Siham-ı Kaza' şairi kimdir?",
+  "secenekler": [
+   "Baki",
+   "Nedim",
+   "Nabi",
+   "Nef'i"
+  ],
+  "dogru": 3,
+  "aciklama": "Nef'i, hicivleriyle tanınan divan şairidir.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dorian Gray'in Portresi' romanının yazarı kimdir?",
+  "secenekler": [
+   "Bram Stoker",
+   "Oscar Wilde",
+   "Robert Louis Stevenson",
+   "Charles Dickens"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu roman İrlandalı yazar Oscar Wilde'a aittir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Şiirde dize sonlarındaki ses benzerliğine ne denir?",
+  "secenekler": [
+   "Redif",
+   "Ölçü",
+   "Uyak (kafiye)",
+   "Nazım"
+  ],
+  "dogru": 2,
+  "aciklama": "Dize sonlarındaki ses benzerliğine uyak (kafiye) denir.",
+  "konu": "Edebiyat terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Rönesans'ın ünlü 'Atina Okulu' freskini yapan ressam kimdir?",
+  "secenekler": [
+   "Michelangelo",
+   "Raffaello",
+   "Leonardo da Vinci",
+   "Donatello"
+  ],
+  "dogru": 1,
+  "aciklama": "Atina Okulu freski, İtalyan ressam Raffaello'nun eseridir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İkinci Yeni şiirinin öncülerinden, 'Üvercinka' kitabının şairi kimdir?",
+  "secenekler": [
+   "Cemal Süreya",
+   "Orhan Veli Kanık",
+   "Fazıl Hüsnü Dağlarca",
+   "Attila İlhan"
+  ],
+  "dogru": 0,
+  "aciklama": "Cemal Süreya, İkinci Yeni akımının önemli şairidir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kayıp Zamanın İzinde' adlı büyük roman dizisinin yazarı kimdir?",
+  "secenekler": [
+   "James Joyce",
+   "Franz Kafka",
+   "Marcel Proust",
+   "Virginia Woolf"
+  ],
+  "dogru": 2,
+  "aciklama": "Kayıp Zamanın İzinde, Fransız yazar Marcel Proust'un eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Modern edebiyatın dönüm noktalarından 'Ulysses' romanının yazarı kimdir?",
+  "secenekler": [
+   "Marcel Proust",
+   "James Joyce",
+   "Samuel Beckett",
+   "Virginia Woolf"
+  ],
+  "dogru": 1,
+  "aciklama": "Ulysses, İrlandalı yazar James Joyce'un eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Halka Yol Gösteren Özgürlük' tablosunu yapan romantik ressam kimdir?",
+  "secenekler": [
+   "Jacques-Louis David",
+   "Théodore Géricault",
+   "Gustave Courbet",
+   "Eugène Delacroix"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu tablo Fransız ressam Eugène Delacroix'ya aittir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eşeğin dilinden yazılmış ünlü mizahi mesnevi 'Harname'nin yazarı kimdir?",
+  "secenekler": [
+   "Fuzuli",
+   "Baki",
+   "Şeyhi",
+   "Nef'i"
+  ],
+  "dogru": 2,
+  "aciklama": "Harname, divan şairi Şeyhi'nin mizahi eseridir.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Aylak Adam' romanının yazarı kimdir?",
+  "secenekler": [
+   "Oğuz Atay",
+   "Bilge Karasu",
+   "Yusuf Atılgan",
+   "Vüs'at O. Bener"
+  ],
+  "dogru": 2,
+  "aciklama": "Aylak Adam, Yusuf Atılgan'ın modern romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Noktalarla resim yapan puantilizmin öncüsü, 'Grande Jatte Adasında Bir Pazar' ressamı kimdir?",
+  "secenekler": [
+   "Georges Seurat",
+   "Paul Signac",
+   "Paul Cézanne",
+   "Henri Matisse"
+  ],
+  "dogru": 0,
+  "aciklama": "Georges Seurat, puantilizm tekniğinin öncüsüdür.",
+  "konu": "Sanat akımları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kırmızı ve Siyah' romanının yazarı kimdir?",
+  "secenekler": [
+   "Honoré de Balzac",
+   "Gustave Flaubert",
+   "Émile Zola",
+   "Stendhal"
+  ],
+  "dogru": 3,
+  "aciklama": "Kırmızı ve Siyah, Fransız yazar Stendhal'in eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kaldırımlar' şiiriyle tanınan şair kimdir?",
+  "secenekler": [
+   "Yahya Kemal Beyatlı",
+   "Necip Fazıl Kısakürek",
+   "Ahmet Haşim",
+   "Cahit Sıtkı Tarancı"
+  ],
+  "dogru": 1,
+  "aciklama": "Kaldırımlar, Necip Fazıl Kısakürek'in ünlü şiiridir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Floransa'daki ünlü mermer 'Davut' (David) heykelini kim yapmıştır?",
+  "secenekler": [
+   "Donatello",
+   "Michelangelo",
+   "Lorenzo Ghiberti",
+   "Benvenuto Cellini"
+  ],
+  "dogru": 1,
+  "aciklama": "Davut heykeli, Michelangelo'nun başyapıtlarındandır.",
+  "konu": "Heykel"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik Yunan'da 'Kral Oidipus' tragedyasını yazan oyun yazarı kimdir?",
+  "secenekler": [
+   "Aiskhylos",
+   "Sophokles",
+   "Euripides",
+   "Aristophanes"
+  ],
+  "dogru": 1,
+  "aciklama": "Kral Oidipus, antik Yunan yazarı Sophokles'in eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tanzimat döneminde 'Vatan yahut Silistre' oyununu yazan isim kimdir?",
+  "secenekler": [
+   "Namık Kemal",
+   "Şinasi",
+   "Ziya Paşa",
+   "Ahmet Mithat Efendi"
+  ],
+  "dogru": 0,
+  "aciklama": "Vatan yahut Silistre, Namık Kemal'in ünlü oyunudur.",
+  "konu": "Türk edebiyatı"
+ }
+]

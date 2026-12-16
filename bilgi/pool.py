@@ -155,7 +155,7 @@ async def zarta_pick(n: int, exclude: set[int] | None = None,
     where = "" if not category or category == "karisik" else "WHERE category=?"
     params: tuple = () if not where else (category,)
     rows = await db.query(
-        f"SELECT id, category, question, answer FROM zarta_q {where} "
+        f"SELECT id, category, question, answer, fakes FROM zarta_q {where} "
         f"ORDER BY times_served ASC, RANDOM() LIMIT 60", params,
     )
     out = [dict(r) for r in rows if r["id"] not in exclude]
@@ -641,7 +641,52 @@ async def ingest_scan() -> int:
         if added:
             log.info("İçe alındı: %s  (+%d soru)", os.path.basename(path), added)
         total += added
+    await _ingest_zarta_fakes()
     return total
+
+
+ZARTA_FAKES_FILE = os.path.join(INGEST_DIR, "zarta", "fakes.json")
+
+
+async def _ingest_zarta_fakes() -> None:
+    """gen/zarta/fakes.json: {"soru metni": ["sahte1", ...]} -> zarta_q.fakes.
+    Botlar her soruda bu inandırıcı şıklardan blöf yazar. Deploy gerekmez."""
+    path = ZARTA_FAKES_FILE
+    try:
+        st = os.stat(path)
+    except OSError:
+        return
+    row = await db.query_one("SELECT mtime, size FROM ingested_files WHERE path=?", (path,))
+    if row and abs(float(row["mtime"]) - st.st_mtime) < 0.5 and int(row["size"]) == st.st_size:
+        return
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception as e:  # noqa
+        log.warning("zarta fakes okunamadı: %s", e)
+        return
+    n = 0
+    for q, fakes in (data.items() if isinstance(data, dict) else []):
+        if not isinstance(fakes, list):
+            continue
+        zq = await db.query_one("SELECT id, answer FROM zarta_q WHERE norm_hash=?", (_hash(q),))
+        if not zq:
+            continue
+        realn = _norm(zq["answer"])
+        clean, seen = [], set()
+        for x in fakes:
+            s = str(x).strip()[:80]
+            k = _norm(s)
+            if s and k and k != realn and k not in seen:
+                seen.add(k)
+                clean.append(s)
+        await db.execute("UPDATE zarta_q SET fakes=? WHERE id=?",
+                         (json.dumps(clean, ensure_ascii=False), zq["id"]))
+        n += 1
+    await db.execute(
+        "INSERT OR REPLACE INTO ingested_files(path,mtime,size,added,at) VALUES(?,?,?,?,?)",
+        (path, st.st_mtime, st.st_size, n, db.now()))
+    log.info("Zarta sahte şıkları yüklendi: %d soru", n)
 
 
 async def _ingest_worker() -> None:
