@@ -1,0 +1,1190 @@
+[
+ {
+  "soru": "2008 Pekin Olimpiyatları'nın açılış töreni, uğurlu sayıya uysun diye saat kaçta başladı?",
+  "cevap": "20.08",
+  "sahte": [
+   "20.00",
+   "21.08",
+   "18.18",
+   "19.19",
+   "20.20"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Sumo güreşçileri maçtan önce ringi arındırmak için havaya ne atar?",
+  "cevap": "Tuz",
+  "sahte": [
+   "Pirinç",
+   "Kum",
+   "Çiçek yaprağı",
+   "Fasulye",
+   "Un"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Yeni Zelanda ragbi takımı All Blacks maç öncesi hangi Maori geleneğini sergiler?",
+  "cevap": "Haka",
+  "sahte": [
+   "Hongi",
+   "Poi",
+   "Moko",
+   "Waka",
+   "Powhiri"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Moğolistan'ın Naadam festivalindeki 'üç erkek oyunu' güreş, at yarışı ve hangisidir?",
+  "cevap": "Okçuluk",
+  "sahte": [
+   "Cirit",
+   "Kılıç dövüşü",
+   "Halat çekme",
+   "Deve yarışı",
+   "Kartalla avcılık"
+  ],
+  "konu": "geleneksel sporlar"
+ },
+ {
+  "soru": "İskoç Highland Oyunları'ndaki 'caber toss' dalında ne fırlatılır?",
+  "cevap": "Ağaç kütüğü",
+  "sahte": [
+   "Taş gülle",
+   "Çekiç",
+   "Fıçı",
+   "Demir halka",
+   "Saman balyası"
+  ],
+  "konu": "geleneksel sporlar"
+ },
+ {
+  "soru": "Butan'ın ulusal sporu hangisidir?",
+  "cevap": "Okçuluk",
+  "sahte": [
+   "Kriket",
+   "Polo",
+   "Güreş",
+   "Futbol",
+   "Badminton"
+  ],
+  "konu": "geleneksel sporlar"
+ },
+ {
+  "soru": "Kanada'nın resmî 'ulusal yaz sporu' hangisidir?",
+  "cevap": "Lakros",
+  "sahte": [
+   "Beyzbol",
+   "Kriket",
+   "Ragbi",
+   "Kürek",
+   "Golf"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Sri Lanka'nın resmî ulusal sporu, orada çok sevilen kriket değil, hangisidir?",
+  "cevap": "Voleybol",
+  "sahte": [
+   "Çim hokeyi",
+   "Futbol",
+   "Ragbi",
+   "Kabaddi",
+   "Badminton"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Hücum oyuncusunun rakip sahada nefes almadan sürekli oyunun adını tekrarlamak zorunda olduğu Hint sporu hangisidir?",
+  "cevap": "Kabaddi",
+  "sahte": [
+   "Kho-kho",
+   "Gilli-danda",
+   "Kalaripayattu",
+   "Mallakhamb",
+   "Kushti"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "James Naismith basketbolu icat ettiğinde pota olarak ne kullanıldı?",
+  "cevap": "Şeftali sepeti",
+  "sahte": [
+   "Çöp kovası",
+   "Balık ağı",
+   "Çamaşır sepeti",
+   "Su kovası",
+   "Elma sandığı"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Tarihteki ilk basketbol maçı (1891) kaç-kaç bitti?",
+  "cevap": "1-0",
+  "sahte": [
+   "2-1",
+   "3-2",
+   "0-0",
+   "2-0",
+   "5-4"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "James Naismith'in ilk basketbol kurallarında kaç madde vardı?",
+  "cevap": "13",
+  "sahte": [
+   "10",
+   "12",
+   "7",
+   "15",
+   "21"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Basketbolu icat eden James Naismith hangi ülke doğumluydu?",
+  "cevap": "Kanada",
+  "sahte": [
+   "ABD",
+   "İskoçya",
+   "İngiltere",
+   "İrlanda",
+   "Avustralya"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Voleybolun mucidi William Morgan oyuna ilk olarak hangi adı vermişti?",
+  "cevap": "Mintonette",
+  "sahte": [
+   "Netball",
+   "Handnet",
+   "Skyball",
+   "Volleyette",
+   "Bounceball"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "St Andrews golf sahası 1764'te bazı delikleri birleştirince standart 18 delik doğdu. Önceden kaç delik vardı?",
+  "cevap": "22",
+  "sahte": [
+   "12",
+   "20",
+   "24",
+   "16",
+   "36"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Ay'da golf topuna vuran ilk kişi kimdir?",
+  "cevap": "Alan Shepard",
+  "sahte": [
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Pete Conrad",
+   "John Young",
+   "Gene Cernan"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "1930 Dünya Kupası finalinde Uruguay ve Arjantin hangi topla oynanacağında anlaşamayınca ne yapıldı?",
+  "cevap": "Her yarı farklı top kullanıldı",
+  "sahte": [
+   "Yazı tura atıldı",
+   "Hakem kendi topunu getirdi",
+   "FIFA yeni top gönderdi",
+   "Maç bir gün ertelendi",
+   "Seyirciler oylama yaptı"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "1966'da Londra'da çalınan Dünya Kupası kupasını bulan 'Pickles' kimdi?",
+  "cevap": "Bir köpek",
+  "sahte": [
+   "Bir taksici",
+   "Bir çöpçü",
+   "Bir polis",
+   "Bir çocuk",
+   "Bir postacı"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "Futbolda sarı ve kırmızı kart fikri hakem Ken Aston'a nereden gelmiştir?",
+  "cevap": "Trafik ışıklarından",
+  "sahte": [
+   "Bayraklardan",
+   "İskambil kâğıtlarından",
+   "Demiryolu sinyallerinden",
+   "Okul karnesinden",
+   "Gemi işaretlerinden"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Sarı ve kırmızı kartlar ilk kez hangi Dünya Kupası'nda kullanıldı?",
+  "cevap": "1970",
+  "sahte": [
+   "1966",
+   "1974",
+   "1962",
+   "1978",
+   "1958"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Futbolda penaltı kuralını öneren İrlandalı William McCrum hangi mevkide oynardı?",
+  "cevap": "Kaleci",
+  "sahte": [
+   "Santrfor",
+   "Stoper",
+   "Orta saha",
+   "Sağ bek",
+   "Sol açık"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Antik Olimpiyat Oyunlarında kazananlara ne verilirdi?",
+  "cevap": "Zeytin dalı çelengi",
+  "sahte": [
+   "Defne çelengi",
+   "Altın sikke",
+   "Gümüş kupa",
+   "Bronz kalkan",
+   "Çam çelengi"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "MÖ 776'daki ilk antik Olimpiyatlarda yapılan tek yarış hangisiydi?",
+  "cevap": "Stadion koşusu",
+  "sahte": [
+   "Güreş",
+   "At arabası yarışı",
+   "Disk atma",
+   "Pentatlon",
+   "Boks"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "1896 Atina Olimpiyatlarında birinciler hangi madalyayı aldı?",
+  "cevap": "Gümüş",
+  "sahte": [
+   "Altın",
+   "Bronz",
+   "Bakır",
+   "Platin",
+   "Fildişi"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Olimpiyat halkalarını kim tasarladı?",
+  "cevap": "Pierre de Coubertin",
+  "sahte": [
+   "Avery Brundage",
+   "Juan Antonio Samaranch",
+   "Demetrios Vikelas",
+   "Carl Diem",
+   "Jesse Owens"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Olimpiyat meşalesinin Yunanistan'dan ev sahibi şehre koşuyla taşınması ilk kez hangi oyunlarda yapıldı?",
+  "cevap": "1936 Berlin",
+  "sahte": [
+   "1928 Amsterdam",
+   "1948 Londra",
+   "1932 Los Angeles",
+   "1912 Stockholm",
+   "1952 Helsinki"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Olimpiyatların kurucusu Pierre de Coubertin 1912'de takma adla hangi dalda altın madalya kazandı?",
+  "cevap": "Edebiyat",
+  "sahte": [
+   "Resim",
+   "Müzik",
+   "Heykel",
+   "Mimari",
+   "Eskrim"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "1900-1920 arasında Olimpiyat programında yer alan, bugün tuhaf gelen takım sporu hangisidir?",
+  "cevap": "Halat çekme",
+  "sahte": [
+   "Kör ebe",
+   "Çuval yarışı",
+   "Kartopu savaşı",
+   "Uçurtma uçurma",
+   "Misket"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "1900 Paris Olimpiyatları'nda bir kez yapılan tuhaf atış yarışmasında hedef neydi?",
+  "cevap": "Canlı güvercin",
+  "sahte": [
+   "Canlı tavşan",
+   "Canlı ördek",
+   "Canlı sülün",
+   "Canlı karga",
+   "Uçan balon"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "1904 Olimpiyat maratonunu kazanan Thomas Hicks'e yarış sırasında brendiyle birlikte ne verildi?",
+  "cevap": "Striknin",
+  "sahte": [
+   "Arsenik",
+   "Afyon",
+   "Kâfur",
+   "Eter",
+   "Nikotin"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "1900'de olimpiyat şampiyonu olan ilk kadınlardan İngiliz Charlotte Cooper hangi dalda kazandı?",
+  "cevap": "Tenis",
+  "sahte": [
+   "Golf",
+   "Okçuluk",
+   "Kroket",
+   "Yüzme",
+   "Binicilik"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "'Cool Runnings' filmine konu olan Jamaika takımı 1988'de hangi kış sporunda yarıştı?",
+  "cevap": "Bobsled",
+  "sahte": [
+   "Curling",
+   "Buz hokeyi",
+   "Kayakla atlama",
+   "Biatlon",
+   "Sürat pateni"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "'Kartal Eddie' lakaplı İngiliz sporcu 1988 Kış Olimpiyatları'nda hangi dalda ünlendi?",
+  "cevap": "Kayakla atlama",
+  "sahte": [
+   "Bobsled",
+   "Kızak",
+   "Slalom",
+   "Sürat pateni",
+   "Biatlon"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "2000 Sidney'de 100 m serbesti iki dakikaya yakın sürede yüzerek ünlenen 'Yılan Balığı Eric' hangi ülkeyi temsil ediyordu?",
+  "cevap": "Ekvator Ginesi",
+  "sahte": [
+   "Gabon",
+   "Kamerun",
+   "Çad",
+   "Nijer",
+   "Kongo"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "2002'de rakiplerinin hepsi son virajda düşünce altın kazanan patenci Steven Bradbury hangi ülkeden?",
+  "cevap": "Avustralya",
+  "sahte": [
+   "Yeni Zelanda",
+   "Kanada",
+   "İngiltere",
+   "ABD",
+   "Güney Afrika"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "Etiyopyalı Abebe Bikila 1960 Roma Olimpiyat maratonunu nasıl koşarak kazandı?",
+  "cevap": "Yalınayak",
+  "sahte": [
+   "Sandaletle",
+   "Çoraplarla",
+   "Tek ayakkabıyla",
+   "Askerî botla",
+   "Ödünç ayakkabıyla"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Maratonun 42,195 km'ye sabitlenmesi hangi Olimpiyat'taki parkurdan gelir?",
+  "cevap": "1908 Londra",
+  "sahte": [
+   "1896 Atina",
+   "1900 Paris",
+   "1904 St. Louis",
+   "1912 Stockholm",
+   "1920 Anvers"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Efsaneye göre Maraton'dan Atina'ya koşan haberci Feidippides hangi zaferi haber verdi?",
+  "cevap": "Perslere karşı zafer",
+  "sahte": [
+   "Spartalılara karşı zafer",
+   "Truva'ya karşı zafer",
+   "Makedonlara karşı zafer",
+   "Romalılara karşı zafer",
+   "Fenikelilere karşı zafer"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Beş halkalı Olimpiyat bayrağı ilk kez hangi oyunlarda dalgalandı?",
+  "cevap": "1920 Anvers",
+  "sahte": [
+   "1896 Atina",
+   "1912 Stockholm",
+   "1924 Paris",
+   "1908 Londra",
+   "1936 Berlin"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Wimbledon'da kortları güvercinlerden korumak için görevlendirilen hayvan hangisidir?",
+  "cevap": "Şahin",
+  "sahte": [
+   "Kartal",
+   "Baykuş",
+   "Kedi",
+   "Terrier köpeği",
+   "Karga"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Wimbledon'ın simgesi hâline gelen, turnuvada tonlarca tüketilen ikili nedir?",
+  "cevap": "Çilek ve krema",
+  "sahte": [
+   "Çay ve bisküvi",
+   "Kurabiye ve süt",
+   "Scone ve reçel",
+   "Muz ve çikolata",
+   "Elma ve bal"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Fransa Açık'a (Roland Garros) adını veren Roland Garros kimdi?",
+  "cevap": "Bir pilot",
+  "sahte": [
+   "Bir tenisçi",
+   "Bir general",
+   "Bir mimar",
+   "Bir belediye başkanı",
+   "Bir gazeteci"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Tenisin atası Fransız 'jeu de paume' oyununda top ilk başta neyle vurulurdu?",
+  "cevap": "Avuç içiyle",
+  "sahte": [
+   "Tahta kürekle",
+   "Sopayla",
+   "Ayakla",
+   "Dirsekle",
+   "Kafayla"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Badminton adını İngiltere'deki neyden alır?",
+  "cevap": "Bir malikâneden",
+  "sahte": [
+   "Bir okuldan",
+   "Bir dükün lakabından",
+   "Bir nehirden",
+   "Bir askerî kışladan",
+   "Bir gemiden"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Masa tenisine 'ping pong' adı neden verilmiştir?",
+  "cevap": "Topun çıkardığı ses",
+  "sahte": [
+   "Mucidinin adı",
+   "Çince bir kelime",
+   "Bir kasabanın adı",
+   "Bir köpeğin adı",
+   "Bir geminin adı"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "1971'de ABD ile Çin arasındaki yakınlaşmaya hangi spor adını verdi?",
+  "cevap": "Masa tenisi",
+  "sahte": [
+   "Basketbol",
+   "Badminton",
+   "Voleybol",
+   "Futbol",
+   "Satranç"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "Bir beyzbol topunda kaç çift dikiş vardır?",
+  "cevap": "108",
+  "sahte": [
+   "88",
+   "96",
+   "120",
+   "144",
+   "72"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "'Super Bowl' adı, Lamar Hunt'ın çocuklarının oynadığı hangi oyuncaktan esinlenmiştir?",
+  "cevap": "Zıplayan lastik top",
+  "sahte": [
+   "Yo-yo",
+   "Frizbi",
+   "Hula hop",
+   "Slinky",
+   "Topaç"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Ragbi Dünya Kupası'nın kupası kimin adını taşır?",
+  "cevap": "William Webb Ellis",
+  "sahte": [
+   "Jules Rimet",
+   "Thomas Arnold",
+   "Tom Brown",
+   "Charles Alcock",
+   "Henry Lord"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "İlk ragbi toplarının iç kısmı hangi hayvanın mesanesinden yapılırdı?",
+  "cevap": "Domuz",
+  "sahte": [
+   "İnek",
+   "Koyun",
+   "Keçi",
+   "At",
+   "Geyik"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "ABD üniversite basketbolunda 1967-1976 arası hangi hareket yasaklandı?",
+  "cevap": "Smaç",
+  "sahte": [
+   "Kanca şut",
+   "Blok",
+   "Top sürme",
+   "Sektirmeli pas",
+   "Ters top sürme"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "NBA'de hücum süresi kuralı 1954'te getirildiğinde kaç saniye olarak belirlendi?",
+  "cevap": "24",
+  "sahte": [
+   "30",
+   "35",
+   "20",
+   "45",
+   "25"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "1939'daki 'zamansız' kriket test maçı on gün sürdükten sonra neden berabere bitirildi?",
+  "cevap": "Konuk takım gemiyi kaçıracaktı",
+  "sahte": [
+   "Yağmur durmadı",
+   "Top kayboldu",
+   "Hakem hastalandı",
+   "Saha su altında kaldı",
+   "Kral maçı iptal etti"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "'Hat-trick' terimi ilk olarak hangi sporda kullanıldı?",
+  "cevap": "Kriket",
+  "sahte": [
+   "Futbol",
+   "Buz hokeyi",
+   "Ragbi",
+   "Beyzbol",
+   "Golf"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Olimpik curling taşlarının çoğu, İskoçya'daki hangi minik adanın granitinden yapılır?",
+  "cevap": "Ailsa Craig",
+  "sahte": [
+   "Skye",
+   "Arran",
+   "Iona",
+   "Mull",
+   "Islay"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "Buz hokeyinde disk (puck) fazla zıplamasın diye maç öncesi ne yapılır?",
+  "cevap": "Dondurulur",
+  "sahte": [
+   "Islatılır",
+   "Isıtılır",
+   "Yağlanır",
+   "Tebeşirlenir",
+   "Zımparalanır"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "Arkeolojik bulgulara göre ilk buz patenleri neyden yapılırdı?",
+  "cevap": "Hayvan kemiği",
+  "sahte": [
+   "Ahşap",
+   "Bronz",
+   "Taş",
+   "Bakır",
+   "Deniz kabuğu"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "Modern sörfün babası sayılan Duke Kahanamoku aynı zamanda hangi dalda olimpiyat şampiyonuydu?",
+  "cevap": "Yüzme",
+  "sahte": [
+   "Kürek",
+   "Atletizm",
+   "Boks",
+   "Kano",
+   "Yelken"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Boksta eldiven kullanımını zorunlu kılan 1867 kuralları kimin adını taşır?",
+  "cevap": "Queensberry Markisi",
+  "sahte": [
+   "Wellington Dükü",
+   "Lord Byron",
+   "Kent Kontu",
+   "Lord Nelson",
+   "York Dükü"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Eskrimde isabeti kabul ederken söylenen Fransızca kelime hangisidir?",
+  "cevap": "Touché",
+  "sahte": [
+   "En garde",
+   "Allez",
+   "Voilà",
+   "Prêt",
+   "Bravo"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Tour de France'ta liderin giydiği mayonun sarı olmasının nedeni nedir?",
+  "cevap": "Sponsor gazetenin kâğıt rengi",
+  "sahte": [
+   "Güneşi simgelemesi",
+   "Bir limon markası",
+   "Fransız kraliyet rengi",
+   "Ayçiçeği tarlaları",
+   "İlk galibin forması"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Dünya Kupası tarihinin ilk maskotu 'World Cup Willie' hangi hayvandı?",
+  "cevap": "Aslan",
+  "sahte": [
+   "Buldog",
+   "Tilki",
+   "Ayı",
+   "Kartal",
+   "Horoz"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Siyah-beyaz beşgenli klasik 'Telstar' futbol topu 1970'te neden tercih edildi?",
+  "cevap": "Siyah-beyaz TV'de görünsün diye",
+  "sahte": [
+   "Daha ucuz olduğu için",
+   "Rüzgârda sapmasın diye",
+   "Hakem kolay görsün diye",
+   "Sponsor renkleri olduğu için",
+   "Daha hafif olduğu için"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "1896'da ilk modern olimpiyat maratonunu kazanan Spyridon Louis'in mesleği neydi?",
+  "cevap": "Su taşıyıcısı",
+  "sahte": [
+   "Çoban",
+   "Postacı",
+   "Fırıncı",
+   "Balıkçı",
+   "Demirci"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "1896'da modern Olimpiyatların ilk şampiyonu James Connolly hangi dalda kazandı?",
+  "cevap": "Üç adım atlama",
+  "sahte": [
+   "Uzun atlama",
+   "100 metre",
+   "Sırıkla atlama",
+   "Gülle atma",
+   "Yüksek atlama"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "İlk Kış Olimpiyat Oyunları 1924'te hangi şehirde yapıldı?",
+  "cevap": "Chamonix",
+  "sahte": [
+   "St. Moritz",
+   "Oslo",
+   "Lake Placid",
+   "Innsbruck",
+   "Davos"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Paralimpik Oyunların atası sayılan 1948 yarışmaları İngiltere'de nerede düzenlendi?",
+  "cevap": "Stoke Mandeville Hastanesi",
+  "sahte": [
+   "Wimbledon",
+   "Wembley Stadyumu",
+   "Oxford Üniversitesi",
+   "Windsor Şatosu",
+   "Sandhurst Akademisi"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "1912 Stockholm Olimpiyatları'nda Martin Klein ile Alfred Asikainen arasındaki güreş maçı yaklaşık kaç saat sürdü?",
+  "cevap": "11",
+  "sahte": [
+   "3",
+   "5",
+   "7",
+   "9",
+   "14"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "1908 maratonunda bitiş çizgisine ilk gelen Dorando Pietri neden diskalifiye edildi?",
+  "cevap": "Görevliler ona yardım etti",
+  "sahte": [
+   "Yolu kısalttı",
+   "Yanlış parkura saptı",
+   "Doping yaptı",
+   "Ayakkabısız koştu",
+   "Bisiklete bindi"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "1967 Boston Maratonu'nu resmî numarayla koşan ilk kadın Kathrine Switzer, formu nasıl doldurmuştu?",
+  "cevap": "Adının baş harfleriyle",
+  "sahte": [
+   "Erkek adıyla",
+   "Takma adla",
+   "Kocasının adıyla",
+   "Kardeşinin adıyla",
+   "Sadece soyadıyla"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "Podyumda şampanya püskürtme geleneğini 1967 Le Mans'ta başlatan pilot kimdir?",
+  "cevap": "Dan Gurney",
+  "sahte": [
+   "Jackie Stewart",
+   "Graham Hill",
+   "Jim Clark",
+   "Juan Manuel Fangio",
+   "Stirling Moss"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Indianapolis 500 yarışını kazanan pilot zafer kutlamasında ne içer?",
+  "cevap": "Süt",
+  "sahte": [
+   "Şampanya",
+   "Limonata",
+   "Bira",
+   "Portakal suyu",
+   "Su"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Golfün Masters turnuvasını kazanan oyuncuya ne giydirilir?",
+  "cevap": "Yeşil ceket",
+  "sahte": [
+   "Beyaz ceket",
+   "Kırmızı ceket",
+   "Mor kravat",
+   "Altın şapka",
+   "Mavi yelek"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "Golfte bir delikte par'ın 3 altında skor yapmaya ne denir?",
+  "cevap": "Albatros",
+  "sahte": [
+   "Kartal",
+   "Birdie",
+   "Kondor",
+   "Pelikan",
+   "Şahin"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Sumoda en yüksek rütbe 'yokozuna' adını taktığı neyden alır?",
+  "cevap": "Kalın halat kuşaktan",
+  "sahte": [
+   "Altın taçtan",
+   "Kılıçtan",
+   "Yelpazeden",
+   "İpek kimonodan",
+   "Saç topuzundan"
+  ],
+  "konu": "spor gelenekleri"
+ },
+ {
+  "soru": "'Karate' kelimesi Japonca ne anlama gelir?",
+  "cevap": "Boş el",
+  "sahte": [
+   "Yumruk yolu",
+   "Kaplan pençesi",
+   "Demir el",
+   "Savaşçı ruh",
+   "Sessiz güç"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Kendoda kullanılan bambu kılıcın adı nedir?",
+  "cevap": "Shinai",
+  "sahte": [
+   "Katana",
+   "Wakizashi",
+   "Tantō",
+   "Naginata",
+   "Jitte"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "Brezilyalı kölelerin dövüşü dans gibi göstererek geliştirdiği sanat hangisidir?",
+  "cevap": "Capoeira",
+  "sahte": [
+   "Samba",
+   "Jiu-jitsu",
+   "Lambada",
+   "Vale tudo",
+   "Forró"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Kuzey Amerika yerlilerinin lakrosa verdiği adlardan biri nedir?",
+  "cevap": "Savaşın küçük kardeşi",
+  "sahte": [
+   "Rüzgârın oyunu",
+   "Kartalın dansı",
+   "Güneşin topu",
+   "Kurtların avı",
+   "Büyük ruhun oyunu"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Snooker 1875'te İngiliz subaylar tarafından hangi ülkede icat edildi?",
+  "cevap": "Hindistan",
+  "sahte": [
+   "Mısır",
+   "Güney Afrika",
+   "Avustralya",
+   "İngiltere",
+   "İrlanda"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "Standart bir dart tahtasının en üstünde hangi sayı bulunur?",
+  "cevap": "20",
+  "sahte": [
+   "1",
+   "10",
+   "5",
+   "15",
+   "19"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "Dick Fosbury'nin 1968'de yüksek atlamada devrim yapan tekniğinde çıta nasıl geçilir?",
+  "cevap": "Sırtüstü, baş önde",
+  "sahte": [
+   "Yüzüstü",
+   "Makas gibi",
+   "Ayaklar önde",
+   "Takla atarak",
+   "Yan dönerek"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Atletizmdeki çekiç atma, adını aslen İskoç ve İrlandalıların neyi fırlatmasından alır?",
+  "cevap": "Gerçek bir balyoz",
+  "sahte": [
+   "Bir gülle",
+   "Bir taş",
+   "Bir demir halka",
+   "Bir at nalı",
+   "Bir zincir"
+  ],
+  "konu": "sporların kökeni"
+ },
+ {
+  "soru": "1900 Paris Olimpiyatları hangi büyük etkinliğin parçası olarak düzenlendi?",
+  "cevap": "Dünya Fuarı",
+  "sahte": [
+   "Devrim yıldönümü",
+   "Bastille Günü",
+   "Bir kraliyet düğünü",
+   "Tour de France",
+   "Eyfel Kulesi açılışı"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Antik Olimpiyatlarda kazanan ilk kadın sayılan Spartalı Kyniska hangi yarışta zafer kazandı?",
+  "cevap": "At arabası yarışı",
+  "sahte": [
+   "Koşu",
+   "Güreş",
+   "Disk atma",
+   "Okçuluk",
+   "Cirit"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Bob Beamon 1968'de uzun atlama dünya rekorunu kaç santimetre geliştirdi?",
+  "cevap": "55",
+  "sahte": [
+   "15",
+   "25",
+   "35",
+   "45",
+   "70"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "18. yüzyıl golf topları deri kese içine neyin sıkıştırılmasıyla yapılırdı?",
+  "cevap": "Kaynatılmış kaz tüyü",
+  "sahte": [
+   "Talaş",
+   "Yün",
+   "At kılı",
+   "Mantar",
+   "Kauçuk"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "Kuzey yarıkürede tüm safkan yarış atlarının resmî doğum günü hangi tarihtir?",
+  "cevap": "1 Ocak",
+  "sahte": [
+   "1 Mart",
+   "1 Nisan",
+   "1 Mayıs",
+   "21 Mart",
+   "1 Eylül"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "1956 Melbourne Olimpiyatları'nın binicilik yarışmaları karantina kuralları yüzünden hangi şehirde yapıldı?",
+  "cevap": "Stockholm",
+  "sahte": [
+   "Londra",
+   "Helsinki",
+   "Roma",
+   "Auckland",
+   "Paris"
+  ],
+  "konu": "garip olaylar"
+ },
+ {
+  "soru": "Karl Drais'in 1817'de icat ettiği ilk bisiklet benzeri araçta ne yoktu?",
+  "cevap": "Pedal",
+  "sahte": [
+   "Sele",
+   "Gidon",
+   "Tekerlek",
+   "Ahşap gövde",
+   "Ön tekerlek"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "Olimpiyatlarda 5 altın kazanan yüzücü Johnny Weissmuller sonra hangi film karakteriyle ünlendi?",
+  "cevap": "Tarzan",
+  "sahte": [
+   "Flash Gordon",
+   "Zorro",
+   "Robin Hood",
+   "Superman",
+   "Herkül"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Ünlü çocuk doktoru Benjamin Spock 1924 Olimpiyatları'nda hangi dalda altın kazandı?",
+  "cevap": "Kürek",
+  "sahte": [
+   "Yüzme",
+   "Atletizm",
+   "Eskrim",
+   "Boks",
+   "Tenis"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Buz hokeyi Olimpiyatlarda ilk kez hangi oyunlarda yer aldı?",
+  "cevap": "1920 Yaz Olimpiyatları",
+  "sahte": [
+   "1924 Kış Olimpiyatları",
+   "1928 Kış Olimpiyatları",
+   "1936 Kış Olimpiyatları",
+   "1912 Yaz Olimpiyatları",
+   "1908 Yaz Olimpiyatları"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "2021'de Olimpiyat sloganı 'Daha hızlı, daha yüksek, daha güçlü'ye eklenen kelime nedir?",
+  "cevap": "Birlikte",
+  "sahte": [
+   "Daha adil",
+   "Daha temiz",
+   "Daha uzağa",
+   "Daha cesur",
+   "Daha mutlu"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "Olimpiyat ateşi Antik Olympia'da neyle yakılır?",
+  "cevap": "Güneş ışığı ve içbükey ayna",
+  "sahte": [
+   "Çakmaktaşıyla",
+   "Kibritle",
+   "Yıldırım ateşiyle",
+   "Sürtünmeyle",
+   "Yağ kandiliyle"
+  ],
+  "konu": "olimpiyatlar"
+ },
+ {
+  "soru": "İngiliz Futbol Federasyonu'nun 1921'de koyduğu kadın futbolu yasağı hangi yıl kaldırıldı?",
+  "cevap": "1971",
+  "sahte": [
+   "1946",
+   "1959",
+   "1966",
+   "1980",
+   "1990"
+  ],
+  "konu": "kuralların tarihi"
+ },
+ {
+  "soru": "Güneydoğu Asya'da ayakla oynanan 'sepak takraw'ın geleneksel topu neyden örülür?",
+  "cevap": "Rattan (hasır)",
+  "sahte": [
+   "Deri",
+   "Hindistan cevizi lifi",
+   "Muz yaprağı",
+   "Keten",
+   "Pirinç sapı"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "Bask kökenli 'jai alai' sporunda topu yakalayıp fırlatmak için ne kullanılır?",
+  "cevap": "Sepet biçimli eldiven",
+  "sahte": [
+   "Ahşap raket",
+   "Deri sapan",
+   "Kepçe sopa",
+   "Ağ raket",
+   "Çıplak el"
+  ],
+  "konu": "ekipman"
+ },
+ {
+  "soru": "Kriketçide sıfır sayıyla oyundan çıkmaya hangi hayvanın adı verilir?",
+  "cevap": "Ördek",
+  "sahte": [
+   "Kaz",
+   "Tavuk",
+   "Kuğu",
+   "Baykuş",
+   "Kurbağa"
+  ],
+  "konu": "kuralların tarihi"
+ }
+]

@@ -1,0 +1,1202 @@
+[
+ {
+  "soru": "Amazon kurulduğunda ilk olarak hangi adla tescil edilmişti?",
+  "cevap": "Cadabra",
+  "sahte": [
+   "Bookstar",
+   "Relentless Books",
+   "Kindlewood",
+   "Paperless",
+   "Riverbook"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Google'ın arama motoru ilk geliştirildiğinde hangi adı taşıyordu?",
+  "cevap": "BackRub",
+  "sahte": [
+   "PageFinder",
+   "LinkCrawler",
+   "Searchly",
+   "NetTrawl",
+   "WebDigger"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Nintendo 1889'da kurulduğunda ne üretiyordu?",
+  "cevap": "Oyun kartları",
+  "sahte": [
+   "Tahta oyuncaklar",
+   "Kâğıt fenerler",
+   "Çay fincanları",
+   "Uçurtmalar",
+   "Ahşap tarak"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "eBay'de satılan ilk ürün neydi?",
+  "cevap": "Bozuk lazer işaretleyici",
+  "sahte": [
+   "Kullanılmış daktilo",
+   "İmzalı beyzbol topu",
+   "Eski bir telsiz",
+   "Pez şeker kutusu",
+   "Kırık hesap makinesi"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "YouTube'a yüklenen ilk videoda Jawed Karim hangi hayvanların önünde duruyordu?",
+  "cevap": "Filler",
+  "sahte": [
+   "Zürafalar",
+   "Penguenler",
+   "Kangurular",
+   "Su aygırları",
+   "Flamingolar"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Skype için ilk düşünülen ad neydi?",
+  "cevap": "Skyper",
+  "sahte": [
+   "Talkster",
+   "Callnet",
+   "VoxPeer",
+   "Ringo",
+   "SkyPhone"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Atari şirketi adını hangi masa oyunundaki bir terimden alır?",
+  "cevap": "Go",
+  "sahte": [
+   "Şogi",
+   "Mahjong",
+   "Satranç",
+   "Tavla",
+   "Dama"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "SEGA adı aslında hangi iki kelimenin kısaltmasıdır?",
+  "cevap": "Service Games",
+  "sahte": [
+   "Sega Electronics",
+   "Super Entertainment",
+   "Standard Games",
+   "System Electronic",
+   "Sound Engineering"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Pac-Man Japonya'da ilk çıktığında hangi adla piyasaya sürüldü?",
+  "cevap": "Puck-Man",
+  "sahte": [
+   "Pellet-Man",
+   "Munch-Man",
+   "Gobble-Man",
+   "Chomp-Man",
+   "Pill-Man"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Pac-Man karakterinin şekli neyden esinlenmiştir?",
+  "cevap": "Bir dilimi eksik pizza",
+  "sahte": [
+   "Ağzı açık bir balık",
+   "Yarım ay",
+   "Bir hamburger ekmeği",
+   "Isırılmış bir kurabiye",
+   "Bir pasta kalıbı"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Mario ilk oyunu Donkey Kong'da hangi adla anılıyordu?",
+  "cevap": "Jumpman",
+  "sahte": [
+   "Ladderman",
+   "Hammerman",
+   "Plumber Joe",
+   "Climber",
+   "Barrelman"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Mario, adını Nintendo of America'da gerçek hayatta kim olan birinden aldı?",
+  "cevap": "Depo ev sahibi",
+  "sahte": [
+   "Şirket aşçısı",
+   "Gece bekçisi",
+   "Muhasebeci",
+   "Kargo şoförü",
+   "Pizzacı komşu"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Tetris adı 'tetra' ile hangi kelimenin birleşimidir?",
+  "cevap": "Tenis",
+  "sahte": [
+   "Tiyatro",
+   "Tetrapod",
+   "Matris",
+   "Tesla",
+   "Tetik"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Bluetooth teknolojisi adını kimden alır?",
+  "cevap": "Danimarka kralı Harald",
+  "sahte": [
+   "Norveç kralı Olaf",
+   "İsveç kralı Gustav",
+   "Bir İzlanda ozanı",
+   "Viking kaşif Leif",
+   "Bir Fin mucidi"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "'Spam' kelimesi aslında hangi ürünün markasıdır?",
+  "cevap": "Konserve jambon",
+  "sahte": [
+   "Bir sabun",
+   "Bir çamaşır tozu",
+   "Bir sakız",
+   "Bir sigara",
+   "Bir hazır çorba"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Python programlama dili adını nereden alır?",
+  "cevap": "Monty Python",
+  "sahte": [
+   "Bir piton yılanından",
+   "Yunan mitolojisinden",
+   "Bir çizgi romandan",
+   "Bir caz grubundan",
+   "Bir rock şarkısından"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Java programlama dilinin ilk adı neydi?",
+  "cevap": "Oak",
+  "sahte": [
+   "Pine",
+   "Acorn",
+   "Maple",
+   "Spark",
+   "Coffee"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Apple I bilgisayarı satışa çıktığında kaç dolardı?",
+  "cevap": "666,66 dolar",
+  "sahte": [
+   "499,99 dolar",
+   "777,77 dolar",
+   "555,55 dolar",
+   "1.000 dolar",
+   "299 dolar"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "Apple'ın ilk logosunda ağaç altında oturan kim vardı?",
+  "cevap": "Isaac Newton",
+  "sahte": [
+   "Adem ile Havva",
+   "Albert Einstein",
+   "Johnny Appleseed",
+   "Galileo",
+   "Pamuk Prenses"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "İnternette tescil edilen ilk .com alan adı hangisiydi?",
+  "cevap": "symbolics.com",
+  "sahte": [
+   "ibm.com",
+   "arpa.com",
+   "xerox.com",
+   "bbn.com",
+   "think.com"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Dünyanın ilk web sitesi hangi adreste yayınlandı?",
+  "cevap": "info.cern.ch",
+  "sahte": [
+   "www.mit.edu",
+   "home.arpa.net",
+   "web.stanford.edu",
+   "first.cern.org",
+   "nexus.ox.ac.uk"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Cambridge Üniversitesi'ndeki ilk web kamerası neyi gösteriyordu?",
+  "cevap": "Kahve makinesi",
+  "sahte": [
+   "Bir akvaryum",
+   "Otopark",
+   "Kütüphane kapısı",
+   "Bir saksı bitkisi",
+   "Mikrodalga fırın"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Shigetaka Kurita'nın 1999'da tasarladığı ilk emoji setinde kaç emoji vardı?",
+  "cevap": "176",
+  "sahte": [
+   "64",
+   "99",
+   "250",
+   "128",
+   "300"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Gönderilen ilk SMS mesajında ne yazıyordu?",
+  "cevap": "Merry Christmas",
+  "sahte": [
+   "Hello World",
+   "Can you hear me",
+   "Happy New Year",
+   "Test 1 2 3",
+   "Good morning"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "İnternetteki ilk banner reklam hangi şirkete aitti?",
+  "cevap": "AT&T",
+  "sahte": [
+   "IBM",
+   "Pepsi",
+   "Microsoft",
+   "Coca-Cola",
+   "Ford"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Douglas Engelbart'ın yaptığı ilk bilgisayar faresinin gövdesi neydi?",
+  "cevap": "Ahşap",
+  "sahte": [
+   "Bakalit",
+   "Pirinç",
+   "Alüminyum",
+   "Seramik",
+   "Kauçuk"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Nokia 1865'te kurulduğunda ne üretiyordu?",
+  "cevap": "Kâğıt hamuru",
+  "sahte": [
+   "Lastik çizme",
+   "Telgraf kablosu",
+   "Kibrit",
+   "Cam şişe",
+   "Bisiklet"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "Samsung adının Korece anlamı nedir?",
+  "cevap": "Üç yıldız",
+  "sahte": [
+   "Büyük nehir",
+   "Altın dağ",
+   "Yükselen güneş",
+   "Üç elmas",
+   "Sonsuz ışık"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Sony'nin ilk ürünlerinden olan ama başarısız olan cihaz neydi?",
+  "cevap": "Pirinç pişirici",
+  "sahte": [
+   "Elektrikli tıraş makinesi",
+   "Saç kurutma makinesi",
+   "Ütü",
+   "Ekmek kızartıcı",
+   "Fener"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "Twitter ilk kurulduğunda adı nasıl yazılıyordu?",
+  "cevap": "twttr",
+  "sahte": [
+   "tweetr",
+   "Twittr",
+   "twtr",
+   "Twittle",
+   "Friendstalker"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Instagram'ın ilk sürümünün adı neydi?",
+  "cevap": "Burbn",
+  "sahte": [
+   "Snapshot",
+   "Photogram",
+   "Kodagram",
+   "Filtr",
+   "Polaroidly"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Android işletim sistemi başta hangi cihazlar için geliştiriliyordu?",
+  "cevap": "Dijital kameralar",
+  "sahte": [
+   "Akıllı saatler",
+   "Televizyonlar",
+   "Oyun konsolları",
+   "Otomobiller",
+   "MP3 çalarlar"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "Wikipedia'dan önce Jimmy Wales'in kurduğu ansiklopedi projesinin adı neydi?",
+  "cevap": "Nupedia",
+  "sahte": [
+   "Openpedia",
+   "Wikinet",
+   "Bomis",
+   "Encyclonet",
+   "Freepedia"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "'Wiki' kelimesi Hawaii dilinde ne anlama gelir?",
+  "cevap": "Hızlı",
+  "sahte": [
+   "Bilgi",
+   "Birlikte",
+   "Dalga",
+   "Ağaç",
+   "Açık"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Robot' kelimesi hangi dilden dünyaya yayıldı?",
+  "cevap": "Çekçe",
+  "sahte": [
+   "Almanca",
+   "Lehçe",
+   "Rusça",
+   "Macarca",
+   "Japonca"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Bilgisayardaki 'bit' kelimesi hangi ifadenin kısaltmasıdır?",
+  "cevap": "Binary digit",
+  "sahte": [
+   "Basic integer",
+   "Binary item",
+   "Byte item",
+   "Base unit",
+   "Binary token"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Blog' kelimesi hangi kelimenin kısaltılmış hâlidir?",
+  "cevap": "Weblog",
+  "sahte": [
+   "Blogbook",
+   "Backlog",
+   "Bloglet",
+   "Netlog",
+   "Biolog"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Emoji' kelimesindeki 'e' Japoncada ne anlama gelir?",
+  "cevap": "Resim",
+  "sahte": [
+   "Yüz",
+   "Duygu",
+   "Elektronik",
+   "Gülümseme",
+   "Mektup"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Mim' (meme) kavramını ilk kim ortaya attı?",
+  "cevap": "Richard Dawkins",
+  "sahte": [
+   "Marshall McLuhan",
+   "Carl Sagan",
+   "Noam Chomsky",
+   "Umberto Eco",
+   "Stephen Jay Gould"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Ctrl+Alt+Delete kombinasyonunu IBM'de kim icat etti?",
+  "cevap": "David Bradley",
+  "sahte": [
+   "Bill Gates",
+   "Larry Tesler",
+   "Dennis Ritchie",
+   "Paul Allen",
+   "Ken Thompson"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Meşhur Konami kodu ilk kez hangi oyunda ortaya çıktı?",
+  "cevap": "Gradius",
+  "sahte": [
+   "Contra",
+   "Castlevania",
+   "Metal Gear",
+   "Frogger",
+   "Track & Field"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Video oyunlarındaki ilk bilinen 'easter egg' hangi Atari oyununda gizlenmişti?",
+  "cevap": "Adventure",
+  "sahte": [
+   "Pong",
+   "Breakout",
+   "Asteroids",
+   "Combat",
+   "Missile Command"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Körfez Savaşı'nda bombalanıp eriyik gövdesine rağmen hâlâ çalışan ünlü cihaz hangisi?",
+  "cevap": "Game Boy",
+  "sahte": [
+   "Walkman",
+   "Nokia 3310",
+   "Casio saat",
+   "Tamagotchi",
+   "Sony Discman"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Zelda karakteri adını kimden alır?",
+  "cevap": "Zelda Fitzgerald",
+  "sahte": [
+   "Miyamoto'nun kızı",
+   "Bir Disney prensesi",
+   "Zelda Rubinstein",
+   "Bir Japon şarkıcı",
+   "Bir opera kahramanı"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Miyamoto 'Donkey Kong' adındaki 'Donkey' ile ne anlatmak istiyordu?",
+  "cevap": "İnatçı",
+  "sahte": [
+   "Komik",
+   "Güçlü",
+   "Sevimli",
+   "Vahşi",
+   "Tembel"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Pokémon'un yaratıcısı Satoshi Tajiri'ye çocukluğundaki hangi hobi ilham verdi?",
+  "cevap": "Böcek toplamak",
+  "sahte": [
+   "Pul biriktirmek",
+   "Balık tutmak",
+   "Kuş gözlemek",
+   "Taş toplamak",
+   "Origami yapmak"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Pokémon adı hangi ifadenin kısaltmasıdır?",
+  "cevap": "Pocket Monsters",
+  "sahte": [
+   "Power Monsters",
+   "Poke Mania",
+   "Pocket Mons",
+   "Pocket Masters",
+   "Portable Monsters"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Minecraft'ın geliştirme sırasındaki ilk adı neydi?",
+  "cevap": "Cave Game",
+  "sahte": [
+   "Block World",
+   "Mine Craft Alpha",
+   "Dig Dug 3D",
+   "Cube Land",
+   "Order of the Stone"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Angry Birds hangi ülkede geliştirildi?",
+  "cevap": "Finlandiya",
+  "sahte": [
+   "İsveç",
+   "Danimarka",
+   "Estonya",
+   "Norveç",
+   "Kanada"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "The Sims'in yaratıcısı Will Wright'a hangi olay ilham verdi?",
+  "cevap": "Evini yangında kaybetmesi",
+  "sahte": [
+   "Bir ev taşıması",
+   "Mimarlık okuması",
+   "Bir oyuncak bebek evi",
+   "Boşanması",
+   "Bir piyango kazanması"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "PlayStation başta hangi şirketin konsolu için CD eklentisi olarak geliştiriliyordu?",
+  "cevap": "Nintendo",
+  "sahte": [
+   "Sega",
+   "Atari",
+   "Panasonic",
+   "Philips",
+   "NEC"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Xbox'ın ilk proje adı neydi?",
+  "cevap": "DirectX Box",
+  "sahte": [
+   "WinBox",
+   "DX Station",
+   "Project Halo",
+   "Xenon Box",
+   "MS Console"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Nintendo Wii'nin geliştirme sürecindeki kod adı neydi?",
+  "cevap": "Revolution",
+  "sahte": [
+   "Dolphin",
+   "Project Cafe",
+   "Wiimote",
+   "Evolution",
+   "Motion"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Nintendo adının yaygın kabul gören anlamı nedir?",
+  "cevap": "Şansı cennete bırak",
+  "sahte": [
+   "Eğlencenin tapınağı",
+   "Üç kartın evi",
+   "Sonsuz oyun",
+   "Gökyüzü şirketi",
+   "Mutlu çocuk"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Atari'nin satılmayan E.T. kartuşları nereye gömüldü?",
+  "cevap": "Alamogordo çöplüğü",
+  "sahte": [
+   "Roswell çölü",
+   "Nevada madeni",
+   "Las Vegas çöplüğü",
+   "Arizona çölü",
+   "San Jose limanı"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Lara Croft'un geliştirme sürecindeki ilk adı neydi?",
+  "cevap": "Laura Cruz",
+  "sahte": [
+   "Laura Cross",
+   "Lana Crane",
+   "Lara Cortez",
+   "Linda Croft",
+   "Lady Raider"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Atari'nin kurucusu Nolan Bushnell hangi restoran zincirini kurdu?",
+  "cevap": "Chuck E. Cheese",
+  "sahte": [
+   "Pizza Hut",
+   "Dave & Buster's",
+   "Denny's",
+   "Taco Bell",
+   "Round Table Pizza"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Pong'un bir barda test edilen ilk prototipi neden bozuldu?",
+  "cevap": "Jeton kutusu doldu",
+  "sahte": [
+   "Ekranı yandı",
+   "Biri bira döktü",
+   "Kablosu koptu",
+   "Sigortası attı",
+   "Joystick kırıldı"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "World of Warcraft'ta kazara yayılan ve salgın bilimcilerin incelediği vebanın adı neydi?",
+  "cevap": "Corrupted Blood",
+  "sahte": [
+   "Plague of Lordaeron",
+   "Black Rot",
+   "Scourge Fever",
+   "Dark Blight",
+   "Shadow Pox"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Donkey Kong başta hangi çizgi film karakterleriyle yapılacaktı?",
+  "cevap": "Temel Reis",
+  "sahte": [
+   "Mickey Mouse",
+   "Tom ve Jerry",
+   "Pembe Panter",
+   "Bugs Bunny",
+   "Şirinler"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Nintendo 1960'larda kart dışında hangi işe de girmişti?",
+  "cevap": "Taksi şirketi",
+  "sahte": [
+   "Havayolu",
+   "Banka",
+   "Balıkçılık",
+   "Gazete",
+   "İnşaat"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "Final Fantasy neden bu adı aldı?",
+  "cevap": "Son oyunu olacağı sanıldı",
+  "sahte": [
+   "Final sınavında yazıldı",
+   "Yılın son günü çıktı",
+   "Bir filmden esinlendi",
+   "Şirketin son parası",
+   "Bir şarkının adıydı"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Grand Theft Auto'nun geliştirme sırasındaki adı neydi?",
+  "cevap": "Race'n'Chase",
+  "sahte": [
+   "Car Wars",
+   "Street Crime",
+   "Liberty City",
+   "Getaway",
+   "Pedal to the Metal"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Wordle oyunu adını nereden alır?",
+  "cevap": "Yaratıcısının soyadı",
+  "sahte": [
+   "Word ve puzzle",
+   "Bir kedi adı",
+   "Bir Galce kelime",
+   "Word ve riddle",
+   "Bir mahalle adı"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "ARPANET üzerinden gönderilen ilk mesaj neydi?",
+  "cevap": "LO",
+  "sahte": [
+   "HI",
+   "LOGIN",
+   "TEST",
+   "HELLO",
+   "OK"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Türkiye internete ilk kez hangi üniversite üzerinden bağlandı?",
+  "cevap": "ODTÜ",
+  "sahte": [
+   "Boğaziçi",
+   "İTÜ",
+   "Bilkent",
+   "Hacettepe",
+   "Ege"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Mario'ya bıyık eklenmesinin asıl nedeni neydi?",
+  "cevap": "Ağız çizmek zordu",
+  "sahte": [
+   "İtalyan görünsün diye",
+   "Yaşlı görünsün diye",
+   "Patronun bıyığı vardı",
+   "Burnu küçük kaldı",
+   "Renk paleti yetmedi"
+  ],
+  "konu": "oyun tarihi"
+ },
+ {
+  "soru": "Google'ın ilk sunucu kasası hangi malzemeden yapılmıştı?",
+  "cevap": "LEGO",
+  "sahte": [
+   "Karton",
+   "Ahşap",
+   "Pleksiglas",
+   "Mukavva kutu",
+   "Plastik kasa"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "İlk Google Doodle'ı hangi etkinlik içindi?",
+  "cevap": "Burning Man",
+  "sahte": [
+   "Yılbaşı",
+   "Cadılar Bayramı",
+   "Dünya Kupası",
+   "Dünya Günü",
+   "Sevgililer Günü"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Gmail hangi tarihte duyurulduğu için önce şaka sanıldı?",
+  "cevap": "1 Nisan",
+  "sahte": [
+   "13 Ekim",
+   "1 Ocak",
+   "31 Ekim",
+   "29 Şubat",
+   "25 Aralık"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Facebook'tan önce Zuckerberg'in Harvard'da açtığı sitenin adı neydi?",
+  "cevap": "Facemash",
+  "sahte": [
+   "Facebook Lite",
+   "HarvardConnect",
+   "Courseweb",
+   "FaceCheck",
+   "CampusBook"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Facebook'un ana renginin mavi olmasının nedeni nedir?",
+  "cevap": "Renk körlüğü",
+  "sahte": [
+   "Harvard'ın rengi",
+   "Güven telkini",
+   "Ucuz mürekkep",
+   "Logo tasarımcısı",
+   "Yatırımcı isteği"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "YouTube başta ne tür bir site olarak düşünülmüştü?",
+  "cevap": "Video flört sitesi",
+  "sahte": [
+   "Video oyun sitesi",
+   "Haber sitesi",
+   "Müzik arşivi",
+   "Tarif sitesi",
+   "Eğitim platformu"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Reddit'in uzaylı maskotunun adı nedir?",
+  "cevap": "Snoo",
+  "sahte": [
+   "Reddy",
+   "Orangey",
+   "Alien Bob",
+   "Zorg",
+   "Upvo"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Slack aslında hangi başarısız oyun projesinden doğdu?",
+  "cevap": "Glitch",
+  "sahte": [
+   "Neverwhere",
+   "Tiny Speck",
+   "Burbn",
+   "Odeo",
+   "FarmTown"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "Klasik Nokia zil sesi hangi gitar eserinden alınmıştır?",
+  "cevap": "Gran Vals",
+  "sahte": [
+   "Recuerdos de la Alhambra",
+   "Asturias",
+   "Romanza",
+   "Lágrima",
+   "Capricho Árabe"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "Windows 95'in açılış sesini hangi müzisyen besteledi?",
+  "cevap": "Brian Eno",
+  "sahte": [
+   "Vangelis",
+   "Jean-Michel Jarre",
+   "Hans Zimmer",
+   "Philip Glass",
+   "Mike Oldfield"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "Solitaire oyunu Windows'a asıl hangi amaçla eklendi?",
+  "cevap": "Fare kullanımını öğretmek",
+  "sahte": [
+   "Satışları artırmak",
+   "Ekranı test etmek",
+   "Çalışanları oyalamak",
+   "Belleği denemek",
+   "Grafik kartını tanıtmak"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "Kes-kopyala-yapıştır komutlarını bilgisayara kim kazandırdı?",
+  "cevap": "Larry Tesler",
+  "sahte": [
+   "Douglas Engelbart",
+   "Alan Kay",
+   "Steve Wozniak",
+   "Ken Thompson",
+   "Butler Lampson"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Barkodla taranan ilk ürün neydi?",
+  "cevap": "Sakız",
+  "sahte": [
+   "Konserve çorba",
+   "Mısır gevreği",
+   "Süt kutusu",
+   "Sigara paketi",
+   "Diş macunu"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "QR kod ilk olarak neyi takip etmek için icat edildi?",
+  "cevap": "Otomobil parçaları",
+  "sahte": [
+   "Uçak bagajları",
+   "Posta kolileri",
+   "İlaç kutuları",
+   "Kütüphane kitapları",
+   "Tren biletleri"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "2010'da Bitcoin ile alınan iki pizza için kaç Bitcoin ödendi?",
+  "cevap": "10.000",
+  "sahte": [
+   "100",
+   "1.000",
+   "50.000",
+   "500",
+   "25.000"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Hewlett-Packard adındaki isimlerin sırası nasıl belirlendi?",
+  "cevap": "Yazı tura",
+  "sahte": [
+   "Alfabetik sıra",
+   "Yaş sırası",
+   "Hisse oranı",
+   "Bir zar atışı",
+   "Kura çekimi"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Apple Lisa bilgisayarı adını kimden alır?",
+  "cevap": "Jobs'un kızı",
+  "sahte": [
+   "Wozniak'ın eşi",
+   "Bir sekreter",
+   "Jobs'un annesi",
+   "Mona Lisa",
+   "Bir mühendisin kızı"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Amazon'un asistanı Alexa adını kısmen hangi yerden alır?",
+  "cevap": "İskenderiye Kütüphanesi",
+  "sahte": [
+   "Alexandra Sarayı",
+   "Alaska",
+   "Aleksandrovsk",
+   "Alexa Nehri",
+   "Atina Akademisi"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Nvidia adı hangi anlamdaki Latince kelimeden gelir?",
+  "cevap": "Kıskançlık",
+  "sahte": [
+   "Görüş",
+   "Zafer",
+   "Işık",
+   "Hız",
+   "Bilgelik"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Netflix'in postayla gönderdiği ilk DVD hangi filmdi?",
+  "cevap": "Beetlejuice",
+  "sahte": [
+   "Matrix",
+   "Titanic",
+   "Jurassic Park",
+   "Pulp Fiction",
+   "Toy Story"
+  ],
+  "konu": "şirket tarihi"
+ },
+ {
+  "soru": "'Hacker' kültürü MIT'de hangi öğrenci kulübünde doğdu?",
+  "cevap": "Model tren kulübü",
+  "sahte": [
+   "Satranç kulübü",
+   "Radyo amatörleri kulübü",
+   "Robotik kulübü",
+   "Bilim kurgu kulübü",
+   "Matematik kulübü"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Bilgisayar' (computer) kelimesi ilk olarak neyi ifade ediyordu?",
+  "cevap": "Hesap yapan insanlar",
+  "sahte": [
+   "Mekanik saatler",
+   "Abaküsler",
+   "Hesap cetvelleri",
+   "Muhasebe defterleri",
+   "Daktilolar"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Algoritma' kelimesi hangi bilginin adından türemiştir?",
+  "cevap": "Harezmi",
+  "sahte": [
+   "Biruni",
+   "İbn-i Sina",
+   "Ömer Hayyam",
+   "El-Kindi",
+   "Fibonacci"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Siberuzay' (cyberspace) terimini ilk kim kullandı?",
+  "cevap": "William Gibson",
+  "sahte": [
+   "Isaac Asimov",
+   "Philip K. Dick",
+   "Neal Stephenson",
+   "Arthur C. Clarke",
+   "Bruce Sterling"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Metaverse' kelimesini ilk kez hangi yazar kullandı?",
+  "cevap": "Neal Stephenson",
+  "sahte": [
+   "William Gibson",
+   "Ernest Cline",
+   "Douglas Adams",
+   "Isaac Asimov",
+   "Ray Bradbury"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "'Avatar' kelimesi köken olarak hangi dilden gelir?",
+  "cevap": "Sanskritçe",
+  "sahte": [
+   "Farsça",
+   "Arapça",
+   "Latince",
+   "Japonca",
+   "Yunanca"
+  ],
+  "konu": "terim kökeni"
+ },
+ {
+  "soru": "Linus Torvalds çekirdeğe başta hangi adı vermeyi düşünmüştü?",
+  "cevap": "Freax",
+  "sahte": [
+   "Linix",
+   "Torvix",
+   "Minux",
+   "Finix",
+   "Kernix"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "Mozilla adı 'Mosaic' ile hangi canavarın birleşimidir?",
+  "cevap": "Godzilla",
+  "sahte": [
+   "King Kong",
+   "Mothra",
+   "Gamera",
+   "Rodan",
+   "Gorgo"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "İlk web tarayıcısı WorldWideWeb sonradan hangi adı aldı?",
+  "cevap": "Nexus",
+  "sahte": [
+   "Mosaic",
+   "Lynx",
+   "Viola",
+   "Erwise",
+   "Cello"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Tim Berners-Lee ilk web sunucusu olarak hangi marka bilgisayarı kullandı?",
+  "cevap": "NeXT",
+  "sahte": [
+   "IBM",
+   "Apple",
+   "Sun",
+   "Commodore",
+   "DEC"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Jeff Bezos'un Amazon için düşündüğü ve bugün hâlâ Amazon'a yönlenen alan adı hangisi?",
+  "cevap": "relentless.com",
+  "sahte": [
+   "bookmall.com",
+   "cadabra.com",
+   "bezos.com",
+   "everything.com",
+   "bigriver.com"
+  ],
+  "konu": "isim kökeni"
+ },
+ {
+  "soru": "ILOVEYOU solucanı hangi ülkeden yayıldı?",
+  "cevap": "Filipinler",
+  "sahte": [
+   "Endonezya",
+   "Brezilya",
+   "Rusya",
+   "Çin",
+   "Romanya"
+  ],
+  "konu": "internet ilkleri"
+ },
+ {
+  "soru": "Electronic Arts kurulduğunda hangi adı taşıyordu?",
+  "cevap": "Amazin' Software",
+  "sahte": [
+   "Arts Software",
+   "Pixel Works",
+   "Silicon Arts",
+   "Game Factory",
+   "Electric Dreams"
+  ],
+  "konu": "isim kökeni"
+ }
+]

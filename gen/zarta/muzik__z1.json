@@ -1,0 +1,1202 @@
+[
+ {
+  "soru": "The Beatles adı, böcek ismi taşıyan hangi gruba gönderme olarak seçildi?",
+  "cevap": "The Crickets",
+  "sahte": [
+   "The Spiders",
+   "The Hornets",
+   "The Ants",
+   "The Moths",
+   "The Grasshoppers"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Ringo Starr'dan önce The Beatles'ın davulcusu kimdi?",
+  "cevap": "Pete Best",
+  "sahte": [
+   "Stuart Sutcliffe",
+   "Pete Townshend",
+   "Tommy Moore",
+   "Brian Epstein",
+   "Billy Preston"
+  ],
+  "konu": "Beatles"
+ },
+ {
+  "soru": "Paul McCartney 'Yesterday'in melodisini bulduğunda şarkıya geçici olarak hangi adı verdi?",
+  "cevap": "Scrambled Eggs",
+  "sahte": [
+   "Fried Bacon",
+   "Morning Tea",
+   "Hot Toast",
+   "Sunny Side Up",
+   "Butter Cake"
+  ],
+  "konu": "şarkı hikâyeleri"
+ },
+ {
+  "soru": "'Hey Jude' şarkısı aslında hangi adla, kime teselli için yazılmıştı?",
+  "cevap": "Hey Jules",
+  "sahte": [
+   "Hey Judy",
+   "Hey Julia",
+   "Hey June",
+   "Hey Joe",
+   "Hey Jane"
+  ],
+  "konu": "şarkı hikâyeleri"
+ },
+ {
+  "soru": "The Beatles son halka açık konserini nerede verdi?",
+  "cevap": "Apple binasının çatısında",
+  "sahte": [
+   "Cavern Club'da",
+   "Shea Stadyumu'nda",
+   "Hyde Park'ta",
+   "Abbey Road stüdyosunda",
+   "Royal Albert Hall'da"
+  ],
+  "konu": "Beatles"
+ },
+ {
+  "soru": "Ringo Starr'ın gerçek adı nedir?",
+  "cevap": "Richard Starkey",
+  "sahte": [
+   "Robert Starr",
+   "Ronald Stark",
+   "Richard Stewart",
+   "Roger Starling",
+   "Ray Starkweather"
+  ],
+  "konu": "sahne adları"
+ },
+ {
+  "soru": "Led Zeppelin adı, 'kurşun balon gibi çakılacaklar' esprisini yapan hangi davulcudan doğdu?",
+  "cevap": "Keith Moon",
+  "sahte": [
+   "Ginger Baker",
+   "John Bonham",
+   "Ringo Starr",
+   "Charlie Watts",
+   "Mitch Mitchell"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Pink Floyd adı iki blues müzisyeninden gelir: Pink Anderson ve ...?",
+  "cevap": "Floyd Council",
+  "sahte": [
+   "Floyd Cramer",
+   "Floyd Jones",
+   "Floyd Patterson",
+   "Floyd Turner",
+   "Floyd Mayweather"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Pink Floyd'un 1976'da Londra'da halatı kopup uçan maskotu neydi?",
+  "cevap": "Şişme domuz",
+  "sahte": [
+   "Şişme koyun",
+   "Dev balon kafa",
+   "Şişme inek",
+   "Uçan piyano",
+   "Zeplin maketi"
+  ],
+  "konu": "tuhaflıklar"
+ },
+ {
+  "soru": "Freddie Mercury'nin doğum adı nedir?",
+  "cevap": "Farrokh Bulsara",
+  "sahte": [
+   "Frederick Bulmer",
+   "Farid Mehta",
+   "Feroz Bharucha",
+   "Fariborz Bulsari",
+   "Firoz Khan"
+  ],
+  "konu": "sahne adları"
+ },
+ {
+  "soru": "Radiohead adını hangi grubun şarkısından aldı?",
+  "cevap": "Talking Heads",
+  "sahte": [
+   "The Smiths",
+   "R.E.M.",
+   "Pixies",
+   "Joy Division",
+   "The Cure"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Duran Duran adı hangi bilimkurgu filmindeki kötü karakterden gelir?",
+  "cevap": "Barbarella",
+  "sahte": [
+   "Flash Gordon",
+   "Metropolis",
+   "Dune",
+   "Zardoz",
+   "Solaris"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Black Sabbath adını aldığı 1963 yapımı korku filminin başrol oyuncusu kimdir?",
+  "cevap": "Boris Karloff",
+  "sahte": [
+   "Bela Lugosi",
+   "Vincent Price",
+   "Christopher Lee",
+   "Lon Chaney",
+   "Peter Cushing"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Nirvana'nın 'Smells Like Teen Spirit' adı aslında neyin markasıdır?",
+  "cevap": "Deodorant",
+  "sahte": [
+   "Şampuan",
+   "Sakız",
+   "Enerji içeceği",
+   "Parfüm",
+   "Saç jölesi"
+  ],
+  "konu": "şarkı hikâyeleri"
+ },
+ {
+  "soru": "The Rolling Stones adını kimin şarkısından aldı?",
+  "cevap": "Muddy Waters",
+  "sahte": [
+   "Bob Dylan",
+   "Chuck Berry",
+   "Howlin' Wolf",
+   "B.B. King",
+   "Robert Johnson"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "AC/DC kardeşleri grup adını ilk nerede görmüştü?",
+  "cevap": "Dikiş makinesinde",
+  "sahte": [
+   "Elektrik süpürgesinde",
+   "Bir tost makinesinde",
+   "Bir amfide",
+   "Çamaşır makinesinde",
+   "Bir trafo kutusunda"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Guns N' Roses adı L.A. Guns ile hangi grubun birleşiminden doğdu?",
+  "cevap": "Hollywood Rose",
+  "sahte": [
+   "Sunset Roses",
+   "Red Rose",
+   "Rose Tattoo",
+   "Desert Rose",
+   "Wild Roses"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Def Leppard adı aslında hangi ifadenin bilerek yanlış yazılmış hâlidir?",
+  "cevap": "Deaf Leopard",
+  "sahte": [
+   "Death Leopard",
+   "Def Lizard",
+   "Deaf Shepherd",
+   "Daft Leopard",
+   "Dead Leper"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Lynyrd Skynyrd adını hangi kişiden alır?",
+  "cevap": "Beden eğitimi öğretmeni",
+  "sahte": [
+   "Okul müdürü",
+   "Kasaba şerifi",
+   "Grubun menajeri",
+   "Bir rahip",
+   "Plak şirketi patronu"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Jethro Tull grubu adını 18. yüzyılda yaşamış hangi meslekten bir kişiden aldı?",
+  "cevap": "Tarım mucidi",
+  "sahte": [
+   "Korsan",
+   "Ressam",
+   "Rahip",
+   "Kâşif",
+   "Matbaacı"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Iron Maiden adı aslında neyin adıdır?",
+  "cevap": "İşkence aleti",
+  "sahte": [
+   "Savaş gemisi",
+   "Ortaçağ kalesi",
+   "Demir döküm fabrikası",
+   "Bir zırh",
+   "Bir tren"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Rammstein adı hangi tür yerde yaşanan bir felaketten esinlenir?",
+  "cevap": "Hava üssü",
+  "sahte": [
+   "Maden ocağı",
+   "Nükleer santral",
+   "Tren garı",
+   "Liman",
+   "Stadyum"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Daft Punk adını neyden aldı?",
+  "cevap": "Kötü bir eleştiriden",
+  "sahte": [
+   "Bir çizgi filmden",
+   "Bir video oyunundan",
+   "Bir robot oyuncaktan",
+   "Fransızca bir deyimden",
+   "Bir dergi başlığından"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "ABBA adı neyden oluşur?",
+  "cevap": "Üyelerin baş harflerinden",
+  "sahte": [
+   "Bir balık konservesinden",
+   "İsveççe bir kelimeden",
+   "Bir kasaba adından",
+   "Plak şirketinin adından",
+   "Bir çocuk şarkısından"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "ABBA, Eurovision'u 'Waterloo' ile hangi şehirde kazandı?",
+  "cevap": "Brighton",
+  "sahte": [
+   "Stockholm",
+   "Londra",
+   "Lahey",
+   "Lüksemburg",
+   "Dublin"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Céline Dion 1988 Eurovision'u hangi ülke adına kazandı?",
+  "cevap": "İsviçre",
+  "sahte": [
+   "Kanada",
+   "Fransa",
+   "Belçika",
+   "Lüksemburg",
+   "Monako"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Eurovision'un 1956'daki ilk yarışmasını hangi ülke kazandı?",
+  "cevap": "İsviçre",
+  "sahte": [
+   "İtalya",
+   "Fransa",
+   "Hollanda",
+   "Belçika",
+   "Lüksemburg"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Türkiye'yi Eurovision'da ilk kez temsil eden şarkıcı kimdir?",
+  "cevap": "Semiha Yankı",
+  "sahte": [
+   "Ajda Pekkan",
+   "Nilüfer",
+   "Sezen Aksu",
+   "Cici Kızlar",
+   "Neco"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Sertab Erener Eurovision'u hangi şehirde kazandı?",
+  "cevap": "Riga",
+  "sahte": [
+   "Tallinn",
+   "Kopenhag",
+   "Stockholm",
+   "Kiev",
+   "Dublin"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "maNga 2010 Eurovision'da 'We Could Be the Same' ile kaçıncı oldu?",
+  "cevap": "2.",
+  "sahte": [
+   "3.",
+   "4.",
+   "5.",
+   "1.",
+   "7."
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Mor ve Ötesi'nin 2008 Eurovision şarkısının adı nedir?",
+  "cevap": "Deli",
+  "sahte": [
+   "Bir Derdim Var",
+   "Cambaz",
+   "Yalnız Şarkı",
+   "Re",
+   "Sırtımdan Vuruldum"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "MFÖ'deki 'Ö' harfi kimi temsil eder?",
+  "cevap": "Özkan Uğur",
+  "sahte": [
+   "Ömer Ulusoy",
+   "Özdemir Erdoğan",
+   "Ömür Göksel",
+   "Önder Focan",
+   "Öner Kaya"
+  ],
+  "konu": "Türk müziği"
+ },
+ {
+  "soru": "Mozart'ın 'Ah! vous dirai-je, maman' varyasyonlarının melodisi bugün hangi çocuk şarkısıyla bilinir?",
+  "cevap": "Twinkle Twinkle Little Star",
+  "sahte": [
+   "Frère Jacques",
+   "Mary Had a Little Lamb",
+   "London Bridge",
+   "Old MacDonald",
+   "Row Row Row Your Boat"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Beethoven 3. Senfoni'sini (Eroica) başlangıçta kime ithaf etmişti?",
+  "cevap": "Napolyon",
+  "sahte": [
+   "Goethe",
+   "Haydn",
+   "Mozart",
+   "II. Joseph",
+   "Arşidük Rudolf"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Haydn'ın 'Veda Senfonisi'nin finalinde müzisyenler ne yapar?",
+  "cevap": "Tek tek sahneyi terk eder",
+  "sahte": [
+   "Enstrümanlarını değiştirir",
+   "Hep birlikte şarkı söyler",
+   "Ayağa kalkar",
+   "Mumları üfler",
+   "Seyirciyi selamlar"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Vivaldi'nin kızıl saçları ve mesleği yüzünden takılan lakabı nedir?",
+  "cevap": "Kızıl Rahip",
+  "sahte": [
+   "Ateş Keman",
+   "Venedik Tilkisi",
+   "Kızıl Usta",
+   "Alev Papaz",
+   "Kızıl Kemancı"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Çaykovski'nin 1812 Uvertürü'nde orkestraya eşlik eden alışılmadık 'enstrüman' nedir?",
+  "cevap": "Top atışları",
+  "sahte": [
+   "Kilise çanı sesi",
+   "Tren düdüğü",
+   "Daktilo",
+   "Kılıç şakırtısı",
+   "Havai fişek"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "John Cage'in tamamen sessizlikten oluşan ünlü eserinin adı nedir?",
+  "cevap": "4′33″",
+  "sahte": [
+   "0′00″",
+   "3′14″",
+   "5′55″",
+   "2′22″",
+   "4′44″"
+  ],
+  "konu": "tuhaflıklar"
+ },
+ {
+  "soru": "Erik Satie'nin 'Vexations' eserinde kısa tema kaç kez tekrar edilmelidir?",
+  "cevap": "840",
+  "sahte": [
+   "1000",
+   "365",
+   "666",
+   "1440",
+   "500"
+  ],
+  "konu": "tuhaflıklar"
+ },
+ {
+  "soru": "Mozart ilk senfonisini kaç yaşında yazdı?",
+  "cevap": "8",
+  "sahte": [
+   "5",
+   "12",
+   "14",
+   "10",
+   "16"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Mozart'ın vaftiz adındaki 'Amadeus'un Yunanca karşılığı nedir?",
+  "cevap": "Theophilus",
+  "sahte": [
+   "Theodorus",
+   "Philippos",
+   "Amadeo",
+   "Gottlieb",
+   "Christophorus"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Johann Sebastian Bach'ın toplam kaç çocuğu oldu?",
+  "cevap": "20",
+  "sahte": [
+   "12",
+   "7",
+   "15",
+   "9",
+   "24"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Chopin Paris'te gömüldü; ama vücudunun hangi parçası Varşova'ya götürüldü?",
+  "cevap": "Kalbi",
+  "sahte": [
+   "Sağ eli",
+   "Beyni",
+   "Kafatası",
+   "Gözleri",
+   "Saçları"
+  ],
+  "konu": "tuhaflıklar"
+ },
+ {
+  "soru": "Wagner'in 'Nibelungen Yüzüğü' döngüsü kaç operadan oluşur?",
+  "cevap": "4",
+  "sahte": [
+   "3",
+   "5",
+   "7",
+   "2",
+   "6"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Verdi'nin Aida operası hangi şehrin opera binası için sipariş edildi?",
+  "cevap": "Kahire",
+  "sahte": [
+   "İstanbul",
+   "İskenderiye",
+   "Milano",
+   "Atina",
+   "Beyrut"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Puccini'nin Madama Butterfly operası hangi şehirde geçer?",
+  "cevap": "Nagazaki",
+  "sahte": [
+   "Tokyo",
+   "Kyoto",
+   "Osaka",
+   "Hiroşima",
+   "Yokohama"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Bizet'nin Carmen'i Sevilla'da nerede çalışır?",
+  "cevap": "Tütün fabrikasında",
+  "sahte": [
+   "Bir meyhanede",
+   "Pazar yerinde",
+   "Bir terzihanede",
+   "Boğa arenasında",
+   "Bir manastırda"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Stravinsky'nin 'Bahar Ayini' prömiyerinde seyirciler arasında kavga çıktı. Bu hangi şehirdeydi?",
+  "cevap": "Paris",
+  "sahte": [
+   "Viyana",
+   "St. Petersburg",
+   "Londra",
+   "Berlin",
+   "Milano"
+  ],
+  "konu": "tuhaflıklar"
+ },
+ {
+  "soru": "Mozart'ın yarım kalan Requiem'ini kim tamamladı?",
+  "cevap": "Süssmayr",
+  "sahte": [
+   "Salieri",
+   "Haydn",
+   "Beethoven",
+   "Leopold Mozart",
+   "Gluck"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Schubert'in 'Bitmemiş Senfoni'si kaçıncı senfonisidir?",
+  "cevap": "8",
+  "sahte": [
+   "9",
+   "4",
+   "5",
+   "10",
+   "6"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Beethoven'ın 9. Senfonisi'ndeki 'Neşeye Övgü' şiiri kime aittir?",
+  "cevap": "Schiller",
+  "sahte": [
+   "Goethe",
+   "Heine",
+   "Hölderlin",
+   "Rilke",
+   "Novalis"
+  ],
+  "konu": "klasik müzik"
+ },
+ {
+  "soru": "Saksafonu icat eden Adolphe Sax hangi ülkedendi?",
+  "cevap": "Belçika",
+  "sahte": [
+   "Fransa",
+   "Almanya",
+   "Hollanda",
+   "Avusturya",
+   "İsviçre"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Piyanoyu icat eden İtalyan kimdir?",
+  "cevap": "Bartolomeo Cristofori",
+  "sahte": [
+   "Antonio Stradivari",
+   "Niccolò Amati",
+   "Giuseppe Guarneri",
+   "Domenico Scarlatti",
+   "Muzio Clementi"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Antonio Stradivari kemanlarını hangi İtalyan şehrinde yaptı?",
+  "cevap": "Cremona",
+  "sahte": [
+   "Venedik",
+   "Floransa",
+   "Bologna",
+   "Napoli",
+   "Torino"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Hiç dokunmadan, ellerin havada hareketiyle çalınan elektronik çalgının adı nedir?",
+  "cevap": "Teremin",
+  "sahte": [
+   "Ondes Martenot",
+   "Mellotron",
+   "Moog",
+   "Celesta",
+   "Vocoder"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Kemanların telleri geleneksel olarak neyden yapılırdı?",
+  "cevap": "Koyun bağırsağı",
+  "sahte": [
+   "At kılı",
+   "İpek",
+   "Keten",
+   "Bakır tel",
+   "Keçi derisi"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "'Ukulele' kelimesi Hawaii dilinde ne anlama gelir?",
+  "cevap": "Zıplayan pire",
+  "sahte": [
+   "Küçük gitar",
+   "Mutlu el",
+   "Dans eden parmak",
+   "Tatlı ses",
+   "Okyanus şarkısı"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Avustralya'nın didgeridoo'su doğada hangi canlıların oyduğu okaliptüs gövdesinden yapılır?",
+  "cevap": "Termitler",
+  "sahte": [
+   "Ağaçkakanlar",
+   "Kunduzlar",
+   "Karıncalar",
+   "Böcek larvaları",
+   "Opossumlar"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Konser arpında kaç pedal bulunur?",
+  "cevap": "7",
+  "sahte": [
+   "5",
+   "4",
+   "6",
+   "8",
+   "12"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Orkestralar akort yaparken genellikle hangi çalgının verdiği La sesini esas alır?",
+  "cevap": "Obua",
+  "sahte": [
+   "Birinci keman",
+   "Flüt",
+   "Piyano",
+   "Klarnet",
+   "Korno"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Bugün standart akort kabul edilen La notasının frekansı kaç hertzdir?",
+  "cevap": "440",
+  "sahte": [
+   "432",
+   "450",
+   "415",
+   "400",
+   "444"
+  ],
+  "konu": "müzik teorisi"
+ },
+ {
+  "soru": "Benjamin Franklin hangi müzik aletini icat etti?",
+  "cevap": "Cam armonika",
+  "sahte": [
+   "Mızıka",
+   "Metronom",
+   "Akordeon",
+   "Kalimba",
+   "Ksilofon"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Do-re-mi sisteminde 'Do' notasının asıl adı neydi?",
+  "cevap": "Ut",
+  "sahte": [
+   "Re",
+   "Da",
+   "Om",
+   "Si",
+   "Uno"
+  ],
+  "konu": "müzik teorisi"
+ },
+ {
+  "soru": "Bilinen en eski müzik aletlerinden yaklaşık 40 bin yıllık flüt neyden yapılmıştır?",
+  "cevap": "Akbaba kemiği",
+  "sahte": [
+   "Mamut dişi",
+   "Kamış",
+   "Ayı kemiği",
+   "Geyik boynuzu",
+   "Kartal tüyü"
+  ],
+  "konu": "müzik tarihi"
+ },
+ {
+  "soru": "Notası günümüze ulaşan en eski şarkı sayılan Hurri İlahisi hangi antik kentte bulundu?",
+  "cevap": "Ugarit",
+  "sahte": [
+   "Ur",
+   "Babil",
+   "Ninova",
+   "Troya",
+   "Hattuşa"
+  ],
+  "konu": "müzik tarihi"
+ },
+ {
+  "soru": "Edison'un fonografa kaydettiği ilk sözler hangi çocuk şarkısıydı?",
+  "cevap": "Mary Had a Little Lamb",
+  "sahte": [
+   "Twinkle Twinkle",
+   "Yankee Doodle",
+   "Jingle Bells",
+   "Happy Birthday",
+   "Humpty Dumpty"
+  ],
+  "konu": "müzik tarihi"
+ },
+ {
+  "soru": "Uzunçalar (LP) plaklar dakikada kaç devirle döner?",
+  "cevap": "33⅓",
+  "sahte": [
+   "45",
+   "78",
+   "16⅔",
+   "50",
+   "60"
+  ],
+  "konu": "müzik tarihi"
+ },
+ {
+  "soru": "MTV'nin 1981'de yayınladığı ilk müzik videosu hangisidir?",
+  "cevap": "Video Killed the Radio Star",
+  "sahte": [
+   "Thriller",
+   "Bohemian Rhapsody",
+   "Take On Me",
+   "Money for Nothing",
+   "Rapture"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "YouTube'da 1 milyar izlenmeyi geçen ilk video hangisidir?",
+  "cevap": "Gangnam Style",
+  "sahte": [
+   "Baby",
+   "Despacito",
+   "Party Rock Anthem",
+   "Bad Romance",
+   "Charlie Bit My Finger"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "'Happy Birthday to You' melodisi ilk olarak hangi adla yazılmış bir okul şarkısıydı?",
+  "cevap": "Good Morning to All",
+  "sahte": [
+   "Hello Little Friends",
+   "Welcome Children",
+   "Good Night to All",
+   "Rise and Shine",
+   "Happy School Day"
+  ],
+  "konu": "şarkı hikâyeleri"
+ },
+ {
+  "soru": "'Sessiz Gece' 1818'deki ilk icrasında org bozuk olduğu için hangi çalgıyla çalındı?",
+  "cevap": "Gitar",
+  "sahte": [
+   "Keman",
+   "Flüt",
+   "Harmonyum",
+   "Lavta",
+   "Akordeon"
+  ],
+  "konu": "şarkı hikâyeleri"
+ },
+ {
+  "soru": "'Smoke on the Water' şarkısını doğuran yangın, kimin konseri sırasında çıktı?",
+  "cevap": "Frank Zappa",
+  "sahte": [
+   "Jimi Hendrix",
+   "Led Zeppelin",
+   "The Who",
+   "Pink Floyd",
+   "Santana"
+  ],
+  "konu": "şarkı hikâyeleri"
+ },
+ {
+  "soru": "Scorpions'ın 'Wind of Change' şarkısı Moskova'da hangi yerden bahsederek başlar?",
+  "cevap": "Gorki Parkı",
+  "sahte": [
+   "Kızıl Meydan",
+   "Moskova Nehri",
+   "Bolşoy",
+   "Kremlin",
+   "Arbat Caddesi"
+  ],
+  "konu": "şarkı hikâyeleri"
+ },
+ {
+  "soru": "Voyager uzay sondalarındaki Altın Plak'ta yer alan rock'n'roll şarkısı hangisidir?",
+  "cevap": "Johnny B. Goode",
+  "sahte": [
+   "Rock Around the Clock",
+   "Hound Dog",
+   "Tutti Frutti",
+   "Great Balls of Fire",
+   "Blue Suede Shoes"
+  ],
+  "konu": "tuhaflıklar"
+ },
+ {
+  "soru": "Astronot Chris Hadfield Uluslararası Uzay İstasyonu'nda hangi Bowie şarkısını seslendirdi?",
+  "cevap": "Space Oddity",
+  "sahte": [
+   "Starman",
+   "Life on Mars?",
+   "Heroes",
+   "Ashes to Ashes",
+   "Changes"
+  ],
+  "konu": "tuhaflıklar"
+ },
+ {
+  "soru": "Michael Jackson 'moonwalk'u ilk kez televizyonda hangi şarkıda yaptı?",
+  "cevap": "Billie Jean",
+  "sahte": [
+   "Thriller",
+   "Beat It",
+   "Bad",
+   "Smooth Criminal",
+   "Rock with You"
+  ],
+  "konu": "pop"
+ },
+ {
+  "soru": "Michael Jackson'ın ünlü evcil şempanzesinin adı neydi?",
+  "cevap": "Bubbles",
+  "sahte": [
+   "Bongo",
+   "Cheeta",
+   "Coco",
+   "Charlie",
+   "Mojo"
+  ],
+  "konu": "tuhaflıklar"
+ },
+ {
+  "soru": "Elvis Presley'in menajeri Tom Parker'ın sahte askerî unvanı nedir?",
+  "cevap": "Albay",
+  "sahte": [
+   "General",
+   "Binbaşı",
+   "Yüzbaşı",
+   "Amiral",
+   "Çavuş"
+  ],
+  "konu": "rock"
+ },
+ {
+  "soru": "Elvis'in doğumda ölen ikiz kardeşinin adı neydi?",
+  "cevap": "Jesse",
+  "sahte": [
+   "Aaron",
+   "Vernon",
+   "Gladys",
+   "Jimmy",
+   "Calvin"
+  ],
+  "konu": "rock"
+ },
+ {
+  "soru": "David Bowie, hangi grubun üyesiyle karışmamak için Davy Jones adını bıraktı?",
+  "cevap": "The Monkees",
+  "sahte": [
+   "The Kinks",
+   "The Hollies",
+   "The Animals",
+   "The Byrds",
+   "Herman's Hermits"
+  ],
+  "konu": "sahne adları"
+ },
+ {
+  "soru": "Sting lakabını hangi kıyafeti yüzünden aldı?",
+  "cevap": "Siyah-sarı çizgili kazak",
+  "sahte": [
+   "Yeşil şapka",
+   "Kırmızı ceket",
+   "Deri pantolon",
+   "Arı kostümü",
+   "Dikenli bileklik"
+  ],
+  "konu": "sahne adları"
+ },
+ {
+  "soru": "Bono sahne adını neyin tabelasından aldı?",
+  "cevap": "İşitme cihazı dükkânı",
+  "sahte": [
+   "Bir pizzacı",
+   "Bir kilise",
+   "Bir sinema",
+   "Bir kitapçı",
+   "Bir bar"
+  ],
+  "konu": "sahne adları"
+ },
+ {
+  "soru": "Lady Gaga sahne adını hangi grubun şarkısından aldı?",
+  "cevap": "Queen",
+  "sahte": [
+   "ABBA",
+   "The Beatles",
+   "Madonna",
+   "Duran Duran",
+   "Blondie"
+  ],
+  "konu": "sahne adları"
+ },
+ {
+  "soru": "Elton John'un doğum adı nedir?",
+  "cevap": "Reginald Dwight",
+  "sahte": [
+   "Elton Hercules",
+   "Reginald Johnson",
+   "Edward Johns",
+   "Roger Dwight",
+   "Robert Elton"
+  ],
+  "konu": "sahne adları"
+ },
+ {
+  "soru": "Grammy heykelciği hangi nesneyi tasvir eder?",
+  "cevap": "Gramofon",
+  "sahte": [
+   "Mikrofon",
+   "Plak",
+   "Nota anahtarı",
+   "Lir",
+   "Kulaklık"
+  ],
+  "konu": "ödüller"
+ },
+ {
+  "soru": "Woodstock festivali kimin çiftliğinde yapıldı?",
+  "cevap": "Max Yasgur",
+  "sahte": [
+   "Michael Lang",
+   "Artie Kornfeld",
+   "Bill Graham",
+   "Joel Rosenman",
+   "John Roberts"
+  ],
+  "konu": "festivaller"
+ },
+ {
+  "soru": "Live Aid'de Phil Collins hem Londra hem Philadelphia'da sahneye çıkmak için neyle uçtu?",
+  "cevap": "Concorde",
+  "sahte": [
+   "Özel jet",
+   "Askerî uçak",
+   "Helikopter",
+   "Boeing 747",
+   "Kraliyet uçağı"
+  ],
+  "konu": "festivaller"
+ },
+ {
+  "soru": "KISS grubunda Gene Simmons'ın makyajlı karakterinin adı nedir?",
+  "cevap": "The Demon",
+  "sahte": [
+   "The Starchild",
+   "The Spaceman",
+   "The Catman",
+   "The Fox",
+   "The Wizard"
+  ],
+  "konu": "rock"
+ },
+ {
+  "soru": "Motown plak şirketinin adı neyin kısaltmasıdır?",
+  "cevap": "Motor Town",
+  "sahte": [
+   "Mother Town",
+   "Motion Town",
+   "Motel Town",
+   "Model Town",
+   "Moto Downtown"
+  ],
+  "konu": "müzik tarihi"
+ },
+ {
+  "soru": "Jimi Hendrix solak olduğu için sağ elle çalınan gitarı nasıl çalardı?",
+  "cevap": "Ters çevirerek",
+  "sahte": [
+   "Telleri sökerek",
+   "Dizine yatırarak",
+   "Arkadan uzanarak",
+   "Tek elle",
+   "Dişleriyle"
+  ],
+  "konu": "rock"
+ },
+ {
+  "soru": "Tarkan'ın hangi şarkısı Holly Valance'ın 'Kiss Kiss' adıyla coverlanmıştır?",
+  "cevap": "Şıkıdım",
+  "sahte": [
+   "Şımarık",
+   "Kuzu Kuzu",
+   "Dudu",
+   "Hepsi Senin mi?",
+   "Kır Zincirlerini"
+  ],
+  "konu": "Türk müziği"
+ },
+ {
+  "soru": "Âşık Veysel'i yedi yaşında kör eden hastalık neydi?",
+  "cevap": "Çiçek hastalığı",
+  "sahte": [
+   "Kızamık",
+   "Trahom",
+   "Sıtma",
+   "Kolera",
+   "Tifo"
+  ],
+  "konu": "Türk müziği"
+ },
+ {
+  "soru": "Neşet Ertaş'ın da büyük bir halk ozanı olan babasının adı nedir?",
+  "cevap": "Muharrem Ertaş",
+  "sahte": [
+   "Mahmut Ertaş",
+   "Hacı Taşan",
+   "Çekiç Ali",
+   "Mustafa Ertaş",
+   "Hüseyin Ertaş"
+  ],
+  "konu": "Türk müziği"
+ },
+ {
+  "soru": "İstiklal Marşı'nın bugünkü bestesi kime aittir?",
+  "cevap": "Osman Zeki Üngör",
+  "sahte": [
+   "Ali Rıfat Çağatay",
+   "Cemal Reşit Rey",
+   "Ulvi Cemal Erkin",
+   "Ahmet Adnan Saygun",
+   "İsmail Zühtü"
+  ],
+  "konu": "Türk müziği"
+ },
+ {
+  "soru": "Dünyanın en eski askerî bandosu sayılan Osmanlı topluluğunun adı nedir?",
+  "cevap": "Mehter",
+  "sahte": [
+   "Yeniçeri Korosu",
+   "Saray Fasıl",
+   "Enderun Takımı",
+   "Nevbethane",
+   "Sipahi Bandosu"
+  ],
+  "konu": "Türk müziği"
+ },
+ {
+  "soru": "Karadeniz kemençesinde genellikle kaç tel bulunur?",
+  "cevap": "3",
+  "sahte": [
+   "2",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Bağlama ailesinin en küçük üyesine ne ad verilir?",
+  "cevap": "Cura",
+  "sahte": [
+   "Divan",
+   "Tambura",
+   "Çöğür",
+   "Meydan",
+   "Bozuk"
+  ],
+  "konu": "enstrümanlar"
+ },
+ {
+  "soru": "Barış Manço'nun efsanevi grubu Kurtalan Ekspres adını neyden alır?",
+  "cevap": "Bir tren seferinden",
+  "sahte": [
+   "Bir otobüs firmasından",
+   "Bir gazeteden",
+   "Bir futbol takımından",
+   "Bir radyo programından",
+   "Bir kurt sürüsünden"
+  ],
+  "konu": "Türk müziği"
+ },
+ {
+  "soru": "Sezen Aksu'nun yaygın lakabı nedir?",
+  "cevap": "Minik Serçe",
+  "sahte": [
+   "Sanat Güneşi",
+   "Süperstar",
+   "Kara Bülbül",
+   "Divine",
+   "Gece Kuşu"
+  ],
+  "konu": "Türk müziği"
+ },
+ {
+  "soru": "Bob Dylan'ın gerçek adı nedir?",
+  "cevap": "Robert Zimmerman",
+  "sahte": [
+   "Robert Dillon",
+   "Bobby Ziegler",
+   "Robert Allen",
+   "Dylan Thomas",
+   "Robert Dinkelman"
+  ],
+  "konu": "sahne adları"
+ }
+]

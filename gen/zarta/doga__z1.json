@@ -1,0 +1,1922 @@
+[
+ {
+  "soru": "Bir grup kargaya İngilizcede ne denir?",
+  "cevap": "Murder",
+  "sahte": [
+   "Shadow",
+   "Cloak",
+   "Riot",
+   "Gloom",
+   "Sermon"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup baykuşa İngilizcede ne denir?",
+  "cevap": "Parliament",
+  "sahte": [
+   "Council",
+   "Senate",
+   "Library",
+   "Academy",
+   "Tribunal"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup flamingoya İngilizcede ne denir?",
+  "cevap": "Flamboyance",
+  "sahte": [
+   "Parade",
+   "Blush",
+   "Carnival",
+   "Rosary",
+   "Glamour"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup aslana İngilizcede ne denir?",
+  "cevap": "Pride",
+  "sahte": [
+   "Throne",
+   "Crown",
+   "Roar",
+   "Reign",
+   "Honour"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup zürafaya İngilizcede ne denir?",
+  "cevap": "Tower",
+  "sahte": [
+   "Steeple",
+   "Ladder",
+   "Forest",
+   "Skyline",
+   "Column"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup zebraya İngilizcede ne denir?",
+  "cevap": "Dazzle",
+  "sahte": [
+   "Stripe",
+   "Barcode",
+   "Blur",
+   "Glimmer",
+   "Flicker"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup kirpiye İngilizcede ne denir?",
+  "cevap": "Prickle",
+  "sahte": [
+   "Thorn",
+   "Bristle",
+   "Needle",
+   "Spike",
+   "Bramble"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Suda bir arada yüzen su samuru grubuna İngilizcede ne denir?",
+  "cevap": "Raft",
+  "sahte": [
+   "Float",
+   "Paddle",
+   "Ripple",
+   "Drift",
+   "Splash"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup gergedana İngilizcede ne denir?",
+  "cevap": "Crash",
+  "sahte": [
+   "Thunder",
+   "Stomp",
+   "Rumble",
+   "Quake",
+   "Clash"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup su aygırına İngilizcede ne denir?",
+  "cevap": "Bloat",
+  "sahte": [
+   "Wallow",
+   "Puddle",
+   "Pudge",
+   "Gulp",
+   "Swamp"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup leopara İngilizcede ne denir?",
+  "cevap": "Leap",
+  "sahte": [
+   "Bound",
+   "Pounce",
+   "Spring",
+   "Flash",
+   "Dash"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup kelebeğe İngilizcede verilen renkli ad nedir?",
+  "cevap": "Kaleidoscope",
+  "sahte": [
+   "Rainbow",
+   "Palette",
+   "Mosaic",
+   "Prism",
+   "Confetti"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup gelinciğe (ferret) İngilizcede ne denir?",
+  "cevap": "Business",
+  "sahte": [
+   "Office",
+   "Bureau",
+   "Firm",
+   "Agency",
+   "Committee"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup kuzguna İngilizcede ne denir?",
+  "cevap": "Unkindness",
+  "sahte": [
+   "Cruelty",
+   "Malice",
+   "Sorrow",
+   "Misery",
+   "Grudge"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Gökyüzünde dans eden sığırcık sürüsüne İngilizcede ne denir?",
+  "cevap": "Murmuration",
+  "sahte": [
+   "Whisper",
+   "Swirl",
+   "Chorus",
+   "Ripple",
+   "Flutter"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Bir grup sinekkuşuna İngilizcede ne denir?",
+  "cevap": "Charm",
+  "sahte": [
+   "Whirl",
+   "Jewel",
+   "Sparkle",
+   "Buzz",
+   "Blink"
+  ],
+  "konu": "grup adları"
+ },
+ {
+  "soru": "Yavru kartala İngilizcede ne denir?",
+  "cevap": "Eaglet",
+  "sahte": [
+   "Eaglin",
+   "Talonet",
+   "Aquilet",
+   "Kitling",
+   "Plumelet"
+  ],
+  "konu": "yavru adları"
+ },
+ {
+  "soru": "Yavru kuğuya İngilizcede ne denir?",
+  "cevap": "Cygnet",
+  "sahte": [
+   "Swanling",
+   "Swanlet",
+   "Cyglet",
+   "Plumling",
+   "Duckle"
+  ],
+  "konu": "yavru adları"
+ },
+ {
+  "soru": "Yavru yılan balığına İngilizcede ne denir?",
+  "cevap": "Elver",
+  "sahte": [
+   "Eelet",
+   "Slither",
+   "Wriggler",
+   "Snaplet",
+   "Eeling"
+  ],
+  "konu": "yavru adları"
+ },
+ {
+  "soru": "Yavru baykuşa İngilizcede ne denir?",
+  "cevap": "Owlet",
+  "sahte": [
+   "Hootlet",
+   "Owling",
+   "Owlkin",
+   "Strixlet",
+   "Featherling"
+  ],
+  "konu": "yavru adları"
+ },
+ {
+  "soru": "Deve yavrusuna Türkçede ne denir?",
+  "cevap": "Köşek",
+  "sahte": [
+   "Tay",
+   "Sıpa",
+   "Oğlak",
+   "Buzağı",
+   "Malak"
+  ],
+  "konu": "yavru adları"
+ },
+ {
+  "soru": "Manda yavrusuna Türkçede ne denir?",
+  "cevap": "Malak",
+  "sahte": [
+   "Buzağı",
+   "Köşek",
+   "Tay",
+   "Sıpa",
+   "Oğlak"
+  ],
+  "konu": "yavru adları"
+ },
+ {
+  "soru": "Eşek yavrusuna Türkçede ne denir?",
+  "cevap": "Sıpa",
+  "sahte": [
+   "Tay",
+   "Köşek",
+   "Malak",
+   "Oğlak",
+   "Kuzu"
+  ],
+  "konu": "yavru adları"
+ },
+ {
+  "soru": "Grönland köpekbalığının ömrü yaklaşık kaç yılı bulabilir?",
+  "cevap": "Yaklaşık 400 yıl",
+  "sahte": [
+   "Yaklaşık 100 yıl",
+   "Yaklaşık 60 yıl",
+   "Yaklaşık 1000 yıl",
+   "Yaklaşık 200 yıl",
+   "Yaklaşık 2000 yıl"
+  ],
+  "konu": "ömürler"
+ },
+ {
+  "soru": "Ergin bir mayıs sineği genellikle ne kadar yaşar?",
+  "cevap": "Bir günden az",
+  "sahte": [
+   "Bir hafta",
+   "Bir ay",
+   "Üç ay",
+   "Bir yıl",
+   "İki hafta"
+  ],
+  "konu": "ömürler"
+ },
+ {
+  "soru": "Kabuk halkalarından yaşı belirlenen 'Ming' adlı İzlanda deniz midyesi kaç yaşındaydı?",
+  "cevap": "507",
+  "sahte": [
+   "312",
+   "405",
+   "610",
+   "250",
+   "720"
+  ],
+  "konu": "ömürler"
+ },
+ {
+  "soru": "Kaliforniya'daki yaklaşık 4.800 yaşındaki ünlü 'Methuselah' ağacı hangi tür ağaçtır?",
+  "cevap": "Çam",
+  "sahte": [
+   "Sekoya",
+   "Ardıç",
+   "Porsuk",
+   "Zeytin",
+   "Meşe"
+  ],
+  "konu": "ömürler"
+ },
+ {
+  "soru": "Yaşı 200'ü aşabildiği bilinen balina türü hangisidir?",
+  "cevap": "Grönland balinası",
+  "sahte": [
+   "Mavi balina",
+   "Kambur balina",
+   "Gri balina",
+   "Katil balina",
+   "İspermeçet balinası"
+  ],
+  "konu": "ömürler"
+ },
+ {
+  "soru": "Yaşlanınca yeniden gençlik evresine dönebildiği için 'ölümsüz' denen deniz canlısı nedir?",
+  "cevap": "Bir denizanası",
+  "sahte": [
+   "Bir ıstakoz",
+   "Bir deniz yıldızı",
+   "Bir mercan",
+   "Bir deniz kestanesi",
+   "Bir deniz hıyarı"
+  ],
+  "konu": "ömürler"
+ },
+ {
+  "soru": "Uzay boşluğunda bile hayatta kalabilen mikroskobik hayvanların Türkçedeki lakabı nedir?",
+  "cevap": "Su ayısı",
+  "sahte": [
+   "Toz kurdu",
+   "Buz piresi",
+   "Kum ayısı",
+   "Taş böceği",
+   "Çiy faresi"
+  ],
+  "konu": "ömürler"
+ },
+ {
+  "soru": "1945'te başı kesildikten sonra yaşamaya devam eden ünlü tavuk 'Mike' kaç ay daha yaşadı?",
+  "cevap": "18",
+  "sahte": [
+   "3",
+   "6",
+   "12",
+   "24",
+   "30"
+  ],
+  "konu": "ömürler"
+ },
+ {
+  "soru": "Ortak ebabil kuşu hiç yere konmadan kesintisiz yaklaşık kaç ay uçabilir?",
+  "cevap": "10",
+  "sahte": [
+   "2",
+   "4",
+   "6",
+   "14",
+   "18"
+  ],
+  "konu": "ömürler"
+ },
+ {
+  "soru": "Avına dalarken saatte 380 km'yi aşabilen kuş hangisidir?",
+  "cevap": "Gökdoğan",
+  "sahte": [
+   "Atmaca",
+   "Kırlangıç",
+   "Akbaba",
+   "Şahin",
+   "Baykuş"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Dünyanın en büyük tekil çiçeğini açan bitkinin adı nedir?",
+  "cevap": "Rafflesia",
+  "sahte": [
+   "Lotus",
+   "Victoria nilüferi",
+   "Ayçiçeği",
+   "Manolya",
+   "Orkide"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Dünyanın en küçük kuşu olan arı sinekkuşu hangi ülkeye özgüdür?",
+  "cevap": "Küba",
+  "sahte": [
+   "Brezilya",
+   "Kosta Rika",
+   "Meksika",
+   "Kolombiya",
+   "Ekvador"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Bitkiler âleminin en büyük tohumunu üreten 'coco de mer' palmiyesi hangi ülkeye özgüdür?",
+  "cevap": "Seyşeller",
+  "sahte": [
+   "Madagaskar",
+   "Maldivler",
+   "Mauritius",
+   "Sri Lanka",
+   "Fiji"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Utah'taki dev 'Pando' kolonisi tek bir canlı sayılır; ne tür bir ağaçtır?",
+  "cevap": "Titrek kavak",
+  "sahte": [
+   "Söğüt",
+   "Huş",
+   "Meşe",
+   "Çam",
+   "Akçaağaç"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Her yıl kutuptan kutba göç ederek bilinen en uzun göçü yapan kuş hangisidir?",
+  "cevap": "Kutup sumrusu",
+  "sahte": [
+   "Albatros",
+   "Leylek",
+   "Kırlangıç",
+   "Yaban kazı",
+   "Turna"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Kara üzerinde yaşayan en büyük eklembacaklı hangisidir?",
+  "cevap": "Hindistan cevizi yengeci",
+  "sahte": [
+   "Goliath böceği",
+   "Dev çıyan",
+   "Tarantula",
+   "İmparator akrep",
+   "Çubuk böceği"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Elektrikli yılan balığının ürettiği en yüksek gerilim yaklaşık kaç volttur?",
+  "cevap": "860",
+  "sahte": [
+   "220",
+   "120",
+   "1500",
+   "400",
+   "3000"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Okyanus ay balığı tek seferde yaklaşık kaç yumurta bırakabilir?",
+  "cevap": "300 milyon",
+  "sahte": [
+   "3 milyon",
+   "30 milyon",
+   "3 milyar",
+   "300 bin",
+   "30 bin"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Bir fil yavrusu annesinin karnında yaklaşık kaç ay kalır?",
+  "cevap": "22",
+  "sahte": [
+   "12",
+   "9",
+   "16",
+   "30",
+   "36"
+  ],
+  "konu": "rekorlar"
+ },
+ {
+  "soru": "Tembel hayvanlar dışkılamak için ağaçtan ne sıklıkla iner?",
+  "cevap": "Haftada bir",
+  "sahte": [
+   "Günde bir",
+   "Ayda bir",
+   "Yılda bir",
+   "Günde üç kez",
+   "İki ayda bir"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Küp şeklinde dışkı yapmasıyla ünlü hayvan hangisidir?",
+  "cevap": "Vombat",
+  "sahte": [
+   "Koala",
+   "Tavşan",
+   "Kunduz",
+   "Kirpi",
+   "Porsuk"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Parmak izleri insanınkine o kadar benzer ki olay yerinde karıştırılabileceği söylenen hayvan hangisidir?",
+  "cevap": "Koala",
+  "sahte": [
+   "Rakun",
+   "Lemur",
+   "Su samuru",
+   "Opossum",
+   "Panda"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Tabanca karidesinin kıskaç darbesiyle oluşan baloncuk bir anlığına neredeyse neyin yüzeyi kadar ısınır?",
+  "cevap": "Güneş",
+  "sahte": [
+   "Kaynar su",
+   "Lav",
+   "Mum alevi",
+   "Tost makinesi",
+   "Kömür ateşi"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Ahtapotların kanı ne renktir?",
+  "cevap": "Mavi",
+  "sahte": [
+   "Yeşil",
+   "Mor",
+   "Sarı",
+   "Şeffaf",
+   "Turuncu"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Tıpta bakteriyel toksin testleri için kanından yararlanılan mavi kanlı canlı hangisidir?",
+  "cevap": "At nalı yengeci",
+  "sahte": [
+   "Deniz kestanesi",
+   "Deniz yıldızı",
+   "Mercan",
+   "Deniz anası",
+   "Sünger"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Zürafanın dili ne renktir?",
+  "cevap": "Koyu mor",
+  "sahte": [
+   "Pembe",
+   "Yeşil",
+   "Sarı",
+   "Kırmızı",
+   "Beyaz"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kutup ayısının beyaz kürkünün altındaki derisi ne renktir?",
+  "cevap": "Siyah",
+  "sahte": [
+   "Beyaz",
+   "Pembe",
+   "Gri",
+   "Sarı",
+   "Mavi"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bir kaplanı tıraş etseniz derisi nasıl görünürdü?",
+  "cevap": "Çizgili",
+  "sahte": [
+   "Düz turuncu",
+   "Pembe",
+   "Benekli",
+   "Bembeyaz",
+   "Simsiyah"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bazı kurbağalar zehirli bir şey yuttuklarında vücutlarından neyi tamamen dışarı çıkarır?",
+  "cevap": "Midelerini",
+  "sahte": [
+   "Dillerini",
+   "Akciğerlerini",
+   "Kalplerini",
+   "Karaciğerlerini",
+   "Yumurtalarını"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kurbağalar yutkunmaya yardımcı olmak için neyi kullanır?",
+  "cevap": "Gözlerini",
+  "sahte": [
+   "Kulaklarını",
+   "Ön ayaklarını",
+   "Burun deliklerini",
+   "Derilerini",
+   "Kuyruklarını"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kelebekler tadı vücutlarının neresiyle alır?",
+  "cevap": "Ayaklarıyla",
+  "sahte": [
+   "Kanatlarıyla",
+   "Gözleriyle",
+   "Karınlarıyla",
+   "Sırtlarıyla",
+   "Pullarıyla"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bir işçi bal arısı ömrü boyunca yaklaşık ne kadar bal üretir?",
+  "cevap": "Çay kaşığının 12'de biri",
+  "sahte": [
+   "Bir çay kaşığı",
+   "Bir yemek kaşığı",
+   "Yarım çay bardağı",
+   "Bir kavanoz",
+   "Bir su bardağı"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bir bal arısının toplam kaç gözü vardır?",
+  "cevap": "5",
+  "sahte": [
+   "2",
+   "3",
+   "4",
+   "8",
+   "6"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Yunuslar uyurken beyinlerinin ne kadarını dinlendirir?",
+  "cevap": "Yarısını",
+  "sahte": [
+   "Tamamını",
+   "Dörtte birini",
+   "Üçte birini",
+   "Hiçbirini",
+   "Dörtte üçünü"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Yunusların birbirine isim gibi seslendiği kendine özgü ıslığa ne denir?",
+  "cevap": "İmza ıslığı",
+  "sahte": [
+   "Ad sinyali",
+   "Kimlik tıklaması",
+   "Yankı adı",
+   "Aile şarkısı",
+   "Sonar kodu"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Narvalın başındaki uzun 'boynuz' aslında nedir?",
+  "cevap": "Bir diş",
+  "sahte": [
+   "Burun kemiği",
+   "Tırnak",
+   "Kıl demeti",
+   "Gerçek boynuz",
+   "Çene kemiği"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Fil dişi aslında hangi dişlerin uzamış hâlidir?",
+  "cevap": "Kesici dişler",
+  "sahte": [
+   "Köpek dişleri",
+   "Azı dişleri",
+   "Küçük azılar",
+   "Süt dişleri",
+   "Yirmilik dişler"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bazı penguen erkekleri dişiye kur yaparken ne hediye eder?",
+  "cevap": "Çakıl taşı",
+  "sahte": [
+   "Balık",
+   "Tüy",
+   "Deniz kabuğu",
+   "Yosun",
+   "Buz parçası"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Deniz samurları uyurken birbirlerinden ayrılmamak için ne yapar?",
+  "cevap": "El ele tutuşur",
+  "sahte": [
+   "Kuyruklarını düğümler",
+   "Sırt sırta yatar",
+   "Birbirini ısırır",
+   "Sırayla nöbet tutar",
+   "Islık çalar"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "İmparator penguen erkekleri yumurtayı nerede taşıyarak sıcak tutar?",
+  "cevap": "Ayaklarının üstünde",
+  "sahte": [
+   "Gagasında",
+   "Kanatlarının altında",
+   "Kardan yuvada",
+   "Sırtında",
+   "Taş yuvada"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Develer kum fırtınalarına karşı her gözlerinde kaç göz kapağı taşır?",
+  "cevap": "3",
+  "sahte": [
+   "2",
+   "4",
+   "5",
+   "6",
+   "1"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Yeni doğan bir kanguru yavrusu yaklaşık neyin büyüklüğündedir?",
+  "cevap": "Bir fasulye tanesi",
+  "sahte": [
+   "Bir elma",
+   "Bir tenis topu",
+   "Bir yumurta",
+   "Bir avuç",
+   "Bir kedi yavrusu"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Ay güvesi (luna moth) yetişkin olduğunda hangi organdan yoksundur?",
+  "cevap": "Ağız",
+  "sahte": [
+   "Kanat",
+   "Göz",
+   "Anten",
+   "Bacak",
+   "Kalp"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Ateşböceklerinin ışık üretmesini sağlayan enzimin adı nedir?",
+  "cevap": "Lusiferaz",
+  "sahte": [
+   "Fotoliz",
+   "Luminaz",
+   "Fosforaz",
+   "Kandilaz",
+   "Parlazin"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Baykuşlar başlarını kaç dereceye kadar çevirebilir?",
+  "cevap": "270",
+  "sahte": [
+   "180",
+   "360",
+   "90",
+   "300",
+   "220"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Devekuşunun tek bir gözü, vücudundaki hangi organından daha büyüktür?",
+  "cevap": "Beyninden",
+  "sahte": [
+   "Kalbinden",
+   "Midesinden",
+   "Karaciğerinden",
+   "Akciğerinden",
+   "Böbreğinden"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Burun delikleri gagasının ucunda olan tek kuş hangisidir?",
+  "cevap": "Kivi",
+  "sahte": [
+   "Pelikan",
+   "Tukan",
+   "Flamingo",
+   "Albatros",
+   "Leylek"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Geriye doğru uçabilen tek kuş grubu hangisidir?",
+  "cevap": "Sinekkuşları",
+  "sahte": [
+   "Kırlangıçlar",
+   "Yalıçapkınları",
+   "Ebabiller",
+   "Arıkuşları",
+   "Ağaçkakanlar"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kargaların kendilerini rahatsız eden insanlar hakkında yıllarca neyi hatırladığı gösterilmiştir?",
+  "cevap": "Yüzlerini",
+  "sahte": [
+   "Seslerini",
+   "Kokularını",
+   "Kıyafetlerini",
+   "Adlarını",
+   "Arabalarını"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Deneylere göre Japon balıklarının hafızası ne kadar sürebilir?",
+  "cevap": "Aylarca",
+  "sahte": [
+   "3 saniye",
+   "10 saniye",
+   "1 dakika",
+   "1 saat",
+   "1 gün"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bazı papağan balıkları geceleri kendilerini neyle sararak uyur?",
+  "cevap": "Mukus kozası",
+  "sahte": [
+   "Yosun",
+   "Kum",
+   "Deniz otu",
+   "Mercan parçası",
+   "Hava kabarcıkları"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Papağan balıkları mercanı kemirip sindirdikten sonra dışkı olarak ne üretir?",
+  "cevap": "Kum",
+  "sahte": [
+   "İnci",
+   "Tuz",
+   "Çakıl",
+   "Balçık",
+   "Yosun"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Karnından iç organları görünen yarı saydam kurbağalara ne ad verilir?",
+  "cevap": "Cam kurbağası",
+  "sahte": [
+   "Sis kurbağası",
+   "Kristal kurbağa",
+   "Buz kurbağası",
+   "Damla kurbağası",
+   "Ayna kurbağası"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kopan uzuvlarını, hatta kalp ve beyin dokusunu yenileyebilen Meksika semenderinin adı nedir?",
+  "cevap": "Aksolotl",
+  "sahte": [
+   "Tuatara",
+   "Gekko",
+   "İguana",
+   "Bukalemun",
+   "Komodo"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Timsahlar sindirime yardımcı olmak için midelerinde ne taşır?",
+  "cevap": "Taş",
+  "sahte": [
+   "Metal",
+   "Odun",
+   "Kabuk",
+   "Yağ kesesi",
+   "Kum torbası"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Avustralya'daki Fitzroy nehri kaplumbağası su altında vücudunun neresinden nefes alabilir?",
+  "cevap": "Kıçından",
+  "sahte": [
+   "Boynundan",
+   "Kabuğundan",
+   "Ayaklarından",
+   "Gözlerinden",
+   "Kulaklarından"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Deniz kaplumbağası yavrularının erkek mi dişi mi olacağını ne belirler?",
+  "cevap": "Kum sıcaklığı",
+  "sahte": [
+   "Ay evresi",
+   "Yumurta büyüklüğü",
+   "Annenin yaşı",
+   "Gelgit",
+   "Kum rengi"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Tehlike anında iç organlarını düşmanına fırlatan deniz canlısı hangisidir?",
+  "cevap": "Deniz hıyarı",
+  "sahte": [
+   "Deniz kestanesi",
+   "Deniz anemonu",
+   "Deniz tavşanı",
+   "Kalamar",
+   "Istakoz"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Istakozlar idrarlarını vücutlarının neresinden çıkarır?",
+  "cevap": "Yüzlerinden",
+  "sahte": [
+   "Kuyruklarından",
+   "Kıskaçlarından",
+   "Bacaklarından",
+   "Sırtlarından",
+   "Antenlerinden"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Akrepler ultraviyole ışık altında hangi renkte parlar?",
+  "cevap": "Mavi-yeşil",
+  "sahte": [
+   "Kırmızı",
+   "Mor",
+   "Turuncu",
+   "Sarı",
+   "Beyaz"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Sivrisinekleri insanlara çeken başlıca gaz hangisidir?",
+  "cevap": "Karbondioksit",
+  "sahte": [
+   "Oksijen",
+   "Azot",
+   "Metan",
+   "Ozon",
+   "Hidrojen"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bombardıman böceği düşmanlarına yaklaşık kaç derece sıcaklıkta kimyasal püskürtür?",
+  "cevap": "100 °C",
+  "sahte": [
+   "40 °C",
+   "60 °C",
+   "200 °C",
+   "300 °C",
+   "20 °C"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Periyodik ağustos böcekleri ya 13 yılda bir ya da kaç yılda bir topluca toprak üstüne çıkar?",
+  "cevap": "17",
+  "sahte": [
+   "7",
+   "11",
+   "15",
+   "19",
+   "21"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Yaprak kesen karıncalar kestikleri yapraklarla yuvalarında ne yetiştirir?",
+  "cevap": "Mantar",
+  "sahte": [
+   "Yosun",
+   "Çiçek",
+   "Çimen",
+   "Liken",
+   "Eğrelti"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bazı karıncalar tatlı salgısını almak için hangi böcekleri sürü gibi güder?",
+  "cevap": "Yaprak biti",
+  "sahte": [
+   "Uğur böceği",
+   "Ateşböceği",
+   "Çekirge",
+   "Hamamböceği",
+   "Ağustos böceği"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Aysız gecelerde bok böcekleri yön bulmak için neyi kullanır?",
+  "cevap": "Samanyolu",
+  "sahte": [
+   "Kutup Yıldızı",
+   "Manyetik alan",
+   "Rüzgâr",
+   "Koku izi",
+   "Kuzey ışıkları"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Monark kelebekleri kışı geçirmek için hangi ülkeye göç eder?",
+  "cevap": "Meksika",
+  "sahte": [
+   "Brezilya",
+   "Küba",
+   "Kolombiya",
+   "Panama",
+   "Peru"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Cırcır böceklerinin kulakları vücutlarının neresindedir?",
+  "cevap": "Ön bacaklarında",
+  "sahte": [
+   "Antenlerinde",
+   "Kanatlarında",
+   "Sırtında",
+   "Başında",
+   "Arka bacaklarında"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Cırcır böceğinin ötüş sıklığından hava sıcaklığını bulmaya yarayan kuralın adı nedir?",
+  "cevap": "Dolbear yasası",
+  "sahte": [
+   "Fahrenheit kuralı",
+   "Darwin yasası",
+   "Kelvin formülü",
+   "Hooke yasası",
+   "Bernoulli kuralı"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Mercanlar biyolojik olarak hangi âleme aittir?",
+  "cevap": "Hayvanlar",
+  "sahte": [
+   "Bitkiler",
+   "Mantarlar",
+   "Algler",
+   "Bakteriler",
+   "Protistler"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Çıkardığı cıvıl cıvıl sesler yüzünden 'deniz kanaryası' denen balina hangisidir?",
+  "cevap": "Beluga",
+  "sahte": [
+   "Narval",
+   "Orka",
+   "Pilot balinası",
+   "Kambur balina",
+   "Minke balinası"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Katil balina (orka) aslında hangi hayvan ailesinin en büyük üyesidir?",
+  "cevap": "Yunusgiller",
+  "sahte": [
+   "Köpekbalıkları",
+   "İspermeçetgiller",
+   "Foklar",
+   "Mavi balinagiller",
+   "Gagalı balinalar"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Köpekbalıklarının elektrik alanlarını algılayan organlarına ne ad verilir?",
+  "cevap": "Lorenzini ampulleri",
+  "sahte": [
+   "Darwin kesecikleri",
+   "Galvani tüpleri",
+   "Volta noktaları",
+   "Faraday çukurları",
+   "Ohm kanalları"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Ornitorenk su altında gözleri kapalıyken avını neyle bulur?",
+  "cevap": "Elektrik algısıyla",
+  "sahte": [
+   "Yankıyla",
+   "Kokuyla",
+   "Bıyıklarıyla",
+   "Isı algısıyla",
+   "Manyetik algıyla"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Erkek ornitorenk zehrini vücudunun neresinden salgılar?",
+  "cevap": "Arka ayaklarından",
+  "sahte": [
+   "Gagasından",
+   "Kuyruğundan",
+   "Ön ayaklarından",
+   "Dişlerinden",
+   "Derisinden"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Ornitorenk dışında yumurtlayan diğer memeli hangisidir?",
+  "cevap": "Ekidna",
+  "sahte": [
+   "Kirpi",
+   "Armadillo",
+   "Pangolin",
+   "Opossum",
+   "Tenrek"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Dokuz bantlı armadillo her doğumda genellikle kaç özdeş yavru doğurur?",
+  "cevap": "4",
+  "sahte": [
+   "1",
+   "2",
+   "3",
+   "6",
+   "8"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Pangolinin pulları hangi maddeden oluşur?",
+  "cevap": "Keratin",
+  "sahte": [
+   "Kemik",
+   "Kitin",
+   "Kalsiyum",
+   "Kıkırdak",
+   "Kolajen"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bir kirpinin sırtında yaklaşık kaç diken bulunur?",
+  "cevap": "5.000-7.000",
+  "sahte": [
+   "50-100",
+   "300-500",
+   "1.000-2.000",
+   "20.000-30.000",
+   "100.000"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Vampir yarasalar aç kalan koloni arkadaşlarıyla ne paylaşır?",
+  "cevap": "Kan",
+  "sahte": [
+   "Su",
+   "Nektar",
+   "Meyve",
+   "Böcek",
+   "Süt"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Filler kilometrelerce uzaktaki fillerle hangi tür seslerle iletişim kurar?",
+  "cevap": "İnfrases",
+  "sahte": [
+   "Ultrases",
+   "Radyo dalgası",
+   "Mikrodalga",
+   "Kızılötesi",
+   "Yankı sinyali"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kambur balinalar balık sürülerini kapana kıstırmak için ne örer?",
+  "cevap": "Kabarcık ağı",
+  "sahte": [
+   "Yosun ağı",
+   "Kum perdesi",
+   "Buz duvarı",
+   "Mürekkep bulutu",
+   "Çamur seddi"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Eskiden vanilya aroması olarak da kullanılan 'kastoryum' hangi hayvanın salgısıdır?",
+  "cevap": "Kunduz",
+  "sahte": [
+   "Misk geyiği",
+   "Sansar",
+   "Kokarca",
+   "Su samuru",
+   "Misk sıçanı"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kunduzların dişlerine turuncu rengini veren element hangisidir?",
+  "cevap": "Demir",
+  "sahte": [
+   "Bakır",
+   "Çinko",
+   "Kükürt",
+   "Altın",
+   "Fosfor"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Fotoğraflarda gülümser göründüğü için 'dünyanın en mutlu hayvanı' denen Avustralya keselisi hangisidir?",
+  "cevap": "Quokka",
+  "sahte": [
+   "Vombat",
+   "Valabi",
+   "Bandikut",
+   "Bilbi",
+   "Possum"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kırmızı pandanın İngilizce lakabı hangi internet tarayıcısına adını vermiştir?",
+  "cevap": "Firefox",
+  "sahte": [
+   "Opera",
+   "Chrome",
+   "Safari",
+   "Netscape",
+   "Brave"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Zebra gibi çizgili bacaklarına rağmen zürafanın yaşayan en yakın akrabası olan hayvan hangisidir?",
+  "cevap": "Okapi",
+  "sahte": [
+   "Tapir",
+   "Bongo",
+   "Kudu",
+   "Kuagga",
+   "Nilgau"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Su aygırının yaşayan en yakın akrabaları hangi hayvanlardır?",
+  "cevap": "Balinalar",
+  "sahte": [
+   "Domuzlar",
+   "Gergedanlar",
+   "Filler",
+   "Atlar",
+   "Tapirler"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Fillerin yaşayan en yakın akrabalarından biri olan deniz memelisi hangisidir?",
+  "cevap": "Deniz ineği",
+  "sahte": [
+   "Mors",
+   "Fok",
+   "Deniz aslanı",
+   "Yunus",
+   "Deniz samuru"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Avrupa yılan balıkları üremek için hangi denize göç eder?",
+  "cevap": "Sargasso Denizi",
+  "sahte": [
+   "Karayip Denizi",
+   "Akdeniz",
+   "Baltık Denizi",
+   "Kuzey Denizi",
+   "Karadeniz"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Motorlu testere ve fotoğraf makinesi seslerini taklit edebilen Avustralya kuşu hangisidir?",
+  "cevap": "Lir kuşu",
+  "sahte": [
+   "Kukabura",
+   "Emu",
+   "Kazuar",
+   "Kivi",
+   "Pelikan"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Uçamayan, gece aktif ve dünyanın en ağır papağanı olan Yeni Zelanda kuşu hangisidir?",
+  "cevap": "Kakapo",
+  "sahte": [
+   "Kea",
+   "Kaka",
+   "Takahe",
+   "Moa",
+   "Weka"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Atlar mide yapıları yüzünden neredeyse hiç ne yapamaz?",
+  "cevap": "Kusmak",
+  "sahte": [
+   "Esnemek",
+   "Hapşırmak",
+   "Öksürmek",
+   "Terlemek",
+   "Kişnemek"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kükreyemeyen ama ev kedisi gibi mırlayabilen büyük kedi hangisidir?",
+  "cevap": "Çita",
+  "sahte": [
+   "Kaplan",
+   "Jaguar",
+   "Leopar",
+   "Aslan",
+   "Kara panter"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Kediler hangi temel tadı algılayamaz?",
+  "cevap": "Tatlı",
+  "sahte": [
+   "Ekşi",
+   "Acı",
+   "Tuzlu",
+   "Umami",
+   "Metalik"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Bir kedinin her kulağında kaç kas vardır?",
+  "cevap": "32",
+  "sahte": [
+   "12",
+   "6",
+   "20",
+   "48",
+   "64"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "İnsandaki parmak izi gibi her köpeğe özgü olan iz hangisidir?",
+  "cevap": "Burun izi",
+  "sahte": [
+   "Diş izi",
+   "Kulak izi",
+   "Dil izi",
+   "Kuyruk izi",
+   "Tırnak izi"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "İpekböceklerinin neredeyse tek besini olan yaprak hangi ağaca aittir?",
+  "cevap": "Dut",
+  "sahte": [
+   "Asma",
+   "Çınar",
+   "Ihlamur",
+   "Kavak",
+   "Söğüt"
+  ],
+  "konu": "garip davranışlar"
+ },
+ {
+  "soru": "Neslinin tükenmesiyle simge olan dodo kuşu hangi adada yaşıyordu?",
+  "cevap": "Mauritius",
+  "sahte": [
+   "Madagaskar",
+   "Seyşeller",
+   "Sri Lanka",
+   "Zanzibar",
+   "Komorlar"
+  ],
+  "konu": "nesli tükenenler"
+ },
+ {
+  "soru": "Yolcu güvercininin son bireyi 'Martha' hangi yıl öldü?",
+  "cevap": "1914",
+  "sahte": [
+   "1880",
+   "1899",
+   "1922",
+   "1936",
+   "1905"
+  ],
+  "konu": "nesli tükenenler"
+ },
+ {
+  "soru": "Bilinen son Tazmanya kaplanı hangi yıl hayvanat bahçesinde öldü?",
+  "cevap": "1936",
+  "sahte": [
+   "1902",
+   "1921",
+   "1948",
+   "1960",
+   "1975"
+  ],
+  "konu": "nesli tükenenler"
+ },
+ {
+  "soru": "Son mamutlar Mısır piramitleri yapılırken hâlâ hangi adada yaşıyordu?",
+  "cevap": "Wrangel Adası",
+  "sahte": [
+   "Sahalin",
+   "Grönland",
+   "İzlanda",
+   "Svalbard",
+   "Hokkaido"
+  ],
+  "konu": "nesli tükenenler"
+ },
+ {
+  "soru": "Steller deniz ineği bilim dünyasınca keşfedildikten kaç yıl sonra tükendi?",
+  "cevap": "27",
+  "sahte": [
+   "5",
+   "12",
+   "50",
+   "100",
+   "75"
+  ],
+  "konu": "nesli tükenenler"
+ },
+ {
+  "soru": "Türkiye'de Birecik'te koruma altında yaşayan nadir kuş hangisidir?",
+  "cevap": "Kelaynak",
+  "sahte": [
+   "Flamingo",
+   "Toy",
+   "Sakallı akbaba",
+   "Turna",
+   "Kara leylek"
+  ],
+  "konu": "nesli tükenenler"
+ },
+ {
+  "soru": "Ankara keçisinden elde edilen lifli yüne ne ad verilir?",
+  "cevap": "Tiftik",
+  "sahte": [
+   "Kaşmir",
+   "Alpaka",
+   "Merinos",
+   "Yapağı",
+   "Vikunya"
+  ],
+  "konu": "hayvanlar"
+ },
+ {
+  "soru": "Endonezya'nın dev Rafflesia çiçeği böcekleri çekmek için neye benzeyen bir koku yayar?",
+  "cevap": "Çürümüş et",
+  "sahte": [
+   "Olgun muz",
+   "Yanık şeker",
+   "Taze ekmek",
+   "Tarçın",
+   "Ananas"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Kokusu yüzünden 'ceset çiçeği' denen dev titan arum hangi adaya özgüdür?",
+  "cevap": "Sumatra",
+  "sahte": [
+   "Borneo",
+   "Cava",
+   "Madagaskar",
+   "Yeni Gine",
+   "Sri Lanka"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Namib Çölü'ndeki Welwitschia bitkisi yüzlerce yıllık ömrü boyunca kaç yaprak üretir?",
+  "cevap": "2",
+  "sahte": [
+   "1",
+   "4",
+   "8",
+   "12",
+   "100"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Venüs sinekkapanı kapanmak için tüylerine kısa sürede kaç dokunuş bekler?",
+  "cevap": "2",
+  "sahte": [
+   "1",
+   "3",
+   "4",
+   "5",
+   "10"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Venüs sinekkapanı doğada yalnızca hangi ülkede yetişir?",
+  "cevap": "ABD",
+  "sahte": [
+   "Brezilya",
+   "Endonezya",
+   "Avustralya",
+   "Madagaskar",
+   "Meksika"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Bir çileğin dış yüzeyinde ortalama kaç tohum bulunur?",
+  "cevap": "Yaklaşık 200",
+  "sahte": [
+   "Yaklaşık 20",
+   "Yaklaşık 50",
+   "Yaklaşık 500",
+   "Yaklaşık 1000",
+   "Yaklaşık 80"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Domates botanikte hangi bitki ailesine aittir?",
+  "cevap": "Patlıcangiller",
+  "sahte": [
+   "Kabakgiller",
+   "Gülgiller",
+   "Baklagiller",
+   "Turpgiller",
+   "Maydanozgiller"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Elma, çilek ve badem hangi bitki ailesindendir?",
+  "cevap": "Gülgiller",
+  "sahte": [
+   "Kabakgiller",
+   "Turunçgiller",
+   "Fundagiller",
+   "Zambakgiller",
+   "Baklagiller"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Bir ananasın dikildikten sonra meyve vermesi yaklaşık ne kadar sürer?",
+  "cevap": "Yaklaşık 2 yıl",
+  "sahte": [
+   "1 ay",
+   "3 ay",
+   "6 ay",
+   "5 yıl",
+   "10 yıl"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Vanilya hangi bitki ailesinden bir bitkinin meyvesinden elde edilir?",
+  "cevap": "Orkideler",
+  "sahte": [
+   "Baklagiller",
+   "Palmiyeler",
+   "Zambaklar",
+   "Defneler",
+   "Güller"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Vanilyayı elle tozlaştırma yöntemini 1841'de bulan Edmond Albius kaç yaşındaydı?",
+  "cevap": "12",
+  "sahte": [
+   "8",
+   "16",
+   "25",
+   "40",
+   "60"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Dokunulunca yapraklarını hemen kapatan Mimosa pudica'nın Türkçe adı nedir?",
+  "cevap": "Küstüm otu",
+  "sahte": [
+   "Utangaç gül",
+   "Uyku çiçeği",
+   "Kapan otu",
+   "Gelin otu",
+   "Saklı yaprak"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Olgunlaşmış ayçiçekleri hep hangi yöne bakar?",
+  "cevap": "Doğu",
+  "sahte": [
+   "Batı",
+   "Kuzey",
+   "Güney",
+   "Kuzeybatı",
+   "Güneybatı"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Dalları kök gibi göründüğü için baobaba verilen lakap nedir?",
+  "cevap": "Baş aşağı ağaç",
+  "sahte": [
+   "Şemsiye ağacı",
+   "Fil ağacı",
+   "Çöl kalesi",
+   "Gölge kralı",
+   "Dev mantar"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Ağaç kökleri arasında mantarlarla kurulan iletişim ağına verilen esprili İngilizce ad nedir?",
+  "cevap": "Wood Wide Web",
+  "sahte": [
+   "Root Net",
+   "Treebook",
+   "Forest Cloud",
+   "Green Web",
+   "Leaf Link"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Aztekler hangi bitkinin tohumlarını para olarak kullanırdı?",
+  "cevap": "Kakao",
+  "sahte": [
+   "Mısır",
+   "Fasulye",
+   "Vanilya",
+   "Biber",
+   "Tütün"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Efsaneye göre kahvenin uyarıcı etkisi, Etiyopyalı bir çobanın hangi hayvanları zıplayınca fark edildi?",
+  "cevap": "Keçiler",
+  "sahte": [
+   "Koyunlar",
+   "Develer",
+   "İnekler",
+   "Eşekler",
+   "Atlar"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Bambu botanik olarak hangi bitki ailesine aittir?",
+  "cevap": "Buğdaygiller",
+  "sahte": [
+   "Palmiyeler",
+   "Eğrelti otları",
+   "Sarmaşıklar",
+   "Zambakgiller",
+   "Orkideler"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Mantarlar genetik olarak bitkilerden çok hangi gruba daha yakındır?",
+  "cevap": "Hayvanlar",
+  "sahte": [
+   "Bakteriler",
+   "Algler",
+   "Virüsler",
+   "Likenler",
+   "Eğreltiler"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Hollanda'yla özdeşleşen lale, Avrupa'ya ilk hangi devletten gitti?",
+  "cevap": "Osmanlı İmparatorluğu",
+  "sahte": [
+   "İran",
+   "Çin",
+   "Hindistan",
+   "Mısır",
+   "Japonya"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Tarihin ilk spekülatif balonu sayılan Hollanda'daki 'Lale Çılgınlığı' hangi yıl çöktü?",
+  "cevap": "1637",
+  "sahte": [
+   "1588",
+   "1720",
+   "1666",
+   "1699",
+   "1610"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "İngilizce 'tulip' kelimesi hangi Türkçe kelimeden türemiştir?",
+  "cevap": "Tülbent",
+  "sahte": [
+   "Tuluk",
+   "Tulumba",
+   "Tuğ",
+   "Tülü",
+   "Tepelik"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "İsrail'de yaklaşık 2.000 yıllık bir tohumdan yeniden filizlendirilen bitki hangisidir?",
+  "cevap": "Hurma",
+  "sahte": [
+   "Zeytin",
+   "İncir",
+   "Nar",
+   "Üzüm",
+   "Arpa"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Dünyanın 'kıyamet tohum kasası' hangi takımadadadır?",
+  "cevap": "Svalbard",
+  "sahte": [
+   "Grönland",
+   "İzlanda",
+   "Faroe",
+   "Lofoten",
+   "Shetland"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Yaprakları su ve kiri ittiği için 'kendi kendini temizleme etkisine' adını veren bitki hangisidir?",
+  "cevap": "Lotus",
+  "sahte": [
+   "Kauçuk ağacı",
+   "Aloe",
+   "Kaktüs",
+   "Eğrelti",
+   "Lavanta"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Cırt cırt bandının icadına ilham veren yapışkan tohumlu bitki hangisidir?",
+  "cevap": "Dulavratotu",
+  "sahte": [
+   "Isırgan otu",
+   "Deve dikeni",
+   "Sarmaşık",
+   "Böğürtlen",
+   "Kaktüs"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Mendel kalıtım deneylerinde hangi bitkiyi kullandı?",
+  "cevap": "Bezelye",
+  "sahte": [
+   "Fasulye",
+   "Mısır",
+   "Buğday",
+   "Domates",
+   "Mercimek"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Elma çekirdeklerinde bulunan ve sindirilince siyanür açığa çıkaran madde nedir?",
+  "cevap": "Amigdalin",
+  "sahte": [
+   "Kafein",
+   "Solanin",
+   "Nikotin",
+   "Kapsaisin",
+   "Tanen"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Ananas yerken dilde karıncalanmaya yol açan enzim hangisidir?",
+  "cevap": "Bromelain",
+  "sahte": [
+   "Papain",
+   "Pepsin",
+   "Amilaz",
+   "Laktaz",
+   "Lipaz"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Kaktüs dikenleri aslında bitkinin hangi kısmının dönüşmüş hâlidir?",
+  "cevap": "Yaprak",
+  "sahte": [
+   "Kök",
+   "Çiçek",
+   "Tohum",
+   "Kabuk",
+   "Meyve"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "1 litre akçaağaç şurubu için yaklaşık kaç litre ağaç özsuyu kaynatılır?",
+  "cevap": "40",
+  "sahte": [
+   "5",
+   "10",
+   "100",
+   "200",
+   "20"
+  ],
+  "konu": "bitki tuhaflıkları"
+ },
+ {
+  "soru": "Muz bitkisi botanik olarak aslında nedir?",
+  "cevap": "Dev bir ot",
+  "sahte": [
+   "Palmiye",
+   "Ağaç",
+   "Sarmaşık",
+   "Kaktüs",
+   "Çalı"
+  ],
+  "konu": "bitki tuhaflıkları"
+ }
+]

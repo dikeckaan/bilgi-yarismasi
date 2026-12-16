@@ -1,0 +1,962 @@
+[
+ {
+  "soru": "'Mark Twain' ifadesi Mississippi gemicilerinin dilinde neyi belirtir?",
+  "cevap": "İki kulaç derinlik",
+  "sahte": [
+   "Sola dönün",
+   "Kıyı göründü",
+   "Yavaş ilerle",
+   "Çifte demir",
+   "Gece vardiyası"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "'Alis Harikalar Diyarında'nın yazarı Lewis Carroll'ın gerçek adı nedir?",
+  "cevap": "Charles Dodgson",
+  "sahte": [
+   "Charles Lewis",
+   "Henry Liddell",
+   "Lewis Dodd",
+   "Charles Kingsley",
+   "Carroll Lutwidge"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Agatha Christie'nin aşk romanlarında kullandığı takma ad nedir?",
+  "cevap": "Mary Westmacott",
+  "sahte": [
+   "Mary Westbrook",
+   "Anne Christie",
+   "Ellen Marsh",
+   "Jane Ashby",
+   "Mary Hastings"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "J.K. Rowling'in polisiye romanlarında kullandığı takma ad nedir?",
+  "cevap": "Robert Galbraith",
+  "sahte": [
+   "Richard Gilbert",
+   "Robert Gale",
+   "Joanne Murray",
+   "Thomas Galbraith",
+   "Robert Graves"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "J.K. Rowling'in adındaki 'K' harfi kimin adından gelir?",
+  "cevap": "Büyükannesi",
+  "sahte": [
+   "Annesi",
+   "Kız kardeşi",
+   "Teyzesi",
+   "Kızı",
+   "Öğretmeni"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Pinokyo'nun yazarı Carlo Collodi'nin gerçek soyadı nedir?",
+  "cevap": "Lorenzini",
+  "sahte": [
+   "Lorenzetti",
+   "Collini",
+   "Rossetti",
+   "Marchetti",
+   "Bellini"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Charlotte Brontë'nin ilk kitaplarında kullandığı erkek takma adı nedir?",
+  "cevap": "Currer Bell",
+  "sahte": [
+   "Ellis Bell",
+   "Acton Bell",
+   "Charles Bell",
+   "Curtis Brown",
+   "Currer Brown"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Pablo Neruda takma adını hangi ülkeden bir şairden aldı?",
+  "cevap": "Çekya",
+  "sahte": [
+   "Polonya",
+   "Macaristan",
+   "İspanya",
+   "Fransa",
+   "Rusya"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Dr. Seuss'un gerçek adı nedir?",
+  "cevap": "Theodor Geisel",
+  "sahte": [
+   "Thomas Geiger",
+   "Samuel Seward",
+   "Theo Gleason",
+   "Ted Gilbert",
+   "Daniel Geiss"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "O. Henry takma adını ilk kullandığı öykülerini nerede yazdı?",
+  "cevap": "Hapishanede",
+  "sahte": [
+   "Askerde",
+   "Gemide",
+   "Hastanede",
+   "Madende",
+   "Manastırda"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Yaşar Kemal'in gerçek adı nedir?",
+  "cevap": "Kemal Sadık Gökçeli",
+  "sahte": [
+   "Yaşar Gökçe",
+   "Kemal Yaşaroğlu",
+   "Sadık Yaşar",
+   "Kemal Tahir",
+   "Kemal Bilbaşar"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Aziz Nesin'in gerçek adı nedir?",
+  "cevap": "Mehmet Nusret Nesin",
+  "sahte": [
+   "Aziz Nusret",
+   "Mehmet Aziz",
+   "Nusret Hikmet",
+   "Mehmet Rıfat",
+   "Ali Nesin"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Peyami Safa'nın Cingöz Recai serisinde kullandığı takma ad nedir?",
+  "cevap": "Server Bedi",
+  "sahte": [
+   "Server Bey",
+   "Recai Bedi",
+   "Bedi Safa",
+   "Selami Bedi",
+   "Nizamettin Nazif"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Kemal Tahir'in gerçek adı nedir?",
+  "cevap": "İsmail Kemalettin Demir",
+  "sahte": [
+   "Tahir Kemal",
+   "Kemal Demirci",
+   "İsmail Tahir",
+   "Kemalettin Taş",
+   "Tahir Demir"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Orhan Kemal'in gerçek adı nedir?",
+  "cevap": "Mehmet Raşit Öğütçü",
+  "sahte": [
+   "Orhan Öğüt",
+   "Kemal Raşit",
+   "Mehmet Orhan",
+   "Raşit Kemalci",
+   "Mehmet Kemal Uğur"
+  ],
+  "konu": "takma adlar"
+ },
+ {
+  "soru": "Orwell'ın '1984' için düşündüğü çalışma adı neydi?",
+  "cevap": "Avrupa'daki Son İnsan",
+  "sahte": [
+   "Büyük Birader",
+   "Gözetim",
+   "Kardeşler Ülkesi",
+   "Düşünce Polisi",
+   "Yeni Konuşma"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Jane Austen'ın 'Aşk ve Gurur'unun ilk adı neydi?",
+  "cevap": "İlk İzlenimler",
+  "sahte": [
+   "Elizabeth",
+   "Bennet Kızları",
+   "İkinci Bakış",
+   "Malikâne",
+   "Gurur"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Fitzgerald'ın 'Muhteşem Gatsby' için düşündüğü adlardan birinde geçen, Roma edebiyatından zengin figür kimdir?",
+  "cevap": "Trimalchio",
+  "sahte": [
+   "Lucullus",
+   "Krezus",
+   "Midas",
+   "Nero",
+   "Maecenas"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Mary Shelley'nin romanının tam adı 'Frankenstein ya da Modern ...' diye devam eder; boşluğa ne gelir?",
+  "cevap": "Prometheus",
+  "sahte": [
+   "Faust",
+   "İkarus",
+   "Adem",
+   "Pygmalion",
+   "Lucifer"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "'Alis Harikalar Diyarında'nın el yazması ilk hâlinin adı neydi?",
+  "cevap": "Alice'in Yeraltı Maceraları",
+  "sahte": [
+   "Tavşan Deliğinde Alice",
+   "Alice ve Tavşan",
+   "Rüyalar Ülkesinde Alice",
+   "Kraliçenin Bahçesi",
+   "Aynanın İçinden"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Sherlock Holmes'un taslaktaki ilk adı neydi?",
+  "cevap": "Sherrinford",
+  "sahte": [
+   "Sheridan",
+   "Sherwood",
+   "Sherman",
+   "Shelby",
+   "Sherborne"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Dr. Watson'ın taslaktaki ilk adı neydi?",
+  "cevap": "Ormond Sacker",
+  "sahte": [
+   "Edmund Walker",
+   "Arthur Sacker",
+   "John Ormond",
+   "Henry Baskerville",
+   "Oliver Selden"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Joseph Heller'ın 'Catch-22' romanının ilk düşünülen adı neydi?",
+  "cevap": "Catch-18",
+  "sahte": [
+   "Catch-11",
+   "Catch-14",
+   "Catch-27",
+   "Catch-21",
+   "Catch-99"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "'Rüzgâr Gibi Geçti'nin kahramanı Scarlett'in taslaktaki adı neydi?",
+  "cevap": "Pansy",
+  "sahte": [
+   "Daisy",
+   "Lily",
+   "Rosie",
+   "Violet",
+   "Molly"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Bram Stoker'ın 'Dracula' için düşündüğü ilk ad neydi?",
+  "cevap": "The Un-Dead",
+  "sahte": [
+   "The Count",
+   "The Vampire",
+   "Transylvania",
+   "Night Hunter",
+   "Bloodline"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Golding'in 'Sineklerin Tanrısı' romanının ilk adı neydi?",
+  "cevap": "Strangers from Within",
+  "sahte": [
+   "The Island",
+   "Piggy's Glasses",
+   "The Beast",
+   "The Conch",
+   "Coral Island"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "'Moby Dick' İngiltere'de ilk kez hangi adla yayımlandı?",
+  "cevap": "Balina",
+  "sahte": [
+   "Beyaz Balina",
+   "Kaptan Ahab",
+   "Pequod",
+   "Okyanus",
+   "Ahab'ın İntikamı"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Orwell'ın 'Hayvan Çiftliği'nin ilk baskısındaki alt başlık neydi?",
+  "cevap": "Bir Peri Masalı",
+  "sahte": [
+   "Bir Fabl",
+   "Bir Hiciv",
+   "Bir Devrim Hikâyesi",
+   "Bir Ütopya",
+   "Bir Çiftlik Masalı"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Rodin'in 'Düşünen Adam' heykelinin ilk adı neydi?",
+  "cevap": "Şair",
+  "sahte": [
+   "Filozof",
+   "Yargıç",
+   "Adem",
+   "Sisifos",
+   "Kral"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Munch'un 'Çığlık' için ilk düşündüğü Almanca adın Türkçesi nedir?",
+  "cevap": "Doğanın Çığlığı",
+  "sahte": [
+   "Köprüdeki Adam",
+   "Kızıl Gökyüzü",
+   "Korku",
+   "Oslo Akşamı",
+   "Ruhun Feryadı"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Whistler'ın 'Annemin Portresi' diye bilinen tablosunun asıl adı nedir?",
+  "cevap": "Gri ve Siyah Düzenleme No. 1",
+  "sahte": [
+   "Sessiz Akşam",
+   "Bekleyiş",
+   "Siyahlı Kadın",
+   "Gri Senfoni No. 2",
+   "Beyaz ve Siyah Etüt"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Banksy'nin müzayedede kendini kısmen parçalayan 'Balonlu Kız' tablosunun yeni adı nedir?",
+  "cevap": "Love is in the Bin",
+  "sahte": [
+   "Shredded Hope",
+   "Balloon Gone",
+   "Sold Out",
+   "Paper Heart",
+   "Half Girl"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Magritte'in üzerinde 'Bu bir pipo değildir' yazan tablosunun adı nedir?",
+  "cevap": "İmgelerin İhaneti",
+  "sahte": [
+   "Gerçeğin Gölgesi",
+   "Görünmeyen Pipo",
+   "Sözcükler ve Nesneler",
+   "Aynanın Yalanı",
+   "Sahte Duman"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "İzlenimcilik akımına adını veren Monet tablosu hangisidir?",
+  "cevap": "İzlenim, Gündoğumu",
+  "sahte": [
+   "Nilüferler",
+   "Saman Yığınları",
+   "Rouen Katedrali",
+   "Gelincik Tarlası",
+   "Kırda Öğle Yemeği"
+  ],
+  "konu": "orijinal adlar"
+ },
+ {
+  "soru": "Dr. Seuss 'Green Eggs and Ham'i bir bahis üzerine yalnızca kaç farklı kelimeyle yazdı?",
+  "cevap": "50",
+  "sahte": [
+   "25",
+   "75",
+   "100",
+   "40",
+   "60"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Agatha Christie 1926'da kaç gün boyunca kayıp oldu?",
+  "cevap": "11",
+  "sahte": [
+   "3",
+   "7",
+   "14",
+   "21",
+   "30"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Harry Potter'ın ilk kitabı yayımlanmadan önce kaç yayınevi tarafından reddedildi?",
+  "cevap": "12",
+  "sahte": [
+   "5",
+   "8",
+   "20",
+   "3",
+   "15"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Stephen King'in çöpe attığı ilk romanı 'Carrie'yi kim kurtardı?",
+  "cevap": "Eşi",
+  "sahte": [
+   "Annesi",
+   "Editörü",
+   "Kardeşi",
+   "Oğlu",
+   "Ev arkadaşı"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Tolkien 'Bir delikte bir hobbit yaşardı' cümlesini ilk olarak nereye yazdı?",
+  "cevap": "Boş bir sınav kâğıdına",
+  "sahte": [
+   "Bir peçeteye",
+   "Bir mektup zarfına",
+   "Bir tren biletine",
+   "Bir kilise bültenine",
+   "Bir kitabın kenarına"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Rivayete göre Victor Hugo, Sefiller'in satışlarını sormak için yayıncısına yalnızca hangi işareti yazdı?",
+  "cevap": "Soru işareti",
+  "sahte": [
+   "Ünlem işareti",
+   "Üç nokta",
+   "Virgül",
+   "Yıldız",
+   "Artı işareti"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Victor Hugo evden çıkmamak ve yazmaya odaklanmak için uşağına neyini sakladırdı?",
+  "cevap": "Kıyafetlerini",
+  "sahte": [
+   "Ayakkabılarını",
+   "Anahtarlarını",
+   "Şapkasını",
+   "Parasını",
+   "Gözlüğünü"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Hemingway yazılarını genellikle hangi pozisyonda yazardı?",
+  "cevap": "Ayakta",
+  "sahte": [
+   "Yatarak",
+   "Küvette",
+   "Yerde bağdaş kurarak",
+   "Yürüyerek",
+   "Diz çökerek"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Nabokov romanlarını taslak olarak nereye yazardı?",
+  "cevap": "Fiş kartlarına",
+  "sahte": [
+   "Peçetelere",
+   "Duvara",
+   "Defter kenarlarına",
+   "Kara tahtaya",
+   "Gazete kenarlarına"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Jack Kerouac 'Yolda' romanını neyin üzerine yazdı?",
+  "cevap": "Uzun bir rulo kâğıt",
+  "sahte": [
+   "Fiş kartları",
+   "Peçeteler",
+   "Bir duvar",
+   "Eski gazeteler",
+   "Mektup kâğıtları"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Roald Dahl II. Dünya Savaşı'nda hangi görevi yaptı?",
+  "cevap": "Savaş pilotu",
+  "sahte": [
+   "Denizaltı subayı",
+   "Telsizci",
+   "Aşçı",
+   "Cephe muhabiri",
+   "Sıhhiyeci"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Sherlock Holmes, Moriarty ile birlikte hangi şelalede 'ölür'?",
+  "cevap": "Reichenbach",
+  "sahte": [
+   "Ren Şelalesi",
+   "Niagara",
+   "Staubbach",
+   "Trümmelbach",
+   "Giessbach"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Molière son kez hangi oyununu sahnelerken fenalaşıp öldü?",
+  "cevap": "Hastalık Hastası",
+  "sahte": [
+   "Cimri",
+   "Tartuffe",
+   "Kibarlık Budalası",
+   "İnsanlardan Kaçan",
+   "Don Juan"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Dostoyevski'nin 'Kumarbaz'ı yazdırdığı ve sonra evlendiği kadının mesleği neydi?",
+  "cevap": "Stenograf",
+  "sahte": [
+   "Hemşire",
+   "Editör",
+   "Çevirmen",
+   "Piyanist",
+   "Öğretmen"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Kafka eserlerinin ölümünden sonra yakılmasını kimden istedi?",
+  "cevap": "Max Brod",
+  "sahte": [
+   "Milena Jesenská",
+   "Felice Bauer",
+   "Dora Diamant",
+   "Franz Werfel",
+   "Ottla Kafka"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Kafka, 'Dönüşüm'ün kapağında neyin çizilmemesini istedi?",
+  "cevap": "Böcek",
+  "sahte": [
+   "Gregor'un ailesi",
+   "Bir elma",
+   "Bir kapı",
+   "Kafka'nın yüzü",
+   "Prag"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "T. S. Eliot 'Çorak Ülke'yi yazdığı dönemde nerede çalışıyordu?",
+  "cevap": "Banka",
+  "sahte": [
+   "Sigorta şirketi",
+   "Postane",
+   "Gazete",
+   "Okul",
+   "Kütüphane"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Lord Byron, köpek yasağı yüzünden Cambridge'de hangi hayvanı besledi?",
+  "cevap": "Ayı",
+  "sahte": [
+   "Tilki",
+   "Kurt",
+   "Maymun",
+   "Kartal",
+   "Porsuk"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Steinbeck'in 'Fareler ve İnsanlar' taslağının yarısını kim yok etti?",
+  "cevap": "Köpeği",
+  "sahte": [
+   "Kedisi",
+   "Eşi",
+   "Oğlu",
+   "Editörü",
+   "Hizmetçisi"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Hemingway'in erken el yazmalarını içeren bavul Paris'te hangi garda kayboldu?",
+  "cevap": "Gare de Lyon",
+  "sahte": [
+   "Gare du Nord",
+   "Gare de l'Est",
+   "Montparnasse",
+   "Saint-Lazare",
+   "Austerlitz"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "F. Scott Fitzgerald adını hangi ünlü akrabasından aldı?",
+  "cevap": "Francis Scott Key",
+  "sahte": [
+   "Walter Scott",
+   "Francis Drake",
+   "Francis Bacon",
+   "Scott Joplin",
+   "George Washington"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "J. M. Barrie, Peter Pan'ın telif haklarını nereye bağışladı?",
+  "cevap": "Bir çocuk hastanesine",
+  "sahte": [
+   "Bir yetimhaneye",
+   "Kraliyet Donanması'na",
+   "Bir hayvan barınağına",
+   "Oxford Üniversitesi'ne",
+   "Kızılhaç'a"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Winnie-the-Pooh'daki 'Winnie' adı, Londra Hayvanat Bahçesi'ndeki ayıya hangi Kanada şehrinden verilmişti?",
+  "cevap": "Winnipeg",
+  "sahte": [
+   "Toronto",
+   "Vancouver",
+   "Montreal",
+   "Ottawa",
+   "Calgary"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Bradbury 'Fahrenheit 451'in ilk hâlini nerede, saatlik kiralanan daktiloyla yazdı?",
+  "cevap": "Kütüphane bodrumunda",
+  "sahte": [
+   "Garajında",
+   "Bir otel odasında",
+   "Bir tren vagonunda",
+   "Bir kafede",
+   "Bir itfaiye binasında"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "New York Times'ın ön sayfasında ölüm ilanı yayımlanan kurgusal karakter kimdir?",
+  "cevap": "Hercule Poirot",
+  "sahte": [
+   "Sherlock Holmes",
+   "James Bond",
+   "Miss Marple",
+   "Tom Sawyer",
+   "Dracula"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "James Joyce'un 'Ulysses' romanı hangi tek günde geçer?",
+  "cevap": "16 Haziran 1904",
+  "sahte": [
+   "1 Mayıs 1904",
+   "16 Haziran 1914",
+   "24 Nisan 1916",
+   "31 Ekim 1904",
+   "21 Haziran 1904"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "'Sefiller'de Jean Valjean'ın ünlü mahkûm numarası nedir?",
+  "cevap": "24601",
+  "sahte": [
+   "10001",
+   "34512",
+   "12345",
+   "46201",
+   "20416"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Don Kişot'un, kendini şövalye ilan etmeden önceki gerçek adı nedir?",
+  "cevap": "Alonso Quijano",
+  "sahte": [
+   "Miguel Quijano",
+   "Pedro Quijote",
+   "Diego Panza",
+   "Lope Alonso",
+   "Sancho Quijano"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Shakespeare ve Cervantes hangi yıl öldü?",
+  "cevap": "1616",
+  "sahte": [
+   "1605",
+   "1610",
+   "1620",
+   "1623",
+   "1599"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Shakespeare vasiyetinde karısına ne bıraktı?",
+  "cevap": "İkinci en iyi yatağını",
+  "sahte": [
+   "En iyi atını",
+   "Gümüş kupasını",
+   "Tiyatro hissesini",
+   "Kütüphanesini",
+   "Bir altın yüzüğü"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Madam Bovary yayımlandıktan sonra Flaubert hangi suçlamayla yargılandı?",
+  "cevap": "Ahlaka aykırılık",
+  "sahte": [
+   "Vergi kaçırma",
+   "İntihal",
+   "Bir bakana hakaret",
+   "Casusluk",
+   "Telif ihlali"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Proust'un 'Kayıp Zamanın İzinde'sinde çocukluk anılarını canlandıran tatlı hangisidir?",
+  "cevap": "Madlen",
+  "sahte": [
+   "Kruvasan",
+   "Makaron",
+   "Ekler",
+   "Brioş",
+   "Tart"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Oscar Wilde'ın son sözlerinde düelloya tutuştuğunu söylediği şey nedir?",
+  "cevap": "Duvar kâğıdı",
+  "sahte": [
+   "Perde",
+   "Kader",
+   "Avize",
+   "Ayna",
+   "Kanepe"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Mona Lisa'yı 1911'de Louvre'dan çalan kişi kimdir?",
+  "cevap": "Vincenzo Peruggia",
+  "sahte": [
+   "Vincenzo Lancia",
+   "Mario Rossi",
+   "Luigi Peruzzi",
+   "Paolo Morelli",
+   "Giovanni Moretti"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "Van Gogh 'Yıldızlı Gece'yi hangi kasabadaki akıl hastanesinde yaptı?",
+  "cevap": "Saint-Rémy",
+  "sahte": [
+   "Arles",
+   "Auvers-sur-Oise",
+   "Nuenen",
+   "Montmartre",
+   "Pont-Aven"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "Michelangelo'nun imzasını taşıyan tek eseri hangisidir?",
+  "cevap": "Pietà",
+  "sahte": [
+   "Davut",
+   "Musa",
+   "Sistine tavanı",
+   "Son Yargı",
+   "Bacchus"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "Leonardo da Vinci'nin tasarlayıp yapılmayan ünlü köprüsü hangi su yolu içindi?",
+  "cevap": "Haliç",
+  "sahte": [
+   "Venedik Lagünü",
+   "Arno Nehri",
+   "Tuna",
+   "Tiber",
+   "Ren"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "Rembrandt'ın 'Gece Devriyesi' tablosu aslında günün hangi vaktini tasvir eder?",
+  "cevap": "Gündüz",
+  "sahte": [
+   "Gece yarısı",
+   "Şafak vakti",
+   "Alacakaranlık",
+   "Ay tutulması",
+   "Sabaha karşı"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "Dalí'nin 'Belleğin Azmi'ndeki eriyen saatlere ilham veren yiyecek nedir?",
+  "cevap": "Camembert peyniri",
+  "sahte": [
+   "Dondurma",
+   "Tereyağı",
+   "Bal",
+   "Krep",
+   "Çikolata"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "Salvador Dalí logosunu tasarladığı şeker markası hangisidir?",
+  "cevap": "Chupa Chups",
+  "sahte": [
+   "Haribo",
+   "Toblerone",
+   "Mentos",
+   "Kinder",
+   "M&M's"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "Warhol'un ünlü Campbell çorba kutuları serisinde kaç tuval vardır?",
+  "cevap": "32",
+  "sahte": [
+   "24",
+   "36",
+   "50",
+   "12",
+   "40"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "'American Gothic' tablosundaki adamın modeli olan kişinin mesleği neydi?",
+  "cevap": "Dişçi",
+  "sahte": [
+   "Çiftçi",
+   "Rahip",
+   "Postacı",
+   "Banker",
+   "Eczacı"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "Munch'un 'Çığlık' tablosu 1994'te hangi büyük etkinliğin açılış günü çalındı?",
+  "cevap": "Kış Olimpiyatları",
+  "sahte": [
+   "Dünya Kupası",
+   "Nobel Töreni",
+   "Eurovision",
+   "Yaz Olimpiyatları",
+   "Kraliyet düğünü"
+  ],
+  "konu": "sanat"
+ },
+ {
+  "soru": "'Kürk Mantolu Madonna'da Raif Efendi ile Maria Puder hangi şehirde tanışır?",
+  "cevap": "Berlin",
+  "sahte": [
+   "Viyana",
+   "Paris",
+   "Prag",
+   "Münih",
+   "Budapeşte"
+  ],
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "soru": "İlk Türk romanı kabul edilen eser hangisidir?",
+  "cevap": "Taaşşuk-ı Talat ve Fitnat",
+  "sahte": [
+   "İntibah",
+   "Araba Sevdası",
+   "Felatun Bey ile Rakım Efendi",
+   "Sergüzeşt",
+   "Cezmi"
+  ],
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "soru": "'Benim Adım Kırmızı'da anlatıcılardan biri olan nesne hangisidir?",
+  "cevap": "Altın sikke",
+  "sahte": [
+   "Ayna",
+   "Kılıç",
+   "Saat",
+   "Fincan",
+   "Lale"
+  ],
+  "konu": "Türk edebiyatı"
+ }
+]

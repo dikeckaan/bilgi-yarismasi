@@ -1,0 +1,722 @@
+[
+ {
+  "soru": "Singapur 1992'de hangi ürünün ithalatını ve satışını yasakladı?",
+  "cevap": "Sakız",
+  "sahte": [
+   "Lolipop",
+   "Konfeti",
+   "Plastik poşet",
+   "Pil",
+   "Balon"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "İsviçre'de hayvan refahı kuralları gereği hangi evcil hayvanı tek başına beslemek yasaktır?",
+  "cevap": "Kobay",
+  "sahte": [
+   "Kedi",
+   "Köpek",
+   "Kaplumbağa",
+   "Hamster",
+   "İguana"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Roma 2005'te hangi evcil hayvanı yuvarlak fanuslarda tutmayı yasakladı?",
+  "cevap": "Japon balığı",
+  "sahte": [
+   "Kaplumbağa",
+   "Hamster",
+   "Kertenkele",
+   "Kurbağa",
+   "Yengeç"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "İngiltere'de sahipsiz dilsiz kuğular yasal olarak kime aittir?",
+  "cevap": "Hükümdara",
+  "sahte": [
+   "Belediyeye",
+   "Kiliseye",
+   "Parlamentoya",
+   "Bulana",
+   "Yerel lorda"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "İngiliz hukukunda 'kraliyet balığı' sayılan ve kıyıya vurunca hükümdara ait olanlar balinalar ve hangi balıktır?",
+  "cevap": "Mersin balığı",
+  "sahte": [
+   "Somon",
+   "Kılıç balığı",
+   "Ton balığı",
+   "Köpekbalığı",
+   "Alabalık"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "İngiltere'de 1313'ten beri yürürlükte olan bir yasa, Parlamento'ya ne giyerek girmeyi yasaklar?",
+  "cevap": "Zırh",
+  "sahte": [
+   "Maske",
+   "Peruk",
+   "Kürk",
+   "Mahmuz",
+   "Pelerin"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "İngiltere'de 1986 tarihli bir yasa hangi balığı 'şüpheli koşullarda' elde bulundurmayı suç sayar?",
+  "cevap": "Somon",
+  "sahte": [
+   "Morina",
+   "Ringa",
+   "Uskumru",
+   "Yılan balığı",
+   "Kalkan"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Fransa 2016'da büyük süpermarketlerin neyi çöpe atmasını veya imha etmesini yasakladı?",
+  "cevap": "Satılmamış gıdaları",
+  "sahte": [
+   "Karton kutuları",
+   "Cam şişeleri",
+   "Pilleri",
+   "Kullanılmış yağı",
+   "Eski elektronikleri"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Venedik San Marco Meydanı'nda 2008'den beri hangi hayvanları beslemek yasaktır?",
+  "cevap": "Güvercinleri",
+  "sahte": [
+   "Kedileri",
+   "Ördekleri",
+   "Kuğuları",
+   "Sincapları",
+   "Balıkları"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Roma 2019'da hangi ünlü yapıda oturmayı para cezasına bağladı?",
+  "cevap": "İspanyol Merdivenleri",
+  "sahte": [
+   "Pantheon revakları",
+   "Navona Meydanı",
+   "Campo de' Fiori",
+   "Venezia Meydanı",
+   "Kolezyum basamakları"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Yunanistan 2009'da antik alanları korumak için ziyaretçilere hangi tür ayakkabıyı yasakladı?",
+  "cevap": "Topuklu ayakkabı",
+  "sahte": [
+   "Terlik",
+   "Spor ayakkabı",
+   "Çizme",
+   "Sandalet",
+   "Krampon"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Yunanistan 2002'de çıkardığı bir yasayla kamusal alanlarda hangi oyunları kazara topyekûn yasaklamış oldu?",
+  "cevap": "Elektronik oyunlar",
+  "sahte": [
+   "Kart oyunları",
+   "Tavla",
+   "Satranç",
+   "Zar oyunları",
+   "Bilardo"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Japonya'da 1948'den 2015'e kadar lisansız mekânlarda gece yarısından sonra ne yapmak yasaktı?",
+  "cevap": "Dans etmek",
+  "sahte": [
+   "Şarkı söylemek",
+   "Sigara içmek",
+   "Kostüm giymek",
+   "Bilardo oynamak",
+   "Yemek pişirmek"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Japonya'nın 2008'de çıkan 'Metabo yasası' 40-74 yaş arası kişilerin hangi ölçüsünün yıllık ölçülmesini getirdi?",
+  "cevap": "Bel çevresi",
+  "sahte": [
+   "Boy",
+   "Göğüs çevresi",
+   "Boyun çevresi",
+   "Kalça çevresi",
+   "Ayak numarası"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "2004'te tütün satışını ülke genelinde tamamen yasaklayan ilk ülke hangisidir?",
+  "cevap": "Bhutan",
+  "sahte": [
+   "Nepal",
+   "Singapur",
+   "Maldivler",
+   "Brunei",
+   "Moğolistan"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "ABD'de 1938 tarihli bir gıda yasası yüzünden satışı yasak olan, içinde oyuncak bulunan çikolata hangisidir?",
+  "cevap": "Kinder Sürpriz",
+  "sahte": [
+   "Toblerone",
+   "Ferrero Rocher",
+   "Milka",
+   "Twix",
+   "Haribo"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "ABD 1971'den beri geleneksel İskoç haggis'inin ithalatını, içindeki hangi organ yüzünden yasaklar?",
+  "cevap": "Koyun akciğeri",
+  "sahte": [
+   "Koyun böbreği",
+   "Koyun dalağı",
+   "Koyun beyni",
+   "Koyun dili",
+   "Koyun midesi"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Monte Carlo Kumarhanesi'nde kumar oynaması yasak olan grup hangisidir?",
+  "cevap": "Monako vatandaşları",
+  "sahte": [
+   "Fransız vatandaşları",
+   "İtalyan vatandaşları",
+   "Turistler",
+   "Öğrenciler",
+   "Yabancı diplomatlar"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Avustralya'nın hangi eyaletinde tavşanı evcil hayvan olarak beslemek yasaktır?",
+  "cevap": "Queensland",
+  "sahte": [
+   "Victoria",
+   "Tazmanya",
+   "Yeni Güney Galler",
+   "Güney Avustralya",
+   "Başkent Bölgesi"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Hangi Güney Amerika ülkesinde düello 1920'den 1992'ye kadar belirli şartlarla yasaldı?",
+  "cevap": "Uruguay",
+  "sahte": [
+   "Arjantin",
+   "Şili",
+   "Paraguay",
+   "Peru",
+   "Bolivya"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Fransa'da 2015'te bir mahkeme, alay konusu olur diye ailenin bebeğine koyduğu hangi ismi reddetti?",
+  "cevap": "Nutella",
+  "sahte": [
+   "Croissant",
+   "Baguette",
+   "Camembert",
+   "Chocolat",
+   "Macaron"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "İzlanda'da ebeveynler çocuklarına ancak hangi kurulun onayladığı listedeki adları koyabilir?",
+  "cevap": "İsim Komitesi",
+  "sahte": [
+   "Dil Akademisi",
+   "Nüfus Kurulu",
+   "Kilise Meclisi",
+   "Kültür Bakanlığı",
+   "Aile Mahkemesi"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Fransa'da cumhurbaşkanının özel izniyle kiminle evlenmek yasal olarak mümkündür?",
+  "cevap": "Ölmüş biriyle",
+  "sahte": [
+   "Kendi kendisiyle",
+   "Aynı anda iki kişiyle",
+   "Bir şirketle",
+   "Bir ağaçla",
+   "Bir robotla"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Paris'te kadınların pantolon giymesini izne bağlayan 1800 tarihli kural resmen hangi yıl kaldırıldı?",
+  "cevap": "2013",
+  "sahte": [
+   "1946",
+   "1968",
+   "1975",
+   "1999",
+   "2005"
+  ],
+  "konu": "Tuhaf ama gerçek yasalar"
+ },
+ {
+  "soru": "Rus Çarı I. Petro 1698'de neye vergi koydu?",
+  "cevap": "Sakala",
+  "sahte": [
+   "Peruka",
+   "Şapkaya",
+   "Kürke",
+   "Ayakkabıya",
+   "Çaya"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "İngiltere'de 1696'dan 1851'e kadar evlerden neyin sayısına göre vergi alındı?",
+  "cevap": "Pencerelerin",
+  "sahte": [
+   "Kapıların",
+   "Odaların",
+   "Katların",
+   "Merdivenlerin",
+   "Ağaçların"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "'Para kokmaz' sözünü doğuran Roma İmparatoru Vespasianus'un vergisi neye konmuştu?",
+  "cevap": "İdrara",
+  "sahte": [
+   "Tuza",
+   "Zeytinyağına",
+   "Kapılara",
+   "Sakala",
+   "Suya"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Oliver Cromwell döneminde İngiltere'de 1647'de hangi bayramın kutlanması yasaklandı?",
+  "cevap": "Noel",
+  "sahte": [
+   "Cadılar Bayramı",
+   "Sevgililer Günü",
+   "Aziz Patrick Günü",
+   "Hasat Bayramı",
+   "Aziz George Günü"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "ABD'de alkol yasağı hangi yıl kaldırıldı?",
+  "cevap": "1933",
+  "sahte": [
+   "1927",
+   "1929",
+   "1936",
+   "1941",
+   "1945"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "1386'da Fransa'nın Falaise kasabasında bir çocuğu öldürdüğü için yargılanıp idam edilen hayvan hangisidir?",
+  "cevap": "Domuz",
+  "sahte": [
+   "Keçi",
+   "At",
+   "Boğa",
+   "Köpek",
+   "Koç"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "16. yüzyılda Fransa'nın Autun kentinde ünlü avukat Chasseneuz'un mahkemede savunduğu sanıklar kimlerdi?",
+  "cevap": "Fareler",
+  "sahte": [
+   "Domuzlar",
+   "Kurtlar",
+   "Tilkiler",
+   "Güvercinler",
+   "Keçiler"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "897'deki 'Kadavra Sinodu'nda cesedi mezardan çıkarılıp yargılanan papa kimdir?",
+  "cevap": "Formosus",
+  "sahte": [
+   "Marinus",
+   "Adrianus",
+   "Leo",
+   "Benedictus",
+   "Sergius"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Roma'da MÖ 215'te çıkarılan Lex Oppia, kadınların neyini sınırladı?",
+  "cevap": "Altın takılarını",
+  "sahte": [
+   "Saç boyasını",
+   "Parfümünü",
+   "Ayakkabı rengini",
+   "Hizmetçi sayısını",
+   "Ev büyüklüğünü"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "1925'teki ünlü 'Maymun Davası'nda öğretmen John Scopes neyi öğrettiği için yargılandı?",
+  "cevap": "Evrim teorisini",
+  "sahte": [
+   "Ateizmi",
+   "Komünizmi",
+   "Kopernik sistemini",
+   "Jeolojiyi",
+   "Astrolojiyi"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Fransa'da giyotinle yapılan son idam hangi yıldı?",
+  "cevap": "1977",
+  "sahte": [
+   "1939",
+   "1953",
+   "1962",
+   "1969",
+   "1981"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Hammurabi Kanunları kaç maddeden oluşur?",
+  "cevap": "282",
+  "sahte": [
+   "99",
+   "150",
+   "365",
+   "412",
+   "500"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Hammurabi steli 1901'de hangi antik kentte bulundu?",
+  "cevap": "Susa",
+  "sahte": [
+   "Babil",
+   "Ur",
+   "Ninova",
+   "Uruk",
+   "Persepolis"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Hammurabi'den de eski, bilinen en eski yazılı kanun kimin adını taşır?",
+  "cevap": "Ur-Nammu",
+  "sahte": [
+   "Gılgamış",
+   "Sargon",
+   "Nabukadnezar",
+   "Naram-Sin",
+   "Asurbanipal"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Roma hukukunun temeli sayılan ünlü yasalar kaç levhaya yazılmıştı?",
+  "cevap": "12",
+  "sahte": [
+   "7",
+   "9",
+   "15",
+   "20",
+   "24"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "1215 tarihli Magna Carta'nın orijinal nüshalarından kaçı günümüze ulaşmıştır?",
+  "cevap": "4",
+  "sahte": [
+   "1",
+   "2",
+   "7",
+   "12",
+   "25"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Antik Atina'da ostrakismosla sürgün edilen kişi kaç yıl şehirden uzak kalırdı?",
+  "cevap": "10",
+  "sahte": [
+   "1",
+   "3",
+   "5",
+   "7",
+   "20"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Antik Atina'da sürgün oylamasında isimler neyin üzerine yazılırdı?",
+  "cevap": "Çömlek kırığı",
+  "sahte": [
+   "Balmumu tablet",
+   "Papirüs",
+   "Deniz kabuğu",
+   "Kurşun levha",
+   "Deri parçası"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "MS 930'da kurulan ve dünyanın en eski parlamentolarından sayılan Althing hangi ülkenindir?",
+  "cevap": "İzlanda",
+  "sahte": [
+   "Norveç",
+   "Danimarka",
+   "İngiltere",
+   "İsveç",
+   "İrlanda"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "1893'te kadınlara ulusal seçimlerde oy hakkı tanıyan ilk ülke hangisidir?",
+  "cevap": "Yeni Zelanda",
+  "sahte": [
+   "Avustralya",
+   "Finlandiya",
+   "Norveç",
+   "İsveç",
+   "ABD"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "İsviçre'de kadınlara kanton düzeyinde oy hakkını en son tanıyan Appenzell Innerrhoden, bunu hangi yıl yapmak zorunda kaldı?",
+  "cevap": "1990",
+  "sahte": [
+   "1959",
+   "1978",
+   "1985",
+   "1996",
+   "2002"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Ahmed Cevdet Paşa başkanlığında hazırlanan Osmanlı medeni kanununun adı nedir?",
+  "cevap": "Mecelle",
+  "sahte": [
+   "Kanunname",
+   "Düstur",
+   "Kanun-i Esasi",
+   "Multeka",
+   "Siyasetname"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Türkiye'nin 1926 tarihli Ceza Kanunu hangi ülkenin ceza kanunundan uyarlandı?",
+  "cevap": "İtalya",
+  "sahte": [
+   "İsviçre",
+   "Fransa",
+   "Almanya",
+   "Belçika",
+   "Hollanda"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "Ay'a hiçbir devletin sahip olamayacağını belirleyen Dış Uzay Antlaşması hangi yıl imzalandı?",
+  "cevap": "1967",
+  "sahte": [
+   "1957",
+   "1961",
+   "1969",
+   "1972",
+   "1975"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "ABD Anayasası'nın 3. Ek Maddesi barış zamanında neyi yasaklar?",
+  "cevap": "Evlere asker yerleştirmeyi",
+  "sahte": [
+   "Kraliyet unvanı vermeyi",
+   "Alkol satmayı",
+   "Kilise vergisi almayı",
+   "Ordu kurmayı",
+   "Askerî mahkemeyi"
+  ],
+  "konu": "Tarihî hukuk kuriozitesi"
+ },
+ {
+  "soru": "'Avukat' kelimesinin kökü olan Latince 'advocatus' ne anlama gelir?",
+  "cevap": "Yardıma çağrılan",
+  "sahte": [
+   "Konuşan",
+   "Söz sahibi",
+   "Bilge kişi",
+   "Yazıcı",
+   "Kalkan taşıyan"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "'Jüri' kelimesi kökünde hangi eylemi barındırır?",
+  "cevap": "Yemin etmek",
+  "sahte": [
+   "Oy vermek",
+   "Tartmak",
+   "Dinlemek",
+   "Seçmek",
+   "Saymak"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "'Alibi' kelimesi Latincede ne anlama gelir?",
+  "cevap": "Başka yerde",
+  "sahte": [
+   "Bir tanık",
+   "Masumiyet",
+   "Gece vakti",
+   "Kanıt yok",
+   "Kendi evimde"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "'Boykot' kelimesi, 1880'de hangi ülkede halkın dışladığı bir arazi kâhyasının adından gelir?",
+  "cevap": "İrlanda",
+  "sahte": [
+   "İskoçya",
+   "Galler",
+   "İngiltere",
+   "Hollanda",
+   "Belçika"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "Aşırı sert yasalar için kullanılan 'drakonyen' kelimesi hangi antik şehrin yasa koyucusundan gelir?",
+  "cevap": "Atina",
+  "sahte": [
+   "Sparta",
+   "Roma",
+   "Korint",
+   "Babil",
+   "Kartaca"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "Konuşarak yasa engelleme anlamındaki 'filibuster' kelimesinin eski anlamı nedir?",
+  "cevap": "Korsan",
+  "sahte": [
+   "Geveze",
+   "Hatip",
+   "Saat tutucu",
+   "Kuşatmacı",
+   "Davulcu"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "Seçim bölgelerini çarpıtmak anlamındaki 'gerrymandering', bir valinin adını hangi hayvanın adıyla birleştirir?",
+  "cevap": "Semender",
+  "sahte": [
+   "Yılan",
+   "Ejderha",
+   "Kertenkele",
+   "Ahtapot",
+   "Timsah"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "'Veto' kelimesi Latincede ne anlama gelir?",
+  "cevap": "Yasaklıyorum",
+  "sahte": [
+   "Bekliyorum",
+   "Söz istiyorum",
+   "Duydum",
+   "Hatırlıyorum",
+   "Biliyorum"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "'Kanun' kelimesinin geldiği Yunanca 'kanon'un asıl anlamı nedir?",
+  "cevap": "Ölçü çubuğu",
+  "sahte": [
+   "Taş tablet",
+   "Mühür",
+   "Terazi",
+   "Yemin",
+   "Sınır taşı"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "İngilizce 'mortgage' (ipotek) kelimesi Eski Fransızcada harfiyen ne anlama gelir?",
+  "cevap": "Ölü rehin",
+  "sahte": [
+   "Ev borcu",
+   "Uzun söz",
+   "Toprak bağı",
+   "Kalıcı kira",
+   "Taş senet"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ },
+ {
+  "soru": "'Kısasa kısas' ilkesinin Latince adı nedir?",
+  "cevap": "Lex talionis",
+  "sahte": [
+   "Lex mercatoria",
+   "Lex oculi",
+   "Lex vindicta",
+   "Ius gentium",
+   "Lex aequalis"
+  ],
+  "konu": "Hukuk terimlerinin kökeni"
+ }
+]

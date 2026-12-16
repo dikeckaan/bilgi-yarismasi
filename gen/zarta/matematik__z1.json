@@ -1,0 +1,482 @@
+[
+ {
+  "soru": "Eşittir (=) işaretini 1557'de icat eden Galli matematikçi kimdir?",
+  "cevap": "Robert Recorde",
+  "sahte": [
+   "John Napier",
+   "Leonhard Euler",
+   "François Viète",
+   "William Oughtred",
+   "René Descartes"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "+ ve − işaretleri ilk kez hangi yıl basılı bir kitapta kullanıldı?",
+  "cevap": "1489",
+  "sahte": [
+   "1202",
+   "1543",
+   "1614",
+   "1702",
+   "1350"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "Çarpma için × işaretini ilk kullanan İngiliz matematikçi kimdir?",
+  "cevap": "William Oughtred",
+  "sahte": [
+   "Robert Recorde",
+   "Isaac Newton",
+   "John Wallis",
+   "Thomas Harriot",
+   "Henry Briggs"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "Bölme için ÷ işaretini ilk kullanan İsviçreli matematikçi kimdir?",
+  "cevap": "Johann Rahn",
+  "sahte": [
+   "Jakob Bernoulli",
+   "Leonhard Euler",
+   "Gottfried Leibniz",
+   "Johann Bernoulli",
+   "Christoph Rudolff"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "Sonsuzluk sembolü ∞'yi 1655'te ilk kullanan matematikçi kimdir?",
+  "cevap": "John Wallis",
+  "sahte": [
+   "Isaac Newton",
+   "Blaise Pascal",
+   "Pierre de Fermat",
+   "Georg Cantor",
+   "Bonaventura Cavalieri"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "Dairenin çevre/çap oranı için π harfini ilk kullanan matematikçi kimdir?",
+  "cevap": "William Jones",
+  "sahte": [
+   "Leonhard Euler",
+   "Isaac Newton",
+   "Arşimet",
+   "Johann Lambert",
+   "Ludolph van Ceulen"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "Doğal logaritmanın tabanı olan sabite 'e' harfini veren matematikçi kimdir?",
+  "cevap": "Leonhard Euler",
+  "sahte": [
+   "John Napier",
+   "Jakob Bernoulli",
+   "Gottfried Leibniz",
+   "Carl Friedrich Gauss",
+   "Joseph-Louis Lagrange"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "Altın orana verilen Yunan harfinin adı nedir?",
+  "cevap": "Fi",
+  "sahte": [
+   "Tau",
+   "Sigma",
+   "Omega",
+   "Delta",
+   "Lambda"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "'Sıfır' kelimesinin kökeni olan Arapça 'sifr' ne anlama gelir?",
+  "cevap": "Boş",
+  "sahte": [
+   "Delik",
+   "Daire",
+   "Yumurta",
+   "Başlangıç",
+   "Gölge"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "'Algebra' kelimesi hangi dildeki bir kelimeden gelir?",
+  "cevap": "Arapça",
+  "sahte": [
+   "Yunanca",
+   "Latince",
+   "Farsça",
+   "Sanskritçe",
+   "İbranice"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "'Algoritma' kelimesi hangi bilginin adından türemiştir?",
+  "cevap": "Harezmi",
+  "sahte": [
+   "El-Kindi",
+   "İbn-i Sina",
+   "Ömer Hayyam",
+   "Biruni",
+   "El-Battani"
+  ],
+  "konu": "sembollerin kökeni"
+ },
+ {
+  "soru": "Sıfırı işlemleriyle birlikte bir sayı olarak tanımlayan 7. yüzyıl Hint matematikçisi kimdir?",
+  "cevap": "Brahmagupta",
+  "sahte": [
+   "Aryabhata",
+   "Bhaskara",
+   "Harezmi",
+   "Ramanujan",
+   "Madhava"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "'Googol' kelimesini uyduran Milton Sirotta o sırada kaç yaşındaydı?",
+  "cevap": "9",
+  "sahte": [
+   "5",
+   "7",
+   "12",
+   "14",
+   "16"
+  ],
+  "konu": "ünlü sayılar"
+ },
+ {
+  "soru": "Hardy ile Ramanujan'ın taksi plakası sohbetinden ünlenen sayı hangisidir?",
+  "cevap": "1729",
+  "sahte": [
+   "1001",
+   "1597",
+   "1849",
+   "2187",
+   "1331"
+  ],
+  "konu": "ünlü sayılar"
+ },
+ {
+  "soru": "Dört basamaklı sayılarla yapılan bir işlemin hep ulaştığı 'Kaprekar sabiti' kaçtır?",
+  "cevap": "6174",
+  "sahte": [
+   "4176",
+   "1089",
+   "7641",
+   "4950",
+   "3087"
+  ],
+  "konu": "ünlü sayılar"
+ },
+ {
+  "soru": "Fibonacci olarak tanınan matematikçinin gerçek adı nedir?",
+  "cevap": "Pisalı Leonardo",
+  "sahte": [
+   "Pisalı Giovanni",
+   "Floransalı Marco",
+   "Venedikli Paolo",
+   "Cenovalı Antonio",
+   "Sienalı Luca"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Fibonacci'nin Hint-Arap rakamlarını Avrupa'ya tanıttığı 1202 tarihli kitabın adı nedir?",
+  "cevap": "Liber Abaci",
+  "sahte": [
+   "Ars Magna",
+   "Principia",
+   "Elementa",
+   "Summa Arithmetica",
+   "Arithmetica"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Fibonacci dizisi ilk olarak hangi hayvanların üremesiyle ilgili bir problemde ortaya çıktı?",
+  "cevap": "Tavşan",
+  "sahte": [
+   "Arı",
+   "Koyun",
+   "Tavuk",
+   "Fare",
+   "Güvercin"
+  ],
+  "konu": "ünlü sayılar"
+ },
+ {
+  "soru": "350 yılı aşkın süre çözülemeyen Fermat'nın Son Teoremi'ni kim ispatladı?",
+  "cevap": "Andrew Wiles",
+  "sahte": [
+   "Grigori Perelman",
+   "Terence Tao",
+   "John Nash",
+   "Paul Erdős",
+   "Alan Turing"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Fermat, ünlü teoreminin ispatını neden yazmadığını söylemişti?",
+  "cevap": "Kenar boşluğu dardı",
+  "sahte": [
+   "Mürekkebi bitti",
+   "Gizli kalsın istedi",
+   "Kral yasakladı",
+   "Uykusu geldi",
+   "Kâğıdı ıslandı"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Hem Fields Madalyası'nı hem 1 milyon dolarlık Milenyum ödülünü reddeden Rus matematikçi kimdir?",
+  "cevap": "Grigori Perelman",
+  "sahte": [
+   "Andrey Kolmogorov",
+   "Vladimir Arnold",
+   "Sergey Novikov",
+   "Maksim Kontsevich",
+   "Yakov Sinai"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Fields Madalyası'nı kazanmak için matematikçi hangi yaşın altında olmalıdır?",
+  "cevap": "40",
+  "sahte": [
+   "30",
+   "35",
+   "45",
+   "50",
+   "25"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Matematikte Nobel olmadığı için verilen, Norveç'in prestijli ödülünün adı nedir?",
+  "cevap": "Abel Ödülü",
+  "sahte": [
+   "Euler Ödülü",
+   "Leibniz Ödülü",
+   "Nash Ödülü",
+   "Pascal Ödülü",
+   "Riemann Ödülü"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "Antik çağın ünlü kadın matematikçisi Hypatia hangi şehirde yaşadı?",
+  "cevap": "İskenderiye",
+  "sahte": [
+   "Atina",
+   "Roma",
+   "Bergama",
+   "Efes",
+   "Kartaca"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "İlk bilgisayar programcısı sayılan Ada Lovelace'ın babası olan ünlü şair kimdir?",
+  "cevap": "Lord Byron",
+  "sahte": [
+   "Percy Shelley",
+   "John Keats",
+   "William Wordsworth",
+   "Samuel Coleridge",
+   "Alfred Tennyson"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Pisagorcuların yemesinin yasak olduğu anlatılan besin hangisidir?",
+  "cevap": "Bakla",
+  "sahte": [
+   "Mercimek",
+   "Nohut",
+   "Zeytin",
+   "Soğan",
+   "İncir"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Arşimet mezar taşına hangi şeklin çizilmesini istemişti?",
+  "cevap": "Silindir içinde küre",
+  "sahte": [
+   "Daire içinde üçgen",
+   "Küp içinde küre",
+   "Piramit",
+   "Altıgen",
+   "Koni içinde küre"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Ortak makale yazarları arasındaki mesafeyi ölçen 'sayı' hangi matematikçinin adını taşır?",
+  "cevap": "Erdős",
+  "sahte": [
+   "Euler",
+   "Gauss",
+   "Hilbert",
+   "Ramanujan",
+   "Bacon"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Sonsuz odalı bir oteli anlatan ünlü düşünce deneyi kimin adını taşır?",
+  "cevap": "Hilbert",
+  "sahte": [
+   "Cantor",
+   "Zenon",
+   "Russell",
+   "Gödel",
+   "Banach"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Bölenlerinin toplamı kendisine eşit olan 6, 28 gibi sayılara ne ad verilir?",
+  "cevap": "Mükemmel sayı",
+  "sahte": [
+   "Dost sayı",
+   "Asal sayı",
+   "Tam kare",
+   "Armonik sayı",
+   "Altın sayı"
+  ],
+  "konu": "ünlü sayılar"
+ },
+ {
+  "soru": "Bilinen en küçük 'dost sayı' çiftinde 220'nin dostu hangi sayıdır?",
+  "cevap": "284",
+  "sahte": [
+   "210",
+   "242",
+   "264",
+   "296",
+   "330"
+  ],
+  "konu": "ünlü sayılar"
+ },
+ {
+  "soru": "Asal sayıların sonsuz olduğunu ilk ispatlayan antik matematikçi kimdir?",
+  "cevap": "Öklid",
+  "sahte": [
+   "Pisagor",
+   "Eratosthenes",
+   "Arşimet",
+   "Thales",
+   "Diophantus"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Rubik küpünün her dizilimi en fazla kaç hamlede çözülebilir?",
+  "cevap": "20",
+  "sahte": [
+   "12",
+   "26",
+   "30",
+   "42",
+   "50"
+  ],
+  "konu": "ünlü sayılar"
+ },
+ {
+  "soru": "Pi Günü (14 Mart) aynı zamanda hangi ünlü bilim insanının doğum günüdür?",
+  "cevap": "Albert Einstein",
+  "sahte": [
+   "Isaac Newton",
+   "Stephen Hawking",
+   "Marie Curie",
+   "Galileo Galilei",
+   "Nikola Tesla"
+  ],
+  "konu": "matematik tarihi"
+ },
+ {
+  "soru": "13 sayısından korkmaya ne ad verilir?",
+  "cevap": "Triskaidekafobi",
+  "sahte": [
+   "Heksakosiofobi",
+   "Tetrafobi",
+   "Numerofobi",
+   "Hendekafobi",
+   "Aritmofobi"
+  ],
+  "konu": "ünlü sayılar"
+ },
+ {
+  "soru": "Pi'nin basamaklarında art arda altı tane 9'un başladığı yere ne ad verilir?",
+  "cevap": "Feynman noktası",
+  "sahte": [
+   "Euler noktası",
+   "Pi kapısı",
+   "Gauss köprüsü",
+   "Dokuzlar vadisi",
+   "Ramanujan noktası"
+  ],
+  "konu": "ünlü sayılar"
+ },
+ {
+  "soru": "Logaritmayı 1614'te yayımlayan İskoç matematikçi kimdir?",
+  "cevap": "John Napier",
+  "sahte": [
+   "Henry Briggs",
+   "Colin Maclaurin",
+   "James Gregory",
+   "Robert Simson",
+   "William Oughtred"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Rubaileriyle ünlü olup kübik denklemler üzerine de çalışan İranlı bilgin kimdir?",
+  "cevap": "Ömer Hayyam",
+  "sahte": [
+   "Firdevsi",
+   "Hafız",
+   "Sadi",
+   "Mevlana",
+   "Biruni"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "2009'da basılan 10 TL banknotların arka yüzünde portresi bulunan Türk matematikçi kimdir?",
+  "cevap": "Cahit Arf",
+  "sahte": [
+   "Kerim Erim",
+   "Salih Zeki",
+   "Hüseyin Tevfik Paşa",
+   "Ali Kuşçu",
+   "Feza Gürsey"
+  ],
+  "konu": "matematikçiler"
+ },
+ {
+  "soru": "Sonsuzlukların da farklı büyüklükleri olduğunu gösteren matematikçi kimdir?",
+  "cevap": "Georg Cantor",
+  "sahte": [
+   "David Hilbert",
+   "Kurt Gödel",
+   "Bernhard Riemann",
+   "Leonhard Euler",
+   "Karl Weierstrass"
+  ],
+  "konu": "matematikçiler"
+ }
+]

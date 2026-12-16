@@ -1,0 +1,482 @@
+[
+ {
+  "soru": "Dünyanın en yüksek rakımlı hükümet merkezi olan şehir hangisidir?",
+  "cevap": "La Paz",
+  "sahte": [
+   "Quito",
+   "Bogota",
+   "Sana",
+   "Addis Ababa",
+   "Thimphu"
+  ],
+  "konu": "Başkent rekorları"
+ },
+ {
+  "soru": "Bolivya'nın anayasal başkenti hangi şehirdir?",
+  "cevap": "Sucre",
+  "sahte": [
+   "Cochabamba",
+   "Santa Cruz",
+   "Potosí",
+   "Oruro",
+   "Tarija"
+  ],
+  "konu": "Birden fazla başkent"
+ },
+ {
+  "soru": "Güney Afrika'nın üç başkentinden yargı başkenti hangisidir?",
+  "cevap": "Bloemfontein",
+  "sahte": [
+   "Durban",
+   "Johannesburg",
+   "Port Elizabeth",
+   "Kimberley",
+   "Polokwane"
+  ],
+  "konu": "Birden fazla başkent"
+ },
+ {
+  "soru": "Egemen ülkeler arasında dünyanın en kuzeydeki başkenti hangisidir?",
+  "cevap": "Reykjavik",
+  "sahte": [
+   "Helsinki",
+   "Oslo",
+   "Tallinn",
+   "Stockholm",
+   "Moskova"
+  ],
+  "konu": "Başkent rekorları"
+ },
+ {
+  "soru": "Egemen ülkeler arasında dünyanın en güneydeki başkenti hangisidir?",
+  "cevap": "Wellington",
+  "sahte": [
+   "Canberra",
+   "Buenos Aires",
+   "Montevideo",
+   "Santiago",
+   "Hobart"
+  ],
+  "konu": "Başkent rekorları"
+ },
+ {
+  "soru": "Deniz seviyesinin altında yer alan ve dünyanın en alçak başkenti sayılan şehir hangisidir?",
+  "cevap": "Bakü",
+  "sahte": [
+   "Doha",
+   "Kuveyt",
+   "Kopenhag",
+   "Bangkok",
+   "Taşkent"
+  ],
+  "konu": "Başkent rekorları"
+ },
+ {
+  "soru": "Ortalama yıllık sıcaklığa göre dünyanın en soğuk başkenti hangisidir?",
+  "cevap": "Ulan Batur",
+  "sahte": [
+   "Moskova",
+   "Ottawa",
+   "Reykjavik",
+   "Helsinki",
+   "Astana"
+  ],
+  "konu": "Başkent rekorları"
+ },
+ {
+  "soru": "Ekvator çizgisine en yakın başkent hangisidir?",
+  "cevap": "Quito",
+  "sahte": [
+   "Nairobi",
+   "Libreville",
+   "Singapur",
+   "Bogota",
+   "Jakarta"
+  ],
+  "konu": "Başkent rekorları"
+ },
+ {
+  "soru": "Etiyopya'nın başkenti Addis Ababa'nın adı ne anlama gelir?",
+  "cevap": "Yeni çiçek",
+  "sahte": [
+   "Yüce tepe",
+   "Kral şehri",
+   "Kutsal su",
+   "Sıcak kaynak",
+   "Altın vadi"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Sudan'ın başkenti Hartum'un adının en yaygın açıklaması nedir?",
+  "cevap": "Fil hortumu",
+  "sahte": [
+   "İki nehir",
+   "Kum şehri",
+   "Hurma bahçesi",
+   "Kızıl kale",
+   "Çöl kapısı"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Malezya'nın başkenti Kuala Lumpur'un adı ne anlama gelir?",
+  "cevap": "Çamurlu nehir ağzı",
+  "sahte": [
+   "Kral şehri",
+   "Kaplan tepesi",
+   "Yağmur vadisi",
+   "Yeşil liman",
+   "Pirinç tarlası"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Arjantin'in başkenti Buenos Aires'in adı ne anlama gelir?",
+  "cevap": "İyi rüzgârlar",
+  "sahte": [
+   "Gümüş nehir",
+   "Yeni liman",
+   "Kutsal şehir",
+   "Güneş vadisi",
+   "Büyük ova"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Japonya'nın başkenti Tokyo'nun adı ne anlama gelir?",
+  "cevap": "Doğu başkenti",
+  "sahte": [
+   "Güneş kapısı",
+   "Yükselen güneş",
+   "Ada şehri",
+   "Kiraz vadisi",
+   "İmparator kalesi"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "İzlanda'nın başkenti Reykjavik'in adı ne anlama gelir?",
+  "cevap": "Dumanlı koy",
+  "sahte": [
+   "Buzlu liman",
+   "Kuzey kapısı",
+   "Ateşli dağ",
+   "Balina koyu",
+   "Rüzgârlı burun"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Singapur adı Sanskritçede ne anlama gelir?",
+  "cevap": "Aslan şehri",
+  "sahte": [
+   "Kaplan şehri",
+   "Ejder adası",
+   "Deniz kapısı",
+   "Altın liman",
+   "Kartal yuvası"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Moğolistan'ın başkenti Ulan Batur'un adı ne anlama gelir?",
+  "cevap": "Kızıl kahraman",
+  "sahte": [
+   "Mavi gök",
+   "Büyük bozkır",
+   "Altın çadır",
+   "Beyaz at",
+   "Kartal tepesi"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Kazakça 'Astana' kelimesi ne anlama gelir?",
+  "cevap": "Başkent",
+  "sahte": [
+   "Beyaz ova",
+   "Yeni şehir",
+   "Bozkır kapısı",
+   "Altın tepe",
+   "Kartal yuvası"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Tanzanya'nın uzun süre başkenti olan Darüsselam'ın adı ne anlama gelir?",
+  "cevap": "Barış yurdu",
+  "sahte": [
+   "Deniz kapısı",
+   "Hurma limanı",
+   "Sultan şehri",
+   "Beyaz kum",
+   "Baharat çarşısı"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Nepal'in başkenti Katmandu'nun adı neyle ilgilidir?",
+  "cevap": "Ahşap bir barınak",
+  "sahte": [
+   "Bir dağ geçidi",
+   "Bir kral",
+   "Bir nehir",
+   "Kutsal bir göl",
+   "Bir pirinç tarlası"
+  ],
+  "konu": "Başkent adının anlamı"
+ },
+ {
+  "soru": "Ürdün'ün başkenti Amman'ın Roma dönemindeki adı neydi?",
+  "cevap": "Philadelphia",
+  "sahte": [
+   "Gerasa",
+   "Petra",
+   "Bostra",
+   "Apamea",
+   "Pella"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Liberya'nın başkenti Monrovia adını kimden alır?",
+  "cevap": "Bir ABD başkanı",
+  "sahte": [
+   "Bir İngiliz kâşif",
+   "Bir Portekizli denizci",
+   "Bir yerel kral",
+   "Bir misyoner",
+   "Bir köle tüccarı"
+  ],
+  "konu": "Başkent hikâyeleri"
+ },
+ {
+  "soru": "Seyşeller'in başkenti Victoria adını kimden alır?",
+  "cevap": "Kraliçe Victoria",
+  "sahte": [
+   "Kraliçe Elizabeth",
+   "Kraliçe Anne",
+   "Kraliçe Mary",
+   "Kraliçe Charlotte",
+   "Kraliçe Adelaide"
+  ],
+  "konu": "Başkent hikâyeleri"
+ },
+ {
+  "soru": "Ankara hangi tarihte başkent ilan edildi?",
+  "cevap": "13 Ekim 1923",
+  "sahte": [
+   "29 Ekim 1923",
+   "23 Nisan 1920",
+   "1 Kasım 1922",
+   "24 Temmuz 1923",
+   "3 Mart 1924"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Osmanlı Devleti'nin İstanbul'dan hemen önceki başkenti hangi şehirdi?",
+  "cevap": "Edirne",
+  "sahte": [
+   "Bursa",
+   "İznik",
+   "Konya",
+   "Söğüt",
+   "Manisa"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Japonya'nın yaklaşık bin yıl boyunca başkenti olan şehir hangisidir?",
+  "cevap": "Kyoto",
+  "sahte": [
+   "Osaka",
+   "Nara",
+   "Kamakura",
+   "Nagoya",
+   "Hiroşima"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Brezilya'nın başkenti 1960'ta Brasília'ya taşınmadan önce hangi şehirdi?",
+  "cevap": "Rio de Janeiro",
+  "sahte": [
+   "São Paulo",
+   "Salvador",
+   "Belo Horizonte",
+   "Recife",
+   "Manaus"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "1918'de başkent Moskova'ya taşınana kadar Rusya'yı yaklaşık iki yüz yıl hangi şehir yönetti?",
+  "cevap": "St. Petersburg",
+  "sahte": [
+   "Novgorod",
+   "Kazan",
+   "Kiev",
+   "Vladimir",
+   "Nijni Novgorod"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Batı Almanya'nın başkenti hangi şehirdi?",
+  "cevap": "Bonn",
+  "sahte": [
+   "Frankfurt",
+   "Köln",
+   "Münih",
+   "Hamburg",
+   "Düsseldorf"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Pakistan'ın İslamabad'dan önceki ilk başkenti hangi şehirdi?",
+  "cevap": "Karaçi",
+  "sahte": [
+   "Lahor",
+   "Peşaver",
+   "Multan",
+   "Ketta",
+   "Haydarabad"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Nijerya'nın başkenti 1991'de Abuja'ya taşınmadan önce hangi şehirdi?",
+  "cevap": "Lagos",
+  "sahte": [
+   "Kano",
+   "İbadan",
+   "Port Harcourt",
+   "Enugu",
+   "Kaduna"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Myanmar 2005'te başkentini Yangon'dan hangi yeni şehre taşıdı?",
+  "cevap": "Naypyidaw",
+  "sahte": [
+   "Mandalay",
+   "Bago",
+   "Mawlamyine",
+   "Pathein",
+   "Taunggyi"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Belize, başkentini hangi doğal afet nedeniyle iç kesimdeki Belmopan'a taşıdı?",
+  "cevap": "Kasırga",
+  "sahte": [
+   "Deprem",
+   "Sel",
+   "Tsunami",
+   "Volkan patlaması",
+   "Orman yangını"
+  ],
+  "konu": "Eski başkentler"
+ },
+ {
+  "soru": "Canberra kurulmadan önce Avustralya parlamentosu hangi şehirde toplanıyordu?",
+  "cevap": "Melbourne",
+  "sahte": [
+   "Sydney",
+   "Adelaide",
+   "Perth",
+   "Brisbane",
+   "Hobart"
+  ],
+  "konu": "Başkent hikâyeleri"
+ },
+ {
+  "soru": "Canberra'nın şehir planını tasarlayan mimarlar hangi ülkeliydi?",
+  "cevap": "ABD",
+  "sahte": [
+   "İngiltere",
+   "Fransa",
+   "Almanya",
+   "Kanada",
+   "Hollanda"
+  ],
+  "konu": "Başkent hikâyeleri"
+ },
+ {
+  "soru": "Kanada'nın başkenti olarak Ottawa'yı kim seçti?",
+  "cevap": "Kraliçe Victoria",
+  "sahte": [
+   "Kral George III",
+   "Kral Edward VII",
+   "Kraliçe Anne",
+   "Kral William IV",
+   "Kral George V"
+  ],
+  "konu": "Başkent hikâyeleri"
+ },
+ {
+  "soru": "Hollanda'nın başkenti Amsterdam olsa da hükümet ve parlamento hangi şehirdedir?",
+  "cevap": "Lahey",
+  "sahte": [
+   "Rotterdam",
+   "Utrecht",
+   "Leiden",
+   "Haarlem",
+   "Eindhoven"
+  ],
+  "konu": "Birden fazla başkent"
+ },
+ {
+  "soru": "İsviçre yasalarında Bern'e 'başkent' yerine ne denir?",
+  "cevap": "Federal şehir",
+  "sahte": [
+   "Konfederasyon merkezi",
+   "Hükümet kenti",
+   "Kanton başkenti",
+   "Birlik şehri",
+   "Ulusal merkez"
+  ],
+  "konu": "Birden fazla başkent"
+ },
+ {
+  "soru": "Birbirine en yakın iki başkentten biri Kinşasa'dır. Diğeri hangisidir?",
+  "cevap": "Brazzaville",
+  "sahte": [
+   "Luanda",
+   "Bangui",
+   "Libreville",
+   "Yaoundé",
+   "Kampala"
+  ],
+  "konu": "Başkent rekorları"
+ },
+ {
+  "soru": "Sınırları içinde başka bir bağımsız ülkeyi barındıran başkent hangisidir?",
+  "cevap": "Roma",
+  "sahte": [
+   "Paris",
+   "Madrid",
+   "Viyana",
+   "Atina",
+   "Lizbon"
+  ],
+  "konu": "Başkent rekorları"
+ },
+ {
+  "soru": "Pasifik'te resmî bir başkenti bulunmayan ada ülkesi hangisidir?",
+  "cevap": "Nauru",
+  "sahte": [
+   "Tuvalu",
+   "Palau",
+   "Kiribati",
+   "Marshall Adaları",
+   "Vanuatu"
+  ],
+  "konu": "Başkent rekorları"
+ }
+]

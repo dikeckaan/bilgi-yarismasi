@@ -1,0 +1,1682 @@
+[
+ {
+  "soru": "Ankara'nın Antik Çağ'daki Yunanca adı neydi?",
+  "cevap": "Ankyra",
+  "sahte": [
+   "Gordion",
+   "Pessinus",
+   "Tavium",
+   "Galatia",
+   "Ankyropolis"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Trabzon'un adı, şehrin kurulduğu düz tepeye atfen Yunanca hangi kelimeden gelir?",
+  "cevap": "Masa",
+  "sahte": [
+   "Kale",
+   "Liman",
+   "Kartal",
+   "Kaya",
+   "Sur"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Antalya adını hangi Bergama kralından alır?",
+  "cevap": "II. Attalos",
+  "sahte": [
+   "II. Eumenes",
+   "Lysimakhos",
+   "III. Antiokhos",
+   "I. Seleukos",
+   "Philetairos"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Yaygın görüşe göre 'İstanbul' adı Yunanca hangi ifadeden türemiştir?",
+  "cevap": "Şehre doğru",
+  "sahte": [
+   "Altın boynuz",
+   "Yedi tepe",
+   "İki deniz arası",
+   "Kralın şehri",
+   "Büyük liman"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Bursa'nın antik adı 'Prusa', hangi Bitinya kralının adından gelir?",
+  "cevap": "Prusias",
+  "sahte": [
+   "Zipoites",
+   "Mithridates",
+   "Antigonos",
+   "Bithynos",
+   "Kallias"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Kayseri'nin Roma döneminden önceki adı neydi?",
+  "cevap": "Mazaka",
+  "sahte": [
+   "Tyana",
+   "Komana",
+   "Melitene",
+   "Sebasteia",
+   "Nyssa"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Sivas'ın antik adı 'Sebasteia', hangi Roma imparatorunun unvanından gelir?",
+  "cevap": "Augustus",
+  "sahte": [
+   "Hadrianus",
+   "Traianus",
+   "Nero",
+   "Konstantin",
+   "Vespasianus"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Edirne adı hangi Roma imparatorunun adından gelir?",
+  "cevap": "Hadrianus",
+  "sahte": [
+   "Traianus",
+   "Augustus",
+   "Konstantin",
+   "Marcus Aurelius",
+   "Diocletianus"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Çanakkale adındaki 'çanak' kelimesi şehrin neyiyle ünlü olmasından gelir?",
+  "cevap": "Çömlekçilik",
+  "sahte": [
+   "Balıkçılık",
+   "Tuz ticareti",
+   "Bakır işçiliği",
+   "Gemi yapımı",
+   "Bağcılık"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Antik bir kâhinin 'körler ülkesi' dediği, karşı kıyının güzelliğini görmeden kurulan İstanbul semti hangisidir?",
+  "cevap": "Kadıköy",
+  "sahte": [
+   "Üsküdar",
+   "Beşiktaş",
+   "Eminönü",
+   "Bakırköy",
+   "Sarıyer"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Kapadokya adının yaygın kabul gören anlamı nedir?",
+  "cevap": "Güzel atlar ülkesi",
+  "sahte": [
+   "Peri bacaları diyarı",
+   "Taş evler yurdu",
+   "Kızıl topraklar",
+   "Yeraltı şehri",
+   "Rüzgârlı vadiler"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "'Anadolu' adının kökeni olan Yunanca 'Anatolē' ne demektir?",
+  "cevap": "Gün doğusu",
+  "sahte": [
+   "Ana toprak",
+   "Dağlar ülkesi",
+   "Bereketli ova",
+   "Sıcak diyar",
+   "Batı kapısı"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "'Bosphorus' adı Yunanca ne anlama gelir?",
+  "cevap": "İnek geçidi",
+  "sahte": [
+   "Balık yolu",
+   "Akıntılı boğaz",
+   "Mavi kapı",
+   "Kral geçidi",
+   "Rüzgâr kapısı"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Çanakkale Boğazı'nın antik adı 'Hellespontos', denize düşen hangi mitolojik kızın adını taşır?",
+  "cevap": "Helle",
+  "sahte": [
+   "Hero",
+   "Io",
+   "Ariadne",
+   "Europa",
+   "Andromeda"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Marmara Denizi adını hangi maddeden alır?",
+  "cevap": "Mermer",
+  "sahte": [
+   "Tuz",
+   "Mercan",
+   "Sünger",
+   "Kireç",
+   "Kehribar"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Antik Yunanlılar Karadeniz'e önceleri 'Axeinos' derdi; bu ad ne anlama gelir?",
+  "cevap": "Misafir sevmeyen",
+  "sahte": [
+   "Kara sular",
+   "Derin deniz",
+   "Fırtınalı yol",
+   "Kuzey gölü",
+   "Balıklı deniz"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Ege Denizi'ne adını verdiği anlatılan mitolojik kral kimdir?",
+  "cevap": "Aigeus",
+  "sahte": [
+   "Minos",
+   "Priamos",
+   "Agamemnon",
+   "Midas",
+   "Kekrops"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "İngilizcedeki 'cherry' kelimesinin kökeni hangi şehrimizin antik adına dayanır?",
+  "cevap": "Giresun",
+  "sahte": [
+   "Rize",
+   "Trabzon",
+   "Ordu",
+   "Sinop",
+   "Amasya"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Kuşadası'nın İtalyanca kökenli eski adı neydi?",
+  "cevap": "Scala Nova",
+  "sahte": [
+   "Porto Nuovo",
+   "Nuova Smirne",
+   "Scala Vecchia",
+   "Porto Bello",
+   "Isola Bella"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "İzmir'in Şirince köyünün 1926'da değiştirilen eski adı neydi?",
+  "cevap": "Çirkince",
+  "sahte": [
+   "Güzelce",
+   "Dağköy",
+   "Kırkağaç",
+   "Sırtköy",
+   "Kirazlı"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Fethiye ilçesi 1934'te adını kimden almıştır?",
+  "cevap": "Pilot Fethi Bey",
+  "sahte": [
+   "Fatih Sultan Mehmet",
+   "Fethi Okyar",
+   "Fethiye Hatun",
+   "Kaptan Fethi Paşa",
+   "Şair Fethi Gemuhluoğlu"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Erzincan'ın Kemaliye ilçesinin eski adı neydi?",
+  "cevap": "Eğin",
+  "sahte": [
+   "Kemah",
+   "Divriği",
+   "Arapkir",
+   "Ağın",
+   "Çemişgezek"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Gelibolu adının kökeni olan Yunanca 'Kallipolis' ne demektir?",
+  "cevap": "Güzel şehir",
+  "sahte": [
+   "Kale şehri",
+   "Liman şehri",
+   "Rüzgârlı şehir",
+   "Yeni şehir",
+   "Kuzey şehri"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Tekirdağ'ın Türkçeye de geçen eski adı neydi?",
+  "cevap": "Rodosto",
+  "sahte": [
+   "Perinthos",
+   "Selymbria",
+   "Lampsakos",
+   "Ainos",
+   "Kardia"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Kırklareli'nin 1924'e kadarki adı neydi?",
+  "cevap": "Kırkkilise",
+  "sahte": [
+   "Kırkpınar",
+   "Kırkağaç",
+   "Kırkçeşme",
+   "Kırkhan",
+   "Kırkdilim"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "İstanbul'un Yeşilköy semtinin eski adı neydi?",
+  "cevap": "Ayastefanos",
+  "sahte": [
+   "Makriköy",
+   "Hebdomon",
+   "Tatavla",
+   "Kalamış",
+   "Psamatya"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Taksim Meydanı adını, eskiden burada bulunan neyin dağıtım merkezinden alır?",
+  "cevap": "Su",
+  "sahte": [
+   "Posta",
+   "Ekmek",
+   "Tuz",
+   "Askerî erzak",
+   "Kömür"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Afyonkarahisar adındaki 'afyon' kelimesi neyi ifade eder?",
+  "cevap": "Haşhaş",
+  "sahte": [
+   "Mermer",
+   "Kaplıca suyu",
+   "Yüksek kaya",
+   "Siyah toprak",
+   "Kale burcu"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Uludağ'ın 1925'e kadarki Türkçe adı neydi?",
+  "cevap": "Keşiş Dağı",
+  "sahte": [
+   "Rahip Dağı",
+   "Kartal Dağı",
+   "Bursa Dağı",
+   "Karlı Dağ",
+   "Evliya Dağı"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Yeşilırmak'ın antik çağdaki adı neydi?",
+  "cevap": "Iris",
+  "sahte": [
+   "Halys",
+   "Sangarios",
+   "Lykos",
+   "Thermodon",
+   "Kaikos"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "İngilizcedeki 'meander' (kıvrılarak akmak) kelimesi Türkiye'deki hangi nehrin adından gelir?",
+  "cevap": "Büyük Menderes",
+  "sahte": [
+   "Kızılırmak",
+   "Sakarya",
+   "Yeşilırmak",
+   "Gediz",
+   "Dalaman Çayı"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "'Mozole' kelimesi hangi ilçemizdeki antik mezardan gelir?",
+  "cevap": "Bodrum",
+  "sahte": [
+   "Efes",
+   "Milas",
+   "Didim",
+   "Fethiye",
+   "Manavgat"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Hangi yazı malzemesi adını Bergama'dan alır?",
+  "cevap": "Parşömen",
+  "sahte": [
+   "Papirüs",
+   "Kâğıt",
+   "Mürekkep",
+   "Balmumu tablet",
+   "Kil levha"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Kız Kulesi'nin Batı dillerindeki adı hangi mitolojik kahramandan gelir?",
+  "cevap": "Leandros",
+  "sahte": [
+   "Akhilleus",
+   "Perseus",
+   "Odysseus",
+   "Iason",
+   "Orpheus"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Bodrum Kalesi'ni inşa eden şövalye tarikatı hangisidir?",
+  "cevap": "Saint Jean Şövalyeleri",
+  "sahte": [
+   "Tapınak Şövalyeleri",
+   "Töton Şövalyeleri",
+   "Santiago Şövalyeleri",
+   "Kutsal Mezar Şövalyeleri",
+   "Lazarus Şövalyeleri"
+  ],
+  "konu": "yer adları"
+ },
+ {
+  "soru": "Hangi İngilizce kelime Türkçedeki 'köşk' kelimesinden gelir?",
+  "cevap": "Kiosk",
+  "sahte": [
+   "Kitsch",
+   "Cottage",
+   "Kennel",
+   "Kirk",
+   "Casket"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "Turkuaz renginin adı Fransızcada ne anlama gelir?",
+  "cevap": "Türk taşı",
+  "sahte": [
+   "Deniz suyu",
+   "Gök mavisi",
+   "Bizans rengi",
+   "Mısır camı",
+   "Doğu incisi"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'Otobüs' kelimesinin kökü olan Latince 'omnibus' ne demektir?",
+  "cevap": "Herkes için",
+  "sahte": [
+   "Kendi kendine giden",
+   "Uzun araba",
+   "Şehir arabası",
+   "Çok tekerlekli",
+   "Halkın yolu"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'İskele' kelimesi Türkçeye hangi dilden geçmiştir?",
+  "cevap": "İtalyanca",
+  "sahte": [
+   "Yunanca",
+   "Arapça",
+   "Farsça",
+   "Fransızca",
+   "Portekizce"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "Kuzeydoğudan esen 'poyraz' rüzgârının adı hangi mitolojik figürden gelir?",
+  "cevap": "Boreas",
+  "sahte": [
+   "Zefiros",
+   "Aiolos",
+   "Notos",
+   "Euros",
+   "Triton"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'Fırtına' kelimesi İtalyanca hangi kelimeden gelir?",
+  "cevap": "Fortuna",
+  "sahte": [
+   "Furia",
+   "Fiamma",
+   "Forza",
+   "Tempesta",
+   "Turbine"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'Kaşkol' kelimesi Fransızcada kelime anlamıyla ne demektir?",
+  "cevap": "Boyun gizleyen",
+  "sahte": [
+   "Sıcak yün",
+   "Soğuk kalkanı",
+   "Uzun kumaş",
+   "Omuz örtüsü",
+   "Gece şalı"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'Pijama' kelimesinin Farsça kökeni ne anlama gelir?",
+  "cevap": "Bacak giysisi",
+  "sahte": [
+   "Gece elbisesi",
+   "Uyku örtüsü",
+   "Yumuşak kumaş",
+   "Ev kıyafeti",
+   "Hafif pamuk"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'Şemsiye' kelimesi kökeninde hangi kavramla ilgilidir?",
+  "cevap": "Güneş",
+  "sahte": [
+   "Yağmur",
+   "Gölge",
+   "Bulut",
+   "Çadır",
+   "Kubbe"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'Şoför' kelimesinin buharlı araçlar döneminden kalma asıl Fransızca anlamı nedir?",
+  "cevap": "Ateşçi",
+  "sahte": [
+   "Arabacı",
+   "Dümenci",
+   "Kılavuz",
+   "Seyis",
+   "Uşak"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'Bilgisayar' kelimesini Türkçeye kazandıran bilim insanı kimdir?",
+  "cevap": "Aydın Köksal",
+  "sahte": [
+   "Cahit Arf",
+   "Oktay Sinanoğlu",
+   "Erdal İnönü",
+   "Feza Gürsey",
+   "Kerim Erim"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "İngilizcedeki 'horde' (kalabalık, sürü) kelimesi hangi Türkçe kelimeden gelir?",
+  "cevap": "Ordu",
+  "sahte": [
+   "Oba",
+   "Boy",
+   "Kervan",
+   "Hora",
+   "Otağ"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "İngilizcedeki 'bosh' (saçmalık) kelimesi hangi Türkçe kelimeden gelir?",
+  "cevap": "Boş",
+  "sahte": [
+   "Baş",
+   "Boz",
+   "Paşa",
+   "Boza",
+   "Bos"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "İngilizcedeki 'shagreen' (pürüzlü deri) kelimesi hangi Türkçe kelimeden gelir?",
+  "cevap": "Sağrı",
+  "sahte": [
+   "Sırt",
+   "Kösele",
+   "Sahtiyan",
+   "Gön",
+   "Saya"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "Avrupa'daki mızraklı süvarilere verilen 'uhlan' adı hangi Türkçe kelimeden gelir?",
+  "cevap": "Oğlan",
+  "sahte": [
+   "Ulak",
+   "Akıncı",
+   "Alay",
+   "Kalkan",
+   "Atlı"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'Kolonya' kelimesi adını hangi şehirden alır?",
+  "cevap": "Köln",
+  "sahte": [
+   "Grasse",
+   "Venedik",
+   "Floransa",
+   "Marsilya",
+   "Nis"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "Güneydoğudan esen 'keşişleme' rüzgârı adını hangi dağdan alır?",
+  "cevap": "Uludağ",
+  "sahte": [
+   "Kaz Dağı",
+   "Erciyes",
+   "Ağrı Dağı",
+   "Spil Dağı",
+   "Bozdağ"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "'Pabucu dama atılmak' deyimi hangi esnaf teşkilatının geleneğinden gelir?",
+  "cevap": "Ahilik",
+  "sahte": [
+   "Yeniçeri Ocağı",
+   "Mevlevilik",
+   "Bektaşilik",
+   "Bedesten",
+   "Tekke"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "1930'larda tüm dillerin Türkçeden türediğini öne süren teorinin adı nedir?",
+  "cevap": "Güneş-Dil Teorisi",
+  "sahte": [
+   "Ay-Dil Teorisi",
+   "Ural-Altay Teorisi",
+   "Turan Kuramı",
+   "Ana Dil Tezi",
+   "Göktürk Teorisi"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "Türkçeyi 1277'de resmî dil ilan eden bey kimdir?",
+  "cevap": "Karamanoğlu Mehmet Bey",
+  "sahte": [
+   "Germiyanoğlu Yakup Bey",
+   "Aydınoğlu Umur Bey",
+   "Saruhan Bey",
+   "Menteşe Bey",
+   "Candaroğlu Şemseddin"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "Divanü Lügati't-Türk'ün bilinen tek nüshasını İstanbul'da bir sahaftan satın alan kişi kimdir?",
+  "cevap": "Ali Emîri Efendi",
+  "sahte": [
+   "Fuat Köprülü",
+   "Kilisli Rifat",
+   "Ziya Gökalp",
+   "Necip Asım",
+   "Besim Atalay"
+  ],
+  "konu": "kelime kökenleri"
+ },
+ {
+  "soru": "Pamukkale travertenlerinin üzerindeki antik kentin adı nedir?",
+  "cevap": "Hierapolis",
+  "sahte": [
+   "Laodikeia",
+   "Afrodisias",
+   "Tripolis",
+   "Kolossai",
+   "Sagalassos"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Göbeklitepe kazılarını başlatan Alman arkeolog kimdir?",
+  "cevap": "Klaus Schmidt",
+  "sahte": [
+   "Kurt Bittel",
+   "Peter Neve",
+   "Wolfgang Radt",
+   "Manfred Korfmann",
+   "Hans Lohmann"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Truva'yı ilk kazan ve 'Priamos Hazinesi'ni yurt dışına kaçıran kişi kimdir?",
+  "cevap": "Heinrich Schliemann",
+  "sahte": [
+   "Arthur Evans",
+   "Howard Carter",
+   "Carl Humann",
+   "Kurt Bittel",
+   "Austen Layard"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Bergama'daki Zeus Sunağı bugün hangi şehrin müzesindedir?",
+  "cevap": "Berlin",
+  "sahte": [
+   "Londra",
+   "Paris",
+   "Viyana",
+   "Münih",
+   "St. Petersburg"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Kral Midas'ın başkenti Gordion bugün hangi ilçemizin sınırlarındadır?",
+  "cevap": "Polatlı",
+  "sahte": [
+   "Beypazarı",
+   "Sivrihisar",
+   "Haymana",
+   "Nallıhan",
+   "Ayaş"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Kadeş Antlaşması'nın büyütülmüş bir kopyası hangi kurumun binasında asılıdır?",
+  "cevap": "Birleşmiş Milletler",
+  "sahte": [
+   "NATO",
+   "Avrupa Parlamentosu",
+   "UNESCO",
+   "Lahey Adalet Divanı",
+   "Avrupa Konseyi"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Ünlü 'Çingene Kızı' mozaiği hangi antik kentten çıkarılmıştır?",
+  "cevap": "Zeugma",
+  "sahte": [
+   "Efes",
+   "Antiokheia",
+   "Perge",
+   "Afrodisias",
+   "Sagalassos"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Nemrut Dağı'ndaki dev heykelleri yaptıran kral hangi krallığa aittir?",
+  "cevap": "Kommagene",
+  "sahte": [
+   "Urartu",
+   "Frigya",
+   "Lidya",
+   "Pontus",
+   "Bitinya"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Tarihte ilk madeni parayı bastığı kabul edilen Anadolu uygarlığı hangisidir?",
+  "cevap": "Lidya",
+  "sahte": [
+   "Frigya",
+   "Urartu",
+   "Hitit",
+   "Karya",
+   "Likya"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Noel Baba'nın esin kaynağı Aziz Nikolaos hangi ilçemizde piskoposluk yapmıştır?",
+  "cevap": "Demre",
+  "sahte": [
+   "Kaş",
+   "Fethiye",
+   "Finike",
+   "Kemer",
+   "Elmalı"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "NASA'nın Mars'taki Jezero kraterine benzettiği Türkiye gölü hangisidir?",
+  "cevap": "Salda Gölü",
+  "sahte": [
+   "Eğirdir Gölü",
+   "Burdur Gölü",
+   "Tuz Gölü",
+   "Abant Gölü",
+   "Nemrut Krater Gölü"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Van Gölü'nün sodalı sularında yaşayabilen tek balık türü hangisidir?",
+  "cevap": "İnci kefali",
+  "sahte": [
+   "Alabalık",
+   "Sazan",
+   "Gümüş balığı",
+   "Turna balığı",
+   "Yayın balığı"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Tamamı Türkiye sınırları içinde kalan en uzun nehir hangisidir?",
+  "cevap": "Kızılırmak",
+  "sahte": [
+   "Sakarya",
+   "Yeşilırmak",
+   "Seyhan",
+   "Ceyhan",
+   "Büyük Menderes"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Sümela Manastırı Trabzon'un hangi ilçesindedir?",
+  "cevap": "Maçka",
+  "sahte": [
+   "Of",
+   "Sürmene",
+   "Akçaabat",
+   "Araklı",
+   "Tonya"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "'1001 kiliseli şehir' olarak anılan antik kent hangisidir?",
+  "cevap": "Ani",
+  "sahte": [
+   "Ahlat",
+   "Tuşpa",
+   "Ayanis",
+   "Kemah",
+   "Oltu"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Konik kubbeli 'kümbet evleri'yle ünlü Şanlıurfa ilçesi hangisidir?",
+  "cevap": "Harran",
+  "sahte": [
+   "Siverek",
+   "Suruç",
+   "Viranşehir",
+   "Akçakale",
+   "Bozova"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Kelaynak kuşlarının Türkiye'deki son doğal yaşam alanı olarak bilinen ilçe hangisidir?",
+  "cevap": "Birecik",
+  "sahte": [
+   "Halfeti",
+   "Nizip",
+   "Ceylanpınar",
+   "Kahta",
+   "Suruç"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Nadir yetişen 'siyah gül' ile ünlü Şanlıurfa ilçesi hangisidir?",
+  "cevap": "Halfeti",
+  "sahte": [
+   "Harran",
+   "Siverek",
+   "Bozova",
+   "Hilvan",
+   "Eyyübiye"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Islık diliyle haberleşilen ünlü Kuşköy hangi ilimizdedir?",
+  "cevap": "Giresun",
+  "sahte": [
+   "Rize",
+   "Artvin",
+   "Trabzon",
+   "Ordu",
+   "Sinop"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Sultanahmet Meydanı'ndaki Yılanlı Sütun aslen hangi antik kentten getirilmiştir?",
+  "cevap": "Delfi",
+  "sahte": [
+   "Atina",
+   "Olimpia",
+   "Efes",
+   "Rodos",
+   "Korint"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Galata Kulesi'ni inşa eden topluluk hangisidir?",
+  "cevap": "Cenevizliler",
+  "sahte": [
+   "Venedikliler",
+   "Bizanslılar",
+   "Pisalılar",
+   "Haçlılar",
+   "Amalfililer"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Yerebatan Sarnıcı 1963'te hangi James Bond filminde mekân olarak kullanıldı?",
+  "cevap": "Rusya'dan Sevgilerle",
+  "sahte": [
+   "Goldfinger",
+   "Dr. No",
+   "Ay Harekâtı",
+   "Casino Royale",
+   "Top Ateşi"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Kız Kulesi'nin göründüğü 1999 yapımı James Bond filmi hangisidir?",
+  "cevap": "Dünya Yetmez",
+  "sahte": [
+   "Yarın Asla Ölmez",
+   "Altın Göz",
+   "Başka Gün Öl",
+   "Lisans İptali",
+   "Skyfall"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Agatha Christie'nin Pera Palas'ta kaldığı rivayet edilen oda hangisidir?",
+  "cevap": "411",
+  "sahte": [
+   "101",
+   "214",
+   "302",
+   "507",
+   "613"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Orient Ekspres'in İstanbul'daki son durağı hangi gardı?",
+  "cevap": "Sirkeci",
+  "sahte": [
+   "Haydarpaşa",
+   "Karaköy",
+   "Yedikule",
+   "Bakırköy",
+   "Kumkapı"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Ayasofya'yı tasarlayan iki mimar Trallesli Anthemios ve kimdir?",
+  "cevap": "İsidoros",
+  "sahte": [
+   "Vitruvius",
+   "Apollodoros",
+   "Hippodamos",
+   "Kallikrates",
+   "İktinos"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Çanakkale kordonundaki dev tahta at hangi filmde kullanılmıştır?",
+  "cevap": "Truva",
+  "sahte": [
+   "İskender",
+   "Gladyatör",
+   "300 Spartalı",
+   "Odysseia",
+   "Titanların Savaşı"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Mitolojideki Amazon kadın savaşçıların yurdu sayılan Terme hangi ilimizdedir?",
+  "cevap": "Samsun",
+  "sahte": [
+   "Sinop",
+   "Ordu",
+   "Giresun",
+   "Amasya",
+   "Tokat"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Paris'in Afrodit'i en güzel seçtiği efsanevi yarışmanın geçtiği dağ hangisidir?",
+  "cevap": "Kaz Dağı",
+  "sahte": [
+   "Uludağ",
+   "Erciyes",
+   "Spil Dağı",
+   "Tahtalı Dağı",
+   "Nemrut Dağı"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Manisa Spil Dağı'ndaki 'Ağlayan Kaya' hangi mitolojik kadına benzetilir?",
+  "cevap": "Niobe",
+  "sahte": [
+   "Medusa",
+   "Penelope",
+   "Andromeda",
+   "Ariadne",
+   "Kassandra"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Antalya'daki Yanartaş'ın alevleri antik çağda hangi mitolojik canavarın nefesi sayılırdı?",
+  "cevap": "Khimaira",
+  "sahte": [
+   "Hydra",
+   "Kerberos",
+   "Minotauros",
+   "Sfenks",
+   "Skylla"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Bir evin duvarı yıkılınca 1963'te keşfedilen, Kapadokya'nın en derin yeraltı şehirlerinden biri hangisidir?",
+  "cevap": "Derinkuyu",
+  "sahte": [
+   "Kaymaklı",
+   "Özkonak",
+   "Mazı",
+   "Tatlarin",
+   "Gaziemir"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Kızılırmak kıyısındaki çömlekçiliğiyle ünlü Kapadokya ilçesi hangisidir?",
+  "cevap": "Avanos",
+  "sahte": [
+   "Ürgüp",
+   "Uçhisar",
+   "Gülşehir",
+   "Hacıbektaş",
+   "Derinkuyu"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Van Gölü'ndeki 10. yüzyıl kilisesiyle ünlü ada hangisidir?",
+  "cevap": "Akdamar",
+  "sahte": [
+   "Çarpanak",
+   "Adır",
+   "Kuş Adası",
+   "Göl Adası",
+   "Ahlat Adası"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Türkiye'nin en batı noktası hangi adadadır?",
+  "cevap": "Gökçeada",
+  "sahte": [
+   "Bozcaada",
+   "Marmara Adası",
+   "Cunda",
+   "Avşa",
+   "Büyükada"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Yüzölçümü bakımından Türkiye'nin en küçük ili hangisidir?",
+  "cevap": "Yalova",
+  "sahte": [
+   "Kilis",
+   "Bartın",
+   "Bayburt",
+   "Düzce",
+   "Bilecik"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Türkiye'de en uzun kıyı şeridine sahip il hangisidir?",
+  "cevap": "Muğla",
+  "sahte": [
+   "Antalya",
+   "İzmir",
+   "Balıkesir",
+   "Çanakkale",
+   "Mersin"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Türkiye'nin en kısa kara sınırı hangi ülkeyledir?",
+  "cevap": "Azerbaycan",
+  "sahte": [
+   "Gürcistan",
+   "Bulgaristan",
+   "Ermenistan",
+   "Yunanistan",
+   "İran"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Türkiye'nin en uzun kara sınırı hangi ülkeyledir?",
+  "cevap": "Suriye",
+  "sahte": [
+   "Irak",
+   "İran",
+   "Gürcistan",
+   "Bulgaristan",
+   "Ermenistan"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Türkiye'de 01'den 67'ye kadar il plaka kodları neye göre sıralanmıştır?",
+  "cevap": "Alfabetik sıra",
+  "sahte": [
+   "Nüfus",
+   "Yüzölçümü",
+   "Doğudan batıya konum",
+   "Kuruluş tarihi",
+   "Rakım"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "81 plaka koduna sahip il hangisidir?",
+  "cevap": "Düzce",
+  "sahte": [
+   "Kilis",
+   "Osmaniye",
+   "Karabük",
+   "Yalova",
+   "Iğdır"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Fıçıda yaşadığı anlatılan filozof Diyojen hangi şehrimizde doğmuştur?",
+  "cevap": "Sinop",
+  "sahte": [
+   "Milet",
+   "Efes",
+   "Amasya",
+   "Samsun",
+   "Bodrum"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "'Tarihin babası' Heredot hangi şehrimizde doğmuştur?",
+  "cevap": "Bodrum",
+  "sahte": [
+   "Milas",
+   "Efes",
+   "Didim",
+   "Datça",
+   "Foça"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Thales'in doğduğu antik kent Milet bugün hangi ilçemizin sınırlarındadır?",
+  "cevap": "Didim",
+  "sahte": [
+   "Söke",
+   "Kuşadası",
+   "Bodrum",
+   "Milas",
+   "Selçuk"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Aziz Pavlus hangi ilçemizde doğmuştur?",
+  "cevap": "Tarsus",
+  "sahte": [
+   "Antakya",
+   "Silifke",
+   "Ceyhan",
+   "Erdemli",
+   "İskenderun"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "İsa'nın takipçilerine ilk kez 'Hristiyan' denen şehir hangisidir?",
+  "cevap": "Antakya",
+  "sahte": [
+   "Kudüs",
+   "Efes",
+   "Tarsus",
+   "Roma",
+   "İskenderiye"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Türkiye'nin ilk 'sakin şehir' (Cittaslow) unvanlı ilçesi hangisidir?",
+  "cevap": "Seferihisar",
+  "sahte": [
+   "Akyaka",
+   "Gökçeada",
+   "Taraklı",
+   "Vize",
+   "Halfeti"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Türkiye'nin ilk millî parkı hangisidir?",
+  "cevap": "Yozgat Çamlığı",
+  "sahte": [
+   "Uludağ",
+   "Kuşcenneti",
+   "Köprülü Kanyon",
+   "Olimpos-Beydağları",
+   "Göreme"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Ağrı Dağı'nın zirvesine bilinen ilk tırmanışı yapan kişi kimdir?",
+  "cevap": "Friedrich Parrot",
+  "sahte": [
+   "James Bryce",
+   "Alfred Wegener",
+   "Ernest Chantre",
+   "Edmund Hillary",
+   "Wilhelm Abich"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Nasreddin Hoca türbesinin ünlü tuhaflığı nedir?",
+  "cevap": "Duvarsız kilitli kapı",
+  "sahte": [
+   "Kubbesi ters yapılmış",
+   "Eşeği yanında gömülü",
+   "Sandukası boş",
+   "Kapısı tavanda",
+   "Penceresi yerde"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Anıtkabir'in inşa edildiği tepenin eski adı neydi?",
+  "cevap": "Rasattepe",
+  "sahte": [
+   "Çankaya",
+   "Hıdırlıktepe",
+   "Dikmen",
+   "Etlik",
+   "Kocatepe"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Anıtkabir'deki Aslanlı Yol'da kaç aslan heykeli vardır?",
+  "cevap": "24",
+  "sahte": [
+   "12",
+   "16",
+   "20",
+   "28",
+   "32"
+  ],
+  "konu": "ilginç yerler"
+ },
+ {
+  "soru": "Kırkpınar yağlı güreşlerinde pehlivanları tanıtıp dua okuyan kişiye ne denir?",
+  "cevap": "Cazgır",
+  "sahte": [
+   "Peşrevci",
+   "Meydancı",
+   "Pişkeşçi",
+   "Tellal",
+   "Ağa"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Kırkpınar yağlı güreşlerinin şampiyonuna verilen unvan nedir?",
+  "cevap": "Başpehlivan",
+  "sahte": [
+   "Pehlivanbaşı",
+   "Er Başı",
+   "Güreş Sultanı",
+   "Kırkpınar Ağası",
+   "Baş Cazgır"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Nazar boncuğu üretimiyle ünlü İzmir köyü hangisidir?",
+  "cevap": "Nazarköy",
+  "sahte": [
+   "Şirince",
+   "Birgi",
+   "Kızılca",
+   "Bademler",
+   "Seferihisar"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Hıdırellez adı hangi iki figürün adlarının birleşiminden oluşur?",
+  "cevap": "Hızır ve İlyas",
+  "sahte": [
+   "Hızır ve İdris",
+   "Harut ve Marut",
+   "Yunus ve İlyas",
+   "Hızır ve Lokman",
+   "İlyas ve Elyesa"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Hıdırellez'de dilekler geleneksel olarak hangi ağacın dibine bırakılır?",
+  "cevap": "Gül",
+  "sahte": [
+   "Çınar",
+   "Dut",
+   "Erik",
+   "Zeytin",
+   "Kiraz"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Ebru sanatında boyaların yüzdüğü suyu koyulaştırmak için kullanılan bitkisel madde nedir?",
+  "cevap": "Kitre",
+  "sahte": [
+   "Nişasta",
+   "Arap zamkı",
+   "Jelatin",
+   "Tutkal",
+   "Sakız"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Ebru boyalarının suda yayılması için boyaya eklenen hayvansal madde nedir?",
+  "cevap": "Sığır ödü",
+  "sahte": [
+   "Yumurta sarısı",
+   "Balık tutkalı",
+   "Süt",
+   "Balmumu",
+   "Kuyruk yağı"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Karagöz oyununun oynatıldığı beyaz perdeye geleneksel olarak ne ad verilir?",
+  "cevap": "Ayna",
+  "sahte": [
+   "Şema",
+   "Göstermelik",
+   "Tülbent",
+   "Sahne",
+   "Kafes"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Karagöz oynatıcısına verilen geleneksel ad nedir?",
+  "cevap": "Hayalî",
+  "sahte": [
+   "Meddah",
+   "Kuklacı",
+   "Cazgır",
+   "Pişekâr",
+   "Kavuklu"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Meddahın gösteri sırasında elinde bulundurduğu iki geleneksel eşya nedir?",
+  "cevap": "Mendil ve değnek",
+  "sahte": [
+   "Tef ve zil",
+   "Kitap ve kalem",
+   "Fes ve tespih",
+   "Yelpaze ve şemsiye",
+   "Kılıç ve kalkan"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Mevlana'nın ölüm yıl dönümü törenine verilen 'Şeb-i Arus' adı ne anlama gelir?",
+  "cevap": "Düğün gecesi",
+  "sahte": [
+   "Veda gecesi",
+   "Işık gecesi",
+   "Dönüş gecesi",
+   "Ayrılık gecesi",
+   "Sema gecesi"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Semazenlerin başındaki uzun külah 'sikke' neyi simgeler?",
+  "cevap": "Mezar taşı",
+  "sahte": [
+   "Minare",
+   "Servi ağacı",
+   "Mum alevi",
+   "Kubbe",
+   "Dağ"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Gelinlerin düğünde bekâr arkadaşlarının adını yazdığı yer neresidir?",
+  "cevap": "Ayakkabı altı",
+  "sahte": [
+   "Duvak içi",
+   "Kına tası",
+   "Gelin çiçeği kurdelesi",
+   "Bindallı astarı",
+   "Yüzük kutusu"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Mangala oyununda hazineler hariç tahtada kaç kuyu vardır?",
+  "cevap": "12",
+  "sahte": [
+   "8",
+   "10",
+   "14",
+   "16",
+   "6"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Okey oyununda toplam kaç taş vardır?",
+  "cevap": "106",
+  "sahte": [
+   "104",
+   "108",
+   "110",
+   "100",
+   "112"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Kangal çoban köpeği adını hangi ilimizin ilçesinden alır?",
+  "cevap": "Sivas",
+  "sahte": [
+   "Kars",
+   "Erzurum",
+   "Malatya",
+   "Yozgat",
+   "Kayseri"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Van kedisinin diğer kedilerden farklı olarak sevdiği ünlü aktivite nedir?",
+  "cevap": "Yüzmek",
+  "sahte": [
+   "Tırmanmak",
+   "Kazı yapmak",
+   "Tasmayla gezmek",
+   "Kar yemek",
+   "Uzun uzun miyavlamak"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Dünyaca ünlü tiftik (mohair) hangi hayvanın yününden elde edilir?",
+  "cevap": "Ankara keçisi",
+  "sahte": [
+   "Kaşmir keçisi",
+   "Lama",
+   "Merinos koyunu",
+   "Ankara tavşanı",
+   "Alpaka"
+  ],
+  "konu": "gelenekler"
+ },
+ {
+  "soru": "Türkiye'de Soyadı Kanunu hangi yıl kabul edildi?",
+  "cevap": "1934",
+  "sahte": [
+   "1926",
+   "1928",
+   "1930",
+   "1936",
+   "1938"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Türkiye'de hafta tatili Cuma'dan Pazar'a hangi yıl alındı?",
+  "cevap": "1935",
+  "sahte": [
+   "1925",
+   "1928",
+   "1930",
+   "1938",
+   "1946"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Türkiye metre ve kilogramı resmen kabul eden kanunu hangi yıl çıkardı?",
+  "cevap": "1931",
+  "sahte": [
+   "1923",
+   "1926",
+   "1928",
+   "1934",
+   "1936"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Türkiye'de ilk televizyon yayınını hangi kurum yaptı?",
+  "cevap": "İTÜ",
+  "sahte": [
+   "TRT",
+   "Ankara Radyosu",
+   "Boğaziçi Üniversitesi",
+   "ODTÜ",
+   "Hacettepe Üniversitesi"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "1961'de üretilen ilk yerli otomobil 'Devrim' hangi şehirde yapıldı?",
+  "cevap": "Eskişehir",
+  "sahte": [
+   "Ankara",
+   "Bursa",
+   "İstanbul",
+   "Kocaeli",
+   "Sakarya"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Devrim otomobili Ankara'daki tanıtımda neden birkaç yüz metre sonra durdu?",
+  "cevap": "Benzini bitti",
+  "sahte": [
+   "Lastiği patladı",
+   "Motoru ısındı",
+   "Aküsü bitti",
+   "Freni kilitlendi",
+   "Vitesi kırıldı"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "İlk Türk astronot Alper Gezeravcı uzaya hangi yıl çıktı?",
+  "cevap": "2024",
+  "sahte": [
+   "2021",
+   "2022",
+   "2023",
+   "2025",
+   "2019"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Türk banknotlarında portresi yer alan ilk kadın kimdir?",
+  "cevap": "Fatma Aliye",
+  "sahte": [
+   "Halide Edib Adıvar",
+   "Sabiha Gökçen",
+   "Nene Hatun",
+   "Safiye Ali",
+   "Kara Fatma"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Türk lirası simgesi ₺ hangi yıl kabul edildi?",
+  "cevap": "2012",
+  "sahte": [
+   "2008",
+   "2010",
+   "2011",
+   "2013",
+   "2015"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Türkiye'nin ilk kadın tıp doktoru kabul edilen kişi kimdir?",
+  "cevap": "Safiye Ali",
+  "sahte": [
+   "Müfide İlhan",
+   "Süreyya Ağaoğlu",
+   "Türkan Saylan",
+   "Halide Edib",
+   "Bedia Muvahhit"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Türkiye'nin ilk kadın belediye başkanı hangi şehirde göreve geldi?",
+  "cevap": "Mersin",
+  "sahte": [
+   "İzmir",
+   "Ankara",
+   "Bursa",
+   "Eskişehir",
+   "Adana"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Kimya Nobel'i sahibi Aziz Sancar hangi ilçede doğdu?",
+  "cevap": "Savur",
+  "sahte": [
+   "Midyat",
+   "Kızıltepe",
+   "Nusaybin",
+   "Ömerli",
+   "Derik"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Mehmet Akif, İstiklal Marşı yarışmasının 500 liralık ödülünü kabul etmeyip nereye bağışladı?",
+  "cevap": "Darülmesai",
+  "sahte": [
+   "Hilal-i Ahmer",
+   "Darülaceze",
+   "Darüşşafaka",
+   "Ziraat Bankası",
+   "Darülfünun"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "İlk Türk operası kabul edilen 'Özsoy'un bestecisi kimdir?",
+  "cevap": "Ahmet Adnan Saygun",
+  "sahte": [
+   "Cemal Reşit Rey",
+   "Ulvi Cemal Erkin",
+   "Necil Kazım Akses",
+   "Hasan Ferit Alnar",
+   "Nevit Kodallı"
+  ],
+  "konu": "ilkler"
+ }
+]

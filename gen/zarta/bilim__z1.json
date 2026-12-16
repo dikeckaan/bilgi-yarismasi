@@ -1,0 +1,1658 @@
+[
+ {
+  "soru": "Midede yemeği parçalayan güçlü asit hangisidir?",
+  "cevap": "hidroklorik asit",
+  "sahte": [
+   "sülfürik asit",
+   "nitrik asit",
+   "asetik asit",
+   "sitrik asit",
+   "fosforik asit"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Kendini yenileme yeteneğiyle ünlü, bir kısmı alınsa bile yeniden büyüyebilen organ hangisidir?",
+  "cevap": "karaciğer",
+  "sahte": [
+   "böbrek",
+   "dalak",
+   "pankreas",
+   "akciğer",
+   "kalp"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "İnsan vücudundaki en sert madde nedir?",
+  "cevap": "diş minesi",
+  "sahte": [
+   "kafatası kemiği",
+   "uyluk kemiği",
+   "tırnak",
+   "kalça kemiği",
+   "çene kemiği"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Hıçkırık hangi kasın istemsiz kasılmasıyla oluşur?",
+  "cevap": "diyafram",
+  "sahte": [
+   "yemek borusu",
+   "ses telleri",
+   "mide kası",
+   "gırtlak kapağı",
+   "karın kası"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Beyin vücut ağırlığının yaklaşık %2'si olsa da vücut enerjisinin yüzde kaçını tüketir?",
+  "cevap": "yaklaşık %20",
+  "sahte": [
+   "yaklaşık %5",
+   "yaklaşık %10",
+   "yaklaşık %35",
+   "yaklaşık %50",
+   "yaklaşık %2"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Yetişkin bir insanın kalbi günde yaklaşık kaç kez atar?",
+  "cevap": "yaklaşık 100.000",
+  "sahte": [
+   "yaklaşık 10.000",
+   "yaklaşık 50.000",
+   "yaklaşık 500.000",
+   "yaklaşık 1 milyon",
+   "yaklaşık 250.000"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Kütlece insan vücudunda en çok bulunan element hangisidir?",
+  "cevap": "oksijen",
+  "sahte": [
+   "karbon",
+   "hidrojen",
+   "azot",
+   "kalsiyum",
+   "demir"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Bebekler hangi kemiğe sahipmiş gibi görünür ama o kemik doğumda henüz kıkırdaktır ve yıllar sonra kemikleşir?",
+  "cevap": "diz kapağı",
+  "sahte": [
+   "köprücük kemiği",
+   "uyluk kemiği",
+   "kafatası",
+   "kaburga",
+   "çene kemiği"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Vücuttaki 206 kemiğin yarısından fazlası hangi bölgelerde bulunur?",
+  "cevap": "eller ve ayaklar",
+  "sahte": [
+   "kafatası ve omurga",
+   "göğüs kafesi",
+   "kalça ve leğen",
+   "omurga ve kaburgalar",
+   "yüz ve çene"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Omurgadaki disklerin gün boyu sıkışması yüzünden insan sabah akşama göre yaklaşık ne kadar uzundur?",
+  "cevap": "yaklaşık 1 cm",
+  "sahte": [
+   "yaklaşık 1 mm",
+   "yaklaşık 5 cm",
+   "yaklaşık 8 cm",
+   "yaklaşık 10 cm",
+   "yaklaşık 15 cm"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Midenin kendi asidiyle kendini sindirmesini engelleyen şey nedir?",
+  "cevap": "mukus tabakası",
+  "sahte": [
+   "yağ tabakası",
+   "kas duvarı",
+   "safra sıvısı",
+   "kalsiyum tabakası",
+   "tükürük tabakası"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Yüz kemikleri arasında hareket edebilen tek kemik hangisidir?",
+  "cevap": "alt çene kemiği",
+  "sahte": [
+   "üst çene kemiği",
+   "elmacık kemiği",
+   "burun kemiği",
+   "gözyaşı kemiği",
+   "damak kemiği"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Vücutta başka hiçbir kemikle eklem yapmayan, 'havada duran' kemik hangisidir?",
+  "cevap": "dil kemiği",
+  "sahte": [
+   "köprücük kemiği",
+   "kuyruk sokumu",
+   "göğüs kemiği",
+   "kürek kemiği",
+   "diz kapağı"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Kan gruplarını keşfeden bilim insanı kimdir?",
+  "cevap": "Karl Landsteiner",
+  "sahte": [
+   "Louis Pasteur",
+   "Robert Koch",
+   "Alexander Fleming",
+   "Edward Jenner",
+   "Rudolf Virchow"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Fleming'in penisilini bulduğu madde hangi canlıdan geliyordu?",
+  "cevap": "küf mantarı",
+  "sahte": [
+   "deniz yosunu",
+   "toprak bakterisi",
+   "ağaç kabuğu",
+   "kurbağa derisi",
+   "arı zehri"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "'Havuç yemek karanlıkta görmeyi süper güçlendirir' efsanesini II. Dünya Savaşı'nda hangi ülke propaganda için yaydı?",
+  "cevap": "İngiltere",
+  "sahte": [
+   "ABD",
+   "Almanya",
+   "Fransa",
+   "Sovyetler Birliği",
+   "Kanada"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Parmakları büken güçlü kasların çoğu aslında nerededir?",
+  "cevap": "ön kol",
+  "sahte": [
+   "parmak uçları",
+   "el sırtı",
+   "omuz",
+   "üst kol",
+   "bilek kemikleri"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Dirseğe çarpınca elektrik çarpmış gibi hissettiren 'komik kemik' aslında nedir?",
+  "cevap": "bir sinir",
+  "sahte": [
+   "bir tendon",
+   "bir kıkırdak",
+   "bir kan damarı",
+   "bir kas lifi",
+   "bir eklem bağı"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Kalbin ritmini başlatan 'doğal pil'in adı nedir?",
+  "cevap": "sinoatriyal düğüm",
+  "sahte": [
+   "mitral kapak",
+   "perikard",
+   "koroner damar",
+   "triküspit kapak",
+   "papiller kas"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "İnsanlarda atalardan kalma kuyruğun kalıntısı olan kemik hangisidir?",
+  "cevap": "kuyruk sokumu",
+  "sahte": [
+   "kalça kemiği",
+   "leğen kemiği",
+   "bel omuru",
+   "uyluk başı",
+   "kaburga ucu"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "İnsan vücudundaki en büyük kas hangisidir?",
+  "cevap": "büyük kalça kası",
+  "sahte": [
+   "sırt kası",
+   "göğüs kası",
+   "baldır kası",
+   "pazı kası",
+   "karın kası"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "İnsan vücudundaki en küçük kas nerede bulunur?",
+  "cevap": "orta kulakta",
+  "sahte": [
+   "göz kapağında",
+   "burun kanadında",
+   "serçe parmakta",
+   "dil ucunda",
+   "dudak kenarında"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Ağrı reseptörü olmadığı için bazı ameliyatlarda hasta uyanıkken bile dokusu acı hissetmeyen organ hangisidir?",
+  "cevap": "beyin",
+  "sahte": [
+   "göz",
+   "dil",
+   "diş",
+   "mide",
+   "deri"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Kalpten duyduğumuz 'güm-güm' sesini asıl ne çıkarır?",
+  "cevap": "kapakların kapanması",
+  "sahte": [
+   "kanın çarpması",
+   "damarların genişlemesi",
+   "odacıkların dolması",
+   "sinir uyarısı",
+   "kasın gerilmesi"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Orta kulaktaki üç kemikçik çekiç, örs ve hangisidir?",
+  "cevap": "üzengi",
+  "sahte": [
+   "nal",
+   "kemer",
+   "çivi",
+   "tokmak",
+   "anahtar"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Tatlı, tuzlu, ekşi ve acıdan sonra beşinci temel tat olarak kabul edilen tadın adı nedir?",
+  "cevap": "umami",
+  "sahte": [
+   "metalik",
+   "buruk",
+   "baharatlı",
+   "kekremsi",
+   "nişastalı"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Dünyada ilk insan kalp nakli hangi ülkede yapıldı?",
+  "cevap": "Güney Afrika",
+  "sahte": [
+   "ABD",
+   "İngiltere",
+   "Fransa",
+   "İsviçre",
+   "Sovyetler Birliği"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Edward Jenner ilk aşıyı geliştirirken hangi hayvanın çiçek hastalığını kullandı?",
+  "cevap": "inek",
+  "sahte": [
+   "at",
+   "domuz",
+   "koyun",
+   "tavuk",
+   "keçi"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Herkese kan verebildiği için 'genel verici' olarak bilinen kan grubu hangisidir?",
+  "cevap": "0 Rh negatif",
+  "sahte": [
+   "AB Rh pozitif",
+   "A Rh negatif",
+   "B Rh negatif",
+   "AB Rh negatif",
+   "0 Rh pozitif"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "İnsan vücudunun en geniş hareket açısına sahip eklemi hangisidir?",
+  "cevap": "omuz",
+  "sahte": [
+   "kalça",
+   "diz",
+   "dirsek",
+   "el bileği",
+   "ayak bileği"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Uzun banyoda parmak uçlarının buruşmasını aslında ne kontrol eder?",
+  "cevap": "sinir sistemi",
+  "sahte": [
+   "deriye emilen su",
+   "tuz kaybı",
+   "kan şekeri",
+   "kas yorgunluğu",
+   "sıcaklık farkı"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Göz merceğinden geçip retinaya düşen görüntü nasıldır?",
+  "cevap": "baş aşağı",
+  "sahte": [
+   "yana yatık",
+   "ayna görüntüsü gibi",
+   "renksiz",
+   "iki kat büyük",
+   "bulanık"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Bir insan ömrünün yaklaşık ne kadarını uyuyarak geçirir?",
+  "cevap": "üçte birini",
+  "sahte": [
+   "yarısını",
+   "dörtte birini",
+   "beşte birini",
+   "onda birini",
+   "üçte ikisini"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Kendimizi gıdıklayamamamızın sebebi olarak gösterilen, hareketlerimizi önceden tahmin eden beyin bölgesi hangisidir?",
+  "cevap": "beyincik",
+  "sahte": [
+   "hipotalamus",
+   "hipokampüs",
+   "amigdala",
+   "talamus",
+   "omurilik soğanı"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Adı Yunanca 'denizatı' anlamına gelen, hafızada kritik rol oynayan beyin bölgesi hangisidir?",
+  "cevap": "hipokampüs",
+  "sahte": [
+   "amigdala",
+   "talamus",
+   "korteks",
+   "beyincik",
+   "pons"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Duygulardan sorumlu 'amigdala' bölgesinin adı ne anlama gelir?",
+  "cevap": "badem",
+  "sahte": [
+   "ceviz",
+   "fındık",
+   "fasulye",
+   "üzüm tanesi",
+   "armut"
+  ],
+  "konu": "insan vücudu"
+ },
+ {
+  "soru": "Güneş Sistemi'ndeki en büyük volkan hangisidir?",
+  "cevap": "Olympus Mons",
+  "sahte": [
+   "Maxwell Montes",
+   "Tharsis Tholus",
+   "Elysium Mons",
+   "Mauna Loa",
+   "Arsia Mons"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Uzaya gönderilen ilk canlılar hangi hayvanlardı?",
+  "cevap": "meyve sinekleri",
+  "sahte": [
+   "köpekler",
+   "maymunlar",
+   "fareler",
+   "kediler",
+   "kurbağalar"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Dünya yörüngesine çıkan ilk köpeğin adı nedir?",
+  "cevap": "Layka",
+  "sahte": [
+   "Bobik",
+   "Şarik",
+   "Zvezda",
+   "Pirat",
+   "Mira"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Plüton hangi yıl gezegenlikten 'cüce gezegen'e indirildi?",
+  "cevap": "2006",
+  "sahte": [
+   "2001",
+   "2008",
+   "1999",
+   "2011",
+   "2004"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Güneş Sistemi'nin toplam kütlesinin yaklaşık yüzde kaçı Güneş'tedir?",
+  "cevap": "%99,8",
+  "sahte": [
+   "%75",
+   "%90",
+   "%50",
+   "%95",
+   "%85"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Yoğunluğu sudan düşük olduğu için dev bir küvete sığsa yüzebilecek gezegen hangisidir?",
+  "cevap": "Satürn",
+  "sahte": [
+   "Jüpiter",
+   "Uranüs",
+   "Neptün",
+   "Mars",
+   "Merkür"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Güneş Sistemi'nin en büyük uydusu hangisidir?",
+  "cevap": "Ganymede",
+  "sahte": [
+   "Titan",
+   "Callisto",
+   "Io",
+   "Europa",
+   "Triton"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Kalın bir atmosfere sahip tek uydu hangisidir?",
+  "cevap": "Titan",
+  "sahte": [
+   "Ganymede",
+   "Europa",
+   "Io",
+   "Triton",
+   "Callisto"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Hangi gezegen neredeyse yan yatmış hâlde, yuvarlanır gibi döner?",
+  "cevap": "Uranüs",
+  "sahte": [
+   "Neptün",
+   "Satürn",
+   "Mars",
+   "Jüpiter",
+   "Merkür"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Güneş'ten sonra bize en yakın yıldız hangisidir?",
+  "cevap": "Proxima Centauri",
+  "sahte": [
+   "Sirius",
+   "Barnard Yıldızı",
+   "Wolf 359",
+   "Vega",
+   "Betelgeuse"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Jüpiter'de yüzyıllardır süren dev fırtınanın adı nedir?",
+  "cevap": "Büyük Kırmızı Leke",
+  "sahte": [
+   "Büyük Karanlık Leke",
+   "Büyük Beyaz Girdap",
+   "Kızıl Göz",
+   "Büyük Mavi Halka",
+   "Altın Kasırga"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Satürn'ün kuzey kutbundaki dev bulut deseni hangi geometrik şekle sahiptir?",
+  "cevap": "altıgen",
+  "sahte": [
+   "üçgen",
+   "kare",
+   "beşgen",
+   "sekizgen",
+   "yıldız"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Uzayda ilk uzay yürüyüşünü yapan kişi kimdir?",
+  "cevap": "Aleksey Leonov",
+  "sahte": [
+   "Yuri Gagarin",
+   "Ed White",
+   "German Titov",
+   "Vladimir Komarov",
+   "Neil Armstrong"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Ay, Dünya'dan her yıl yaklaşık ne kadar uzaklaşır?",
+  "cevap": "yaklaşık 3,8 cm",
+  "sahte": [
+   "yaklaşık 1 mm",
+   "yaklaşık 1 metre",
+   "yaklaşık 38 cm",
+   "yaklaşık 12 cm",
+   "yaklaşık 8 mm"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Ay'dan yansıyan ışık Dünya'ya yaklaşık kaç saniyede ulaşır?",
+  "cevap": "yaklaşık 1,3 saniye",
+  "sahte": [
+   "yaklaşık 8 saniye",
+   "yaklaşık 0,1 saniye",
+   "yaklaşık 5 saniye",
+   "yaklaşık 13 saniye",
+   "yaklaşık 30 saniye"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Güneş Sistemi'nin en hızlı rüzgarları hangi gezegende eser?",
+  "cevap": "Neptün",
+  "sahte": [
+   "Jüpiter",
+   "Satürn",
+   "Uranüs",
+   "Venüs",
+   "Mars"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Uluslararası Uzay İstasyonu Dünya'nın etrafında bir turu yaklaşık ne kadar sürede tamamlar?",
+  "cevap": "yaklaşık 90 dakika",
+  "sahte": [
+   "yaklaşık 24 saat",
+   "yaklaşık 12 saat",
+   "yaklaşık 45 dakika",
+   "yaklaşık 6 saat",
+   "yaklaşık 3 saat"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Uzun süre uzayda kalan astronotların boyu yaklaşık ne kadar uzayabilir?",
+  "cevap": "yaklaşık 5 cm",
+  "sahte": [
+   "yaklaşık 5 mm",
+   "yaklaşık 20 cm",
+   "yaklaşık 1 mm",
+   "yaklaşık 15 cm",
+   "yaklaşık 30 cm"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Gökyüzünün mavi görünmesini sağlayan ışık saçılmasının adı nedir?",
+  "cevap": "Rayleigh saçılması",
+  "sahte": [
+   "Mie saçılması",
+   "Compton saçılması",
+   "Bragg saçılması",
+   "Thomson saçılması",
+   "Doppler saçılması"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Samanyolu'nun merkezindeki dev kara deliğin adı nedir?",
+  "cevap": "Sagittarius A*",
+  "sahte": [
+   "Cygnus X-1",
+   "M87*",
+   "Centaurus A",
+   "Orion B*",
+   "Lyra X-2"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Milyarlarca yıl sonra Samanyolu ile çarpışması beklenen komşu gökada hangisidir?",
+  "cevap": "Andromeda",
+  "sahte": [
+   "Üçgen Gökadası",
+   "Girdap Gökadası",
+   "Sombrero Gökadası",
+   "Fırıldak Gökadası",
+   "Puro Gökadası"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Neptün gezegeni ilk olarak nasıl bulundu?",
+  "cevap": "matematik hesabıyla",
+  "sahte": [
+   "çıplak gözle",
+   "radyo dalgalarıyla",
+   "bir uzay sondasıyla",
+   "bir tutulma sırasında",
+   "fotoğraf plakasında"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Güneş'in etki alanından çıkıp yıldızlararası uzaya ulaşan ilk insan yapımı cisim hangisidir?",
+  "cevap": "Voyager 1",
+  "sahte": [
+   "Pioneer 10",
+   "Voyager 2",
+   "New Horizons",
+   "Pioneer 11",
+   "Galileo"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Güneş Sistemi'nde günü en kısa olan gezegen hangisidir?",
+  "cevap": "Jüpiter",
+  "sahte": [
+   "Satürn",
+   "Mars",
+   "Neptün",
+   "Uranüs",
+   "Merkür"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Bilim insanları Mars'taki bir güne ne ad verir?",
+  "cevap": "sol",
+  "sahte": [
+   "mar",
+   "ares",
+   "dia",
+   "rubi",
+   "kızıl"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Ortalama uzaklık hesaplandığında Dünya'ya en yakın gezegen hangisidir?",
+  "cevap": "Merkür",
+  "sahte": [
+   "Venüs",
+   "Mars",
+   "Jüpiter",
+   "Satürn",
+   "Uranüs"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Bir kuyruklu yıldızın kuyruğu her zaman hangi yöne bakar?",
+  "cevap": "Güneş'in tersine",
+  "sahte": [
+   "hareketin tersine",
+   "Güneş'e doğru",
+   "Dünya'ya doğru",
+   "galaksi merkezine",
+   "hareket yönüne"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Galileo 1610'da Jüpiter'in kaç uydusunu keşfetti?",
+  "cevap": "4",
+  "sahte": [
+   "2",
+   "3",
+   "5",
+   "7",
+   "12"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Mars'ta gün batımı ne renk görünür?",
+  "cevap": "mavi",
+  "sahte": [
+   "kırmızı",
+   "turuncu",
+   "mor",
+   "yeşil",
+   "sarı"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Uzaya giden ilk Türk astronot kimdir?",
+  "cevap": "Alper Gezeravcı",
+  "sahte": [
+   "Tuva Atasever",
+   "Kerem Yalçınkaya",
+   "Barış Özgür",
+   "Emre Tunalı",
+   "Serkan Doğaner"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Ay'ın oluşumuna yol açtığı düşünülen, Dünya'ya çarpan varsayımsal gezegenin adı nedir?",
+  "cevap": "Theia",
+  "sahte": [
+   "Gaia",
+   "Selene",
+   "Nyx",
+   "Rhea",
+   "Hera"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Tam Güneş tutulmasında Güneş'in etrafında görünen ışıltılı dış katmanın adı nedir?",
+  "cevap": "korona",
+  "sahte": [
+   "fotosfer",
+   "heliosfer",
+   "manyetosfer",
+   "iyonosfer",
+   "stratosfer"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Uzayın başladığı kabul edilen 100 km yükseklikteki sınıra ne ad verilir?",
+  "cevap": "Kármán hattı",
+  "sahte": [
+   "Hubble hattı",
+   "Gagarin hattı",
+   "Roche sınırı",
+   "Van Allen hattı",
+   "Kepler hattı"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Halk arasında 'Çoban Yıldızı' denen parlak gök cismi aslında nedir?",
+  "cevap": "Venüs",
+  "sahte": [
+   "Sirius",
+   "Kutup Yıldızı",
+   "Mars",
+   "Jüpiter",
+   "Vega"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Bir kara delikte ışığın bile geri dönemediği sınıra ne ad verilir?",
+  "cevap": "olay ufku",
+  "sahte": [
+   "Roche sınırı",
+   "foton küresi",
+   "ergosfer",
+   "tekillik",
+   "Oort bulutu"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Kara deliğe düşen bir cismin aşırı uzayıp incelmesine bilim insanları ne ad verir?",
+  "cevap": "spagettileşme",
+  "sahte": [
+   "makarnalaşma",
+   "iplikleşme",
+   "şeritlenme",
+   "lastikleşme",
+   "erişteleşme"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "2019'da fotoğrafı çekilen ilk kara delik hangi gökadadadır?",
+  "cevap": "M87",
+  "sahte": [
+   "Samanyolu",
+   "Andromeda",
+   "Sombrero",
+   "Girdap",
+   "Centaurus A"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Güneş, Samanyolu'nun merkezi etrafında bir turu yaklaşık ne kadar sürede tamamlar?",
+  "cevap": "yaklaşık 230 milyon yıl",
+  "sahte": [
+   "yaklaşık 1 milyon yıl",
+   "yaklaşık 10 milyon yıl",
+   "yaklaşık 2 milyar yıl",
+   "yaklaşık 50 milyon yıl",
+   "yaklaşık 10 milyar yıl"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Dünya Güneş'e yılın hangi döneminde en yakındır?",
+  "cevap": "Ocak başında",
+  "sahte": [
+   "Haziran sonunda",
+   "Temmuz başında",
+   "Mart ortasında",
+   "Eylül sonunda",
+   "Ağustos ortasında"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Bir 'ışık yılı' neyin ölçüsüdür?",
+  "cevap": "uzaklık",
+  "sahte": [
+   "zaman",
+   "hız",
+   "parlaklık",
+   "enerji",
+   "kütle"
+  ],
+  "konu": "uzay"
+ },
+ {
+  "soru": "Su en yoğun hâline kaç derecede ulaşır?",
+  "cevap": "4 °C",
+  "sahte": [
+   "0 °C",
+   "10 °C",
+   "-4 °C",
+   "100 °C",
+   "20 °C"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Bir yıldırımın sıcaklığı Güneş'in yüzey sıcaklığının yaklaşık kaç katıdır?",
+  "cevap": "yaklaşık 5 katı",
+  "sahte": [
+   "yaklaşık yarısı",
+   "yaklaşık 2 katı",
+   "yaklaşık 50 katı",
+   "yaklaşık 100 katı",
+   "yaklaşık 20 katı"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Bir astronotun Ay'da çekiçle tüyü aynı anda bırakıp aynı anda düştüklerini gösterdiği görev hangisidir?",
+  "cevap": "Apollo 15",
+  "sahte": [
+   "Apollo 11",
+   "Apollo 12",
+   "Apollo 14",
+   "Apollo 16",
+   "Apollo 17"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Oda sıcaklığında sıvı hâlde bulunan metal hangisidir?",
+  "cevap": "cıva",
+  "sahte": [
+   "kurşun",
+   "kalay",
+   "alüminyum",
+   "çinko",
+   "sodyum"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Avucunuzda tutunca eriyebilen metal hangisidir?",
+  "cevap": "galyum",
+  "sahte": [
+   "kalay",
+   "kurşun",
+   "magnezyum",
+   "lityum",
+   "bizmut"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Dünya'nın manyetik alanını asıl ne üretir?",
+  "cevap": "sıvı dış çekirdek",
+  "sahte": [
+   "katı iç çekirdek",
+   "manto",
+   "okyanus akıntıları",
+   "Ay'ın çekimi",
+   "kabuktaki mıknatıs taşları"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Einstein Nobel Fizik Ödülü'nü hangi çalışmasıyla aldı?",
+  "cevap": "fotoelektrik etki",
+  "sahte": [
+   "görelilik kuramı",
+   "E=mc² formülü",
+   "kütleçekim dalgaları",
+   "kuantum dolanıklık",
+   "atom bombası"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Albert Einstein'a 1952'de hangi ülkenin cumhurbaşkanlığı teklif edildi?",
+  "cevap": "İsrail",
+  "sahte": [
+   "ABD",
+   "Almanya",
+   "İsviçre",
+   "Avusturya",
+   "Polonya"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Marie Curie'nin keşfedip memleketinin adını verdiği element hangisidir?",
+  "cevap": "polonyum",
+  "sahte": [
+   "germanyum",
+   "fransiyum",
+   "galyum",
+   "amerikyum",
+   "rutenyum"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Fizikte 'Tanrı parçacığı' lakabıyla bilinen parçacık hangisidir?",
+  "cevap": "Higgs bozonu",
+  "sahte": [
+   "kuark",
+   "nötrino",
+   "graviton",
+   "foton",
+   "gluon"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Isaac Newton hayatının son 30 yılında hangi kurumda üst düzey yönetici olarak çalıştı?",
+  "cevap": "Kraliyet Darphanesi",
+  "sahte": [
+   "Kraliyet Donanması",
+   "İngiltere Bankası",
+   "Kraliyet Postanesi",
+   "Greenwich Gözlemevi",
+   "Oxford Kütüphanesi"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Yaklaşan ambulansın siren sesinin uzaklaşınca kalınlaşmasına ne ad verilir?",
+  "cevap": "Doppler etkisi",
+  "sahte": [
+   "Coriolis etkisi",
+   "Bernoulli etkisi",
+   "Compton etkisi",
+   "Faraday etkisi",
+   "Zeeman etkisi"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Kuzey yarımkürede kasırgaların saat yönünün tersine dönmesine yol açan etki hangisidir?",
+  "cevap": "Coriolis etkisi",
+  "sahte": [
+   "Doppler etkisi",
+   "Bernoulli etkisi",
+   "Tyndall etkisi",
+   "Kelebek etkisi",
+   "Magnus etkisi"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "2019'a kadar kilogramın tanımı neye dayanıyordu?",
+  "cevap": "bir metal silindire",
+  "sahte": [
+   "bir demir küpe",
+   "bir altın çubuğa",
+   "bir taş kalıba",
+   "bir bakır küreye",
+   "bir gümüş levhaya"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Bir mıknatısın ısıtılınca manyetizmasını kaybettiği sıcaklığa ne ad verilir?",
+  "cevap": "Curie sıcaklığı",
+  "sahte": [
+   "Kelvin noktası",
+   "Faraday sıcaklığı",
+   "Tesla noktası",
+   "Ohm sıcaklığı",
+   "Joule eşiği"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "'Kuru buz' aslında nedir?",
+  "cevap": "katı karbondioksit",
+  "sahte": [
+   "donmuş azot",
+   "katı oksijen",
+   "donmuş helyum",
+   "katı amonyak",
+   "donmuş metan"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Helyum elementi ilk olarak nerede tespit edildi?",
+  "cevap": "Güneş'te",
+  "sahte": [
+   "Ay'da",
+   "volkan dumanında",
+   "deniz suyunda",
+   "Mars'ta",
+   "Antarktika buzunda"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Bir atomun hacminin neredeyse tamamı nedir?",
+  "cevap": "boşluk",
+  "sahte": [
+   "çekirdek",
+   "elektronlar",
+   "protonlar",
+   "nötronlar",
+   "kuarklar"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Radyoaktiviteyi 1896'da keşfeden bilim insanı kimdir?",
+  "cevap": "Henri Becquerel",
+  "sahte": [
+   "Wilhelm Röntgen",
+   "Ernest Rutherford",
+   "Niels Bohr",
+   "Max Planck",
+   "Enrico Fermi"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Tarihin ilk tıbbi röntgen fotoğraflarından biri kimin eline aittir?",
+  "cevap": "Röntgen'in eşinin",
+  "sahte": [
+   "Röntgen'in kendisinin",
+   "asistanının",
+   "kızının",
+   "bir askerin",
+   "kraliçenin"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Kuyruklu yıldızlar çoğunlukla nelerden oluşur?",
+  "cevap": "buz ve toz",
+  "sahte": [
+   "demir ve nikel",
+   "kaya ve lav",
+   "gaz ve plazma",
+   "metal ve cam",
+   "karbon ve kükürt"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Rivayete göre Arşimet kaldırma kuvvetini ne yaparken fark etti?",
+  "cevap": "banyo yaparken",
+  "sahte": [
+   "yemek yerken",
+   "uyurken",
+   "ağaç altında otururken",
+   "gemi yaparken",
+   "denizde balık tutarken"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Su Fahrenheit ölçeğinde kaç derecede kaynar?",
+  "cevap": "212",
+  "sahte": [
+   "100",
+   "180",
+   "200",
+   "232",
+   "300"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Santigrat ve Fahrenheit ölçeklerinin aynı değeri gösterdiği sıcaklık kaçtır?",
+  "cevap": "-40",
+  "sahte": [
+   "0",
+   "-32",
+   "32",
+   "-100",
+   "40"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Gökkuşağı görebilmek için Güneş nerede olmalıdır?",
+  "cevap": "arkanızda",
+  "sahte": [
+   "önünüzde",
+   "tam tepenizde",
+   "ufukta karşınızda",
+   "bulutların arkasında",
+   "sol tarafınızda"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Şimşekle gök gürültüsü arasında 3 saniye varsa yıldırım yaklaşık ne kadar uzağa düşmüştür?",
+  "cevap": "yaklaşık 1 km",
+  "sahte": [
+   "yaklaşık 100 m",
+   "yaklaşık 3 km",
+   "yaklaşık 10 km",
+   "yaklaşık 30 km",
+   "yaklaşık 300 km"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Bazı koşullarda sıcak suyun soğuk sudan daha hızlı donmasına ne ad verilir?",
+  "cevap": "Mpemba etkisi",
+  "sahte": [
+   "Leidenfrost etkisi",
+   "Doppler etkisi",
+   "Tyndall etkisi",
+   "Coriolis etkisi",
+   "Joule etkisi"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Kızgın tavaya düşen su damlalarının buhar yastığı üzerinde dans etmesine ne ad verilir?",
+  "cevap": "Leidenfrost etkisi",
+  "sahte": [
+   "Mpemba etkisi",
+   "Doppler etkisi",
+   "Peltier etkisi",
+   "Venturi etkisi",
+   "Magnus etkisi"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Kuma yıldırım düşünce oluşan doğal cam tüplere ne ad verilir?",
+  "cevap": "fulgurit",
+  "sahte": [
+   "obsidyen",
+   "tektit",
+   "opal",
+   "kuvars",
+   "kehribar"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Mohs sertlik ölçeğinde en yumuşak mineral olarak 1 numarada hangisi bulunur?",
+  "cevap": "talk",
+  "sahte": [
+   "alçıtaşı",
+   "kalsit",
+   "kuvars",
+   "kaya tuzu",
+   "mika"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Dünya'nın iç çekirdeği yaklaşık hangi gök cisminin yüzeyi kadar sıcaktır?",
+  "cevap": "Güneş",
+  "sahte": [
+   "Venüs",
+   "Merkür",
+   "Mars",
+   "Ay",
+   "Jüpiter"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Dönen bir buz patencisi kollarını kapatınca hızlanır; bu hangi korunum yasasıyla açıklanır?",
+  "cevap": "açısal momentum",
+  "sahte": [
+   "kütle korunumu",
+   "yük korunumu",
+   "ısı korunumu",
+   "hacim korunumu",
+   "basınç korunumu"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Genç ve sağlıklı bir insan kulağının duyabildiği en yüksek frekans yaklaşık kaçtır?",
+  "cevap": "yaklaşık 20.000 Hz",
+  "sahte": [
+   "yaklaşık 2.000 Hz",
+   "yaklaşık 200.000 Hz",
+   "yaklaşık 5.000 Hz",
+   "yaklaşık 100.000 Hz",
+   "yaklaşık 50.000 Hz"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "'Elektrik' kelimesi Yunanca hangi maddenin adından gelir?",
+  "cevap": "kehribar",
+  "sahte": [
+   "mıknatıs taşı",
+   "kuvars",
+   "obsidyen",
+   "yeşim",
+   "mermer"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "'Manyetizma' kelimesi adını mıknatıs taşlarının bulunduğu hangi antik bölgeden alır?",
+  "cevap": "Magnesia",
+  "sahte": [
+   "Makedonya",
+   "Mezopotamya",
+   "Messina",
+   "Milet",
+   "Mısır"
+  ],
+  "konu": "fizik"
+ },
+ {
+  "soru": "Kurşunun sembolü 'Pb' hangi Latince kelimeden gelir?",
+  "cevap": "plumbum",
+  "sahte": [
+   "pondus",
+   "pulvis",
+   "pigmentum",
+   "petra",
+   "pondera"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Soluduğumuz havada en çok bulunan gaz hangisidir?",
+  "cevap": "azot",
+  "sahte": [
+   "oksijen",
+   "argon",
+   "karbondioksit",
+   "hidrojen",
+   "su buharı"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Atmosferde azot ve oksijenden sonra en çok bulunan gaz hangisidir?",
+  "cevap": "argon",
+  "sahte": [
+   "karbondioksit",
+   "neon",
+   "helyum",
+   "hidrojen",
+   "metan"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Yerkabuğunda en bol bulunan metal hangisidir?",
+  "cevap": "alüminyum",
+  "sahte": [
+   "demir",
+   "kalsiyum",
+   "bakır",
+   "magnezyum",
+   "sodyum"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Tabelalarda saf neon gazı hangi renkte ışık verir?",
+  "cevap": "kırmızı-turuncu",
+  "sahte": [
+   "mavi",
+   "yeşil",
+   "mor",
+   "beyaz",
+   "sarı"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Çürük yumurta kokusunu veren gaz hangisidir?",
+  "cevap": "hidrojen sülfür",
+  "sahte": [
+   "amonyak",
+   "metan",
+   "karbon monoksit",
+   "klor",
+   "ozon"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Kokusuz doğal gaza sızıntı fark edilsin diye eklenen koku maddesi hangi elementi içerir?",
+  "cevap": "kükürt",
+  "sahte": [
+   "klor",
+   "azot",
+   "fosfor",
+   "brom",
+   "flor"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Özgürlük Heykeli yeşil rengini, yapıldığı hangi metalin oksitlenmesine borçludur?",
+  "cevap": "bakır",
+  "sahte": [
+   "demir",
+   "alüminyum",
+   "çinko",
+   "kurşun",
+   "nikel"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Kurşun kalemin ucu aslında neden yapılır?",
+  "cevap": "grafit",
+  "sahte": [
+   "kurşun",
+   "kalay",
+   "bizmut",
+   "manganez",
+   "çinko"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Doğada bulunan en yoğun element hangisidir?",
+  "cevap": "osmiyum",
+  "sahte": [
+   "platin",
+   "altın",
+   "kurşun",
+   "uranyum",
+   "tungsten"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Havayla temas edince kendiliğinden tutuşabildiği için su altında saklanan element hangisidir?",
+  "cevap": "beyaz fosfor",
+  "sahte": [
+   "sodyum",
+   "magnezyum",
+   "potasyum",
+   "lityum",
+   "kükürt"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "'Gülme gazı' olarak bilinen gazın kimyasal adı nedir?",
+  "cevap": "diazot monoksit",
+  "sahte": [
+   "azot dioksit",
+   "karbon monoksit",
+   "amonyak",
+   "ozon",
+   "metan"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Bir elmas yeterli sıcaklıkta yakılırsa neye dönüşür?",
+  "cevap": "karbondioksite",
+  "sahte": [
+   "küle",
+   "kuvarsa",
+   "cama",
+   "kükürt dioksite",
+   "su buharına"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Su molekülündeki hidrojen atomları arasındaki açı yaklaşık kaç derecedir?",
+  "cevap": "104,5",
+  "sahte": [
+   "90",
+   "120",
+   "180",
+   "60",
+   "135"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Adını Yunanca 'güneş' kelimesinden alan element hangisidir?",
+  "cevap": "helyum",
+  "sahte": [
+   "selenyum",
+   "tellür",
+   "uranyum",
+   "neptünyum",
+   "plütonyum"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Adını Ay'dan alan element hangisidir?",
+  "cevap": "selenyum",
+  "sahte": [
+   "helyum",
+   "tellür",
+   "seryum",
+   "paladyum",
+   "titanyum"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Adı Yunanca 'sarımsı yeşil' anlamına gelen element hangisidir?",
+  "cevap": "klor",
+  "sahte": [
+   "krom",
+   "iyot",
+   "brom",
+   "rodyum",
+   "iridyum"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Adı Yunanca 'pis koku' anlamına gelen element hangisidir?",
+  "cevap": "brom",
+  "sahte": [
+   "kükürt",
+   "klor",
+   "fosfor",
+   "arsenik",
+   "iyot"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "'Fosfor' adı Yunancada ne anlama gelir?",
+  "cevap": "ışık taşıyan",
+  "sahte": [
+   "ateş yiyen",
+   "taş kıran",
+   "kemik özü",
+   "yeşil toz",
+   "karanlık parıltı"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Paslanmaz çeliğe paslanmama özelliğini veren ana element hangisidir?",
+  "cevap": "krom",
+  "sahte": [
+   "çinko",
+   "kalay",
+   "titanyum",
+   "bakır",
+   "kobalt"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Acı bibere acılığını veren madde hangisidir?",
+  "cevap": "kapsaisin",
+  "sahte": [
+   "kafein",
+   "piperin",
+   "mentol",
+   "tanin",
+   "allisin"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Muzun çok hafif radyoaktif olmasının sebebi hangi elementtir?",
+  "cevap": "potasyum",
+  "sahte": [
+   "kalsiyum",
+   "magnezyum",
+   "demir",
+   "uranyum",
+   "radyum"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Dört farklı elemente adını veren İsveç köyü hangisidir?",
+  "cevap": "Ytterby",
+  "sahte": [
+   "Uppsala",
+   "Kiruna",
+   "Falun",
+   "Malmö",
+   "Visby"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Saf altın kaç ayardır?",
+  "cevap": "24",
+  "sahte": [
+   "18",
+   "22",
+   "14",
+   "30",
+   "20"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Gümüş eşyaların kararmasına asıl hangi element neden olur?",
+  "cevap": "kükürt",
+  "sahte": [
+   "oksijen",
+   "azot",
+   "klor",
+   "karbon",
+   "hidrojen"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Teflonu tesadüfen keşfeden kimyacı aslında ne geliştirmeye çalışıyordu?",
+  "cevap": "soğutucu gaz",
+  "sahte": [
+   "yapıştırıcı",
+   "boya",
+   "patlayıcı",
+   "kauçuk",
+   "ilaç"
+  ],
+  "konu": "kimya"
+ },
+ {
+  "soru": "Havai fişeklerde yeşil rengi veren element hangisidir?",
+  "cevap": "baryum",
+  "sahte": [
+   "stronsiyum",
+   "sodyum",
+   "lityum",
+   "potasyum",
+   "kalsiyum"
+  ],
+  "konu": "kimya"
+ }
+]
