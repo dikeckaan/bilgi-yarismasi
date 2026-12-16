@@ -352,16 +352,25 @@ class RoomManager:
                 for p in room.players.values():
                     if p.voted is not None and p.voted >= 0:
                         voters.setdefault(p.voted, []).append(
-                            {"nickname": p.nickname, "avatar": p.avatar})
+                            {"nickname": p.nickname, "avatar": p.avatar, "uid": p.uid})
+                def owner_objs(oid):
+                    out = []
+                    for u in owners.get(oid, []):
+                        pp = room.players.get(u)
+                        out.append({"nickname": nick(u), "uid": u,
+                                    "avatar": pp.avatar if pp else "❓"})
+                    return out
                 opts_out = [{
                     "id": o["id"], "text": o["text"], "is_real": o["id"] == real_oid,
-                    "owners": [nick(u) for u in owners.get(o["id"], [])],
+                    "owners": owner_objs(o["id"]),
                     "voters": voters.get(o["id"], []),
                 } for o in options]
                 await self.broadcast(room, {
                     "type": "z_result", "index": i, "real": q["answer"],
                     "real_oid": real_oid, "options": opts_out,
-                    "matched": [nick(u) for u in matched],
+                    "matched": [{"nickname": nick(u), "uid": u,
+                                 "avatar": room.players[u].avatar if u in room.players else "❓"}
+                                for u in matched],
                     "gained": {str(k): v for k, v in gained.items()},
                     "standings": self.standings(room)})
                 room.prev_ranks = {s["uid"]: s["rank"] for s in self.standings(room)}

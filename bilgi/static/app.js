@@ -480,30 +480,73 @@ function paintZartaVote(m){
   if(m.resume) toast('Oylama sürüyor 👋',1600);
 }
 function paintZartaResult(m){
-  stopTimer(); const r=$('#room'); const zq=S.room.zq||'';
-  const gained=(m.gained&&m.gained[String(S.meUid)])||0;
+  stopTimer(); const r=$('#room'); const zq=S.room.zq||''; const me=String(S.meUid);
+  const gained=(m.gained&&m.gained[me])||0;
+  const realOpt=m.options.find(o=>o.is_real)||{voters:[],owners:[]};
+  const fakes=m.options.filter(o=>!o.is_real);
+  const faces=(arr)=>arr.map(v=>`<span class="z-face" title="${esc(v.nickname)}"><span class="z-av">${v.avatar}</span><em>${esc(v.nickname)}</em></span>`).join('');
+
+  // --- kişisel hüküm ---
+  const iFound=realOpt.voters.some(v=>String(v.uid)===me);
+  let fooledBy=null; fakes.forEach(o=>{ if(o.voters.some(v=>String(v.uid)===me)) fooledBy=o; });
+  const iMatched=(m.matched||[]).some(v=>String(v.uid)===me);
+  let myFooled=0; m.options.forEach(o=>{ if((o.owners||[]).some(w=>String(w.uid)===me)) myFooled+=o.voters.length; });
+  let vClass='miss', vIc='🫤', vMain='Ne buldun ne kandırdın', vSub='';
+  if(iMatched){ vClass='win'; vIc='🏅'; vMain='Gerçeği tıpatıp bildin!'; }
+  else if(iFound){ vClass='win'; vIc='🎯'; vMain='Doğruyu buldun!'; }
+  else if(fooledBy){ vClass='fooled'; vIc='😵'; vMain='ZARTALANDIN!';
+    vSub=`${esc((fooledBy.owners||[]).map(w=>w.nickname).join(', ')||'biri')} seni kandırdı → “${esc(fooledBy.text)}”`; }
+  if(myFooled>0){ vSub+=`${vSub?'<br>':''}🤡 ${myFooled} kişiyi zartaladın!`; if(vClass==='miss'){vClass='bluff';vIc='🤡';vMain='Blöfün tuttu!';} }
+  const verdict=`<div class="z-verdict ${vClass}">
+    <div class="z-v-ic">${vIc}</div>
+    <div class="z-v-txt"><div class="z-v-main">${vMain}</div>${vSub?`<div class="z-v-sub">${vSub}</div>`:''}</div>
+    <div class="z-v-pts ${gained>0?'':'z0'}">${gained>0?'+':''}${gained.toLocaleString('tr-TR')}</div></div>`;
+
+  // --- blöf şampiyonu ---
+  const tally={}; fakes.forEach(o=>{ const c=o.voters.length; if(!c)return;
+    (o.owners||[]).forEach(w=>{ tally[w.uid]=tally[w.uid]||{nick:w.nickname,av:w.avatar,c:0}; tally[w.uid].c+=c; }); });
+  const champs=Object.values(tally).sort((a,b)=>b.c-a.c);
+  const champ=champs.length?`<div class="z-champ"><span class="z-champ-ic">🏆</span>
+    <span class="z-face"><span class="z-av">${champs[0].av}</span><em>${esc(champs[0].nick)}</em></span>
+    <span>turun blöf ustası — <b>${champs[0].c} kişiyi</b> zartaladı</span></div>`:'';
+
+  // --- zartalananlar ---
+  const fl=[]; fakes.forEach(o=>o.voters.forEach(v=>{
+    const who=(o.owners||[]).map(w=>w.nickname).join(', ')||'?';
+    fl.push(`<div class="z-foolline"><span class="z-face sm"><span class="z-av">${v.avatar}</span><em>${esc(v.nickname)}</em></span>
+      <span class="z-arrow">kandı →</span><b>${esc(who)}</b><span class="z-qt">“${esc(o.text)}”</span></div>`);
+  }));
+
+  // --- seçenek dökümü (katlanır) ---
   const rows=m.options.map(o=>{
-    const voters=o.voters.map(v=>`<span title="${esc(v.nickname)}">${v.avatar}</span>`).join(' ');
-    const writers=o.owners.length?`<div class="z-writer">✍️ ${o.owners.map(esc).join(', ')}</div>`:(o.is_real?'<div class="z-writer">✔️ gerçek cevap</div>':'');
+    const foolBadge=o.is_real?'':`<span class="z-fooln" title="kaç kişiyi kandırdı">${o.voters.length} 😵</span>`;
+    const by=o.is_real?'<span class="z-by ok">gerçek cevap</span>'
+      :((o.owners||[]).length?`<span class="z-by">✍️ ${o.owners.map(w=>esc(w.nickname)).join(', ')}</span>`:'<span class="z-by muted">(yazan yok)</span>');
     return `<div class="z-opt ${o.is_real?'real':''}">
-      <div class="z-opt-h"><span class="z-opt-txt">${esc(o.text)}</span>${o.is_real?'<span class="z-real-badge">GERÇEK</span>':''}</div>
-      ${writers}
-      <div class="z-voters">${voters||'<span class="muted small">kimse oy vermedi</span>'}</div></div>`;
+      <div class="z-opt-h"><span class="z-opt-txt">${esc(o.text)}</span>${o.is_real?'<span class="z-real-badge">GERÇEK</span>':foolBadge}</div>
+      <div class="z-opt-b">${by}<span class="z-mini">${o.voters.map(v=>v.avatar).join('')||'—'}</span></div></div>`;
   }).join('');
-  const matched=m.matched&&m.matched.length?`<div class="z-matched">🎯 Gerçeği tam bilenler: <b>${m.matched.map(esc).join(', ')}</b></div>`:'';
+
   r.innerHTML=`${zRingTop('Tur',m.index,m.total,0)}
     <div class="card q-card">
       <div class="q-text">${esc(zq)}</div>
       <div class="z-reveal">Doğru cevap: <b>${esc(m.real)}</b></div>
-      ${matched}
-      <div class="z-opts">${rows}</div>
-      ${gained>0?`<div class="gain-chip" style="margin-top:14px">+${gained.toLocaleString('tr-TR')} puan</div>`:`<div class="gain-chip zero" style="margin-top:14px">+0</div>`}
+      ${verdict}
+      ${champ}
+      <div class="z-grid">
+        <div class="z-section"><h4>🎯 Doğruyu bulanlar</h4>
+          ${realOpt.voters.length?`<div class="z-faces">${faces(realOpt.voters)}</div>`:'<div class="z-empty">Kimse bilemedi 😱</div>'}</div>
+        <div class="z-section"><h4>😵 Zartalananlar</h4>
+          ${fl.length?fl.join(''):'<div class="z-empty">Kimse kanmadı, kadro uyanık 😎</div>'}</div>
+      </div>
+      ${m.matched&&m.matched.length?`<div class="z-section"><h4>✍️ Gerçeği yazanlar</h4><div class="z-faces">${faces(m.matched)}</div></div>`:''}
+      <details class="z-details"><summary>Tüm cevaplar ve oylar</summary><div class="z-opts">${rows}</div></details>
     </div>`;
   const sb=el('div','card lb-live'); sb.style.marginTop='12px';
   sb.innerHTML='<div class="sec-h" style="margin-top:0"><h3>🏁 Sıralama</h3></div>';
   m.standings.slice(0,8).forEach(s=>sb.appendChild(lbRow({rank:s.rank,avatar:s.avatar,nickname:s.nickname,points:s.score,delta:s.delta,me:s.uid===S.meUid})));
   r.appendChild(sb);
-  if(gained>0) burst();
+  if(iFound||iMatched||myFooled>0) burst();
 }
 function paintLobby(m){
   const r=$('#room'); const amHost=(m.host===S.meUid);
