@@ -1,0 +1,293 @@
+"""FastAPI uygulaması: kimlik, oyun, havuz, canlı oda, statik arayüz."""
+from __future__ import annotations
+import json
+import logging
+from typing import Optional
+
+from fastapi import FastAPI, Request, WebSocket, WebSocketDisconnect, Depends, HTTPException
+from fastapi.responses import JSONResponse, FileResponse
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel
+
+from . import config, db, evren, auth, pool, game
+from .rooms import manager
+
+logging.basicConfig(level=logging.INFO,
+                    format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+log = logging.getLogger("bilgi")
+
+app = FastAPI(title="EVREN Bilgi Yarışması")
+
+
+# ----------------- yaşam döngüsü -----------------
+@app.on_event("startup")
+async def _startup():
+    await db.init()
+    ok = await evren.health()
+    log.info("EVREN router erişilebilir: %s (%s)", ok, config.EVREN_BASE_URL)
+    await pool.start_worker()
+    import asyncio
+    asyncio.create_task(pool.seed_initial())
+
+
+@app.on_event("shutdown")
+async def _shutdown():
+    await evren.close()
+
+
+# ----------------- kimlik yardımcıları -----------------
+def _token_from(request: Request) -> Optional[str]:
+    auth_h = request.headers.get("Authorization", "")
+    if auth_h.startswith("Bearer "):
+        return auth_h[7:]
+    return request.cookies.get("bilgi_token")
+
+
+async def current_user(request: Request) -> dict:
+    tok = _token_from(request)
+    payload = auth.verify_token(tok) if tok else None
+    if not payload:
+        raise HTTPException(status_code=401, detail="Giriş gerekli")
+    return payload
+
+
+# ----------------- modeller -----------------
+class EmailIn(BaseModel):
+    email: str
+
+
+class VerifyIn(BaseModel):
+    email: str
+    code: str
+
+
+class StartIn(BaseModel):
+    mode: str = "solo"
+    category: Optional[str] = None
+    difficulty: Optional[str] = None
+    count: Optional[int] = None
+
+
+class AnswerIn(BaseModel):
+    game_id: str
+    question_id: int
+    choice: int
+
+
+class ProfileIn(BaseModel):
+    nickname: Optional[str] = None
+    avatar: Optional[str] = None
+
+
+class FlagIn(BaseModel):
+    question_id: int
+
+
+class RoomIn(BaseModel):
+    category: Optional[str] = None
+    difficulty: Optional[str] = None
+    count: Optional[int] = None
+
+
+# ----------------- kimlik uçları -----------------
+@app.post("/api/auth/request")
+async def auth_request(body: EmailIn):
+    return JSONResponse(await auth.request_otp(body.email))
+
+
+@app.post("/api/auth/verify")
+async def auth_verify(body: VerifyIn):
+    res = await auth.verify_otp(body.email, body.code)
+    if not res.get("ok"):
+        return JSONResponse(res, status_code=400)
+    resp = JSONResponse(res)
+    resp.set_cookie("bilgi_token", res["token"], max_age=config.SESSION_TTL,
+                    httponly=True, samesite="lax", secure=config.PUBLIC_URL.startswith("https"))
+    return resp
+
+
+@app.post("/api/auth/logout")
+async def auth_logout():
+    resp = JSONResponse({"ok": True})
+    resp.delete_cookie("bilgi_token")
+    return resp
+
+
+@app.get("/api/me")
+async def me(user: dict = Depends(current_user)):
+    return await game.profile(user["uid"])
+
+
+@app.post("/api/me")
+async def me_update(body: ProfileIn, user: dict = Depends(current_user)):
+    if body.nickname:
+        nn = body.nickname.strip()[:24]
+        if nn:
+            await db.execute("UPDATE users SET nickname=? WHERE id=?", (nn, user["uid"]))
+    if body.avatar:
+        await db.execute("UPDATE users SET avatar=? WHERE id=?", (body.avatar.strip()[:4], user["uid"]))
+    return await game.profile(user["uid"])
+
+
+# ----------------- meta -----------------
+@app.get("/api/categories")
+async def categories():
+    cnt = await pool.counts()
+    out = []
+    for c in config.CATEGORIES:
+        total = sum(cnt.get(c["key"], {}).values())
+        out.append({**c, "available": total})
+    return {"categories": out, "difficulties": config.DIFFICULTIES}
+
+
+@app.get("/api/pool/stats")
+async def pool_stats():
+    cnt = await pool.counts()
+    total = sum(sum(d.values()) for d in cnt.values())
+    return {"total": total, "by_bucket": cnt}
+
+
+# ----------------- solo oyun -----------------
+@app.post("/api/quiz/start")
+async def quiz_start(body: StartIn, user: dict = Depends(current_user)):
+    res = await game.start_game(user["uid"], body.mode, body.category,
+                                body.difficulty, body.count)
+    if not res.get("ok"):
+        return JSONResponse(res, status_code=409)
+    return res
+
+
+@app.post("/api/quiz/answer")
+async def quiz_answer(body: AnswerIn, user: dict = Depends(current_user)):
+    res = await game.answer(user["uid"], body.game_id, body.question_id, body.choice)
+    if not res.get("ok"):
+        return JSONResponse(res, status_code=400)
+    return res
+
+
+@app.post("/api/quiz/flag")
+async def quiz_flag(body: FlagIn, user: dict = Depends(current_user)):
+    await db.execute("UPDATE questions SET flags=flags+1 WHERE id=?", (body.question_id,))
+    await db.execute(
+        "UPDATE questions SET status='quarantined' WHERE id=? AND flags>=?",
+        (body.question_id, config.FLAG_QUARANTINE),
+    )
+    pool.wake()
+    return {"ok": True}
+
+
+# ----------------- günün sorusu -----------------
+@app.post("/api/daily/start")
+async def daily_start(user: dict = Depends(current_user)):
+    done = await db.query_one(
+        "SELECT 1 FROM daily_results WHERE day=date('now') AND user_id=?", (user["uid"],))
+    if done:
+        return JSONResponse({"ok": False, "error": "Bugünkü soruları zaten çözdün."}, status_code=409)
+    ids = await game.daily_set()
+    if not ids:
+        return JSONResponse({"ok": False, "error": "Havuz hazırlanıyor, birazdan dene."}, status_code=409)
+    import secrets as _s, time as _t
+    gid = _s.token_urlsafe(9)
+    await db.execute(
+        "INSERT INTO games(id,user_id,mode,category,difficulty,question_ids,idx,issued_at,created_at,cur_diff) "
+        "VALUES(?,?,?,?,?,?,0,?,?,?)",
+        (gid, user["uid"], "gunluk", None, None, db.jdump(ids), _t.time(), _t.time(), "orta"),
+    )
+    q = await game._question_public(ids[0])
+    return {"ok": True, "game_id": gid, "total": len(ids), "index": 0, "question": q}
+
+
+@app.get("/api/daily/leaderboard")
+async def daily_lb():
+    rows = await db.query(
+        "SELECT u.nickname, u.avatar, r.score, r.correct FROM daily_results r "
+        "JOIN users u ON u.id=r.user_id WHERE r.day=date('now') ORDER BY r.score DESC LIMIT 20")
+    return {"results": [dict(r) for r in rows]}
+
+
+# ----------------- lider tablosu / profil -----------------
+@app.get("/api/leaderboard")
+async def lb(scope: str = "all"):
+    return {"leaderboard": await game.leaderboard(scope)}
+
+
+@app.get("/api/profile/{uid}")
+async def profile(uid: int, _: dict = Depends(current_user)):
+    return await game.profile(uid)
+
+
+# ----------------- canlı oda -----------------
+@app.post("/api/room/create")
+async def room_create(body: RoomIn, user: dict = Depends(current_user)):
+    room = manager.create(user["uid"], body.category, body.difficulty, body.count)
+    return {"ok": True, "code": room.code}
+
+
+@app.get("/api/room/{code}")
+async def room_info(code: str, _: dict = Depends(current_user)):
+    room = manager.get(code)
+    if not room:
+        raise HTTPException(status_code=404, detail="Oda yok")
+    return manager.lobby_state(room)
+
+
+@app.websocket("/ws/room/{code}")
+async def room_ws(ws: WebSocket, code: str):
+    token = ws.query_params.get("token", "")
+    payload = auth.verify_token(token)
+    if not payload:
+        await ws.close(code=4001)
+        return
+    room = manager.get(code)
+    if not room:
+        await ws.close(code=4004)
+        return
+    await ws.accept()
+    uid = payload["uid"]
+    urow = await db.query_one("SELECT nickname, avatar FROM users WHERE id=?", (uid,))
+    from .rooms import Player
+    if uid in room.players:
+        room.players[uid].ws = ws
+        room.players[uid].connected = True
+    else:
+        room.players[uid] = Player(uid=uid, nickname=urow["nickname"],
+                                    avatar=urow["avatar"], ws=ws)
+    await manager.broadcast(room, manager.lobby_state(room))
+    try:
+        while True:
+            raw = await ws.receive_text()
+            msg = json.loads(raw)
+            t = msg.get("type")
+            if t == "start" and uid == room.host_uid:
+                await manager.start(room)
+            elif t == "answer":
+                await manager.submit(room, uid, int(msg.get("choice", -1)))
+            elif t == "ping":
+                await ws.send_text(json.dumps({"type": "pong"}))
+    except WebSocketDisconnect:
+        pass
+    except Exception as e:  # noqa
+        log.debug("ws hata: %s", e)
+    finally:
+        if uid in room.players:
+            room.players[uid].connected = False
+            room.players[uid].ws = None
+        try:
+            await manager.broadcast(room, manager.lobby_state(room))
+        except Exception:
+            pass
+        manager.cleanup()
+
+
+# ----------------- statik arayüz -----------------
+@app.get("/")
+async def index():
+    return FileResponse(config.STATIC_DIR / "index.html")
+
+
+@app.get("/healthz")
+async def healthz():
+    return {"ok": True}
+
+
+app.mount("/", StaticFiles(directory=str(config.STATIC_DIR), html=True), name="static")

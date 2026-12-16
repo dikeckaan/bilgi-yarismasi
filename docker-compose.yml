@@ -1,0 +1,36 @@
+name: bilgi-yarismasi
+
+services:
+  app:
+    build: .
+    image: bilgi-yarismasi:latest
+    container_name: bilgi-app
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      BILGI_DATA_DIR: /data
+      # EVREN router'a evren-army ağından ulaş (aşağıdaki external network)
+      EVREN_BASE_URL: ${EVREN_BASE_URL:-http://router:8790/v1}
+    volumes:
+      - ./data:/data
+    ports:
+      - "127.0.0.1:8080:8080"   # cloudflared/nginx buradan proxy'ler
+    networks:
+      - default
+      - evren
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8080/healthz')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+networks:
+  default:
+  # EVREN router konteynerinin bulunduğu ağ (evren-army compose'u oluşturur).
+  # `docker network ls | grep edge` ile adını doğrula; farklıysa burada güncelle.
+  evren:
+    external: true
+    name: evren-army_edge

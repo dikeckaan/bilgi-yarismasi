@@ -1,0 +1,465 @@
+"use strict";
+/* ===== durum & yardımcılar ===== */
+const S = { user:null, cats:[], diffs:[], game:null, timer:null, ws:null, room:null, setup:{cat:null,diff:'orta'} };
+const $ = (s,el=document)=>el.querySelector(s);
+const el = (t,c,h)=>{const e=document.createElement(t); if(c)e.className=c; if(h!=null)e.innerHTML=h; return e;};
+const esc = s=> (s==null?'':String(s)).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const tok = ()=>localStorage.getItem('bilgi_token')||'';
+
+async function api(path, body, method){
+  const opt={method:method||(body?'POST':'GET'),credentials:'include',headers:{}};
+  const t=tok(); if(t) opt.headers['Authorization']='Bearer '+t;
+  if(body){opt.headers['Content-Type']='application/json'; opt.body=JSON.stringify(body);}
+  const r=await fetch(path,opt);
+  let d={}; try{d=await r.json();}catch(e){}
+  if(r.status===401){ logout(); throw new Error('auth'); }
+  d.__status=r.status; return d;
+}
+function toast(msg,ms=2200){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove('show'),ms); }
+
+/* ===== giriş ===== */
+function showLoginErr(m){ const e=$('#login-err'); e.textContent=m; e.classList.toggle('hidden',!m); }
+$('#login-send').onclick=async()=>{
+  const email=$('#login-email').value.trim(); if(!email) return showLoginErr('E-posta gir.');
+  const b=$('#login-send'); b.disabled=true; b.innerHTML='<span class="loading"></span>';
+  try{
+    const d=await api('/api/auth/request',{email});
+    if(d.ok){ showLoginErr(''); $('#login-step-email').classList.add('hidden'); $('#login-step-code').classList.remove('hidden');
+      $('#login-email-echo').textContent=email; $('#login-code').focus();
+      if(d.dev_code) toast('DEV kod: '+d.dev_code,6000);
+    } else showLoginErr(d.error||'Hata');
+  }catch(e){ showLoginErr('Sunucuya ulaşılamadı.'); }
+  b.disabled=false; b.textContent='Giriş kodu gönder';
+};
+$('#login-back').onclick=()=>{ $('#login-step-code').classList.add('hidden'); $('#login-step-email').classList.remove('hidden'); showLoginErr(''); };
+$('#login-verify').onclick=verifyCode;
+$('#login-code').addEventListener('keyup',e=>{ if(e.key==='Enter'||$('#login-code').value.length>=6) if(e.key==='Enter')verifyCode(); });
+$('#login-email').addEventListener('keyup',e=>{ if(e.key==='Enter') $('#login-send').click(); });
+async function verifyCode(){
+  const email=$('#login-email').value.trim(), code=$('#login-code').value.trim();
+  const b=$('#login-verify'); b.disabled=true; b.innerHTML='<span class="loading"></span>';
+  try{
+    const d=await api('/api/auth/verify',{email,code});
+    if(d.ok){ localStorage.setItem('bilgi_token',d.token); S.user=d.user; S.meUid=d.user.id; enterApp(); }
+    else showLoginErr(d.error||'Hata');
+  }catch(e){ showLoginErr('Hata'); }
+  b.disabled=false; b.textContent='Giriş yap';
+}
+function logout(){ localStorage.removeItem('bilgi_token'); api('/api/auth/logout'); location.reload(); }
+
+/* ===== başlangıç ===== */
+async function boot(){
+  try{
+    const opt={credentials:'include',headers:{}}; const t=tok(); if(t)opt.headers['Authorization']='Bearer '+t;
+    const r=await fetch('/api/me',opt);
+    if(r.ok){ const me=await r.json(); if(me && me.nickname!=null){ S.user=me; await enterApp(true); return; } }
+  }catch(e){}
+  $('#login').classList.remove('hidden');
+}
+async function enterApp(haveProfile){
+  $('#login').classList.add('hidden'); $('#app').classList.remove('hidden');
+  const cd=await api('/api/categories'); S.cats=cd.categories; S.diffs=cd.difficulties;
+  await refreshMe(); go('home');
+}
+async function refreshMe(){ const me=await api('/api/me'); S.me=me; $('#pts-val').textContent=(me.points||0).toLocaleString('tr-TR'); $('#me-btn').textContent=me.avatar||'🙂'; }
+$('#me-btn').onclick=()=>go('profile');
+
+/* ===== router ===== */
+function go(view,arg){ stopTimer(); if(S.ws && view!=='room'){try{S.ws.close()}catch(e){} S.ws=null;} const v=$('#view'); v.innerHTML=''; v.classList.remove('fade'); void v.offsetWidth; v.classList.add('fade');
+  ({home:renderHome,setup:renderSetup,quiz:renderQuiz,result:renderResult,leaderboard:renderLeaderboard,profile:renderProfile,rooms:renderRooms,room:renderRoom}[view]||renderHome)(arg); }
+
+/* ===== HOME ===== */
+async function renderHome(){
+  const v=$('#view');
+  const hero=el('div','card hero');
+  hero.innerHTML=`<h2>Merhaba, ${esc(S.me.nickname)} 👋</h2>
+    <div class="sub">Bir mod seç ve başla. Sorular yapay zekâ ile üretilir, havuz sen oynadıkça büyür.</div>
+    <div class="modes">
+      <div class="mode" data-m="solo"><div class="ic">⚡</div><div class="t">Hızlı Oyun</div><div class="d">Kategori seç, 10 soru</div></div>
+      <div class="mode" data-m="adaptif"><span class="badge">AKILLI</span><div class="ic">🎯</div><div class="t">Adaptif</div><div class="d">Zorluk sana uyum sağlar</div></div>
+      <div class="mode" data-m="gunluk"><div class="ic">📅</div><div class="t">Günün Sorusu</div><div class="d">Herkes aynı 10 soru</div></div>
+      <div class="mode" data-m="rooms"><span class="badge">EKİP</span><div class="ic">👥</div><div class="t">Çok Oyunculu</div><div class="d">Oda kur, arkadaşlarını çağır</div></div>
+    </div>`;
+  v.appendChild(hero);
+  hero.querySelectorAll('.mode').forEach(m=>m.onclick=()=>{
+    const mode=m.dataset.m;
+    if(mode==='solo'){ S.setup={cat:null,diff:'orta',mode:'solo'}; go('setup'); }
+    else if(mode==='adaptif'){ startGame({mode:'adaptif',category:null,difficulty:'adaptif'}); }
+    else if(mode==='gunluk'){ startDaily(); }
+    else if(mode==='rooms'){ go('rooms'); }
+  });
+
+  const two=el('div','two');
+  // kategoriler
+  const left=el('div');
+  left.innerHTML=`<div class="sec-h"><h3>Kategoriler</h3><span class="muted small">bir kategoriye dokun → hızlı oyun</span></div>`;
+  const grid=el('div','grid-cat');
+  S.cats.forEach(c=>{
+    const card=el('div','cat');
+    card.innerHTML=`<i class="bar" style="background:${c.color}"></i><div class="ic">${c.icon}</div>
+      <div class="n">${esc(c.name)}</div><div class="c">${c.available} soru</div>`;
+    card.onclick=()=>{ S.setup={cat:c.key,diff:'orta',mode:'solo'}; go('setup'); };
+    grid.appendChild(card);
+  });
+  left.appendChild(grid); two.appendChild(left);
+
+  // sağ: lider + stat
+  const right=el('div');
+  right.innerHTML=`<div class="sec-h"><h3>🏆 Lider Tablosu</h3></div>`;
+  const lbc=el('div','card'); lbc.innerHTML='<div class="muted small">yükleniyor…</div>'; right.appendChild(lbc);
+  const statc=el('div','card'); statc.style.marginTop='12px';
+  statc.innerHTML=`<div class="sec-h" style="margin-top:0"><h3>📊 Senin Durumun</h3></div>
+    <div class="stat-grid">
+      <div class="stat"><div class="v">${S.me.points.toLocaleString('tr-TR')}</div><div class="l">puan</div></div>
+      <div class="stat"><div class="v">#${S.me.rank||'-'}</div><div class="l">sıra</div></div>
+      <div class="stat"><div class="v">%${S.me.accuracy}</div><div class="l">isabet</div></div>
+    </div>`;
+  right.appendChild(statc);
+  two.appendChild(right); v.appendChild(two);
+
+  const lb=await api('/api/leaderboard?scope=all');
+  lbc.innerHTML='';
+  if(!lb.leaderboard.length) lbc.innerHTML='<div class="muted small">Henüz kimse oynamadı. İlk sen ol!</div>';
+  lb.leaderboard.slice(0,8).forEach(r=>lbc.appendChild(lbRow(r)));
+}
+function lbRow(r){
+  const row=el('div','lb-row');
+  row.innerHTML=`<div class="lb-rank r${r.rank}">${r.rank<=3?['🥇','🥈','🥉'][r.rank-1]:r.rank}</div>
+    <div class="lb-av">${r.avatar}</div><div class="lb-name">${esc(r.nickname)}</div>
+    <div class="lb-pts">${(r.points||0).toLocaleString('tr-TR')}</div>`;
+  return row;
+}
+
+/* ===== SETUP ===== */
+function renderSetup(){
+  const v=$('#view');
+  const cat=S.cats.find(c=>c.key===S.setup.cat);
+  const card=el('div','card'); card.style.maxWidth='640px'; card.style.margin='26px auto';
+  card.innerHTML=`<button class="btn ghost sm" onclick="go('home')">← geri</button>
+    <h2 style="margin:12px 0 2px">${cat?cat.icon+' '+esc(cat.name):'🎲 Karışık'}</h2>
+    <div class="muted">Zorluk seç ve başla.</div>
+    <div class="diffs" id="diffs">
+      <div class="diff" data-d="kolay">🟢 Kolay<small>temel</small></div>
+      <div class="diff" data-d="orta">🟡 Orta<small>dengeli</small></div>
+      <div class="diff" data-d="zor">🔴 Zor<small>uzman</small></div>
+      <div class="diff" data-d="adaptif">🎯 Adaptif<small>uyarlanır</small></div>
+    </div>
+    <button class="btn primary block" id="start-btn" style="margin-top:18px">Başla →</button>`;
+  v.appendChild(card);
+  const set=()=>card.querySelectorAll('.diff').forEach(d=>d.classList.toggle('active',d.dataset.d===S.setup.diff));
+  card.querySelectorAll('.diff').forEach(d=>d.onclick=()=>{S.setup.diff=d.dataset.d;set();});
+  set();
+  $('#start-btn').onclick=()=>{
+    const diff=S.setup.diff;
+    startGame({mode: diff==='adaptif'?'adaptif':'solo', category:S.setup.cat, difficulty:diff});
+  };
+}
+
+/* ===== QUIZ ===== */
+async function startGame(cfg){
+  const v=$('#view'); v.innerHTML='<div class="center" style="height:50vh"><span class="loading"></span></div>';
+  const d=await api('/api/quiz/start',cfg);
+  if(!d.ok){ toast(d.error||'Başlatılamadı'); go('home'); return; }
+  S.game={...d, cfg, answered:false, score:0, streak:0, results:[]};
+  go('quiz');
+}
+async function startDaily(){
+  const v=$('#view'); v.innerHTML='<div class="center" style="height:50vh"><span class="loading"></span></div>';
+  const d=await api('/api/daily/start',{});
+  if(!d.ok){ toast(d.error||'Bugünlük bitti'); go('leaderboard','daily'); return; }
+  S.game={...d, cfg:{mode:'gunluk'}, answered:false, score:0, streak:0, results:[]};
+  go('quiz');
+}
+function renderQuiz(){
+  const g=S.game; if(!g){go('home');return;}
+  const v=$('#view'); const wrap=el('div'); wrap.id='quiz';
+  const total=g.total||10;
+  const dots=Array.from({length:total},(_,i)=>`<span class="dot" data-i="${i}"></span>`).join('');
+  wrap.innerHTML=`
+    <div class="q-top">
+      <div class="ring" id="ring"><svg width="62" height="62"><circle cx="31" cy="31" r="27" stroke="var(--line2)" stroke-width="6" fill="none"/>
+        <circle id="ring-p" cx="31" cy="31" r="27" stroke="url(#g1)" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+        <div class="num" id="ring-num">${g.question.seconds}</div></div>
+      <div style="flex:1"><div class="dots" id="dots">${dots}</div>
+        <div class="row small muted" style="margin-top:8px"><span id="q-idx">Soru ${(g.index||0)+1}/${total}</span>
+        <span class="spacer"></span><span class="scorefx" id="q-score">0</span></div></div>
+    </div>
+    <div class="card q-card" id="qcard"></div>`;
+  v.appendChild(wrap);
+  paintQuestion();
+}
+function paintQuestion(){
+  const g=S.game, q=g.question, c=$('#qcard'); g.answered=false;
+  $('#q-idx').textContent=`Soru ${(g.index||0)+1}/${g.total||10}`;
+  $('#q-score').textContent=g.score.toLocaleString('tr-TR');
+  const dots=$('#dots'); if(dots){ [...dots.children].forEach((d,i)=>{ d.classList.remove('on'); if(i===(g.index||0)) d.classList.add('on'); }); }
+  c.innerHTML=`<div class="q-cat">${q.category_icon} ${esc(q.category_name)} · <b style="text-transform:capitalize">${q.difficulty}</b></div>
+    <div class="q-text">${esc(q.question)}</div>
+    <div class="opts" id="opts"></div>
+    <div class="q-foot hidden" id="qfoot"></div>`;
+  const opts=$('#opts');
+  q.options.forEach((o,i)=>{
+    const b=el('button','opt');
+    b.innerHTML=`<span class="key">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span>`;
+    b.onclick=()=>submitAnswer(i,b);
+    opts.appendChild(b);
+  });
+  startTimer(q.seconds);
+}
+let _tstart=0,_tsec=20;
+function startTimer(sec){
+  stopTimer(); _tsec=sec; _tstart=Date.now();
+  const C=2*Math.PI*27; const p=$('#ring-p'); if(p){p.style.strokeDasharray=C; p.style.strokeDashoffset=0;}
+  S.timer=setInterval(()=>{
+    const elapsed=(Date.now()-_tstart)/1000, left=Math.max(0,_tsec-elapsed), frac=left/_tsec;
+    const num=$('#ring-num'); if(num) num.textContent=Math.ceil(left);
+    if(p) p.style.strokeDashoffset=C*(1-frac);
+    if(left<=5){ const r=$('#ring'); if(r&&!r.classList.contains('timer-flash')) r.classList.add('timer-flash'); }
+    if(left<=0){ stopTimer(); if(!S.game.answered) submitAnswer(-1,null); }
+  },100);
+}
+function stopTimer(){ if(S.timer){clearInterval(S.timer);S.timer=null;} }
+async function submitAnswer(choice,btn){
+  const g=S.game; if(g.answered) return; g.answered=true; stopTimer();
+  const opts=$('#opts'); const buttons=opts?[...opts.children]:[];
+  buttons.forEach(b=>b.disabled=true);
+  if(btn) btn.style.borderColor='var(--brand)';
+  const d=await api('/api/quiz/answer',{game_id:g.game_id,question_id:g.question.id,choice});
+  if(!d.ok){ toast(d.error||'Hata'); return; }
+  // işaretle
+  buttons.forEach((b,i)=>{ if(i===d.correct_index)b.classList.add('correct'); else if(i===choice)b.classList.add('wrong'); else b.classList.add('dim'); });
+  g.score=d.total_score; g.streak=d.streak; g.index=d.index;
+  const dots=$('#dots'); if(dots&&dots.children[d.index-1!=null?(d.index-1):0]){}
+  if(dots){ const di=(d.index-1); if(di>=0&&dots.children[di]) dots.children[di].classList.add(d.correct?'ok':'no'); }
+  $('#q-score').textContent=g.score.toLocaleString('tr-TR');
+  // açıklama + ileri
+  const foot=$('#qfoot'); foot.classList.remove('hidden');
+  const streakHtml=d.correct&&d.streak>1?`<span class="streak">🔥 ${d.streak} seri</span>`:'';
+  foot.innerHTML=`<div class="scorefx ${d.correct?'good':''}">${d.correct?'+'+d.score_delta:'+0'}</div>${streakHtml}
+    <span class="spacer"></span>
+    <button class="btn ghost sm" id="flag-btn" title="Hatalı soru bildir">⚠︎</button>
+    <button class="btn primary" id="next-btn">${d.finished?'Bitir ✓':'Devam →'}</button>`;
+  const ex=el('div','expl'); ex.innerHTML=`<b>${d.correct?'Doğru! ':'Doğru cevap: '+String.fromCharCode(65+d.correct_index)+'. '}</b>${esc(d.explanation||'')}`;
+  $('#qcard').appendChild(ex);
+  $('#flag-btn').onclick=async(e)=>{ e.target.disabled=true; await api('/api/quiz/flag',{question_id:g.question.id}); toast('Bildirildi, teşekkürler 🙏'); };
+  $('#next-btn').onclick=()=>{
+    if(d.finished){ g.summary=d.summary; refreshMe(); go('result'); }
+    else { g.question=d.question; g.index=d.index; go('quiz'); }
+  };
+  if(d.correct&&d.streak>=3) burst();
+}
+
+/* ===== RESULT ===== */
+function renderResult(){
+  const g=S.game, s=g.summary||{score:g.score,correct:0,total:10,best_streak:0};
+  const acc=Math.round(100*(s.correct||0)/(s.total||1));
+  const emoji=acc>=80?'🏆':acc>=50?'🎉':'💪';
+  const v=$('#view'); const c=el('div','card result');
+  c.innerHTML=`<div class="emoji">${emoji}</div>
+    <div class="muted">Puanın</div><div class="big">${(s.score||0).toLocaleString('tr-TR')}</div>
+    <div class="stat-grid" style="margin-top:22px">
+      <div class="stat"><div class="v">${s.correct}/${s.total}</div><div class="l">doğru</div></div>
+      <div class="stat"><div class="v">%${acc}</div><div class="l">isabet</div></div>
+      <div class="stat"><div class="v">🔥${s.best_streak}</div><div class="l">en iyi seri</div></div>
+    </div>
+    <div class="col" style="gap:10px;margin-top:22px">
+      <button class="btn primary block" id="again">Tekrar Oyna</button>
+      <div class="row" style="gap:10px"><button class="btn block" onclick="go('leaderboard')">🏆 Tablo</button>
+      <button class="btn block" onclick="go('home')">🏠 Ana sayfa</button></div>
+    </div>`;
+  v.appendChild(c);
+  $('#again').onclick=()=>{ if(g.cfg.mode==='gunluk') go('home'); else startGame(g.cfg); };
+  if(acc>=50) burst(true);
+}
+
+/* ===== LEADERBOARD ===== */
+async function renderLeaderboard(which){
+  const v=$('#view');
+  const c=el('div','card'); c.style.maxWidth='640px'; c.style.margin='24px auto';
+  c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">← geri</button>
+    <h2 style="margin:12px 0 14px">🏆 Lider Tablosu</h2>
+    <div class="tabs" id="tabs"><div class="tab" data-t="all">Tüm zamanlar</div><div class="tab" data-t="week">Bu hafta</div><div class="tab" data-t="daily">Günün</div></div>
+    <div id="lb-list" style="margin-top:14px"></div>`;
+  v.appendChild(c);
+  const load=async(t)=>{
+    c.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.t===t));
+    const list=$('#lb-list'); list.innerHTML='<div class="muted small">yükleniyor…</div>';
+    if(t==='daily'){ const d=await api('/api/daily/leaderboard'); list.innerHTML='';
+      if(!d.results.length){list.innerHTML='<div class="muted small">Bugün henüz çözen yok.</div>';return;}
+      d.results.forEach((r,i)=>list.appendChild(lbRow({rank:i+1,avatar:r.avatar,nickname:r.nickname,points:r.score})));
+    } else { const d=await api('/api/leaderboard?scope='+t); list.innerHTML='';
+      if(!d.leaderboard.length){list.innerHTML='<div class="muted small">Henüz veri yok.</div>';return;}
+      d.leaderboard.forEach(r=>list.appendChild(lbRow(r)));
+    }
+  };
+  c.querySelectorAll('.tab').forEach(x=>x.onclick=()=>load(x.dataset.t));
+  load(which||'all');
+}
+
+/* ===== PROFILE ===== */
+async function renderProfile(){
+  const me=await api('/api/me'); S.me=me;
+  const v=$('#view'); const c=el('div','card'); c.style.maxWidth='640px'; c.style.margin='24px auto';
+  const cats=Object.values(me.categories||{}).sort((a,b)=>b.accuracy-a.accuracy);
+  c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">← geri</button>
+    <div class="row" style="margin-top:14px;gap:14px">
+      <div class="avatar-btn" id="pf-av" style="width:64px;height:64px;font-size:34px;border-radius:18px">${me.avatar}</div>
+      <div style="flex:1"><input class="field" id="pf-nick" value="${esc(me.nickname)}" style="text-align:left;font-weight:700"></div>
+      <button class="btn sm" id="pf-save">Kaydet</button>
+    </div>
+    <div class="emoji-pick" id="pf-emoji"></div>
+    <div class="stat-grid" style="margin-top:18px">
+      <div class="stat"><div class="v">${me.points.toLocaleString('tr-TR')}</div><div class="l">puan</div></div>
+      <div class="stat"><div class="v">#${me.rank||'-'}</div><div class="l">sıra</div></div>
+      <div class="stat"><div class="v">${me.games}</div><div class="l">oyun</div></div>
+      <div class="stat"><div class="v">%${me.accuracy}</div><div class="l">isabet</div></div>
+      <div class="stat"><div class="v">🔥${me.best_streak}</div><div class="l">seri</div></div>
+      <div class="stat"><div class="v">${(me.badges||[]).length}</div><div class="l">rozet</div></div>
+    </div>
+    ${me.badges&&me.badges.length?`<div class="sec-h"><h3>Rozetler</h3></div><div class="badges">${me.badges.map(b=>`<div class="badge-chip">${b.icon} ${esc(b.name)}</div>`).join('')}</div>`:''}
+    ${cats.length?`<div class="sec-h"><h3>Kategori isabetin</h3></div><div id="catbars"></div>`:''}
+    <button class="btn ghost block" id="logout-btn" style="margin-top:22px;color:#fca5a5">Çıkış yap</button>`;
+  v.appendChild(c);
+  if(cats.length){ const cb=$('#catbars'); cats.forEach(ct=>{ const d=el('div','catbar');
+    d.innerHTML=`<div class="lab"><span>${ct.icon} ${esc(ct.name)}</span><span class="muted">%${ct.accuracy} · ${ct.games} oyun</span></div><div class="track"><i style="width:${ct.accuracy}%"></i></div>`; cb.appendChild(d); }); }
+  const emojis="🙂😎🦊🐼🦉🐯🦁🐵🐸🐙🦄🐲🤖👾🎩🧙🦸🐺🦅🐬🐧🐨🐷🦖🐳🦋🌟🔥💎🚀".split('');
+  const ep=$('#pf-emoji'); let sel=me.avatar;
+  emojis.forEach(e=>{ const b=el('button',e===sel?'sel':'',e); b.onclick=()=>{sel=e;$('#pf-av').textContent=e;ep.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x.textContent===e));}; ep.appendChild(b); });
+  $('#pf-save').onclick=async()=>{ await api('/api/me',{nickname:$('#pf-nick').value,avatar:sel}); await refreshMe(); toast('Kaydedildi ✓'); };
+  $('#logout-btn').onclick=logout;
+}
+
+/* ===== ROOMS (lobby / join) ===== */
+function renderRooms(){
+  const v=$('#view'); const c=el('div','card'); c.style.maxWidth='560px'; c.style.margin='26px auto';
+  c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">← geri</button>
+    <h2 style="margin:12px 0 4px">👥 Çok Oyunculu</h2>
+    <div class="muted">Bir oda kur ve kodu ekip arkadaşlarınla paylaş ya da koda katıl.</div>
+    <div class="sec-h"><h3>Oda kur</h3></div>
+    <div class="row" style="gap:10px;flex-wrap:wrap">
+      <select class="field" id="r-cat" style="flex:1;text-align:left"></select>
+      <select class="field" id="r-diff" style="width:130px;text-align:left"></select>
+    </div>
+    <button class="btn primary block" id="r-create" style="margin-top:12px">Oda Kur →</button>
+    <div class="sec-h"><h3>Odaya katıl</h3></div>
+    <div class="row" style="gap:10px"><input class="field" id="r-code" placeholder="ODA KODU" maxlength="4" style="text-transform:uppercase;letter-spacing:6px;font-weight:800">
+      <button class="btn block" id="r-join" style="flex:0 0 120px">Katıl</button></div>`;
+  v.appendChild(c);
+  const sc=$('#r-cat'); sc.innerHTML='<option value="karisik">🎲 Karışık</option>'+S.cats.map(c=>`<option value="${c.key}">${c.icon} ${c.name}</option>`).join('');
+  $('#r-diff').innerHTML='<option value="orta">Orta</option><option value="kolay">Kolay</option><option value="zor">Zor</option><option value="karisik">Karışık</option>';
+  $('#r-create').onclick=async()=>{ const d=await api('/api/room/create',{category:$('#r-cat').value,difficulty:$('#r-diff').value,count:10});
+    if(d.ok) go('room',{code:d.code}); else toast('Oda kurulamadı'); };
+  $('#r-join').onclick=()=>{ const code=$('#r-code').value.trim().toUpperCase(); if(code.length>=3) go('room',{code}); };
+}
+
+/* ===== ROOM (live) ===== */
+function renderRoom(arg){
+  const code=(arg&&arg.code)||''; S.room={code,state:'lobby',me:S.me,self:null};
+  const v=$('#view'); v.innerHTML=`<div id="room" style="max-width:720px;margin:22px auto"></div>`;
+  connectRoom(code);
+}
+function connectRoom(code){
+  const proto=location.protocol==='https:'?'wss':'ws';
+  const ws=new WebSocket(`${proto}://${location.host}/ws/room/${code}?token=${encodeURIComponent(tok())}`);
+  S.ws=ws;
+  ws.onopen=()=>{ S._ping=setInterval(()=>{try{ws.send(JSON.stringify({type:'ping'}))}catch(e){}},15000); };
+  ws.onclose=()=>{ clearInterval(S._ping); };
+  ws.onmessage=(e)=>{ const m=JSON.parse(e.data); handleRoom(m); };
+  ws.onerror=()=>toast('Oda bağlantısı kurulamadı');
+}
+function roomSend(m){ try{S.ws.send(JSON.stringify(m));}catch(e){} }
+function handleRoom(m){
+  const r=$('#room'); if(!r) return;
+  if(m.type==='lobby'){ S.room.state=m.state; S.room.data=m; if(m.state==='lobby') paintLobby(m); }
+  else if(m.type==='starting'){ r.innerHTML=`<div class="card center" style="height:40vh;flex-direction:column"><div style="font-size:60px">⏱️</div><h2>Başlıyor…</h2></div>`; }
+  else if(m.type==='question'){ paintRoomQuestion(m); }
+  else if(m.type==='answered'){ const b=$('#ans-count'); if(b) b.textContent=`${m.count}/${m.total} cevapladı`; }
+  else if(m.type==='reveal'){ paintRoomReveal(m); }
+  else if(m.type==='end'){ paintPodium(m.podium); }
+  else if(m.type==='error'){ toast(m.message); }
+}
+function paintLobby(m){
+  const r=$('#room'); const amHost=(m.host===S.meUid);
+  r.innerHTML=`<div class="card" style="text-align:center">
+    <button class="btn ghost sm" style="float:left" onclick="go('rooms')">← çık</button>
+    <div class="muted" style="margin-top:4px">Oda kodu</div>
+    <div class="room-code">${m.code}</div>
+    <div class="muted small">Bu kodu paylaş: arkadaşların “Odaya katıl” ile girsin</div>
+    <button class="btn sm" id="copy-code" style="margin-top:8px">🔗 Kodu kopyala</button>
+    <div class="players" id="players"></div>
+    <div style="margin-top:18px" id="host-ctrl"></div>
+  </div>`;
+  const pl=$('#players'); m.players.forEach(p=>{ const d=el('div','player');
+    d.innerHTML=`<div class="pa">${p.avatar}</div><div class="pn">${esc(p.nickname)}</div>${p.uid===m.host?'<div class="ps">👑 kurucu</div>':'<div class="ps small">hazır</div>'}`; pl.appendChild(d); });
+  $('#copy-code').onclick=()=>{ navigator.clipboard?.writeText(m.code); toast('Kopyalandı ✓'); };
+  const hc=$('#host-ctrl');
+  if(amHost){ hc.innerHTML=`<button class="btn primary block" id="start-room">${m.players.length<2?'Tek başına başlat':'Oyunu başlat ('+m.players.length+' kişi)'}</button>`;
+    $('#start-room').onclick=()=>roomSend({type:'start'}); }
+  else hc.innerHTML=`<div class="muted small">Kurucunun başlatması bekleniyor…</div>`;
+}
+function paintRoomQuestion(m){
+  const r=$('#room'); const q=m.question;
+  r.innerHTML=`
+    <div class="q-top"><div class="ring" id="ring"><svg width="62" height="62"><circle cx="31" cy="31" r="27" stroke="var(--line2)" stroke-width="6" fill="none"/>
+      <circle id="ring-p" cx="31" cy="31" r="27" stroke="url(#g1)" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+      <div class="num" id="ring-num">${m.seconds}</div></div>
+      <div style="flex:1"><div class="row small muted"><span>Soru ${m.index+1}/${m.total}</span><span class="spacer"></span><span id="ans-count">0/0 cevapladı</span></div>
+      <div class="q-cat" style="margin-top:8px">${q.category_icon} ${esc(q.category_name)} · ${q.difficulty}</div></div></div>
+    <div class="card q-card"><div class="q-text">${esc(q.question)}</div><div class="opts" id="opts"></div>
+      <div class="q-foot hidden" id="rfoot"></div></div>`;
+  const opts=$('#opts'); S.room.answered=false;
+  q.options.forEach((o,i)=>{ const b=el('button','opt'); b.innerHTML=`<span class="key">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span>`;
+    b.onclick=()=>{ if(S.room.answered)return; S.room.answered=true; S.room.choice=i; [...opts.children].forEach(x=>x.disabled=true); b.style.borderColor='var(--brand)'; roomSend({type:'answer',choice:i}); };
+    opts.appendChild(b); });
+  startTimer(m.seconds);
+}
+function paintRoomReveal(m){
+  stopTimer();
+  const opts=$('#opts'); if(opts){ [...opts.children].forEach((b,i)=>{ b.disabled=true; if(i===m.correct_index)b.classList.add('correct'); else if(i===S.room.choice)b.classList.add('wrong'); else b.classList.add('dim'); }); }
+  const foot=$('#rfoot'); if(foot){ foot.classList.remove('hidden');
+    foot.innerHTML=`<div class="expl" style="margin:0;flex:1"><b>Doğru: ${String.fromCharCode(65+m.correct_index)}.</b> ${esc(m.explanation||'')}</div>`; }
+  // mini standings
+  const r=$('#room'); const sb=el('div','card'); sb.style.marginTop='12px';
+  sb.innerHTML='<div class="sec-h" style="margin-top:0"><h3>Sıralama</h3></div>';
+  m.standings.slice(0,8).forEach(s=>sb.appendChild(lbRow({rank:s.rank,avatar:s.avatar,nickname:s.nickname,points:s.score})));
+  r.appendChild(sb);
+  if(S.room.choice===m.correct_index) burst();
+}
+function paintPodium(podium){
+  const r=$('#room'); const top=podium.slice(0,3); const order=[1,0,2]; // 2nd,1st,3rd
+  r.innerHTML=`<div class="card" style="text-align:center">
+    <div class="emoji" style="font-size:50px">🏆</div><h2>Oyun bitti!</h2>
+    <div class="podium">${order.filter(i=>top[i]).map(i=>{const p=top[i];const cls=['p1','p2','p3'][i];const medal=['🥇','🥈','🥉'][i];
+      return `<div class="pod ${cls}"><div class="medal">${medal}</div><div class="pa">${p.avatar}</div><div class="pn" style="font-weight:700">${esc(p.nickname)}</div><div class="ps">${p.score.toLocaleString('tr-TR')}</div></div>`;}).join('')}</div>
+    <div id="full-lb"></div>
+    <div class="row" style="gap:10px;margin-top:18px"><button class="btn primary block" onclick="go('rooms')">Yeni oda</button><button class="btn block" onclick="go('home')">🏠 Ana sayfa</button></div>
+  </div>`;
+  const fl=$('#full-lb'); podium.forEach(s=>fl.appendChild(lbRow({rank:s.rank,avatar:s.avatar,nickname:s.nickname,points:s.score})));
+  refreshMe(); burst(true);
+}
+
+/* ===== konfeti ===== */
+function burst(big){
+  const cv=$('#confetti'); cv.classList.remove('hidden'); const ctx=cv.getContext('2d');
+  cv.width=innerWidth; cv.height=innerHeight;
+  const N=big?160:70, cols=['#6366f1','#a855f7','#ec4899','#22d3ee','#fbbf24','#22c55e'];
+  let P=Array.from({length:N},()=>({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*0.3,
+    vx:(Math.random()-.5)*6,vy:Math.random()*4+3,r:Math.random()*7+4,c:cols[Math.random()*cols.length|0],a:Math.random()*Math.PI}));
+  let t=0; const anim=()=>{ ctx.clearRect(0,0,cv.width,cv.height); t++;
+    P.forEach(p=>{ p.x+=p.vx; p.y+=p.vy; p.vy+=.12; p.a+=.1; ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.a);
+      ctx.fillStyle=p.c; ctx.fillRect(-p.r/2,-p.r/2,p.r,p.r*.6); ctx.restore(); });
+    if(t<120) requestAnimationFrame(anim); else cv.classList.add('hidden'); };
+  requestAnimationFrame(anim);
+}
+
+/* meUid'i token'dan çöz (lobby'de kurucu karşılaştırması için) */
+function decodeUid(){
+  try{ const seg=tok().split('.')[0]; if(!seg) return null;
+    let b=seg.replace(/-/g,'+').replace(/_/g,'/'); while(b.length%4) b+='=';
+    return JSON.parse(atob(b)).uid;
+  }catch(e){ return null; }
+}
+S.meUid=decodeUid();
+boot();

@@ -1,0 +1,82 @@
+"""Yapılandırma: ortam değişkenleri + sabitler."""
+from __future__ import annotations
+import os
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+STATIC_DIR = BASE_DIR / "static"
+DATA_DIR = Path(os.getenv("BILGI_DATA_DIR", BASE_DIR.parent / "data"))
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+DB_PATH = DATA_DIR / "bilgi.db"
+
+# --- EVREN router (OpenAI uyumlu) ---
+EVREN_BASE_URL = os.getenv("EVREN_BASE_URL", "http://127.0.0.1:8790/v1").rstrip("/")
+EVREN_TOKEN = os.getenv("EVREN_TOKEN", os.getenv("ARMY_TOKEN", ""))
+
+# --- Oturum imzası ---
+SECRET = os.getenv("BILGI_SECRET", "degistir-beni-cok-gizli-bir-anahtar")
+SESSION_TTL = 60 * 60 * 24 * 30  # 30 gün
+
+# --- E-posta (SMTP) ---
+SMTP_HOST = os.getenv("SMTP_HOST", "127.0.0.1")
+SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
+SMTP_USER = os.getenv("SMTP_USER", "")  # ör. bilgi@freeinternet.us.kg
+SMTP_PASS = os.getenv("SMTP_PASS", "")
+SMTP_FROM = os.getenv("SMTP_FROM", SMTP_USER or "bilgi@freeinternet.us.kg")
+SMTP_FROM_NAME = os.getenv("SMTP_FROM_NAME", "EVREN Bilgi Yarışması")
+SMTP_STARTTLS = os.getenv("SMTP_STARTTLS", "1") == "1"
+# E-posta gönderilemiyorsa (geliştirme) kodu log'a yaz:
+DEV_SHOW_OTP = os.getenv("DEV_SHOW_OTP", "0") == "1"
+
+PUBLIC_URL = os.getenv("PUBLIC_URL", "https://bilgi.kaandikec.com").rstrip("/")
+
+# --- Erişim (herkes girebilir; isteğe bağlı kısıtlama) ---
+# Virgülle ayrılmış e-posta allowlist; boşsa herkese açık.
+ALLOW_EMAILS = {e.strip().lower() for e in os.getenv("ALLOW_EMAILS", "").split(",") if e.strip()}
+# Virgülle ayrılmış domain allowlist; boşsa her domain.
+ALLOW_DOMAINS = {d.strip().lower().lstrip("@") for d in os.getenv("ALLOW_DOMAINS", "").split(",") if d.strip()}
+
+# --- Soru havuzu modelleri ---
+MODEL_BY_DIFF = {
+    "kolay": os.getenv("MODEL_KOLAY", "qwen3.8-flash-next"),
+    "orta": os.getenv("MODEL_ORTA", "deepseek-v4.1-flash"),
+    "zor": os.getenv("MODEL_ZOR", "glm-5.3"),
+}
+VERIFY_MODEL = os.getenv("VERIFY_MODEL", "deepseek-v4.1-flash")
+EMBED_MODEL = os.getenv("EMBED_MODEL", "qwen3-embedding-8b")
+VERIFY_ENABLED = os.getenv("VERIFY_ENABLED", "1") == "1"
+
+# --- Havuz hedefleri ---
+LOW_WATER = int(os.getenv("LOW_WATER", "12"))    # bu sayının altına inince üret
+HIGH_WATER = int(os.getenv("HIGH_WATER", "40"))  # bu sayıya kadar doldur
+SEED_PER_BUCKET = int(os.getenv("SEED_PER_BUCKET", "8"))  # ilk tohum (arka planda)
+GEN_BATCH = int(os.getenv("GEN_BATCH", "6"))     # tek çağrıda istenen soru sayısı
+GEN_CONCURRENCY = int(os.getenv("GEN_CONCURRENCY", "2"))
+DEDUP_THRESHOLD = float(os.getenv("DEDUP_THRESHOLD", "0.86"))
+FLAG_QUARANTINE = int(os.getenv("FLAG_QUARANTINE", "3"))  # kaç şikayette karantina
+
+# --- Oyun ---
+QUIZ_LEN = int(os.getenv("QUIZ_LEN", "10"))
+QUESTION_SECONDS = int(os.getenv("QUESTION_SECONDS", "20"))
+
+CATEGORIES = [
+    {"key": "genel-kultur", "name": "Genel Kültür", "icon": "🧠", "color": "#6366f1"},
+    {"key": "tarih", "name": "Tarih", "icon": "🏛️", "color": "#b45309"},
+    {"key": "bilim", "name": "Bilim & Teknoloji", "icon": "🔬", "color": "#0ea5e9"},
+    {"key": "cografya", "name": "Coğrafya", "icon": "🌍", "color": "#10b981"},
+    {"key": "spor", "name": "Spor", "icon": "⚽", "color": "#22c55e"},
+    {"key": "sanat-edebiyat", "name": "Sanat & Edebiyat", "icon": "🎨", "color": "#ec4899"},
+    {"key": "sinema-dizi", "name": "Sinema & Dizi", "icon": "🎬", "color": "#8b5cf6"},
+    {"key": "muzik", "name": "Müzik", "icon": "🎵", "color": "#f43f5e"},
+    {"key": "turkiye", "name": "Türkiye", "icon": "🇹🇷", "color": "#ef4444"},
+    {"key": "dunya", "name": "Dünya & Politika", "icon": "🗺️", "color": "#14b8a6"},
+    {"key": "mitoloji", "name": "Mitoloji & Din", "icon": "⚡", "color": "#a855f7"},
+    {"key": "matematik", "name": "Matematik & Mantık", "icon": "🔢", "color": "#f59e0b"},
+    {"key": "teknoloji", "name": "Teknoloji & Yazılım", "icon": "💻", "color": "#3b82f6"},
+    {"key": "yemek", "name": "Yemek & Mutfak", "icon": "🍽️", "color": "#f97316"},
+    {"key": "doga", "name": "Doğa & Hayvanlar", "icon": "🦁", "color": "#84cc16"},
+]
+CATEGORY_KEYS = [c["key"] for c in CATEGORIES]
+CATEGORY_BY_KEY = {c["key"]: c for c in CATEGORIES}
+DIFFICULTIES = ["kolay", "orta", "zor"]
+DIFF_MULT = {"kolay": 1.0, "orta": 1.5, "zor": 2.0}
