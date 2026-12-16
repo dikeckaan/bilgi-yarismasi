@@ -18,6 +18,7 @@ from . import config, db
 
 log = logging.getLogger("bilgi.auth")
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+USERNAME_RE = re.compile(r"^[\wğüşıöçĞÜŞİÖÇ .\-]{2,24}$", re.UNICODE)
 
 
 # ---------------- oturum tokenı (stateless HMAC) ----------------
@@ -111,6 +112,49 @@ async def verify_otp(email: str, code: str) -> dict:
     token = make_token(user["id"], email)
     return {"ok": True, "token": token, "user": {
         "id": user["id"], "email": email, "nickname": user["nickname"], "avatar": user["avatar"]}}
+
+
+def _hash_pin(pin: str) -> str:
+    return hashlib.sha256(f"pin:{pin}:{config.SECRET}".encode()).hexdigest()
+
+
+async def login_username(username: str, pin: str = "") -> dict:
+    """Kullanıcı adıyla giriş. İsteğe bağlı PIN ile isim korunur."""
+    username = re.sub(r"\s+", " ", (username or "").strip())
+    pin = re.sub(r"\D", "", pin or "")
+    if not USERNAME_RE.match(username):
+        return {"ok": False, "error": "Kullanıcı adı 2-24 karakter olmalı (harf, rakam, boşluk)."}
+    if pin and not (4 <= len(pin) <= 8):
+        return {"ok": False, "error": "PIN 4-8 rakam olmalı."}
+    ident = "user:" + username.lower()
+    row = await db.query_one("SELECT * FROM users WHERE email=?", (ident,))
+
+    if row:
+        if row["pin_hash"]:
+            if not pin:
+                return {"ok": False, "need_pin": True, "error": "Bu isim PIN ile korumalı. PIN gir."}
+            if not hmac.compare_digest(row["pin_hash"], _hash_pin(pin)):
+                return {"ok": False, "need_pin": True, "error": "PIN hatalı."}
+        elif pin:
+            # korumasız ismi ilk kez PIN'le koru
+            await db.execute("UPDATE users SET pin_hash=? WHERE id=?", (_hash_pin(pin), row["id"]))
+        await db.execute("UPDATE users SET last_login=? WHERE id=?", (db.now(), row["id"]))
+        user = dict(row)
+    else:
+        avatar = random.choice(["🙂", "😎", "🦊", "🐼", "🦉", "🐯", "🦁", "🐵", "🐸",
+                                "🐙", "🦄", "🐲", "🤖", "👾", "🎩", "🧙", "🦸", "🐺", "🦅", "🐬"])
+        uid = await db.execute(
+            "INSERT INTO users(email,nickname,avatar,pin_hash,created_at,last_login) "
+            "VALUES(?,?,?,?,?,?)",
+            (ident, username, avatar, _hash_pin(pin) if pin else None, db.now(), db.now()),
+        )
+        row = await db.query_one("SELECT * FROM users WHERE id=?", (uid,))
+        user = dict(row)
+
+    token = make_token(user["id"], user["email"])
+    return {"ok": True, "token": token, "user": {
+        "id": user["id"], "email": user["email"], "nickname": user["nickname"],
+        "avatar": user["avatar"]}}
 
 
 async def _get_or_create_user(email: str) -> dict:

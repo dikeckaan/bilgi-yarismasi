@@ -17,6 +17,7 @@ CREATE TABLE IF NOT EXISTS users (
     email TEXT UNIQUE NOT NULL,
     nickname TEXT NOT NULL,
     avatar TEXT DEFAULT '🙂',
+    pin_hash TEXT,
     created_at REAL NOT NULL,
     last_login REAL NOT NULL
 );
@@ -94,6 +95,11 @@ def _connect() -> sqlite3.Connection:
     conn.execute("PRAGMA synchronous=NORMAL;")
     conn.execute("PRAGMA busy_timeout=5000;")
     conn.executescript(SCHEMA)
+    # göç: eski db'lere pin_hash ekle
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(users)").fetchall()}
+    if "pin_hash" not in cols:
+        conn.execute("ALTER TABLE users ADD COLUMN pin_hash TEXT")
+        conn.commit()
     return conn
 
 

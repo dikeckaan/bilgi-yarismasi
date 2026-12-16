@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=__V__">
 </head>
 <body>
 
@@ -18,8 +18,14 @@
   <div class="card login-card fade">
     <div class="mark-lg">🧠</div>
     <h1>EVREN Bilgi Yarışması</h1>
-    <p>Kendi e-postanla giriş yap, ekiple yarış.</p>
-    <div id="login-step-email" class="col" style="gap:12px">
+    <p id="login-sub">Bir kullanıcı adı seç, ekiple yarış.</p>
+    <div id="login-step-username" class="col hidden" style="gap:12px">
+      <input id="login-username" class="field" type="text" autocomplete="nickname" placeholder="kullanıcı adın" maxlength="24">
+      <input id="login-pin" class="field hidden" inputmode="numeric" maxlength="8" placeholder="PIN (isteğe bağlı)" style="letter-spacing:6px;font-weight:700;text-align:center">
+      <button id="login-username-btn" class="btn primary block">Gir →</button>
+      <button id="login-pin-toggle" class="btn ghost sm">🔒 İsmimi PIN ile koru</button>
+    </div>
+    <div id="login-step-email" class="col hidden" style="gap:12px">
       <input id="login-email" class="field" type="email" inputmode="email" autocomplete="email" placeholder="e-posta adresin">
       <button id="login-send" class="btn primary block">Giriş kodu gönder</button>
     </div>
@@ -49,6 +55,6 @@
 <div id="toast"></div>
 <canvas id="confetti" class="hidden"></canvas>
 
-<script src="/app.js"></script>
+<script src="/app.js?v=__V__"></script>
 </body>
 </html>
