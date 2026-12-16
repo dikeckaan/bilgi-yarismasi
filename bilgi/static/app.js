@@ -374,7 +374,11 @@ function renderRooms(){
     <h2 style="margin:12px 0 4px">👥 Çok Oyunculu</h2>
     <div class="muted">Bir oda kur ve kodu ekip arkadaşlarınla paylaş ya da koda katıl.</div>
     <div class="sec-h"><h3>Oda kur</h3></div>
-    <div class="row" style="gap:10px;flex-wrap:wrap">
+    <div class="z-modes">
+      <button class="z-mode active" data-mode="klasik"><b>🎯 Klasik</b><small>Çoktan seçmeli, hız yarışı</small></button>
+      <button class="z-mode" data-mode="zarta"><b>🤡 Zarta (Blöf)</b><small>Sahte cevap yaz, kandır, puan topla</small></button>
+    </div>
+    <div class="row" style="gap:10px;flex-wrap:wrap;margin-top:12px">
       <select class="field" id="r-cat" style="flex:1;text-align:left"></select>
       <select class="field" id="r-diff" style="width:130px;text-align:left"></select>
     </div>
@@ -385,7 +389,11 @@ function renderRooms(){
   v.appendChild(c);
   const sc=$('#r-cat'); sc.innerHTML='<option value="karisik">🎲 Karışık</option>'+S.cats.map(c=>`<option value="${c.key}">${c.icon} ${c.name}</option>`).join('');
   $('#r-diff').innerHTML='<option value="kolay">Kolay</option><option value="orta">Orta</option><option value="zor">Zor</option><option value="karisik">Karışık</option>';
-  $('#r-create').onclick=async()=>{ const d=await api('/api/room/create',{category:$('#r-cat').value,difficulty:$('#r-diff').value,count:10});
+  let roomMode=S._roomMode||'klasik';
+  const applyMode=()=>{ c.querySelectorAll('.z-mode').forEach(b=>b.classList.toggle('active',b.dataset.mode===roomMode));
+    $('#r-diff').style.display=roomMode==='zarta'?'none':''; };
+  c.querySelectorAll('.z-mode').forEach(b=>b.onclick=()=>{ roomMode=b.dataset.mode; applyMode(); }); applyMode();
+  $('#r-create').onclick=async()=>{ const d=await api('/api/room/create',{category:$('#r-cat').value,difficulty:$('#r-diff').value,count:10,mode:roomMode});
     if(d.ok) go('room',{code:d.code}); else toast('Oda kurulamadı'); };
   $('#r-join').onclick=()=>{ const code=$('#r-code').value.trim().toUpperCase(); if(code.length>=3) go('room',{code}); };
 }
@@ -415,16 +423,103 @@ function handleRoom(m){
   else if(m.type==='question'){ paintRoomQuestion(m); }
   else if(m.type==='answered'){ const b=$('#ans-count'); if(b) b.textContent=`${m.count}/${m.total} cevapladı`; }
   else if(m.type==='reveal'){ paintRoomReveal(m); }
+  else if(m.type==='z_write'){ paintZartaWrite(m); }
+  else if(m.type==='z_vote'){ paintZartaVote(m); }
+  else if(m.type==='z_progress'){ const b=$('#ans-count'); if(b) b.textContent=`${m.count}/${m.total}`; }
+  else if(m.type==='z_result'){ paintZartaResult(m); }
+  else if(m.type==='z_joker'){ const jb=$('#z-joker'); if(jb) jb.disabled=false;
+    if(m.text){ const inp=$('#z-fake'); if(inp && !inp.disabled){ inp.value=m.text; inp.focus(); } toast('🤡 Joker bir blöf önerdi — dilediğin gibi değiştir'); }
+    else toast(m.error||'Joker şu an meşgul'); }
   else if(m.type==='end'){ paintPodium(m.podium); }
   else if(m.type==='error'){ toast(m.message); }
+}
+function zRingTop(label,idx,total,seconds){
+  return `<div class="q-top"><div class="ring" id="ring"><svg width="62" height="62"><circle cx="31" cy="31" r="27" stroke="#273458" stroke-width="6" fill="none"/>
+      <circle id="ring-p" cx="31" cy="31" r="27" stroke="url(#g1)" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffcf4a"/><stop offset="1" stop-color="#ff9d2e"/></linearGradient></defs></svg>
+      <div class="num" id="ring-num">${seconds}</div></div>
+      <div style="flex:1"><div class="row small muted"><span>${label} ${idx+1}/${total}</span><span class="spacer"></span><span id="ans-count" class="muted">0/0</span></div>
+      <div class="q-cat" style="margin-top:8px">🤡 Zarta — Blöf Modu</div></div></div>`;
+}
+function paintZartaWrite(m){
+  const r=$('#room'); S.room.zq=m.question; S.room.zcat={icon:m.category_icon,name:m.category_name};
+  r.innerHTML=`${zRingTop('Tur',m.index,m.total,m.seconds)}
+    <div class="card q-card">
+      <div class="q-cat">${m.category_icon} ${esc(m.category_name)}</div>
+      <div class="q-text">${esc(m.question)}</div>
+      <div class="z-write" id="zwrap">
+        <input class="field" id="z-fake" maxlength="80" placeholder="İnandırıcı bir sahte cevap yaz…" autocomplete="off">
+        <div class="row" style="gap:10px;margin-top:10px">
+          <button class="btn primary" id="z-send" style="flex:1">Blöfü gönder</button>
+          <button class="btn ghost" id="z-joker" title="Joker: yapay zekâ sana inandırıcı bir blöf önersin">🤡 Joker</button>
+        </div>
+        <div class="muted small" style="margin-top:10px">Cevabı bilmesen de olur — amaç arkadaşlarını gerçek sanıp oy versin. Gerçeği yazarsan da puan var 😏</div>
+      </div></div>`;
+  const inp=$('#z-fake'), send=$('#z-send'), jok=$('#z-joker');
+  const lock=()=>{ inp.disabled=true; send.disabled=true; jok.disabled=true; send.textContent='Blöfün alındı ✓'; };
+  const submit=()=>{ const v=inp.value.trim(); if(v.length<1){ toast('Önce bir cevap yaz'); return; } lock(); roomSend({type:'z_fake',text:v}); };
+  send.onclick=submit;
+  inp.addEventListener('keydown',e=>{ if(e.key==='Enter') submit(); });
+  jok.onclick=()=>{ jok.disabled=true; roomSend({type:'z_joker'}); toast('🤡 Joker düşünüyor…',1500); };
+  startTimer(m.seconds);
+  if(m.resume && m.your_fake){ inp.value=m.your_fake; lock(); }
+  if(m.resume) toast('Oyuna geri döndün 👋',1600); else setTimeout(()=>inp.focus(),120);
+}
+function paintZartaVote(m){
+  const r=$('#room'); const zq=S.room.zq||''; const zc=S.room.zcat||{icon:'🤡',name:'Zarta'};
+  r.innerHTML=`${zRingTop('Tur',m.index,m.total,m.seconds)}
+    <div class="card q-card">
+      <div class="q-cat">${zc.icon} ${esc(zc.name)}</div>
+      <div class="q-text">${esc(zq)}</div>
+      <div style="text-align:center;margin:16px 0 4px;font-weight:700;color:var(--gold-2)">Hangisi GERÇEK cevap?</div>
+      <div class="opts" id="opts"></div></div>`;
+  const opts=$('#opts'); S.room.voted=false;
+  m.options.forEach((o,i)=>{ const b=el('button','opt');
+    const own=(o.id===m.own_oid);
+    b.innerHTML=`<span class="key">${String.fromCharCode(65+i)}</span><span>${esc(o.text)}</span>${own?'<span class="z-mine">senin blöfün</span>':''}`;
+    if(own){ b.classList.add('dim'); b.disabled=true; }
+    else b.onclick=()=>{ if(S.room.voted)return; S.room.voted=true; [...opts.children].forEach(x=>x.disabled=true);
+      b.classList.add('chosen'); roomSend({type:'z_vote',oid:o.id}); toast('Oyun alındı ✓',1200); };
+    opts.appendChild(b); });
+  startTimer(m.seconds);
+  if(m.resume && typeof m.your_vote==='number' && m.your_vote>=0){ S.room.voted=true;
+    [...opts.children].forEach((x,i)=>{ x.disabled=true; if(m.options[i].id===m.your_vote)x.classList.add('chosen'); }); }
+  if(m.resume) toast('Oylama sürüyor 👋',1600);
+}
+function paintZartaResult(m){
+  stopTimer(); const r=$('#room'); const zq=S.room.zq||'';
+  const gained=(m.gained&&m.gained[String(S.meUid)])||0;
+  const rows=m.options.map(o=>{
+    const voters=o.voters.map(v=>`<span title="${esc(v.nickname)}">${v.avatar}</span>`).join(' ');
+    const writers=o.owners.length?`<div class="z-writer">✍️ ${o.owners.map(esc).join(', ')}</div>`:(o.is_real?'<div class="z-writer">✔️ gerçek cevap</div>':'');
+    return `<div class="z-opt ${o.is_real?'real':''}">
+      <div class="z-opt-h"><span class="z-opt-txt">${esc(o.text)}</span>${o.is_real?'<span class="z-real-badge">GERÇEK</span>':''}</div>
+      ${writers}
+      <div class="z-voters">${voters||'<span class="muted small">kimse oy vermedi</span>'}</div></div>`;
+  }).join('');
+  const matched=m.matched&&m.matched.length?`<div class="z-matched">🎯 Gerçeği tam bilenler: <b>${m.matched.map(esc).join(', ')}</b></div>`:'';
+  r.innerHTML=`${zRingTop('Tur',m.index,m.total,0)}
+    <div class="card q-card">
+      <div class="q-text">${esc(zq)}</div>
+      <div class="z-reveal">Doğru cevap: <b>${esc(m.real)}</b></div>
+      ${matched}
+      <div class="z-opts">${rows}</div>
+      ${gained>0?`<div class="gain-chip" style="margin-top:14px">+${gained.toLocaleString('tr-TR')} puan</div>`:`<div class="gain-chip zero" style="margin-top:14px">+0</div>`}
+    </div>`;
+  const sb=el('div','card lb-live'); sb.style.marginTop='12px';
+  sb.innerHTML='<div class="sec-h" style="margin-top:0"><h3>🏁 Sıralama</h3></div>';
+  m.standings.slice(0,8).forEach(s=>sb.appendChild(lbRow({rank:s.rank,avatar:s.avatar,nickname:s.nickname,points:s.score,delta:s.delta,me:s.uid===S.meUid})));
+  r.appendChild(sb);
+  if(gained>0) burst();
 }
 function paintLobby(m){
   const r=$('#room'); const amHost=(m.host===S.meUid);
   r.innerHTML=`<div class="card" style="text-align:center">
     <button class="btn ghost sm" style="float:left" onclick="go('rooms')">Çık</button>
+    <div class="z-modebadge">${m.mode==='zarta'?'🤡 Zarta — Blöf Modu':'🎯 Klasik Yarışma'}</div>
     <div class="muted" style="margin-top:4px">Oda kodu</div>
     <div class="room-code">${m.code}</div>
-    <div class="muted small">Linki paylaş; tıklayan direkt bu odaya katılır</div>
+    <div class="muted small">${m.mode==='zarta'?'Blöf için en az 2-3 kişi daha eğlenceli':'Linki paylaş; tıklayan direkt bu odaya katılır'}</div>
     <div class="row" style="gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap">
       <button class="btn sm primary" id="share-link">📨 Davet linkini paylaş</button>
       <button class="btn sm" id="copy-code">🔗 Kodu kopyala</button>

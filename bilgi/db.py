@@ -86,6 +86,17 @@ CREATE TABLE IF NOT EXISTS daily_results (
     PRIMARY KEY (day, user_id)
 );
 CREATE INDEX IF NOT EXISTS idx_games_user ON games(user_id, finished);
+
+CREATE TABLE IF NOT EXISTS zarta_q (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    category TEXT NOT NULL,
+    question TEXT NOT NULL,       -- açık uçlu soru
+    answer TEXT NOT NULL,         -- gerçek (kısa) cevap
+    norm_hash TEXT NOT NULL,
+    times_served INTEGER DEFAULT 0,
+    created_at REAL NOT NULL
+);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_zq_hash ON zarta_q(norm_hash);
 """
 
 
