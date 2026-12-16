@@ -1,0 +1,1608 @@
+[
+{
+"soru": "1924'te yayımladığı 'Sürrealizm Manifestosu' ile akımın kurucusu ve öncüsü sayılan sanatçı kimdir?",
+"cevap": "André Breton",
+"sahte": [
+"Salvador Dalí",
+"Tristan Tzara",
+"Filippo Tommaso Marinetti",
+"Max Ernst"
+],
+"konu": "akımlar"
+},
+{
+"soru": "'Sanat Eserinin Kökeni' adlı çalışmasında sanat yapıtının özünü varlık felsefesi açısından inceleyen düşünür kimdir?",
+"cevap": "Martin Heidegger",
+"sahte": [
+"Theodor W. Adorno",
+"Walter Benjamin",
+"Friedrich Nietzsche",
+"Edmund Husserl"
+],
+"konu": "felsefe"
+},
+{
+"soru": "Neredeyse tüm toplumun kör olduğu bir salgını anlatan 'Körlük' romanının Nobel ödüllü yazarı kimdir?",
+"cevap": "José Saramago",
+"sahte": [
+"Umberto Eco",
+"Italo Calvino",
+"Jorge Luis Borges",
+"Fernando Pessoa"
+],
+"konu": "roman"
+},
+{
+"soru": "Orhan Pamuk'un 'Benim Adım Kırmızı' romanı hangi geleneksel sanat dalı etrafında kurgulanmıştır?",
+"cevap": "Minyatür",
+"sahte": [
+"Ebru",
+"Hat sanatı",
+"Tezhip",
+"Çini"
+],
+"konu": "roman"
+},
+{
+"soru": "İspanya'nın Bilbao kentindeki Guggenheim Müzesi'nin binasını tasarlayan mimar kimdir?",
+"cevap": "Frank Gehry",
+"sahte": [
+"Zaha Hadid",
+"Norman Foster",
+"Le Corbusier",
+"Santiago Calatrava"
+],
+"konu": "mimari"
+},
+{
+"soru": "'Öpücük' (The Kiss) adlı altın yaldızlı tablonun ressamı kimdir?",
+"cevap": "Gustav Klimt",
+"sahte": [
+"Egon Schiele",
+"Oskar Kokoschka",
+"Paul Klee",
+"Alfons Mucha"
+],
+"konu": "resim"
+},
+{
+"soru": "'Yaban' romanının yazarı kimdir?",
+"cevap": "Yakup Kadri Karaosmanoğlu",
+"sahte": [
+"Halide Edib Adıvar",
+"Reşat Nuri Güntekin",
+"Peyami Safa",
+"Refik Halit Karay"
+],
+"konu": "roman"
+},
+{
+"soru": "'Kanagava'nın Büyük Dalgası' baskısını yapan Japon sanatçı kimdir?",
+"cevap": "Katsushika Hokusai",
+"sahte": [
+"Utagawa Hiroshige",
+"Qi Baishi",
+"Hasegawa Tohaku",
+"Kitagawa Utamaro"
+],
+"konu": "resim"
+},
+{
+"soru": "Divan edebiyatında 'Hüsn ü Aşk' mesnevisinin yazarı kimdir?",
+"cevap": "Şeyh Galip",
+"sahte": [
+"Fuzuli",
+"Baki",
+"Nedim",
+"Nabi"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "Divan edebiyatının ünlü hiciv (yergi) ustası, 'Siham-ı Kaza' şairi kimdir?",
+"cevap": "Nef'i",
+"sahte": [
+"Baki",
+"Nedim",
+"Nabi",
+"Şeyhülislam Yahya"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "İkinci Yeni şiirinin öncülerinden, 'Üvercinka' kitabının şairi kimdir?",
+"cevap": "Cemal Süreya",
+"sahte": [
+"Orhan Veli Kanık",
+"Fazıl Hüsnü Dağlarca",
+"Attila İlhan",
+"Edip Cansever"
+],
+"konu": "şiir"
+},
+{
+"soru": "'Halka Yol Gösteren Özgürlük' tablosunu yapan romantik ressam kimdir?",
+"cevap": "Eugène Delacroix",
+"sahte": [
+"Jacques-Louis David",
+"Théodore Géricault",
+"Gustave Courbet",
+"Jean-François Millet"
+],
+"konu": "resim"
+},
+{
+"soru": "Eşeğin dilinden yazılmış ünlü mizahi mesnevi 'Harname'nin yazarı kimdir?",
+"cevap": "Şeyhi",
+"sahte": [
+"Fuzuli",
+"Baki",
+"Nef'i",
+"Ahmedi"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "'Aylak Adam' romanının yazarı kimdir?",
+"cevap": "Yusuf Atılgan",
+"sahte": [
+"Oğuz Atay",
+"Bilge Karasu",
+"Vüs'at O. Bener",
+"Sait Faik Abasıyanık"
+],
+"konu": "roman"
+},
+{
+"soru": "Noktalarla resim yapan puantilizmin öncüsü, 'Grande Jatte Adasında Bir Pazar' ressamı kimdir?",
+"cevap": "Georges Seurat",
+"sahte": [
+"Paul Signac",
+"Paul Cézanne",
+"Henri Matisse",
+"Camille Pissarro"
+],
+"konu": "resim"
+},
+{
+"soru": "'Kırmızı ve Siyah' romanının yazarı kimdir?",
+"cevap": "Stendhal",
+"sahte": [
+"Honoré de Balzac",
+"Gustave Flaubert",
+"Émile Zola",
+"Victor Hugo"
+],
+"konu": "roman"
+},
+{
+"soru": "Antik Yunan'da 'Kral Oidipus' tragedyasını yazan oyun yazarı kimdir?",
+"cevap": "Sophokles",
+"sahte": [
+"Aiskhylos",
+"Euripides",
+"Aristophanes",
+"Menandros"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "'Göğe Bakma Durağı' kitabının şairi kimdir?",
+"cevap": "Turgut Uyar",
+"sahte": [
+"Edip Cansever",
+"Cemal Süreya",
+"Sezai Karakoç",
+"İlhan Berk"
+],
+"konu": "şiir"
+},
+{
+"soru": "Uzun boyunlu, badem gözlü portreleriyle tanınan İtalyan ressam kimdir?",
+"cevap": "Amedeo Modigliani",
+"sahte": [
+"Giorgio de Chirico",
+"Marc Chagall",
+"Umberto Boccioni",
+"Fernand Léger"
+],
+"konu": "resim"
+},
+{
+"soru": "1913'te Nobel Edebiyat Ödülü'nü alan ilk Avrupalı olmayan yazar kimdir?",
+"cevap": "Rabindranath Tagore",
+"sahte": [
+"Rudyard Kipling",
+"Mahatma Gandi",
+"Kahlil Gibran",
+"Lu Xun"
+],
+"konu": "Nobel"
+},
+{
+"soru": "Dünyanın ilk romanlarından sayılan 'Genji'nin Hikâyesi'nin yazarı kimdir?",
+"cevap": "Murasaki Shikibu",
+"sahte": [
+"Matsuo Basho",
+"Yasunari Kawabata",
+"Sei Shonagon",
+"Ki no Tsurayuki"
+],
+"konu": "roman"
+},
+{
+"soru": "Willy Loman karakteriyle tanınan 'Bir Satıcının Ölümü' oyununun yazarı kimdir?",
+"cevap": "Arthur Miller",
+"sahte": [
+"Tennessee Williams",
+"Eugene O'Neill",
+"Sam Shepard",
+"Edward Albee"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Kasidede padişah veya devlet büyüğünün övüldüğü bölüme ne ad verilir?",
+"cevap": "Methiye",
+"sahte": [
+"Nesib",
+"Dua",
+"Girizgâh",
+"Fahriye"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "Büyük burunlu, şair ve kılıç ustası bir kahramanı anlatan 'Cyrano de Bergerac' oyununun yazarı kimdir?",
+"cevap": "Edmond Rostand",
+"sahte": [
+"Alexandre Dumas",
+"Victor Hugo",
+"Molière",
+"Jean Racine"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Devler Gargantua ve Pantagruel'in maceralarını anlatan eserin yazarı kimdir?",
+"cevap": "François Rabelais",
+"sahte": [
+"Voltaire",
+"Jonathan Swift",
+"Michel de Montaigne",
+"Miguel de Cervantes"
+],
+"konu": "roman"
+},
+{
+"soru": "'Çocuk ve Allah' kitabıyla tanınan ve çok sayıda şiir kitabı yayımlayan şair kimdir?",
+"cevap": "Fazıl Hüsnü Dağlarca",
+"sahte": [
+"Necip Fazıl Kısakürek",
+"Behçet Necatigil",
+"Asaf Halet Çelebi",
+"Ziya Osman Saba"
+],
+"konu": "şiir"
+},
+{
+"soru": "'Sis Denizi Üzerindeki Gezgin' tablosunun ressamı kimdir?",
+"cevap": "Caspar David Friedrich",
+"sahte": [
+"John Constable",
+"Eugène Delacroix",
+"William Turner",
+"Arnold Böcklin"
+],
+"konu": "resim"
+},
+{
+"soru": "'Üç İstanbul' romanının yazarı kimdir?",
+"cevap": "Mithat Cemal Kuntay",
+"sahte": [
+"Ahmet Hikmet Müftüoğlu",
+"Abdülhak Şinasi Hisar",
+"Refik Halit Karay",
+"Halit Ziya Uşaklıgil"
+],
+"konu": "roman"
+},
+{
+"soru": "Çizgi roman karelerini ve baskı noktalarını büyük tuvallere taşıyan pop art sanatçısı kimdir?",
+"cevap": "Roy Lichtenstein",
+"sahte": [
+"Jasper Johns",
+"Keith Haring",
+"Andy Warhol",
+"Richard Hamilton"
+],
+"konu": "resim"
+},
+{
+"soru": "'Deneme' türünün babası sayılan ve 'Denemeler' adlı eseri yazan Fransız düşünür kimdir?",
+"cevap": "Michel de Montaigne",
+"sahte": [
+"Blaise Pascal",
+"René Descartes",
+"Voltaire",
+"Jean de La Bruyère"
+],
+"konu": "deneme"
+},
+{
+"soru": "Âdem ile Havva'nın cennetten kovulmasını anlatan 'Kayıp Cennet' destanının şairi kimdir?",
+"cevap": "John Milton",
+"sahte": [
+"William Blake",
+"John Donne",
+"Geoffrey Chaucer",
+"Edmund Spenser"
+],
+"konu": "şiir"
+},
+{
+"soru": "Tarlada başak toplayan üç köylü kadını resmeden 'Başak Toplayanlar'ın ressamı kimdir?",
+"cevap": "Jean-François Millet",
+"sahte": [
+"Édouard Manet",
+"Gustave Courbet",
+"Jean-Baptiste Corot",
+"Rosa Bonheur"
+],
+"konu": "resim"
+},
+{
+"soru": "'Cehennemde Bir Mevsim' adlı eserini 19 yaşında yazan Fransız şair kimdir?",
+"cevap": "Arthur Rimbaud",
+"sahte": [
+"Charles Baudelaire",
+"Paul Valéry",
+"Paul Verlaine",
+"Jules Laforgue"
+],
+"konu": "şiir"
+},
+{
+"soru": "Anadolu sahasında yazılan ilk şairler tezkiresi 'Heşt Behişt'in yazarı kimdir?",
+"cevap": "Sehi Bey",
+"sahte": [
+"Latifi",
+"Kınalızade Hasan Çelebi",
+"Âşık Çelebi",
+"Ahdi"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "Padova'daki Scrovegni Şapeli fresklerini yapan ve Rönesans resminin öncüsü sayılan ressam kimdir?",
+"cevap": "Giotto",
+"sahte": [
+"Fra Angelico",
+"Cimabue",
+"Masaccio",
+"Duccio"
+],
+"konu": "resim"
+},
+{
+"soru": "'Parasız Yatılı' adlı öykü kitabının yazarı kimdir?",
+"cevap": "Füruzan",
+"sahte": [
+"Nezihe Meriç",
+"Tezer Özlü",
+"Sevgi Soysal",
+"Tomris Uyar"
+],
+"konu": "öykü"
+},
+{
+"soru": "Franz Kafka'nın 'Dava' romanında nedenini bilmediği bir suçla yargılanan kahraman kimdir?",
+"cevap": "Josef K.",
+"sahte": [
+"Karl Rossmann",
+"Hans Castorp",
+"Gregor Samsa",
+"Joseph Grand"
+],
+"konu": "roman"
+},
+{
+"soru": "Leonardo da Vinci'nin renkler ve tonlar arasında keskin çizgi olmadan yumuşak geçiş sağlayan tekniğine ne ad verilir?",
+"cevap": "Sfumato",
+"sahte": [
+"Chiaroscuro",
+"Fresk",
+"Empasto",
+"Tenebrizm"
+],
+"konu": "kavramlar"
+},
+{
+"soru": "New York'taki Özgürlük Heykeli'ni tasarlayan Fransız heykeltıraş kimdir?",
+"cevap": "Frédéric Auguste Bartholdi",
+"sahte": [
+"Jean-Antoine Houdon",
+"Auguste Rodin",
+"Gustave Eiffel",
+"Antoine Bourdelle"
+],
+"konu": "heykel"
+},
+{
+"soru": "Dostoyevski'nin 'Budala' romanının saf ve iyi kalpli kahramanı kimdir?",
+"cevap": "Prens Mışkin",
+"sahte": [
+"Raskolnikov",
+"Aleksey Karamazov",
+"Pierre Bezuhov",
+"İvan Karamazov"
+],
+"konu": "roman"
+},
+{
+"soru": "Laura'ya yazdığı sonelerle tanınan İtalyan Rönesans şairi kimdir?",
+"cevap": "Francesco Petrarca",
+"sahte": [
+"Ludovico Ariosto",
+"Dante Alighieri",
+"Giovanni Boccaccio",
+"Torquato Tasso"
+],
+"konu": "şiir"
+},
+{
+"soru": "'Divan-ı Hikmet' adlı eserin sahibi olan tasavvuf şairi kimdir?",
+"cevap": "Ahmet Yesevi",
+"sahte": [
+"Hacı Bektaş-ı Veli",
+"Kaygusuz Abdal",
+"Yunus Emre",
+"Ahmed Fakih"
+],
+"konu": "tasavvuf"
+},
+{
+"soru": "Büyülü gerçekçiliğin öncü eserlerinden 'Pedro Páramo'nun yazarı kimdir?",
+"cevap": "Juan Rulfo",
+"sahte": [
+"Mario Vargas Llosa",
+"Carlos Fuentes",
+"Julio Cortázar",
+"Miguel Ángel Asturias"
+],
+"konu": "roman"
+},
+{
+"soru": "Ayasofya'nın mimarları kimlerdir?",
+"cevap": "İsidoros ve Anthemios",
+"sahte": [
+"Vitruvius ve Apollodoros",
+"İktinos ve Kallikrates",
+"Brunelleschi ve Alberti",
+"Mimar Sinan ve Davud Ağa"
+],
+"konu": "mimari"
+},
+{
+"soru": "Aristoteles'in, trajedinin seyircide korku ve acıma yoluyla yarattığı arınmaya verdiği ad nedir?",
+"cevap": "Katarsis",
+"sahte": [
+"Peripeteia",
+"Hybris",
+"Anagnorisis",
+"Hamartia"
+],
+"konu": "kavramlar"
+},
+{
+"soru": "Fantastik ve ürkütücü sahneleriyle tanınan 'Dünyevi Zevkler Bahçesi' triptiğinin ressamı kimdir?",
+"cevap": "Hieronymus Bosch",
+"sahte": [
+"Jan van Eyck",
+"Albrecht Dürer",
+"Pieter Bruegel",
+"Matthias Grünewald"
+],
+"konu": "resim"
+},
+{
+"soru": "'Karadutum çatal karam' dizeleriyle tanınan, aynı zamanda ünlü bir ressam olan sanatçı kimdir?",
+"cevap": "Bedri Rahmi Eyüboğlu",
+"sahte": [
+"Fikret Mualla",
+"Nuri İyem",
+"Abidin Dino",
+"Cemal Süreya"
+],
+"konu": "şiir"
+},
+{
+"soru": "Türk edebiyatına özgü, dört dizelik bir nazım biçimi olan 'tuyuğ'un en önemli divan temsilcisi kimdir?",
+"cevap": "Kadı Burhaneddin",
+"sahte": [
+"Şeyh Gâlip",
+"Fuzuli",
+"Nedim",
+"Ahmed Paşa"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "Paris'te uzun yıllar yaşayan, bohem hayatı ve canlı renkli kahve-meyhane sahneleriyle tanınan Türk ressam kimdir?",
+"cevap": "Fikret Mualla",
+"sahte": [
+"İbrahim Çallı",
+"Bedri Rahmi Eyüboğlu",
+"Abidin Dino",
+"Avni Arbaş"
+],
+"konu": "resim"
+},
+{
+"soru": "Roma'daki 'Azize Teresa'nın Esrimesi' heykeli ve Aziz Petrus Meydanı'nın sütunlu revaklarıyla tanınan Barok sanatçı kimdir?",
+"cevap": "Gian Lorenzo Bernini",
+"sahte": [
+"Antonio Canova",
+"Donatello",
+"Francesco Borromini",
+"Michelangelo"
+],
+"konu": "heykel"
+},
+{
+"soru": "Oğuz Atay'ın 'Tutunamayanlar' romanında intihar eden ve hikâyesi arkadaşı Turgut tarafından araştırılan karakter kimdir?",
+"cevap": "Selim Işık",
+"sahte": [
+"Zebercet",
+"Hikmet Benol",
+"Mümtaz",
+"Halit Ayarcı"
+],
+"konu": "roman"
+},
+{
+"soru": "Halk edebiyatında iki âşığın karşılıklı doğaçlama şiir söyleyerek yarıştığı geleneğe ne ad verilir?",
+"cevap": "Atışma",
+"sahte": [
+"Muamma",
+"Tekerleme",
+"Leb değmez",
+"Koşma"
+],
+"konu": "halk edebiyatı"
+},
+{
+"soru": "Girit doğumlu olup İspanya'nın Toledo kentinde çalışan, uzun figürleriyle tanınan ressam kimdir?",
+"cevap": "El Greco",
+"sahte": [
+"Tiziano",
+"Zurbarán",
+"Velázquez",
+"Jusepe de Ribera"
+],
+"konu": "resim"
+},
+{
+"soru": "'Beyaz Zemin Üzerine Siyah Kare' tablosuyla Süprematizm akımını başlatan ressam kimdir?",
+"cevap": "Kazimir Maleviç",
+"sahte": [
+"Marc Chagall",
+"El Lissitzky",
+"Wassily Kandinsky",
+"Aleksandr Rodçenko"
+],
+"konu": "resim"
+},
+{
+"soru": "Yunus Emre'nin didaktik nitelikli mesnevisinin adı nedir?",
+"cevap": "Risaletü'n-Nushiyye",
+"sahte": [
+"Divan-ı Hikmet",
+"Atabetü'l-Hakayık",
+"Kutadgu Bilig",
+"Garipname"
+],
+"konu": "tasavvuf"
+},
+{
+"soru": "Yataktan kalkmaya bile üşenen bir soyluyu anlatan 'Oblomov' romanının yazarı kimdir?",
+"cevap": "Ivan Gonçarov",
+"sahte": [
+"Ivan Turgenyev",
+"Anton Çehov",
+"Nikolay Gogol",
+"Nikolay Leskov"
+],
+"konu": "roman"
+},
+{
+"soru": "Yahya Kemal Beyatlı hangi şehirde doğmuştur?",
+"cevap": "Üsküp",
+"sahte": [
+"Priştine",
+"Selanik",
+"Manastır",
+"Edirne"
+],
+"konu": "yazarlar"
+},
+{
+"soru": "Eşinin ölümü üzerine yazdığı 'Makber' ile tanınan ve 'Şair-i Azam' diye anılan şair kimdir?",
+"cevap": "Abdülhak Hâmit Tarhan",
+"sahte": [
+"Namık Kemal",
+"Recaizade Mahmut Ekrem",
+"Ziya Paşa",
+"Şinasi"
+],
+"konu": "şiir"
+},
+{
+"soru": "Karagöz oyununda figürlerin yansıtıldığı beyaz perdeye ne ad verilir?",
+"cevap": "Ayna",
+"sahte": [
+"Göstermelik",
+"Tasvir",
+"Meydan",
+"Perde göz"
+],
+"konu": "geleneksel sanatlar"
+},
+{
+"soru": "'Fahim Bey ve Biz' romanının yazarı kimdir?",
+"cevap": "Abdülhak Şinasi Hisar",
+"sahte": [
+"Refik Halit Karay",
+"Mithat Cemal Kuntay",
+"Yakup Kadri Karaosmanoğlu",
+"Halit Ziya Uşaklıgil"
+],
+"konu": "roman"
+},
+{
+"soru": "Resimde ışık ile gölge arasındaki güçlü karşıtlığa dayanan tekniğe ne ad verilir?",
+"cevap": "Chiaroscuro",
+"sahte": [
+"Sfumato",
+"Puantilizm",
+"Tempera",
+"Empasto"
+],
+"konu": "kavramlar"
+},
+{
+"soru": "Goethe'nin 'Batı-Doğu Divanı'nı yazmasında büyük ölçüde etkilendiği İranlı şair kimdir?",
+"cevap": "Hafız",
+"sahte": [
+"Firdevsi",
+"Mevlânâ",
+"Sadi Şirazi",
+"Nizami"
+],
+"konu": "şiir"
+},
+{
+"soru": "'Tante Rosa' adlı eserin yazarı kimdir?",
+"cevap": "Sevgi Soysal",
+"sahte": [
+"Füruzan",
+"Nezihe Meriç",
+"Leyla Erbil",
+"Tezer Özlü"
+],
+"konu": "roman"
+},
+{
+"soru": "Şehirleri kuşbakışı ayrıntılı biçimde çizen topografik minyatürleriyle tanınan Osmanlı sanatçısı kimdir?",
+"cevap": "Matrakçı Nasuh",
+"sahte": [
+"Nakkaş Osman",
+"Piri Reis",
+"Levni",
+"Seyyid Lokman"
+],
+"konu": "resim"
+},
+{
+"soru": "Tanpınar'ın 'Huzur' romanında Mümtaz'ın derin bir aşkla bağlandığı kadın kimdir?",
+"cevap": "Nuran",
+"sahte": [
+"Bihter",
+"Suad",
+"Feride",
+"Macide"
+],
+"konu": "roman"
+},
+{
+"soru": "Büyük boyutlu soyut tablolarıyla uluslararası ün kazanan Türk kadın ressam kimdir?",
+"cevap": "Fahrelnissa Zeid",
+"sahte": [
+"Hale Asaf",
+"Mihri Müşfik",
+"Aliye Berger",
+"Füreya Koral"
+],
+"konu": "resim"
+},
+{
+"soru": "'Lysistrata' ve 'Kuşlar' komedilerinin yazarı olan Antik Yunan oyun yazarı kimdir?",
+"cevap": "Aristophanes",
+"sahte": [
+"Sophokles",
+"Aiskhylos",
+"Euripides",
+"Menandros"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Büyülü gerçekçiliğin ünlü örneklerinden 'Ruhlar Evi' romanının yazarı kimdir?",
+"cevap": "Isabel Allende",
+"sahte": [
+"Laura Esquivel",
+"Gabriela Mistral",
+"Clarice Lispector",
+"Elena Poniatowska"
+],
+"konu": "roman"
+},
+{
+"soru": "'Canterbury Hikâyeleri'nin yazarı kimdir?",
+"cevap": "Geoffrey Chaucer",
+"sahte": [
+"John Milton",
+"Edmund Spenser",
+"Thomas Malory",
+"John Gower"
+],
+"konu": "roman"
+},
+{
+"soru": "Bir dil profesörünün çiçekçi kız Eliza'yı eğitmesini anlatan 'Pygmalion' oyununun yazarı kimdir?",
+"cevap": "George Bernard Shaw",
+"sahte": [
+"Harold Pinter",
+"Oscar Wilde",
+"Noël Coward",
+"J. M. Synge"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Türk edebiyatında ilk psikolojik roman olarak kabul edilen 'Eylül'ün yazarı kimdir?",
+"cevap": "Mehmet Rauf",
+"sahte": [
+"Hüseyin Cahit Yalçın",
+"Cenap Şahabettin",
+"Halit Ziya Uşaklıgil",
+"Samipaşazade Sezai"
+],
+"konu": "roman"
+},
+{
+"soru": "Moulin Rouge afişleri ve Paris gece hayatı resimleriyle tanınan ressam kimdir?",
+"cevap": "Henri de Toulouse-Lautrec",
+"sahte": [
+"Pierre-Auguste Renoir",
+"Alfons Mucha",
+"Edgar Degas",
+"Henri Rousseau"
+],
+"konu": "resim"
+},
+{
+"soru": "Duvar ve afiş görüntülerini işleyen eserleriyle tanınan, New York'ta yaşamış Türk ressam kimdir?",
+"cevap": "Burhan Doğançay",
+"sahte": [
+"Erol Akyavaş",
+"Fikret Mualla",
+"Adnan Çoker",
+"Yüksel Arslan"
+],
+"konu": "resim"
+},
+{
+"soru": "'Muhteşem Gatsby' romanının anlatıcısı kimdir?",
+"cevap": "Nick Carraway",
+"sahte": [
+"Tom Buchanan",
+"Daisy Buchanan",
+"George Wilson",
+"Meyer Wolfsheim"
+],
+"konu": "roman"
+},
+{
+"soru": "Veba salgınından kaçan gençlerin anlattığı yüz hikâyeden oluşan 'Decameron'un yazarı kimdir?",
+"cevap": "Giovanni Boccaccio",
+"sahte": [
+"Francesco Petrarca",
+"Niccolò Machiavelli",
+"Dante Alighieri",
+"Giovanni Verga"
+],
+"konu": "roman"
+},
+{
+"soru": "Aytmatov'un 'Gün Olur Asra Bedel' romanında belleği silinip köleleştirilen insana ne ad verilir?",
+"cevap": "Mankurt",
+"sahte": [
+"Batır",
+"Kalandar",
+"Akın",
+"Jantay"
+],
+"konu": "roman"
+},
+{
+"soru": "'Araba Sevdası' romanının yazarı kimdir?",
+"cevap": "Recaizade Mahmut Ekrem",
+"sahte": [
+"Ahmet Mithat Efendi",
+"Şinasi",
+"Namık Kemal",
+"Hüseyin Rahmi Gürpınar"
+],
+"konu": "roman"
+},
+{
+"soru": "Parnasizmin 'sanat için sanat' ilkesini savunan öncü Fransız şair kimdir?",
+"cevap": "Théophile Gautier",
+"sahte": [
+"Paul Verlaine",
+"Victor Hugo",
+"Charles Baudelaire",
+"Alfred de Musset"
+],
+"konu": "şiir"
+},
+{
+"soru": "'Bülbülü Öldürmek' romanında haksız yere suçlanan siyahi bir adamı savunan avukat kimdir?",
+"cevap": "Atticus Finch",
+"sahte": [
+"Boo Radley",
+"Tom Robinson",
+"Bob Ewell",
+"Heck Tate"
+],
+"konu": "roman"
+},
+{
+"soru": "Otel kâtibi Zebercet'in hikâyesini anlatan 'Anayurt Oteli'nin yazarı kimdir?",
+"cevap": "Yusuf Atılgan",
+"sahte": [
+"Oğuz Atay",
+"Sait Faik Abasıyanık",
+"Orhan Kemal",
+"Sabahattin Ali"
+],
+"konu": "roman"
+},
+{
+"soru": "Giydirilmiş erkeklerle çıplak bir kadını bir arada gösterip skandal yaratan 'Kır Kahvaltısı'nın ressamı kimdir?",
+"cevap": "Édouard Manet",
+"sahte": [
+"Gustave Courbet",
+"Edgar Degas",
+"Claude Monet",
+"Henri Fantin-Latour"
+],
+"konu": "resim"
+},
+{
+"soru": "Shakespeare'in 'Bir Yaz Gecesi Rüyası' oyunundaki yaramaz peri kimdir?",
+"cevap": "Puck",
+"sahte": [
+"Caliban",
+"Ariel",
+"Mercutio",
+"Oberon"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Türk edebiyatında ilk köy romanı olarak kabul edilen 'Karabibik'in yazarı kimdir?",
+"cevap": "Nabizade Nazım",
+"sahte": [
+"Mehmet Rauf",
+"Samipaşazade Sezai",
+"Ebubekir Hazım Tepeyran",
+"Ahmet Mithat Efendi"
+],
+"konu": "roman"
+},
+{
+"soru": "Rönesans'ın ilk serbest duran çıplak bronz heykellerinden sayılan 'Davut'un sanatçısı kimdir?",
+"cevap": "Donatello",
+"sahte": [
+"Verrocchio",
+"Bernini",
+"Michelangelo",
+"Ghiberti"
+],
+"konu": "heykel"
+},
+{
+"soru": "Dante'nin 'İlahi Komedya'sında Cehennem ve Araf'ta ona rehberlik eden şair kimdir?",
+"cevap": "Vergilius",
+"sahte": [
+"Homeros",
+"Ovidius",
+"Petrarca",
+"Beatrice"
+],
+"konu": "dünya edebiyatı"
+},
+{
+"soru": "Oğlu Ebulhayr Mehmet Çelebi'ye öğüt vermek için 'Hayriyye'yi yazan divan şairi kimdir?",
+"cevap": "Nâbi",
+"sahte": [
+"Nedim",
+"Şeyh Gâlip",
+"Bâki",
+"Fuzuli"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "Çivi ve tutkal kullanmadan ahşap parçaların birbirine geçirilmesiyle yapılan süsleme tekniğine ne ad verilir?",
+"cevap": "Kündekâri",
+"sahte": [
+"Sedefkârlık",
+"Oymacılık",
+"Kakmacılık",
+"Kalem işi"
+],
+"konu": "geleneksel sanatlar"
+},
+{
+"soru": "'Dua Eden Eller' çizimi ve gravürleriyle tanınan Alman Rönesans sanatçısı kimdir?",
+"cevap": "Albrecht Dürer",
+"sahte": [
+"Hans Holbein",
+"Lucas Cranach",
+"Matthias Grünewald",
+"Hans Baldung"
+],
+"konu": "resim"
+},
+{
+"soru": "Optik yanılsamalara dayanan 'Op Art' akımının öncüsü sayılan sanatçı kimdir?",
+"cevap": "Victor Vasarely",
+"sahte": [
+"Roy Lichtenstein",
+"Josef Albers",
+"Ellsworth Kelly",
+"Frank Stella"
+],
+"konu": "resim"
+},
+{
+"soru": "'Atabetü'l-Hakayık' adlı öğüt kitabının yazarı kimdir?",
+"cevap": "Edip Ahmet Yükneki",
+"sahte": [
+"Ahmet Yesevi",
+"Kaşgarlı Mahmud",
+"Yusuf Has Hacib",
+"Hoca Ahmed"
+],
+"konu": "Türk edebiyatı"
+},
+{
+"soru": "'Ölmeye Yatmak' romanının yazarı kimdir?",
+"cevap": "Adalet Ağaoğlu",
+"sahte": [
+"Füruzan",
+"Sevgi Soysal",
+"Leyla Erbil",
+"Nezihe Meriç"
+],
+"konu": "roman"
+},
+{
+"soru": "Dolgun figürleri ve hareketli kompozisyonlarıyla tanınan Flaman Barok ressamı kimdir?",
+"cevap": "Peter Paul Rubens",
+"sahte": [
+"Rembrandt",
+"Johannes Vermeer",
+"Jan van Eyck",
+"Frans Hals"
+],
+"konu": "resim"
+},
+{
+"soru": "Paris'te bir açık hava dansını anlatan 'Moulin de la Galette'de Balo' tablosunun ressamı kimdir?",
+"cevap": "Pierre-Auguste Renoir",
+"sahte": [
+"Camille Pissarro",
+"Edgar Degas",
+"Claude Monet",
+"Alfred Sisley"
+],
+"konu": "resim"
+},
+{
+"soru": "Tanpınar'ın 'Saatleri Ayarlama Enstitüsü' romanının anlatıcısı kimdir?",
+"cevap": "Hayri İrdal",
+"sahte": [
+"Selim Işık",
+"Halit Ayarcı",
+"Mümtaz",
+"Nuri Efendi"
+],
+"konu": "roman"
+},
+{
+"soru": "Uçan figürleri ve masalsı köy sahneleriyle tanınan, Vitebsk doğumlu ressam kimdir?",
+"cevap": "Marc Chagall",
+"sahte": [
+"Amedeo Modigliani",
+"Chaïm Soutine",
+"El Lissitzky",
+"Natalia Gonçarova"
+],
+"konu": "resim"
+},
+{
+"soru": "'Ben bir Türk'üm, dinim, cinsim uludur' dizesiyle başlayan şiirin şairi kimdir?",
+"cevap": "Mehmet Emin Yurdakul",
+"sahte": [
+"Rıza Tevfik Bölükbaşı",
+"Ziya Gökalp",
+"Mehmet Âkif Ersoy",
+"Namık Kemal"
+],
+"konu": "şiir"
+},
+{
+"soru": "Eski Mısır kraliçesinin ünlü renkli büstü 'Nefertiti' hangi şehirdeki müzede sergilenir?",
+"cevap": "Berlin",
+"sahte": [
+"Paris",
+"Londra",
+"Kahire",
+"Viyana"
+],
+"konu": "müzeler"
+},
+{
+"soru": "Victor Hugo'nun romantizmin bildirisi sayılan önsözü hangi oyununa yazılmıştır?",
+"cevap": "Cromwell",
+"sahte": [
+"Kral Eğleniyor",
+"Hernani",
+"Ruy Blas",
+"Lucrèce Borgia"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "'Yaprak Dökümü' romanında, ilkeli tutumu yüzünden ailesinin dağılışını izleyen baba kimdir?",
+"cevap": "Ali Rıza Bey",
+"sahte": [
+"Bihruz Bey",
+"Adnan Bey",
+"Şevket Bey",
+"Ahmet Celal Bey"
+],
+"konu": "roman"
+},
+{
+"soru": "Çocuklarını öldürerek kocası Iason'dan intikam alan kadını anlatan 'Medea' trajedisinin yazarı kimdir?",
+"cevap": "Euripides",
+"sahte": [
+"Aiskhylos",
+"Sophokles",
+"Menandros",
+"Agathon"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "'Evler' ve 'Kapalıçarşı' kitaplarıyla, ayrıca radyo oyunlarıyla tanınan şair kimdir?",
+"cevap": "Behçet Necatigil",
+"sahte": [
+"Fazıl Hüsnü Dağlarca",
+"Cahit Külebi",
+"Ziya Osman Saba",
+"Behçet Kemal Çağlar"
+],
+"konu": "şiir"
+},
+{
+"soru": "Molière'in oyunlarını Türkçeye uyarlamasıyla tanınan Tanzimat dönemi devlet adamı kimdir?",
+"cevap": "Ahmet Vefik Paşa",
+"sahte": [
+"Ziya Paşa",
+"Âli Paşa",
+"Şinasi",
+"Ahmet Mithat Efendi"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Fransız Devrimi'nin önderlerinden birinin küvette öldürülmesini anlatan 'Marat'nın Ölümü'nün ressamı kimdir?",
+"cevap": "Jacques-Louis David",
+"sahte": [
+"Jean-Auguste-Dominique Ingres",
+"Eugène Delacroix",
+"Théodore Géricault",
+"François Gérard"
+],
+"konu": "resim"
+},
+{
+"soru": "Bir pisuvarı 'Çeşme' adıyla sergileyerek 'hazır nesne' kavramını sanata sokan sanatçı kimdir?",
+"cevap": "Marcel Duchamp",
+"sahte": [
+"Man Ray",
+"Joseph Beuys",
+"Andy Warhol",
+"Francis Picabia"
+],
+"konu": "çağdaş sanat"
+},
+{
+"soru": "Bir sal üzerindeki deniz kazazedelerini anlatan 'Medusa'nın Salı' tablosunun ressamı kimdir?",
+"cevap": "Théodore Géricault",
+"sahte": [
+"Eugène Delacroix",
+"Jacques-Louis David",
+"Gustave Courbet",
+"Antoine-Jean Gros"
+],
+"konu": "resim"
+},
+{
+"soru": "'Gece' adlı romanın ve 'Göçmüş Kediler Bahçesi' öykülerinin yazarı kimdir?",
+"cevap": "Bilge Karasu",
+"sahte": [
+"Oğuz Atay",
+"Ferit Edgü",
+"Yusuf Atılgan",
+"Leyla Erbil"
+],
+"konu": "roman"
+},
+{
+"soru": "Gazelin ilk beytine ne ad verilir?",
+"cevap": "Matla",
+"sahte": [
+"Beytü'l-gazel",
+"Makta",
+"Taç beyit",
+"Mısra-ı berceste"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "Bir kadının salıncakta sallanırken ayakkabısını fırlattığı 'Salıncak' tablosuyla tanınan Rokoko ressamı kimdir?",
+"cevap": "Jean-Honoré Fragonard",
+"sahte": [
+"Jacques-Louis David",
+"Antoine Watteau",
+"François Boucher",
+"Jean-Baptiste Greuze"
+],
+"konu": "resim"
+},
+{
+"soru": "'Sonsuz Sütun' ve 'Uzaydaki Kuş' eserleriyle tanınan, soyut heykelin öncüsü Rumen sanatçı kimdir?",
+"cevap": "Constantin Brâncuși",
+"sahte": [
+"Alberto Giacometti",
+"Henry Moore",
+"Auguste Rodin",
+"Jean Tinguely"
+],
+"konu": "heykel"
+},
+{
+"soru": "'Kanlı Düğün' oyununun yazarı olan ve İspanya İç Savaşı'nın başında öldürülen şair kimdir?",
+"cevap": "Federico García Lorca",
+"sahte": [
+"Antonio Machado",
+"Pablo Neruda",
+"Miguel de Unamuno",
+"Rafael Alberti"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Lale Devri'nin en ünlü minyatür ressamı, 'Surname-i Vehbi'yi resimleyen sanatçı kimdir?",
+"cevap": "Levni",
+"sahte": [
+"Matrakçı Nasuh",
+"Nakkaş Osman",
+"Siyavuş",
+"Nigari"
+],
+"konu": "resim"
+},
+{
+"soru": "'Arzu Tramvayı' oyununun yazarı kimdir?",
+"cevap": "Tennessee Williams",
+"sahte": [
+"Arthur Miller",
+"Edward Albee",
+"Eugene O'Neill",
+"William Inge"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Divan edebiyatında Allah'a yakarış için yazılan şiire ne ad verilir?",
+"cevap": "Münacat",
+"sahte": [
+"Mersiye",
+"Methiye",
+"Naat",
+"Kaside"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "Shakespeare'in 'Venedik Taciri' oyunundaki tefeci kimdir?",
+"cevap": "Shylock",
+"sahte": [
+"Bassanio",
+"Falstaff",
+"Antonio",
+"Lorenzo"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "'Yerçekimli Karanfil' kitabının şairi kimdir?",
+"cevap": "Edip Cansever",
+"sahte": [
+"İlhan Berk",
+"Turgut Uyar",
+"Sezai Karakoç",
+"Ülkü Tamer"
+],
+"konu": "şiir"
+},
+{
+"soru": "'Babil Kulesi' ve 'Karda Avcılar' tablolarının ressamı kimdir?",
+"cevap": "Pieter Bruegel",
+"sahte": [
+"Rembrandt",
+"Hieronymus Bosch",
+"Jan Vermeer",
+"Lucas van Leyden"
+],
+"konu": "resim"
+},
+{
+"soru": "Yaşar Kemal'in 'İnce Memed' romanında Memed'in başkaldırdığı zalim ağa kimdir?",
+"cevap": "Abdi Ağa",
+"sahte": [
+"Topal Ali",
+"Ali Rıza Bey",
+"Hacı Ağa",
+"Dursun Ağa"
+],
+"konu": "roman"
+},
+{
+"soru": "El yazmalarını altın varak ve boyalarla süsleme sanatına ne ad verilir?",
+"cevap": "Tezhip",
+"sahte": [
+"Ebru",
+"Hat",
+"Kat'ı",
+"Kalemkârlık"
+],
+"konu": "geleneksel sanatlar"
+},
+{
+"soru": "'Sevgili Arsız Ölüm' romanının yazarı kimdir?",
+"cevap": "Latife Tekin",
+"sahte": [
+"Ayla Kutlu",
+"Tomris Uyar",
+"Adalet Ağaoğlu",
+"Sevim Burak"
+],
+"konu": "roman"
+},
+{
+"soru": "Roma'nın kuruluş efsanesini anlatan 'Aeneis' destanının şairi kimdir?",
+"cevap": "Vergilius",
+"sahte": [
+"Homeros",
+"Horatius",
+"Ovidius",
+"Lucretius"
+],
+"konu": "şiir"
+},
+{
+"soru": "'Momo' ve 'Bitmeyen Öykü' romanlarının yazarı kimdir?",
+"cevap": "Michael Ende",
+"sahte": [
+"Roald Dahl",
+"Cornelia Funke",
+"Erich Kästner",
+"Otfried Preussler"
+],
+"konu": "çocuk edebiyatı"
+},
+{
+"soru": "'Savaşan Temeraire' tablosuyla tanınan ve ışığı ustalıkla resmeden İngiliz romantik ressam kimdir?",
+"cevap": "William Turner",
+"sahte": [
+"William Blake",
+"Thomas Gainsborough",
+"John Constable",
+"Joseph Wright"
+],
+"konu": "resim"
+},
+{
+"soru": "İsviçre Alpleri'nde dedesiyle yaşayan kızı anlatan 'Heidi'nin yazarı kimdir?",
+"cevap": "Johanna Spyri",
+"sahte": [
+"Eleanor H. Porter",
+"Astrid Lindgren",
+"Selma Lagerlöf",
+"Lucy Maud Montgomery"
+],
+"konu": "çocuk edebiyatı"
+},
+{
+"soru": "Karakterlerin düşünce ve duygularını kesintisiz bir akış hâlinde aktaran anlatım tekniğine ne ad verilir?",
+"cevap": "Bilinç akışı",
+"sahte": [
+"Geriye dönüş",
+"Leitmotiv",
+"İç uyak",
+"Montaj tekniği"
+],
+"konu": "kavramlar"
+},
+{
+"soru": "Nihilist Bazarov karakteriyle tanınan 'Babalar ve Oğullar' romanının yazarı kimdir?",
+"cevap": "Ivan Turgenyev",
+"sahte": [
+"Aleksandr Puşkin",
+"Fyodor Dostoyevski",
+"Ivan Gonçarov",
+"Lev Tolstoy"
+],
+"konu": "roman"
+},
+{
+"soru": "Halk edebiyatında yiğitlik, savaş ve kahramanlık konularını işleyen şiir türüne ne denir?",
+"cevap": "Koçaklama",
+"sahte": [
+"Semai",
+"Taşlama",
+"Güzelleme",
+"Mani"
+],
+"konu": "halk edebiyatı"
+},
+{
+"soru": "Büyük renk alanlarından oluşan soyut tablolarıyla tanınan Letonya doğumlu Amerikalı ressam kimdir?",
+"cevap": "Mark Rothko",
+"sahte": [
+"Jackson Pollock",
+"Barnett Newman",
+"Piet Mondrian",
+"Arshile Gorky"
+],
+"konu": "resim"
+},
+{
+"soru": "Hikâyede olayı ön plana çıkaran 'olay hikâyesi'nin dünya edebiyatındaki öncüsü kabul edilen yazar kimdir?",
+"cevap": "Guy de Maupassant",
+"sahte": [
+"O. Henry",
+"Edgar Allan Poe",
+"Anton Çehov",
+"Prosper Mérimée"
+],
+"konu": "öykü"
+},
+{
+"soru": "Birinci Ulusal Mimarlık Akımı'nın önde gelen isimlerinden olan ve İstanbul'daki Dördüncü Vakıf Hanı'nı tasarlayan mimar kimdir?",
+"cevap": "Mimar Kemaleddin",
+"sahte": [
+"Sedad Hakkı Eldem",
+"Seyfi Arkan",
+"Giulio Mongeri",
+"Arif Hikmet Koyunoğlu"
+],
+"konu": "mimari"
+},
+{
+"soru": "'Günden Kalanlar' romanıyla tanınan, Japonya doğumlu Nobel ödüllü İngiliz yazar kimdir?",
+"cevap": "Kazuo Ishiguro",
+"sahte": [
+"Haruki Murakami",
+"Yasunari Kawabata",
+"Ian McEwan",
+"Julian Barnes"
+],
+"konu": "roman"
+},
+{
+"soru": "Michelangelo'nun ölü İsa'yı kucağında tutan Meryem'i gösteren 'Pietà' heykeli nerededir?",
+"cevap": "Aziz Petrus Bazilikası",
+"sahte": [
+"Uffizi Galerisi",
+"Louvre Müzesi",
+"Floransa Katedrali",
+"Accademia Galerisi"
+],
+"konu": "heykel"
+},
+{
+"soru": "Agamemnon ailesini anlatan, günümüze ulaşan tek Antik Yunan trajedi üçlemesi 'Oresteia'nın yazarı kimdir?",
+"cevap": "Aiskhylos",
+"sahte": [
+"Sophokles",
+"Aristophanes",
+"Euripides",
+"Seneca"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "'Cesaret Ana ve Çocukları' oyunuyla tanınan epik tiyatronun kurucusu kimdir?",
+"cevap": "Bertolt Brecht",
+"sahte": [
+"Henrik Ibsen",
+"Samuel Beckett",
+"Friedrich Dürrenmatt",
+"Erwin Piscator"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Türkçenin Farsçadan üstün olduğunu savunan 'Muhakemetü'l-Lugateyn' adlı eserin yazarı kimdir?",
+"cevap": "Ali Şir Nevai",
+"sahte": [
+"Şeyhi",
+"Yusuf Has Hacib",
+"Kaşgarlı Mahmud",
+"Hüseyin Baykara"
+],
+"konu": "Türk edebiyatı"
+},
+{
+"soru": "Absürd tiyatronun öncü eserlerinden 'Kel Şarkıcı'nın yazarı kimdir?",
+"cevap": "Eugène Ionesco",
+"sahte": [
+"Arthur Adamov",
+"Samuel Beckett",
+"Jean Genet",
+"Fernando Arrabal"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Figürlerin düz bir yüzeyden taşacak biçimde işlendiği heykel türüne ne ad verilir?",
+"cevap": "Rölyef",
+"sahte": [
+"Fresk",
+"Büst",
+"Mozaik",
+"İntarsiya"
+],
+"konu": "heykel"
+},
+{
+"soru": "'Susuz Yaz' adlı öykünün yazarı kimdir?",
+"cevap": "Necati Cumalı",
+"sahte": [
+"Fakir Baykurt",
+"Orhan Kemal",
+"Kemal Bilbaşar",
+"Yaşar Kemal"
+],
+"konu": "öykü"
+},
+{
+"soru": "'Elhân-ı Şitâ' şiiriyle tanınan Servet-i Fünun şairi kimdir?",
+"cevap": "Cenap Şahabettin",
+"sahte": [
+"Süleyman Nazif",
+"Tevfik Fikret",
+"Ahmet Haşim",
+"Hüseyin Siret"
+],
+"konu": "şiir"
+},
+{
+"soru": "Köleliğe karşı kamuoyu oluşturan 'Tom Amca'nın Kulübesi'nin yazarı kimdir?",
+"cevap": "Harriet Beecher Stowe",
+"sahte": [
+"Toni Morrison",
+"Mark Twain",
+"Louisa May Alcott",
+"Harper Lee"
+],
+"konu": "roman"
+},
+{
+"soru": "Venedik Rönesansı'nın renkleriyle ünlü büyük ustası, 'Urbino Venüsü'nün ressamı kimdir?",
+"cevap": "Tiziano",
+"sahte": [
+"Giorgione",
+"Raffaello",
+"Tintoretto",
+"Paolo Veronese"
+],
+"konu": "resim"
+},
+{
+"soru": "'Araba Sevdası' romanının alafranga züppe kahramanı kimdir?",
+"cevap": "Bihruz Bey",
+"sahte": [
+"Ahmet Cemil",
+"Felatun Bey",
+"Rakım Efendi",
+"Keşfi Bey"
+],
+"konu": "roman"
+},
+{
+"soru": "1914'te kurulan Darülbedayi bugün hangi kurumun temeli sayılır?",
+"cevap": "İstanbul Şehir Tiyatroları",
+"sahte": [
+"Ankara Sanat Tiyatrosu",
+"Devlet Opera ve Balesi",
+"İstanbul Devlet Tiyatrosu",
+"Darüttalim-i Musiki"
+],
+"konu": "tiyatro"
+},
+{
+"soru": "Divan edebiyatında şairlerin hayatlarını ve şiirlerinden örnekleri anlatan eserlere ne ad verilir?",
+"cevap": "Tezkire",
+"sahte": [
+"Surname",
+"Sefaretname",
+"Münşeat",
+"Siyername"
+],
+"konu": "divan edebiyatı"
+},
+{
+"soru": "Bir çiftin aynada yansıyan görüntüsüyle ünlü 'Arnolfini Portresi'nin ressamı kimdir?",
+"cevap": "Jan van Eyck",
+"sahte": [
+"Hans Holbein",
+"Rogier van der Weyden",
+"Hieronymus Bosch",
+"Hans Memling"
+],
+"konu": "resim"
+},
+{
+"soru": "Esir bir Çerkez kızı Dilber'in acıklı hikâyesini anlatan 'Sergüzeşt' romanının yazarı kimdir?",
+"cevap": "Samipaşazade Sezai",
+"sahte": [
+"Recaizade Mahmut Ekrem",
+"Ahmet Mithat Efendi",
+"Nabizade Nazım",
+"Şemsettin Sami"
+],
+"konu": "roman"
+},
+{
+"soru": "Çok ince ve uzun insan figürleriyle tanınan İsviçreli heykeltıraş kimdir?",
+"cevap": "Alberto Giacometti",
+"sahte": [
+"Jean Arp",
+"Henry Moore",
+"Constantin Brâncuși",
+"Germaine Richier"
+],
+"konu": "heykel"
+}
+]

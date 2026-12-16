@@ -1,0 +1,893 @@
+[
+{
+"soru": "Güney Afrika'nın yürütme (idari) başkenti neresidir?",
+"cevap": "Pretoria",
+"sahte": [
+"Johannesburg",
+"Durban",
+"Port Elizabeth",
+"Pietermaritzburg"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Paraguay'ın başkenti neresidir?",
+"cevap": "Asunción",
+"sahte": [
+"Ciudad del Este",
+"Encarnación",
+"Luque",
+"Concepción"
+],
+"konu": "Güney Amerika"
+},
+{
+"soru": "Gana'nın başkenti neresidir?",
+"cevap": "Akra",
+"sahte": [
+"Kumasi",
+"Tamale",
+"Takoradi",
+"Cape Coast"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Fildişi Sahili'nin resmi başkenti neresidir?",
+"cevap": "Yamoussoukro",
+"sahte": [
+"Bouaké",
+"Daloa",
+"Korhogo",
+"San Pédro"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Sri Lanka'nın resmi (yasama) başkenti neresidir?",
+"cevap": "Sri Jayawardenepura Kotte",
+"sahte": [
+"Kandy",
+"Galle",
+"Jaffna",
+"Anuradhapura"
+],
+"konu": "Asya"
+},
+{
+"soru": "Nijer'in başkenti neresidir?",
+"cevap": "Niamey",
+"sahte": [
+"Zinder",
+"Maradi",
+"Agadez",
+"Tahoua"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Tanzanya'nın resmi başkenti neresidir?",
+"cevap": "Dodoma",
+"sahte": [
+"Arusha",
+"Zanzibar",
+"Mwanza",
+"Mbeya"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Güney Afrika'nın yasama (parlamento) başkenti neresidir?",
+"cevap": "Cape Town",
+"sahte": [
+"Johannesburg",
+"Durban",
+"Port Elizabeth",
+"East London"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Benin'in resmi başkenti neresidir?",
+"cevap": "Porto-Novo",
+"sahte": [
+"Parakou",
+"Abomey",
+"Djougou",
+"Ouidah"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Malavi'nin başkenti neresidir?",
+"cevap": "Lilongwe",
+"sahte": [
+"Blantyre",
+"Mzuzu",
+"Zomba",
+"Kasungu"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Brunei'nin başkenti neresidir?",
+"cevap": "Bandar Seri Begawan",
+"sahte": [
+"Kuala Belait",
+"Seria",
+"Tutong",
+"Muara"
+],
+"konu": "Asya"
+},
+{
+"soru": "Bhutan'ın başkenti neresidir?",
+"cevap": "Timbu",
+"sahte": [
+"Paro",
+"Punakha",
+"Phuentsholing",
+"Trongsa"
+],
+"konu": "Asya"
+},
+{
+"soru": "Kosta Rika'nın başkenti neresidir?",
+"cevap": "San José",
+"sahte": [
+"Limón",
+"Alajuela",
+"Liberia",
+"Cartago"
+],
+"konu": "Orta Amerika"
+},
+{
+"soru": "Surinam'ın başkenti neresidir?",
+"cevap": "Paramaribo",
+"sahte": [
+"Lelydorp",
+"Nieuw Nickerie",
+"Albina",
+"Moengo"
+],
+"konu": "Güney Amerika"
+},
+{
+"soru": "Fiji'nin başkenti neresidir?",
+"cevap": "Suva",
+"sahte": [
+"Lautoka",
+"Nadi",
+"Labasa",
+"Levuka"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "Mauritius'un başkenti neresidir?",
+"cevap": "Port Louis",
+"sahte": [
+"Curepipe",
+"Mahébourg",
+"Vacoas",
+"Rose Hill"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Endülüs Emevi Devleti'nin başkenti hangi şehirdi?",
+"cevap": "Kurtuba",
+"sahte": [
+"Gırnata",
+"Sevilla",
+"Toledo",
+"Malaga"
+],
+"konu": "tarihi başkentler"
+},
+{
+"soru": "Marshall Adaları'nın başkenti neresidir?",
+"cevap": "Majuro",
+"sahte": [
+"Funafuti",
+"Güney Tarawa",
+"Palikir",
+"Ebeye"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "Maldivler'in başkenti neresidir?",
+"cevap": "Male",
+"sahte": [
+"Addu",
+"Hulhumale",
+"Fuvahmulah",
+"Kulhudhuffushi"
+],
+"konu": "Asya"
+},
+{
+"soru": "Mali'nin başkenti neresidir?",
+"cevap": "Bamako",
+"sahte": [
+"Timbuktu",
+"Gao",
+"Mopti",
+"Sikasso"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Lidya Krallığı'nın başkenti hangi antik şehirdi?",
+"cevap": "Sardes",
+"sahte": [
+"Gordion",
+"Milet",
+"Truva",
+"Hattuşa"
+],
+"konu": "tarihi başkentler"
+},
+{
+"soru": "Guyana'nın başkenti neresidir?",
+"cevap": "Georgetown",
+"sahte": [
+"Linden",
+"New Amsterdam",
+"Bartica",
+"Anna Regina"
+],
+"konu": "Güney Amerika"
+},
+{
+"soru": "Varşova hangi nehrin kıyısındadır?",
+"cevap": "Vistül",
+"sahte": [
+"Elbe",
+"Dinyeper",
+"Oder",
+"Bug"
+],
+"konu": "başkent coğrafyası"
+},
+{
+"soru": "Burkina Faso'nun başkenti neresidir?",
+"cevap": "Vagadugu",
+"sahte": [
+"Bobo-Dioulasso",
+"Koudougou",
+"Banfora",
+"Kaya"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Gaborone hangi ülkenin başkentidir?",
+"cevap": "Botsvana",
+"sahte": [
+"Lesotho",
+"Namibya",
+"Zambiya",
+"Zimbabve"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Tonga'nın başkenti neresidir?",
+"cevap": "Nuku'alofa",
+"sahte": [
+"Neiafu",
+"Pangai",
+"Ohonua",
+"Hihifo"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "Gabon'un başkenti neresidir?",
+"cevap": "Libreville",
+"sahte": [
+"Port-Gentil",
+"Franceville",
+"Oyem",
+"Lambaréné"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Solomon Adaları'nın başkenti neresidir?",
+"cevap": "Honiara",
+"sahte": [
+"Gizo",
+"Auki",
+"Tulagi",
+"Kirakira"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "Güney Sudan'ın başkenti neresidir?",
+"cevap": "Juba",
+"sahte": [
+"Malakal",
+"Wau",
+"Yei",
+"Bor"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Esvatini'nin (Svaziland) idari başkenti neresidir?",
+"cevap": "Mbabane",
+"sahte": [
+"Manzini",
+"Siteki",
+"Nhlangano",
+"Piggs Peak"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Grönland'ın başkenti neresidir?",
+"cevap": "Nuuk",
+"sahte": [
+"Ilulissat",
+"Sisimiut",
+"Qaqortoq",
+"Tasiilaq"
+],
+"konu": "Avrupa"
+},
+{
+"soru": "Nikaragua'nın başkenti neresidir?",
+"cevap": "Managua",
+"sahte": [
+"León",
+"Granada",
+"Masaya",
+"Matagalpa"
+],
+"konu": "Orta Amerika"
+},
+{
+"soru": "Sierra Leone'nin başkenti neresidir?",
+"cevap": "Freetown",
+"sahte": [
+"Bo",
+"Kenema",
+"Makeni",
+"Koidu"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Madagaskar'ın başkenti neresidir?",
+"cevap": "Antananarivo",
+"sahte": [
+"Mahajanga",
+"Toamasina",
+"Fianarantsoa",
+"Antsiranana"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Frig Krallığı'nın başkenti hangi antik şehirdi?",
+"cevap": "Gordion",
+"sahte": [
+"Hattuşa",
+"Sardes",
+"Efes",
+"Midas"
+],
+"konu": "tarihi başkentler"
+},
+{
+"soru": "Urartu Krallığı'nın başkenti Tuşpa bugün hangi ilimizin sınırları içindedir?",
+"cevap": "Van",
+"sahte": [
+"Bitlis",
+"Erzurum",
+"Ağrı",
+"Muş"
+],
+"konu": "tarihi başkentler"
+},
+{
+"soru": "Mikronezya Federal Devletleri'nin başkenti neresidir?",
+"cevap": "Palikir",
+"sahte": [
+"Kolonia",
+"Weno",
+"Tofol",
+"Colonia"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "George Washington'un 1789'da yemin ettiği, ABD'nin anayasal dönemdeki ilk başkenti hangi şehirdir?",
+"cevap": "New York",
+"sahte": [
+"Baltimore",
+"Boston",
+"Philadelphia",
+"Annapolis"
+],
+"konu": "tarihi başkentler"
+},
+{
+"soru": "Eritre'nin başkenti neresidir?",
+"cevap": "Asmara",
+"sahte": [
+"Massawa",
+"Keren",
+"Assab",
+"Mendefera"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Oslo 1925'e kadar hangi adla anılıyordu?",
+"cevap": "Christiania",
+"sahte": [
+"Trondheim",
+"Nidaros",
+"Bergen",
+"Frederiksberg"
+],
+"konu": "eski adlar"
+},
+{
+"soru": "Saint Vincent ve Grenadinler'in başkenti neresidir?",
+"cevap": "Kingstown",
+"sahte": [
+"Bridgetown",
+"Castries",
+"Georgetown",
+"Barrouallie"
+],
+"konu": "Karayipler"
+},
+{
+"soru": "1861'de kurulan İtalya Krallığı'nın ilk başkenti hangi şehirdi?",
+"cevap": "Torino",
+"sahte": [
+"Napoli",
+"Milano",
+"Floransa",
+"Venedik"
+],
+"konu": "tarihi başkentler"
+},
+{
+"soru": "Gine'nin başkenti neresidir?",
+"cevap": "Konakri",
+"sahte": [
+"Kankan",
+"Labé",
+"Kindia",
+"Nzérékoré"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Mozambik'in başkenti neresidir?",
+"cevap": "Maputo",
+"sahte": [
+"Beira",
+"Nampula",
+"Quelimane",
+"Tete"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Vaduz hangi ülkenin başkentidir?",
+"cevap": "Lihtenştayn",
+"sahte": [
+"Monako",
+"Lüksemburg",
+"Andorra",
+"San Marino"
+],
+"konu": "Avrupa"
+},
+{
+"soru": "Kırgızistan'ın başkenti Bişkek Sovyet döneminde hangi adı taşıyordu?",
+"cevap": "Frunze",
+"sahte": [
+"Poltoratsk",
+"Verniy",
+"Stalinabad",
+"Leninabad"
+],
+"konu": "eski adlar"
+},
+{
+"soru": "Bahamalar'ın başkenti neresidir?",
+"cevap": "Nassau",
+"sahte": [
+"Freeport",
+"Marsh Harbour",
+"Alice Town",
+"Cockburn Town"
+],
+"konu": "Karayipler"
+},
+{
+"soru": "Kamerun'un başkenti neresidir?",
+"cevap": "Yaoundé",
+"sahte": [
+"Douala",
+"Garoua",
+"Bamenda",
+"Maroua"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Antigua ve Barbuda'nın başkenti neresidir?",
+"cevap": "St. John's",
+"sahte": [
+"Roseau",
+"Basseterre",
+"Codrington",
+"Castries"
+],
+"konu": "Karayipler"
+},
+{
+"soru": "Anadolu Selçuklu Devleti'nin ilk başkenti hangi şehirdi?",
+"cevap": "İznik",
+"sahte": [
+"Bursa",
+"Kayseri",
+"Konya",
+"Sivas"
+],
+"konu": "tarihi başkentler"
+},
+{
+"soru": "Yeni Delhi'nin planlanmasına önderlik eden İngiliz mimar kimdir?",
+"cevap": "Edwin Lutyens",
+"sahte": [
+"Norman Foster",
+"Le Corbusier",
+"Christopher Wren",
+"Herbert Baker"
+],
+"konu": "başkent mimarisi"
+},
+{
+"soru": "Moritanya'nın başkenti neresidir?",
+"cevap": "Nuakşot",
+"sahte": [
+"Nouadhibou",
+"Kiffa",
+"Rosso",
+"Atar"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Çad'ın başkenti neresidir?",
+"cevap": "N'Djamena",
+"sahte": [
+"Moundou",
+"Abéché",
+"Sarh",
+"Faya"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Papua Yeni Gine'nin başkenti neresidir?",
+"cevap": "Port Moresby",
+"sahte": [
+"Lae",
+"Madang",
+"Mount Hagen",
+"Rabaul"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "Doğu Timor'un başkenti neresidir?",
+"cevap": "Dili",
+"sahte": [
+"Baucau",
+"Maliana",
+"Suai",
+"Lospalos"
+],
+"konu": "Asya"
+},
+{
+"soru": "Tuvalu'nun başkenti neresidir?",
+"cevap": "Funafuti",
+"sahte": [
+"Nukufetau",
+"Vaitupu",
+"Nanumea",
+"Niutao"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "Paris'in Roma dönemindeki adı nedir?",
+"cevap": "Lutetia",
+"sahte": [
+"Massilia",
+"Lugdunum",
+"Burdigala",
+"Augusta"
+],
+"konu": "eski adlar"
+},
+{
+"soru": "Washington D.C. hangi nehrin kıyısındadır?",
+"cevap": "Potomac",
+"sahte": [
+"Delaware",
+"Hudson",
+"Susquehanna",
+"Ohio"
+],
+"konu": "başkent coğrafyası"
+},
+{
+"soru": "Palau'nun başkenti neresidir?",
+"cevap": "Ngerulmud",
+"sahte": [
+"Melekeok",
+"Airai",
+"Kayangel",
+"Peleliu"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "Peru'nun başkenti Lima'ya kurucusu Pizarro'nun verdiği ilk ad nedir?",
+"cevap": "Krallar Şehri",
+"sahte": [
+"Kutsal Şehir",
+"Gümüş Şehir",
+"Güneş Şehri",
+"Haç Şehri"
+],
+"konu": "eski adlar"
+},
+{
+"soru": "Bangui hangi ülkenin başkentidir?",
+"cevap": "Orta Afrika Cumhuriyeti",
+"sahte": [
+"Çad",
+"Gabon",
+"Kongo Cumhuriyeti",
+"Kamerun"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Honduras'ın başkenti neresidir?",
+"cevap": "Tegucigalpa",
+"sahte": [
+"San Pedro Sula",
+"La Ceiba",
+"Choluteca",
+"Comayagua"
+],
+"konu": "Orta Amerika"
+},
+{
+"soru": "Barbados'un başkenti neresidir?",
+"cevap": "Bridgetown",
+"sahte": [
+"Speightstown",
+"Holetown",
+"Oistins",
+"Bathsheba"
+],
+"konu": "Karayipler"
+},
+{
+"soru": "Washington D.C. hangi iki ABD eyaleti arasında yer alır?",
+"cevap": "Maryland ve Virginia",
+"sahte": [
+"Delaware ve New Jersey",
+"Pennsylvania ve Ohio",
+"Virginia ve Kentucky",
+"Maryland ve Delaware"
+],
+"konu": "başkent coğrafyası"
+},
+{
+"soru": "Yeşil Burun Adaları'nın başkenti neresidir?",
+"cevap": "Praia",
+"sahte": [
+"Mindelo",
+"Santa Maria",
+"Assomada",
+"Espargos"
+],
+"konu": "Afrika"
+},
+{
+"soru": "ABD'nin New York eyaletinin başkenti neresidir?",
+"cevap": "Albany",
+"sahte": [
+"Buffalo",
+"Rochester",
+"Syracuse",
+"Ithaca"
+],
+"konu": "eyalet başkentleri"
+},
+{
+"soru": "Vanuatu'nun başkenti neresidir?",
+"cevap": "Port Vila",
+"sahte": [
+"Luganville",
+"Isangel",
+"Lakatoro",
+"Norsup"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "ABD'nin Teksas eyaletinin başkenti neresidir?",
+"cevap": "Austin",
+"sahte": [
+"Dallas",
+"San Antonio",
+"Houston",
+"El Paso"
+],
+"konu": "eyalet başkentleri"
+},
+{
+"soru": "Gambiya'nın başkenti neresidir?",
+"cevap": "Banjul",
+"sahte": [
+"Serekunda",
+"Brikama",
+"Farafenni",
+"Bakau"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Windhoek hangi ülkenin başkentidir?",
+"cevap": "Namibya",
+"sahte": [
+"Angola",
+"Zambiya",
+"Botsvana",
+"Lesotho"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Togo'nun başkenti neresidir?",
+"cevap": "Lomé",
+"sahte": [
+"Kara",
+"Sokodé",
+"Kpalimé",
+"Atakpamé"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Lizbon hangi nehrin Atlas Okyanusu'na döküldüğü yerde kuruludur?",
+"cevap": "Tejo",
+"sahte": [
+"Ebro",
+"Douro",
+"Guadalquivir",
+"Guadiana"
+],
+"konu": "başkent coğrafyası"
+},
+{
+"soru": "Lesotho'nun başkenti neresidir?",
+"cevap": "Maseru",
+"sahte": [
+"Teyateyaneng",
+"Mafeteng",
+"Leribe",
+"Mohale's Hoek"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Samoa'nın başkenti neresidir?",
+"cevap": "Apia",
+"sahte": [
+"Salelologa",
+"Faleolo",
+"Lalomanu",
+"Mulifanua"
+],
+"konu": "Okyanusya"
+},
+{
+"soru": "İngiliz Hindistanı'nın 1911'de Delhi'ye taşınmadan önceki başkenti hangi şehirdi?",
+"cevap": "Kalküta",
+"sahte": [
+"Bombay",
+"Agra",
+"Madras",
+"Lahor"
+],
+"konu": "tarihi başkentler"
+},
+{
+"soru": "Ruanda'nın başkenti neresidir?",
+"cevap": "Kigali",
+"sahte": [
+"Butare",
+"Gisenyi",
+"Ruhengeri",
+"Kibuye"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Avustralya'nın Batı Avustralya eyaletinin başkenti neresidir?",
+"cevap": "Perth",
+"sahte": [
+"Fremantle",
+"Darwin",
+"Broome",
+"Kalgoorlie"
+],
+"konu": "eyalet başkentleri"
+},
+{
+"soru": "Zambiya'nın başkenti neresidir?",
+"cevap": "Lusaka",
+"sahte": [
+"Ndola",
+"Kitwe",
+"Livingstone",
+"Kabwe"
+],
+"konu": "Afrika"
+},
+{
+"soru": "Trinidad ve Tobago'nun başkenti neresidir?",
+"cevap": "Port of Spain",
+"sahte": [
+"San Fernando",
+"Scarborough",
+"Chaguanas",
+"Arima"
+],
+"konu": "Karayipler"
+},
+{
+"soru": "Brasília'nın Ulusal Kongre binasını ve katedralini tasarlayan Brezilyalı mimar kimdir?",
+"cevap": "Oscar Niemeyer",
+"sahte": [
+"Paulo Mendes da Rocha",
+"Roberto Burle Marx",
+"Le Corbusier",
+"Lina Bo Bardi"
+],
+"konu": "başkent mimarisi"
+},
+{
+"soru": "Laos'un başkenti neresidir?",
+"cevap": "Vientiane",
+"sahte": [
+"Luang Prabang",
+"Pakse",
+"Savannakhet",
+"Thakhek"
+],
+"konu": "Asya"
+}
+]

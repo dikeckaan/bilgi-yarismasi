@@ -1,0 +1,1289 @@
+[
+{
+"soru": "'Selvi Boylum Al Yazmalım' filminin yönetmeni kimdir?",
+"cevap": "Atıf Yılmaz",
+"sahte": [
+"Ömer Kavur",
+"Zeki Demirkubuz",
+"Nuri Bilge Ceylan",
+"Halit Refiğ"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Bal' filmiyle 2010 Berlin Film Festivali'nde Altın Ayı kazanan yönetmen kimdir?",
+"cevap": "Semih Kaplanoğlu",
+"sahte": [
+"Nuri Bilge Ceylan",
+"Fatih Akın",
+"Yeşim Ustaoğlu",
+"Reha Erdem"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Duvara Karşı' (Gegen die Wand) filmiyle Altın Ayı kazanan Türk kökenli yönetmen kimdir?",
+"cevap": "Fatih Akın",
+"sahte": [
+"Kutluğ Ataman",
+"Derviş Zaim",
+"Ferzan Özpetek",
+"Thomas Arslan"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "'Olağan Şüpheliler' (The Usual Suspects) filminin Oscar ödüllü senaristi kimdir?",
+"cevap": "Christopher McQuarrie",
+"sahte": [
+"Aaron Sorkin",
+"Charlie Kaufman",
+"David Mamet",
+"Shane Black"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Babam ve Oğlum' filminin yönetmeni kimdir?",
+"cevap": "Çağan Irmak",
+"sahte": [
+"Yılmaz Erdoğan",
+"Ferzan Özpetek",
+"Reha Erdem",
+"Cem Yılmaz"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Masumiyet' ve 'Kader' filmleriyle tanınan Türk yönetmen kimdir?",
+"cevap": "Zeki Demirkubuz",
+"sahte": [
+"Nuri Bilge Ceylan",
+"Reha Erdem",
+"Semih Kaplanoğlu",
+"Ümit Ünal"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'The Fifth Element' ve 'Lucy' filmlerinin Fransız yönetmeni kimdir?",
+"cevap": "Luc Besson",
+"sahte": [
+"Jean-Pierre Jeunet",
+"François Ozon",
+"Michel Gondry",
+"Jacques Audiard"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "'8½' ve 'La Dolce Vita' filmleriyle tanınan İtalyan yönetmen kimdir?",
+"cevap": "Federico Fellini",
+"sahte": [
+"Vittorio De Sica",
+"Michelangelo Antonioni",
+"Luchino Visconti",
+"Pier Paolo Pasolini"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "'The Hurt Locker' ile En İyi Yönetmen Oscar'ını kazanan ilk kadın kimdir?",
+"cevap": "Kathryn Bigelow",
+"sahte": [
+"Sofia Coppola",
+"Jane Campion",
+"Greta Gerwig",
+"Chloé Zhao"
+],
+"konu": "ödüller"
+},
+{
+"soru": "Sürreal tarzıyla tanınan 'Twin Peaks' dizisinin yaratıcısı kimdir?",
+"cevap": "David Lynch",
+"sahte": [
+"David Chase",
+"David Simon",
+"Vince Gilligan",
+"J. J. Abrams"
+],
+"konu": "diziler"
+},
+{
+"soru": "Türk sinemasında gerçekçiliğiyle dönüm noktası sayılan 1970 yapımı 'Umut' filminin yönetmeni kimdir?",
+"cevap": "Yılmaz Güney",
+"sahte": [
+"Lütfi Akad",
+"Metin Erksan",
+"Şerif Gören",
+"Atıf Yılmaz"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Mafya draması 'The Sopranos' dizisinin yaratıcısı kimdir?",
+"cevap": "David Chase",
+"sahte": [
+"David Simon",
+"Matthew Weiner",
+"Alan Ball",
+"Terence Winter"
+],
+"konu": "diziler"
+},
+{
+"soru": "Senaryosu Yılmaz Güney'e ait 'Sürü' (1978) filmini kim yönetmiştir?",
+"cevap": "Zeki Ökten",
+"sahte": [
+"Şerif Gören",
+"Lütfi Ömer Akad",
+"Ertem Eğilmez",
+"Atıf Yılmaz"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Çığlık' (Scream) serisinin yönetmeni kimdir?",
+"cevap": "Wes Craven",
+"sahte": [
+"Sam Raimi",
+"John Carpenter",
+"James Wan",
+"Tobe Hooper"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "Coen kardeşlerin 'The Big Lebowski' filmindeki rahat tavırlı başkahramanın lakabı nedir?",
+"cevap": "The Dude",
+"sahte": [
+"The Duke",
+"The Boss",
+"The Kid",
+"The Man"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Piyanist' (The Pianist) filminin yönetmeni kimdir?",
+"cevap": "Roman Polanski",
+"sahte": [
+"Steven Spielberg",
+"Michael Haneke",
+"Andrzej Wajda",
+"Krzysztof Kieślowski"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "San Sebastián Film Festivali'nin büyük ödülünün adı nedir?",
+"cevap": "Altın İstiridye",
+"sahte": [
+"Altın Yıldız",
+"Altın Boğa",
+"Kristal Küre",
+"Altın Çapa"
+],
+"konu": "ödüller"
+},
+{
+"soru": "'Twin Peaks' dizisinde öldürülen ve katilinin kim olduğu sorulan genç kız kimdir?",
+"cevap": "Laura Palmer",
+"sahte": [
+"Audrey Horne",
+"Donna Hayward",
+"Shelly Johnson",
+"Norma Jennings"
+],
+"konu": "diziler"
+},
+{
+"soru": "Katharine Hepburn kaç oyunculuk Oscar'ı kazanmıştır?",
+"cevap": "4",
+"sahte": [
+"3",
+"2",
+"5",
+"6"
+],
+"konu": "ödüller"
+},
+{
+"soru": "Olivia Colman'ın 'The Favourite' filmindeki Oscar'lı rolü hangi İngiliz hükümdarıdır?",
+"cevap": "Kraliçe Anne",
+"sahte": [
+"I. Elizabeth",
+"Kraliçe Victoria",
+"Kraliçe Mary",
+"Kraliçe Caroline"
+],
+"konu": "oyuncular"
+},
+{
+"soru": "Mozart ile Salieri arasındaki rekabeti anlatan 'Amadeus'un yönetmeni kimdir?",
+"cevap": "Miloš Forman",
+"sahte": [
+"Roman Polanski",
+"David Lean",
+"Ingmar Bergman",
+"Volker Schlöndorff"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "Ridley Scott'ın 'Alien' filminde uzay gemisinin adı nedir?",
+"cevap": "Nostromo",
+"sahte": [
+"Enterprise",
+"Endurance",
+"Discovery",
+"Sulaco"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "Çizgi roman kahramanı Tarkan'ın yaratıcısı kimdir?",
+"cevap": "Sezgin Burak",
+"sahte": [
+"Ferit Öngören",
+"Suat Yalaz",
+"Bahadır Boysal",
+"Rahmi Turan"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Muhsin Bey' filminde şarkıcı olmak için İstanbul'a gelen 'Ali Nazik'i kim oynamıştır?",
+"cevap": "Uğur Yücel",
+"sahte": [
+"Haluk Bilginer",
+"Cem Yılmaz",
+"Okan Bayülgen",
+"Metin Akpınar"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Açlık Oyunları'nda Katniss Everdeen hangi bölgeden gelir?",
+"cevap": "12. Bölge",
+"sahte": [
+"13. Bölge",
+"1. Bölge",
+"7. Bölge",
+"11. Bölge"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'The Witcher'ın kahramanı Geralt hangi yazarın kitaplarından gelir?",
+"cevap": "Andrzej Sapkowski",
+"sahte": [
+"J.R.R. Tolkien",
+"George R.R. Martin",
+"Terry Pratchett",
+"Robert Jordan"
+],
+"konu": "diziler"
+},
+{
+"soru": "'Dünyayı Kurtaran Adam' filminin yönetmeni kimdir?",
+"cevap": "Çetin İnanç",
+"sahte": [
+"Ertem Eğilmez",
+"Natuk Baytan",
+"Kartal Tibet",
+"Yılmaz Atadeniz"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "1922 yapımı vampir filmi 'Nosferatu'nun yönetmeni kimdir?",
+"cevap": "F. W. Murnau",
+"sahte": [
+"Fritz Lang",
+"G. W. Pabst",
+"Robert Wiene",
+"Carl Theodor Dreyer"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "Yeşilçam'da çok sayıda kötü adam rolüyle tanınan oyuncu kimdir?",
+"cevap": "Erol Taş",
+"sahte": [
+"Ayhan Işık",
+"Ediz Hun",
+"Sadri Alışık",
+"Önder Somer"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "İngilizce olmayan bir rolle En İyi Kadın Oyuncu Oscar'ını kazanan ilk oyuncu kimdir?",
+"cevap": "Sophia Loren",
+"sahte": [
+"Marion Cotillard",
+"Penélope Cruz",
+"Ingrid Bergman",
+"Simone Signoret"
+],
+"konu": "ödüller"
+},
+{
+"soru": "'Dune' evreninde çöl gezegeni Arrakis'in en değerli kaynağının adı nedir?",
+"cevap": "Baharat",
+"sahte": [
+"Vibranyum",
+"Kriptonit",
+"Unobtanium",
+"Tiberium"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Babam ve Oğlum' filmi hangi tarihsel olayın gecesiyle açılır?",
+"cevap": "12 Eylül 1980 darbesi",
+"sahte": [
+"27 Mayıs 1960 darbesi",
+"Kıbrıs Barış Harekâtı",
+"1999 Marmara Depremi",
+"12 Mart muhtırası"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "En İyi Erkek Oyuncu Oscar'ını kazanan ilk siyahi oyuncu kimdir?",
+"cevap": "Sidney Poitier",
+"sahte": [
+"Morgan Freeman",
+"Denzel Washington",
+"Jamie Foxx",
+"Harry Belafonte"
+],
+"konu": "ödüller"
+},
+{
+"soru": "Yeşil ya da mavi bir fonun dijital olarak başka bir görüntüyle değiştirilmesi tekniğine ne denir?",
+"cevap": "Chroma key",
+"sahte": [
+"Matte painting",
+"Rotoskop",
+"Stop-motion",
+"Motion capture"
+],
+"konu": "sinema terimleri"
+},
+{
+"soru": "'Baba' (The Godfather) romanının yazarı kimdir?",
+"cevap": "Mario Puzo",
+"sahte": [
+"Dennis Lehane",
+"James Ellroy",
+"Elmore Leonard",
+"Nicholas Pileggi"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Inception' filminde Cobb'un rüyada olup olmadığını anlamak için kullandığı nesne nedir?",
+"cevap": "Topaç",
+"sahte": [
+"Satranç taşı",
+"Pusula",
+"Zar",
+"Yüzük"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "İlk 'Hababam Sınıfı' (1975) filminin yönetmeni kimdir?",
+"cevap": "Ertem Eğilmez",
+"sahte": [
+"Kartal Tibet",
+"Zeki Ökten",
+"Atıf Yılmaz",
+"Osman F. Seden"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Bisiklet Hırsızları' hangi sinema akımının başyapıtıdır?",
+"cevap": "İtalyan Yeni Gerçekçiliği",
+"sahte": [
+"Fransız Yeni Dalgası",
+"Dogma 95",
+"Alman Dışavurumculuğu",
+"Sovyet Montaj Okulu"
+],
+"konu": "sinema terimleri"
+},
+{
+"soru": "'Kış Uykusu'nda emekli oyuncu ve otel sahibi Aydın'ı kim canlandırmıştır?",
+"cevap": "Haluk Bilginer",
+"sahte": [
+"Şener Şen",
+"Uğur Yücel",
+"Tamer Levent",
+"Tarık Akan"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Fransa'nın ulusal sinema ödülünün adı nedir?",
+"cevap": "César",
+"sahte": [
+"BAFTA",
+"Goya",
+"David di Donatello",
+"Lumière"
+],
+"konu": "ödüller"
+},
+{
+"soru": "Yavuz Turgul'un 'Gönül Yarası' filminde Şener Şen'in oynadığı emekli öğretmen İstanbul'da hangi işi yapar?",
+"cevap": "Taksi şoförlüğü",
+"sahte": [
+"Garsonluk",
+"Bekçilik",
+"Gazete satıcılığı",
+"Seyyar satıcılık"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Baba' filminin müziğini besteleyen İtalyan besteci kimdir?",
+"cevap": "Nino Rota",
+"sahte": [
+"Henry Mancini",
+"Ennio Morricone",
+"John Williams",
+"Carlo Rustichelli"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Dallas' dizisinde 'J.R.'yi kim vurdu?' sorusunun hedefindeki karakterin soyadı nedir?",
+"cevap": "Ewing",
+"sahte": [
+"Roy",
+"Crawley",
+"Carrington",
+"Barnes"
+],
+"konu": "diziler"
+},
+{
+"soru": "'Yaprak Dökümü' dizisi hangi yazarın romanından uyarlanmıştır?",
+"cevap": "Reşat Nuri Güntekin",
+"sahte": [
+"Halit Ziya Uşaklıgil",
+"Peyami Safa",
+"Kemal Tahir",
+"Refik Halit Karay"
+],
+"konu": "diziler"
+},
+{
+"soru": "'The Wire' dizisi hangi şehirde geçer?",
+"cevap": "Baltimore",
+"sahte": [
+"Chicago",
+"Philadelphia",
+"Detroit",
+"Boston"
+],
+"konu": "diziler"
+},
+{
+"soru": "Cüneyt Arkın oyunculuğa başlamadan önce hangi mesleği yapıyordu?",
+"cevap": "Doktorluk",
+"sahte": [
+"Avukatlık",
+"Gazetecilik",
+"Öğretmenlik",
+"Mühendislik"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Hababam Sınıfı'nda öğrencilerin şefkatli 'Hafize Ana'sını kim oynamıştır?",
+"cevap": "Adile Naşit",
+"sahte": [
+"Perran Kutman",
+"Ayşen Gruda",
+"Gülşen Bubikoğlu",
+"Nevra Serezli"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Bond. James Bond.' repliği ilk kez hangi filmde söylenmiştir?",
+"cevap": "Dr. No",
+"sahte": [
+"Skyfall",
+"Casino Royale",
+"Goldfinger",
+"Thunderball"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "Münir Özkul ile Adile Naşit'in ayrılan bir çifti canlandırdığı 'Neşeli Günler'de eşler hangi işte rakip olur?",
+"cevap": "Salça üretimi",
+"sahte": [
+"Terzilik",
+"Simit fırını",
+"Lokanta işletmeciliği",
+"Turşu üretimi"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Fransız Yeni Dalgası'nın öncü filmlerinden 'Serseri Âşıklar'ın (À bout de souffle) yönetmeni kimdir?",
+"cevap": "Jean-Luc Godard",
+"sahte": [
+"François Truffaut",
+"Éric Rohmer",
+"Claude Chabrol",
+"Jacques Rivette"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "Stanley Kubrick'in 'Otomatik Portakal' filmi hangi yazarın romanından uyarlanmıştır?",
+"cevap": "Anthony Burgess",
+"sahte": [
+"Ray Bradbury",
+"George Orwell",
+"Aldous Huxley",
+"Arthur C. Clarke"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "Yusuf Atılgan'ın romanından uyarlanan 'Anayurt Oteli' (1987) filminin yönetmeni kimdir?",
+"cevap": "Ömer Kavur",
+"sahte": [
+"Zeki Ökten",
+"Şerif Gören",
+"Erden Kıral",
+"Atıf Yılmaz"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Yahşi Batı' filminde Osmanlı elçileri Aziz ve Lemi Amerika'ya ne götürmektedir?",
+"cevap": "Bir elmas",
+"sahte": [
+"Bir kılıç",
+"Bir ferman",
+"Bir halı",
+"Bir mektup"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Cinnet' (The Shining) filmi hangi kurgusal otelde geçer?",
+"cevap": "Overlook Oteli",
+"sahte": [
+"Continental Oteli",
+"Grand Budapest Oteli",
+"Bates Motel",
+"Hilltop Oteli"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Şirinler'in yaratıcısı Peyo hangi ülkedendir?",
+"cevap": "Belçika",
+"sahte": [
+"İsviçre",
+"Hollanda",
+"Fransa",
+"Lüksemburg"
+],
+"konu": "çizgi film"
+},
+{
+"soru": "Çağan Irmak'ın 'Dedemin İnsanları' filmi hangi tarihsel olayın izlerini taşıyan bir aileyi anlatır?",
+"cevap": "Nüfus mübadelesi",
+"sahte": [
+"Kurtuluş Savaşı",
+"Kore Savaşı",
+"1999 depremi",
+"Varlık Vergisi"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Türkan Şoray, Hülya Koçyiğit, Filiz Akın ve Fatma Girik dörtlüsüne Yeşilçam'da ne ad verilir?",
+"cevap": "Dört Yapraklı Yonca",
+"sahte": [
+"Dört Kadın",
+"Dört Mevsim",
+"Yeşilçam Melekleri",
+"Dört Sultan"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'The Last of Us'ta insanlığı yok eden salgına neden olan organizma nedir?",
+"cevap": "Cordyceps mantarı",
+"sahte": [
+"Bir bakteri",
+"Uzaylı parazit",
+"Bir virüs",
+"Bir prion"
+],
+"konu": "diziler"
+},
+{
+"soru": "Hitchcock'un 'North by Northwest' (Kuzeybatı) filminin doruk sahnesi hangi anıtta geçer?",
+"cevap": "Rushmore Dağı",
+"sahte": [
+"Lincoln Anıtı",
+"Özgürlük Heykeli",
+"Golden Gate Köprüsü",
+"Hoover Barajı"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "İstanbul Film Festivali'nin ana ödülünün adı nedir?",
+"cevap": "Altın Lale",
+"sahte": [
+"Altın Koza",
+"Altın Portakal",
+"Altın Kelebek",
+"Altın Fener"
+],
+"konu": "ödüller"
+},
+{
+"soru": "Sergei Eisenstein'ın 'Potemkin Zırhlısı' filmindeki ünlü merdiven sahnesi hangi şehirde geçer?",
+"cevap": "Odessa",
+"sahte": [
+"Sivastopol",
+"Moskova",
+"Sankt Petersburg",
+"Kiev"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Organize İşler' filminin yönetmeni kimdir?",
+"cevap": "Yılmaz Erdoğan",
+"sahte": [
+"Ömer Faruk Sorak",
+"Togan Gökbakar",
+"Cem Yılmaz",
+"Ali Taner Baltacı"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Westworld' dizisindeki tema parkında ziyaretçilere hizmet eden robotlara ne denir?",
+"cevap": "Ev sahibi (host)",
+"sahte": [
+"Synth",
+"Siborg",
+"Replikant",
+"Avatar"
+],
+"konu": "diziler"
+},
+{
+"soru": "Metin Akpınar ve Zeki Alasya'nın kurduğu ünlü tiyatro topluluğunun adı nedir?",
+"cevap": "Devekuşu Kabare",
+"sahte": [
+"Kenter Tiyatrosu",
+"Dostlar Tiyatrosu",
+"Ankara Sanat Tiyatrosu",
+"Nisan Tiyatrosu"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Solaris' ve 'Stalker' filmlerinin yönetmeni kimdir?",
+"cevap": "Andrei Tarkovsky",
+"sahte": [
+"Andrei Konchalovsky",
+"Sergei Eisenstein",
+"Nikita Mikhalkov",
+"Aleksandr Sokurov"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "'Ted Lasso'da Amerikan futbolu antrenörü Ted hangi takımı çalıştırmak için İngiltere'ye gider?",
+"cevap": "AFC Richmond",
+"sahte": [
+"Arsenal",
+"West Ham",
+"Nottingham Forest",
+"Leeds United"
+],
+"konu": "diziler"
+},
+{
+"soru": "Ninja Kaplumbağalar adlarını kimlerden alır?",
+"cevap": "Rönesans sanatçılarından",
+"sahte": [
+"Gezegenlerden",
+"Yunan tanrılarından",
+"Roma imparatorlarından",
+"Bilim insanlarından"
+],
+"konu": "çizgi film"
+},
+{
+"soru": "Fransa adına Oscar'a aday gösterilen 'Mustang' (2015) filminin yönetmeni kimdir?",
+"cevap": "Deniz Gamze Ergüven",
+"sahte": [
+"Yeşim Ustaoğlu",
+"Emin Alper",
+"Pelin Esmer",
+"Ceylan Özgün Özçelik"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Senaryosunu Yılmaz Güney'in yazdığı 'Yol' filmini Türkiye'deki çekimlerde yöneten isim kimdir?",
+"cevap": "Şerif Gören",
+"sahte": [
+"Atıf Yılmaz",
+"Ali Özgentürk",
+"Zeki Ökten",
+"Erden Kıral"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Dostlarını yakın, düşmanlarını daha yakın tut' sözü hangi filmde geçer?",
+"cevap": "Baba 2",
+"sahte": [
+"Köstebek",
+"Scarface",
+"Sıkı Dostlar",
+"Kumarhane"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Fatmagül'ün Suçu Ne?' hangi yazarın romanından uyarlanmıştır?",
+"cevap": "Vedat Türkali",
+"sahte": [
+"Yaşar Kemal",
+"Kemal Tahir",
+"Orhan Kemal",
+"Ahmet Ümit"
+],
+"konu": "diziler"
+},
+{
+"soru": "Hezarfen Ahmet Çelebi'nin uçuş hikâyesini anlatan 'İstanbul Kanatlarımın Altında' filminin yönetmeni kimdir?",
+"cevap": "Mustafa Altıoklar",
+"sahte": [
+"Yavuz Turgul",
+"Sinan Çetin",
+"Faruk Aksoy",
+"Ezel Akay"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Nuri Bilge Ceylan'ın 'Kuru Otlar Üstüne' filmiyle 2023'te Cannes'da En İyi Kadın Oyuncu ödülünü kazanan isim kimdir?",
+"cevap": "Merve Dizdar",
+"sahte": [
+"Nesrin Cavadzade",
+"Ece Bağcı",
+"Demet Evgar",
+"Bennu Yıldırımlar"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Blade Runner'da insan görünümlü yapay varlıklara ne ad verilir?",
+"cevap": "Replikant",
+"sahte": [
+"Sentinel",
+"Siborg",
+"Klon",
+"Simülant"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Vizontele' filmi hangi ilçede geçer?",
+"cevap": "Gevaş",
+"sahte": [
+"Ahlat",
+"Doğubayazıt",
+"Hakkari",
+"Erciş"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Doctor Who' ilk kez hangi yıl yayınlanmıştır?",
+"cevap": "1963",
+"sahte": [
+"1970",
+"1981",
+"1955",
+"1966"
+],
+"konu": "diziler"
+},
+{
+"soru": "'The Office' (ABD) dizisindeki şirket Dunder Mifflin ne satar?",
+"cevap": "Kâğıt",
+"sahte": [
+"Bilgisayar",
+"Mobilya",
+"Sigorta",
+"Mutfak eşyası"
+],
+"konu": "diziler"
+},
+{
+"soru": "1931 yapımı 'Frankenstein' filminde canavarı canlandıran oyuncu kimdir?",
+"cevap": "Boris Karloff",
+"sahte": [
+"Bela Lugosi",
+"Vincent Price",
+"Lon Chaney",
+"Glenn Strange"
+],
+"konu": "oyuncular"
+},
+{
+"soru": "'Kavak Yelleri' dizisi hangi Amerikan dizisinin uyarlamasıdır?",
+"cevap": "Dawson's Creek",
+"sahte": [
+"Beverly Hills 90210",
+"Gilmore Girls",
+"The O.C.",
+"One Tree Hill"
+],
+"konu": "diziler"
+},
+{
+"soru": "'The Office'in orijinal İngiliz versiyonunu yaratan ve başrolünü oynayan komedyen kimdir?",
+"cevap": "Ricky Gervais",
+"sahte": [
+"Steve Coogan",
+"Rowan Atkinson",
+"Simon Pegg",
+"David Walliams"
+],
+"konu": "diziler"
+},
+{
+"soru": "'Stranger Things' hangi kurgusal kasabada geçer?",
+"cevap": "Hawkins",
+"sahte": [
+"Springfield",
+"Derry",
+"Riverdale",
+"Haddonfield"
+],
+"konu": "diziler"
+},
+{
+"soru": "'Nefes: Vatan Sağolsun' (2009) filminin yönetmeni kimdir?",
+"cevap": "Levent Semerci",
+"sahte": [
+"Alper Çağlar",
+"Yavuz Turgul",
+"Çağan Irmak",
+"Zeki Demirkubuz"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Show me the money!' (Göster bana parayı!) repliği hangi filmle ünlenmiştir?",
+"cevap": "Jerry Maguire",
+"sahte": [
+"Para Avcısı",
+"Yağmur Adam",
+"Ocean's Eleven",
+"Wall Street"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Tosun Paşa' filmi büyük ölçüde nerede geçer?",
+"cevap": "Mısır",
+"sahte": [
+"Halep",
+"Girit",
+"Selanik",
+"Trablusgarp"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Kesintisiz tek bir uzun çekimle oluşturulan sahneye ne ad verilir?",
+"cevap": "Plan-sekans",
+"sahte": [
+"Jump cut",
+"Ara plan",
+"Montaj sekansı",
+"Kontrplonje"
+],
+"konu": "sinema terimleri"
+},
+{
+"soru": "'Sevmek Zamanı' (1965) ve 'Kuyu' (1968) filmlerinin yönetmeni kimdir?",
+"cevap": "Metin Erksan",
+"sahte": [
+"Ömer Kavur",
+"Halit Refiğ",
+"Lütfi Ömer Akad",
+"Ertem Eğilmez"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Türk sinemasının ilk sesli filmi olarak bilinen 'İstanbul Sokaklarında' (1931) kimin yönetmenliğindedir?",
+"cevap": "Muhsin Ertuğrul",
+"sahte": [
+"Fuat Uzkınay",
+"Ömer Lütfi Akad",
+"Atıf Yılmaz",
+"Cemil Filmer"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Sinemada standart çekim hızı saniyede kaç karedir?",
+"cevap": "24",
+"sahte": [
+"60",
+"12",
+"30",
+"18"
+],
+"konu": "sinema terimleri"
+},
+{
+"soru": "1968 yapımı 'Maymunlar Cehennemi'nin finalinde kahramanın gördüğü yıkık yapı nedir?",
+"cevap": "Özgürlük Heykeli",
+"sahte": [
+"Kolezyum",
+"Big Ben",
+"Eyfel Kulesi",
+"Kremlin"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Succession' dizisi hangi ailenin medya imparatorluğu üzerindeki çekişmeyi anlatır?",
+"cevap": "Roy",
+"sahte": [
+"Soprano",
+"Dutton",
+"Crawley",
+"Pearson"
+],
+"konu": "diziler"
+},
+{
+"soru": "Charlize Theron'a Oscar kazandıran 'Canavar' (Monster) filminde hangi gerçek kişiyi oynamıştır?",
+"cevap": "Aileen Wuornos",
+"sahte": [
+"Sarah Palin",
+"Laila Ali",
+"Janis Joplin",
+"Bonnie Parker"
+],
+"konu": "oyuncular"
+},
+{
+"soru": "Türkan Şoray ile İzzet Günay'ın başrolde olduğu 'Vesikalı Yarim' filminin yönetmeni kimdir?",
+"cevap": "Lütfi Ömer Akad",
+"sahte": [
+"Metin Erksan",
+"Atıf Yılmaz",
+"Halit Refiğ",
+"Ertem Eğilmez"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Behzat Ç.' karakteri hangi yazarın romanlarından doğmuştur?",
+"cevap": "Emrah Serbes",
+"sahte": [
+"Murat Menteş",
+"Celil Oker",
+"Ahmet Ümit",
+"Hakan Günday"
+],
+"konu": "diziler"
+},
+{
+"soru": "'Downton Abbey' dizisi hangi ailenin malikânesinde geçer?",
+"cevap": "Crawley",
+"sahte": [
+"Darcy",
+"Bennet",
+"Bridgerton",
+"Lancaster"
+],
+"konu": "diziler"
+},
+{
+"soru": "Türk sinemasına adını veren 'Yeşilçam' aslen nedir?",
+"cevap": "Bir sokak",
+"sahte": [
+"Bir film stüdyosu",
+"Bir film festivali",
+"Bir yönetmenin lakabı",
+"Bir sinema salonu"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Ata Demirer'in 'Eyyvah Eyyvah' filminde canlandırdığı Hüseyin hangi çalgıyı çalar?",
+"cevap": "Klarnet",
+"sahte": [
+"Bağlama",
+"Keman",
+"Darbuka",
+"Zurna"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "'Arizona Rüyası' ve 'Kara Kedi Beyaz Kedi' filmlerinin yönetmeni kimdir?",
+"cevap": "Emir Kusturica",
+"sahte": [
+"Milčo Mančevski",
+"Danis Tanović",
+"Goran Paskaljević",
+"Theo Angelopoulos"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "'Black Mirror' dizisinin yaratıcısı kimdir?",
+"cevap": "Charlie Brooker",
+"sahte": [
+"Mark Gatiss",
+"Steven Moffat",
+"Jesse Armstrong",
+"Armando Iannucci"
+],
+"konu": "diziler"
+},
+{
+"soru": "'Yüzüklerin Efendisi: Kralın Dönüşü' kaç Oscar kazanmıştır?",
+"cevap": "11",
+"sahte": [
+"9",
+"7",
+"13",
+"8"
+],
+"konu": "ödüller"
+},
+{
+"soru": "'Pi'nin Yaşamı' filminde Pi'nin sandalda birlikte kaldığı kaplanın adı nedir?",
+"cevap": "Richard Parker",
+"sahte": [
+"Hobbes",
+"Shere Khan",
+"Rajah",
+"Bengal"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "Oscar kazanan ilk Afro-Amerikan oyuncu kimdir?",
+"cevap": "Hattie McDaniel",
+"sahte": [
+"Sidney Poitier",
+"Halle Berry",
+"Dorothy Dandridge",
+"Butterfly McQueen"
+],
+"konu": "ödüller"
+},
+{
+"soru": "'Doctor Who'daki Doktor'un zaman makinesi TARDIS dışarıdan neye benzer?",
+"cevap": "Polis kulübesi",
+"sahte": [
+"Posta kutusu",
+"Gardırop",
+"Telefon kulübesi",
+"Asansör"
+],
+"konu": "diziler"
+},
+{
+"soru": "Richard Linklater'ın 'Gün Doğmadan' (Before Sunrise) filminde Jesse ile Céline hangi şehirde bir gece geçirir?",
+"cevap": "Viyana",
+"sahte": [
+"Roma",
+"Paris",
+"Prag",
+"Budapeşte"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'Lost' dizisindeki yolcuların düştüğü uçuşun numarası nedir?",
+"cevap": "Oceanic 815",
+"sahte": [
+"Oceanic 316",
+"Pan Am 103",
+"Air Lost 42",
+"Ajira 316"
+],
+"konu": "diziler"
+},
+{
+"soru": "Oscar törenleri 2002'den bu yana çoğunlukla hangi salonda yapılır?",
+"cevap": "Dolby Theatre",
+"sahte": [
+"Kodak Center",
+"Radio City Music Hall",
+"Hollywood Bowl",
+"Shrine Auditorium"
+],
+"konu": "ödüller"
+},
+{
+"soru": "'Pembe Panter' adı ilk olarak 1963 yapımı filmde neyi ifade ediyordu?",
+"cevap": "Bir elmas",
+"sahte": [
+"Bir gece kulübü",
+"Bir kedi türü",
+"Bir gizli ajan",
+"Bir yarış atı"
+],
+"konu": "film bilgisi"
+},
+{
+"soru": "'How I Met Your Mother'da arkadaşların takıldığı barın adı nedir?",
+"cevap": "MacLaren's",
+"sahte": [
+"Cheers",
+"Central Perk",
+"Paddy's Pub",
+"Moe's"
+],
+"konu": "diziler"
+},
+{
+"soru": "'Aşk Zamanı' (In the Mood for Love) filminin yönetmeni kimdir?",
+"cevap": "Wong Kar-wai",
+"sahte": [
+"John Woo",
+"Ang Lee",
+"Zhang Yimou",
+"Hou Hsiao-hsien"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "'Pembe Panter' filmlerindeki sakar Müfettiş Clouseau'yu ilk canlandıran oyuncu kimdir?",
+"cevap": "Peter Sellers",
+"sahte": [
+"Leslie Nielsen",
+"Steve Martin",
+"Jerry Lewis",
+"Dudley Moore"
+],
+"konu": "oyuncular"
+},
+{
+"soru": "Aynı oyuncu yüzünün farklı görüntülerle kurgulanınca farklı duygular ifade ediyormuş gibi algılanmasına ne denir?",
+"cevap": "Kuleşov etkisi",
+"sahte": [
+"Brecht etkisi",
+"Bechdel testi",
+"Doppler etkisi",
+"Eisenstein etkisi"
+],
+"konu": "sinema terimleri"
+},
+{
+"soru": "'Can Dostum' (Intouchables) filminde felçli zengin Philippe'in bakıcısı Driss'i kim oynamıştır?",
+"cevap": "Omar Sy",
+"sahte": [
+"Jean Dujardin",
+"Vincent Cassel",
+"Tahar Rahim",
+"Jamel Debbouze"
+],
+"konu": "oyuncular"
+},
+{
+"soru": "2025'te En İyi Film Oscar'ını kazanan 'Anora'nın yönetmeni kimdir?",
+"cevap": "Sean Baker",
+"sahte": [
+"Brady Corbet",
+"Jacques Audiard",
+"Edward Berger",
+"Coralie Fargeat"
+],
+"konu": "ödüller"
+},
+{
+"soru": "'400 Darbe' (Les Quatre Cents Coups) filminin yönetmeni kimdir?",
+"cevap": "François Truffaut",
+"sahte": [
+"Louis Malle",
+"Jean-Luc Godard",
+"Alain Resnais",
+"Claude Chabrol"
+],
+"konu": "yönetmenler"
+},
+{
+"soru": "'Avrupa Yakası' dizisinin yaratıcısı ve senaristi kimdir?",
+"cevap": "Gülse Birsel",
+"sahte": [
+"Yılmaz Erdoğan",
+"Gani Müjde",
+"Ayşe Kulin",
+"Selçuk Aydemir"
+],
+"konu": "diziler"
+},
+{
+"soru": "'Hababam Sınıfı'nda 'Badi Ekrem' karakterini kim canlandırmıştır?",
+"cevap": "Ertuğrul Bilda",
+"sahte": [
+"Halit Akçatepe",
+"Şener Şen",
+"Cem Gürdap",
+"Kemal Sunal"
+],
+"konu": "Türk sineması"
+},
+{
+"soru": "Kurgu belgesel havasında çekilen sahte belgesel türüne ne ad verilir?",
+"cevap": "Mockumentary",
+"sahte": [
+"Docudrama",
+"Antoloji",
+"Biyopik",
+"Found footage"
+],
+"konu": "sinema terimleri"
+},
+{
+"soru": "Bir filmin çekim öncesinde sahne sahne çizilerek planlandığı çizim dizisine ne ad verilir?",
+"cevap": "Storyboard",
+"sahte": [
+"Jenerik",
+"Senaryo",
+"Dekupaj listesi",
+"Shot list"
+],
+"konu": "sinema terimleri"
+}
+]

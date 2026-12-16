@@ -63,7 +63,7 @@ async def _pick_one(user_id: int, category: Optional[str], difficulty: str,
 # ---------------- oyun yaşam döngüsü ----------------
 async def start_game(user_id: int, mode: str, category: Optional[str],
                      difficulty: Optional[str], count: int = None) -> dict:
-    count = count or config.QUIZ_LEN
+    count = config.pick_count(count)
     adaptive = (mode == "adaptif") or (difficulty == "adaptif")
     gid = secrets.token_urlsafe(9)
 
@@ -81,8 +81,9 @@ async def start_game(user_id: int, mode: str, category: Optional[str],
 
     await db.execute(
         "INSERT INTO games(id,user_id,mode,category,difficulty,question_ids,idx,issued_at,"
-        "created_at,cur_diff) VALUES(?,?,?,?,?,?,0,?,?,?)",
-        (gid, user_id, mode, category, difficulty, db.jdump(qids), db.now(), db.now(), start_diff),
+        "created_at,cur_diff,total) VALUES(?,?,?,?,?,?,0,?,?,?,?)",
+        (gid, user_id, mode, category, difficulty, db.jdump(qids), db.now(), db.now(), start_diff,
+         count),
     )
     q = await _question_public(qids[0], seed=f"{gid}|{qids[0]}")
     total = count if adaptive else len(qids)
@@ -175,7 +176,7 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
     )
 
     adaptive = (g["mode"] == "adaptif") or (g["difficulty"] == "adaptif")
-    total = len(qids) if not adaptive else config.QUIZ_LEN
+    total = len(qids) if not adaptive else (g["total"] or config.QUIZ_LEN)
 
     # bir sonraki soru
     next_q = None
@@ -183,7 +184,7 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
     next_index = idx + 1
 
     if adaptive:
-        if next_index >= config.QUIZ_LEN:
+        if next_index >= total:
             finished = True
         else:
             # zorluğu ayarla

@@ -1,0 +1,486 @@
+[
+ {
+  "soru": "Nemrut Kalderası hangi ilimizin sınırları içindedir?",
+  "cevap": "Bitlis",
+  "sahte": [
+   "Van",
+   "Muş",
+   "Ağrı",
+   "Bingöl"
+  ],
+  "konu": "Türkiye"
+ },
+ {
+  "soru": "Türkiye'nin en batı noktası olan Avlaka Burnu hangi ildedir?",
+  "cevap": "Çanakkale",
+  "sahte": [
+   "İzmir",
+   "Edirne",
+   "Balıkesir",
+   "Muğla"
+  ],
+  "konu": "Türkiye"
+ },
+ {
+  "soru": "Volta Nehri ve Volta Gölü hangi ülkededir?",
+  "cevap": "Gana",
+  "sahte": [
+   "Nijerya",
+   "Burkina Faso",
+   "Togo",
+   "Fildişi Sahili"
+  ],
+  "konu": "Afrika"
+ },
+ {
+  "soru": "Salar de Uyuni tuz düzlüğü hangi ülkededir?",
+  "cevap": "Bolivya",
+  "sahte": [
+   "Şili",
+   "Arjantin",
+   "Peru",
+   "Paraguay"
+  ],
+  "konu": "Güney Amerika"
+ },
+ {
+  "soru": "Dünyanın ikinci en yüksek dağı K2 hangi sıradağlardadır?",
+  "cevap": "Karakurum",
+  "sahte": [
+   "Hindukuş",
+   "Pamir",
+   "Tanrı Dağları",
+   "Kunlun"
+  ],
+  "konu": "dağlar"
+ },
+ {
+  "soru": "Sahra Çölü'nün güney kenarındaki yarı kurak geçiş kuşağına ne ad verilir?",
+  "cevap": "Sahel",
+  "sahte": [
+   "Mağrip",
+   "Savan",
+   "Sudan Kuşağı",
+   "Pampa"
+  ],
+  "konu": "Afrika"
+ },
+ {
+  "soru": "Haritalarda aynı yağış miktarına sahip yerleri birleştiren çizgilere ne denir?",
+  "cevap": "İzohiyet",
+  "sahte": [
+   "İzoterm",
+   "İzobar",
+   "İzohel",
+   "İzonef"
+  ],
+  "konu": "harita"
+ },
+ {
+  "soru": "Haritalarda aynı derinlikteki noktaları birleştiren eğrilere ne denir?",
+  "cevap": "İzobat",
+  "sahte": [
+   "İzohips",
+   "İzogon",
+   "İzoseist",
+   "İzokron"
+  ],
+  "konu": "harita"
+ },
+ {
+  "soru": "Orta Avrupa'nın en büyük gölü Balaton hangi ülkededir?",
+  "cevap": "Macaristan",
+  "sahte": [
+   "Çekya",
+   "Slovakya",
+   "Avusturya",
+   "Slovenya"
+  ],
+  "konu": "Avrupa"
+ },
+ {
+  "soru": "Mercator haritalarında Afrika kadar görünen Grönland gerçekte Afrika'nın yaklaşık kaçta biridir?",
+  "cevap": "14'te biri",
+  "sahte": [
+   "Yarısı",
+   "3'te biri",
+   "7'de biri",
+   "30'da biri"
+  ],
+  "konu": "harita"
+ },
+ {
+  "soru": "Kıyıya paralel dağ vadilerinin su altında kalmasıyla adaların kıyıya paralel dizildiği kıyı tipine ne denir?",
+  "cevap": "Dalmaçya tipi",
+  "sahte": [
+   "Ria tipi",
+   "Fiyort tipi",
+   "Haff tipi",
+   "Limanlı tip"
+  ],
+  "konu": "kıyı"
+ },
+ {
+  "soru": "Dağların kıyıya dik uzandığı yerde vadilerin su altında kalmasıyla oluşan girintili kıyı tipine ne denir?",
+  "cevap": "Ria tipi",
+  "sahte": [
+   "Dalmaçya tipi",
+   "Fiyort tipi",
+   "Haff tipi",
+   "Boyuna tip"
+  ],
+  "konu": "kıyı"
+ },
+ {
+  "soru": "Bir adanın kıyıya kum ve çakıl birikimiyle bağlanmasıyla oluşan şekle ne denir?",
+  "cevap": "Tombolo",
+  "sahte": [
+   "Kıyı oku",
+   "Lagün",
+   "Kıyı kordonu",
+   "Haliç"
+  ],
+  "konu": "kıyı"
+ },
+ {
+  "soru": "Karstik bölgelerde dolin ve uvalaların birleşmesiyle oluşan düz tabanlı geniş çöküntülere ne denir?",
+  "cevap": "Polye",
+  "sahte": [
+   "Lapya",
+   "Obruk",
+   "Sirk",
+   "Traverten"
+  ],
+  "konu": "karst"
+ },
+ {
+  "soru": "Hırvatistan'ın Adriyatik kıyısını ikiye bölen kısa kıyı şeridi hangi ülkeye aittir?",
+  "cevap": "Bosna-Hersek",
+  "sahte": [
+   "Karadağ",
+   "Sırbistan",
+   "Slovenya",
+   "Arnavutluk"
+  ],
+  "konu": "Avrupa"
+ },
+ {
+  "soru": "Kuzey Atlantik'teki Azor Adaları hangi ülkeye aittir?",
+  "cevap": "Portekiz",
+  "sahte": [
+   "İspanya",
+   "İzlanda",
+   "Birleşik Krallık",
+   "Fransa"
+  ],
+  "konu": "adalar"
+ },
+ {
+  "soru": "Dalga aşındırmasıyla oluşan, denize dik inen yüksek kıyı duvarlarına ne denir?",
+  "cevap": "Falez",
+  "sahte": [
+   "Kıyı oku",
+   "Tombolo",
+   "Lagün",
+   "Abrazyon"
+  ],
+  "konu": "kıyı"
+ },
+ {
+  "soru": "Akarsuyun düzlükte çizdiği büklümlere adını veren Anadolu nehri hangisidir?",
+  "cevap": "Menderes",
+  "sahte": [
+   "Gediz",
+   "Sakarya",
+   "Kızılırmak",
+   "Ceyhan"
+  ],
+  "konu": "akarsu"
+ },
+ {
+  "soru": "Afrika anakarasının en batı noktası Yeşil Burun (Cap-Vert) hangi ülkededir?",
+  "cevap": "Senegal",
+  "sahte": [
+   "Moritanya",
+   "Gambiya",
+   "Gine-Bissau",
+   "Fas"
+  ],
+  "konu": "Afrika"
+ },
+ {
+  "soru": "Yüksek dağlarda buzulların oyduğu koltuk biçimli çukurlara ne denir?",
+  "cevap": "Sirk",
+  "sahte": [
+   "Dolin",
+   "Moren",
+   "Lapya",
+   "Kaldera"
+  ],
+  "konu": "buzul"
+ },
+ {
+  "soru": "Dönencelerden ekvatora doğru düzenli esen rüzgârlara ne ad verilir?",
+  "cevap": "Alizeler",
+  "sahte": [
+   "Musonlar",
+   "Batı rüzgârları",
+   "Meltemler",
+   "Kutup rüzgârları"
+  ],
+  "konu": "iklim"
+ },
+ {
+  "soru": "Okyanus suyunun ortalama tuzluluğu yaklaşık binde kaçtır?",
+  "cevap": "35",
+  "sahte": [
+   "18",
+   "25",
+   "42",
+   "50"
+  ],
+  "konu": "okyanus"
+ },
+ {
+  "soru": "Afganistan'ı Çin'e bağlayan dar ve uzun kara şeridine ne ad verilir?",
+  "cevap": "Vahan Koridoru",
+  "sahte": [
+   "Hayber Koridoru",
+   "Fergana Koridoru",
+   "Pamir Kuşağı",
+   "Siachen Şeridi"
+  ],
+  "konu": "Asya"
+ },
+ {
+  "soru": "Ardışık iki enlem dairesi arasındaki uzaklık yaklaşık kaç km'dir?",
+  "cevap": "111",
+  "sahte": [
+   "60",
+   "90",
+   "135",
+   "150"
+  ],
+  "konu": "harita"
+ },
+ {
+  "soru": "Moai heykelleriyle ünlü Paskalya Adası hangi ülkeye aittir?",
+  "cevap": "Şili",
+  "sahte": [
+   "Fransa",
+   "Peru",
+   "Yeni Zelanda",
+   "Ekvador"
+  ],
+  "konu": "adalar"
+ },
+ {
+  "soru": "Amuderya ile Siriderya arasındaki bölgeye tarihte verilen ad nedir?",
+  "cevap": "Maveraünnehir",
+  "sahte": [
+   "Horasan",
+   "Harezm",
+   "Fergana",
+   "Deşt-i Kıpçak"
+  ],
+  "konu": "Asya"
+ },
+ {
+  "soru": "Dağ yamacından inerken ısınıp kuruyan rüzgâra ne denir?",
+  "cevap": "Fön",
+  "sahte": [
+   "Bora",
+   "Meltem",
+   "Mistral",
+   "Poyraz"
+  ],
+  "konu": "iklim"
+ },
+ {
+  "soru": "Karstik arazilerde yüzey sularının yer altına süzülüp kaybolduğu deliklere ne denir?",
+  "cevap": "Düden",
+  "sahte": [
+   "Lapya",
+   "Uvala",
+   "Traverten",
+   "Sirk"
+  ],
+  "konu": "karst"
+ },
+ {
+  "soru": "Boylamlar arasındaki 1 derecelik fark kaç dakikalık yerel saat farkı oluşturur?",
+  "cevap": "4",
+  "sahte": [
+   "1",
+   "6",
+   "10",
+   "15"
+  ],
+  "konu": "harita"
+ },
+ {
+  "soru": "Dünya'nın kutuplardan basık, kendine özgü şekline ne ad verilir?",
+  "cevap": "Geoit",
+  "sahte": [
+   "Ovoit",
+   "Toroit",
+   "Kardioit",
+   "Paraboloit"
+  ],
+  "konu": "yer bilimi"
+ },
+ {
+  "soru": "Kalkerli arazilerde çözünmeyle oluşan yuvarlak küçük çukurlara ne denir?",
+  "cevap": "Dolin",
+  "sahte": [
+   "Lapya",
+   "Polye",
+   "Moren",
+   "Kanyon"
+  ],
+  "konu": "karst"
+ },
+ {
+  "soru": "Mayorka, Minorka ve İbiza hangi takımadaya aittir?",
+  "cevap": "Balear Adaları",
+  "sahte": [
+   "Kanarya Adaları",
+   "Kiklad Adaları",
+   "Lipari Adaları",
+   "Azor Adaları"
+  ],
+  "konu": "adalar"
+ },
+ {
+  "soru": "Victoria Şelalesi hangi nehir üzerindedir?",
+  "cevap": "Zambezi",
+  "sahte": [
+   "Limpopo",
+   "Kongo",
+   "Orange",
+   "Okavango"
+  ],
+  "konu": "akarsu"
+ },
+ {
+  "soru": "Fransız Guyanası sayesinde Fransa'nın en uzun kara sınırı hangi ülkeyledir?",
+  "cevap": "Brezilya",
+  "sahte": [
+   "İspanya",
+   "Belçika",
+   "Surinam",
+   "Almanya"
+  ],
+  "konu": "sınırlar"
+ },
+ {
+  "soru": "'Karst' terimi adını hangi ülkedeki bir platodan alır?",
+  "cevap": "Slovenya",
+  "sahte": [
+   "Hırvatistan",
+   "Avusturya",
+   "Macaristan",
+   "Yunanistan"
+  ],
+  "konu": "karst"
+ },
+ {
+  "soru": "Dünya'nın Güneş'e en yakın olduğu günberi noktası yılın hangi ayındadır?",
+  "cevap": "Ocak",
+  "sahte": [
+   "Haziran",
+   "Mart",
+   "Temmuz",
+   "Aralık"
+  ],
+  "konu": "yer bilimi"
+ },
+ {
+  "soru": "Bir yüzeyin üzerine gelen Güneş ışınlarını yansıtma oranına ne denir?",
+  "cevap": "Albedo",
+  "sahte": [
+   "Enverziyon",
+   "Adveksiyon",
+   "Radyans",
+   "Ekliptik"
+  ],
+  "konu": "iklim"
+ },
+ {
+  "soru": "Beyaz evleri ve kalderasıyla ünlü Santorini hangi takımadaya aittir?",
+  "cevap": "Kiklad Adaları",
+  "sahte": [
+   "Onikiadalar",
+   "İyon Adaları",
+   "Sporad Adaları",
+   "Balear Adaları"
+  ],
+  "konu": "adalar"
+ },
+ {
+  "soru": "İki fay arasında kalan kısmın çökmesiyle oluşan uzun çukur alanlara ne denir?",
+  "cevap": "Graben",
+  "sahte": [
+   "Horst",
+   "Plato",
+   "Kanyon",
+   "Kaldera"
+  ],
+  "konu": "yer bilimi"
+ },
+ {
+  "soru": "Rüzgârla taşınan kumların alt kısımları aşındırmasıyla oluşan mantar biçimli kayalara ne denir?",
+  "cevap": "Şeytan masası",
+  "sahte": [
+   "Peri bacası",
+   "Yardang",
+   "Tafoni",
+   "Kum saati kayası"
+  ],
+  "konu": "çöl"
+ },
+ {
+  "soru": "Avrupa anakarasının en batı noktası Roca Burnu hangi ülkededir?",
+  "cevap": "Portekiz",
+  "sahte": [
+   "İspanya",
+   "İrlanda",
+   "Fransa",
+   "İzlanda"
+  ],
+  "konu": "Avrupa"
+ },
+ {
+  "soru": "Hilal biçimli, kolları rüzgâr yönüne uzanan kumullara ne denir?",
+  "cevap": "Barkan",
+  "sahte": [
+   "Drumlin",
+   "Eskar",
+   "Seif",
+   "Yardang"
+  ],
+  "konu": "çöl"
+ },
+ {
+  "soru": "Tuna Nehri hangi ülkede doğar?",
+  "cevap": "Almanya",
+  "sahte": [
+   "İsviçre",
+   "Avusturya",
+   "Macaristan",
+   "Çekya"
+  ],
+  "konu": "akarsu"
+ },
+ {
+  "soru": "Üç Boğaz Barajı hangi nehir üzerindedir?",
+  "cevap": "Yangtze",
+  "sahte": [
+   "Huang He",
+   "Mekong",
+   "İndus",
+   "Amur"
+  ],
+  "konu": "akarsu"
+ }
+]

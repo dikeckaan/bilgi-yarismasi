@@ -1,0 +1,805 @@
+[
+{
+"soru": "'Yukarı Bak' filminde yaşlı Carl'a yolculuğunda eşlik eden izci çocuğun adı nedir?",
+"cevap": "Russell",
+"sahte": [
+"Kevin",
+"Charles",
+"Andy",
+"Tommy"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'Ruh' (Soul) filminin kahramanı Joe hangi mesleği yapmak ister?",
+"cevap": "Caz piyanisti",
+"sahte": [
+"Ressam",
+"Dansçı",
+"Yazar",
+"Opera şarkıcısı"
+],
+"konu": "Pixar"
+},
+{
+"soru": "Walt Disney ile birlikte şirketi kuran ağabeyi kimdir?",
+"cevap": "Roy O. Disney",
+"sahte": [
+"Elias Disney",
+"Herbert Disney",
+"Raymond Disney",
+"Ub Iwerks"
+],
+"konu": "Disney tarihi"
+},
+{
+"soru": "Mickey Mouse'un çizimlerini Walt Disney ile geliştiren baş animatör kimdir?",
+"cevap": "Ub Iwerks",
+"sahte": [
+"Chuck Jones",
+"Friz Freleng",
+"Tex Avery",
+"Hugh Harman"
+],
+"konu": "Disney tarihi"
+},
+{
+"soru": "İlk 'Oyuncak Hikâyesi' filmini yöneten kimdir?",
+"cevap": "John Lasseter",
+"sahte": [
+"Pete Docter",
+"Andrew Stanton",
+"Brad Bird",
+"Lee Unkrich"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'Fantasia' (1940) hangi teknik yenilikte öncü oldu?",
+"cevap": "Stereo ses",
+"sahte": [
+"Renkli film",
+"3 boyutlu film",
+"Bilgisayar animasyonu",
+"Geniş ekran"
+],
+"konu": "Disney tarihi"
+},
+{
+"soru": "'Yukarı Bak' ve 'Ters Yüz' filmlerinin yönetmeni kimdir?",
+"cevap": "Pete Docter",
+"sahte": [
+"Andrew Stanton",
+"Lee Unkrich",
+"Brad Bird",
+"John Lasseter"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'Ratatouille'de fare Remy, Linguini'yi nasıl yönlendirir?",
+"cevap": "Saçını çekerek",
+"sahte": [
+"Kulağına fısıldayarak",
+"Kulağını ısırarak",
+"Notlar yazarak",
+"Ayağına basarak"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'Bay Banks'i Kurtarmak' (2013) filminde Walt Disney'i canlandıran oyuncu kimdir?",
+"cevap": "Tom Hanks",
+"sahte": [
+"Harrison Ford",
+"Michael Keaton",
+"Kevin Costner",
+"Colin Firth"
+],
+"konu": "Disney tarihi"
+},
+{
+"soru": "Pixar Animation Studios'un merkezi hangi Kaliforniya şehrindedir?",
+"cevap": "Emeryville",
+"sahte": [
+"San Jose",
+"Pasadena",
+"Burbank",
+"Glendale"
+],
+"konu": "Pixar"
+},
+{
+"soru": "Walt Disney hangi şehirde doğmuştur?",
+"cevap": "Chicago",
+"sahte": [
+"Kansas City",
+"Los Angeles",
+"New York",
+"St. Louis"
+],
+"konu": "Disney tarihi"
+},
+{
+"soru": "'Moana'da parlak şeyleri seven Tamatoa hangi hayvandır?",
+"cevap": "Dev yengeç",
+"sahte": [
+"Ahtapot",
+"Deniz kaplumbağası",
+"Köpekbalığı",
+"Mürekkep balığı"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "The Walt Disney Company'nin genel merkezi hangi şehirdedir?",
+"cevap": "Burbank",
+"sahte": [
+"Anaheim",
+"Orlando",
+"Santa Monica",
+"Pasadena"
+],
+"konu": "Disney şirketi"
+},
+{
+"soru": "'Mary Poppins'te (1964) baca temizleyicisi Bert'i oynayan oyuncu kimdir?",
+"cevap": "Dick Van Dyke",
+"sahte": [
+"Fred Astaire",
+"Gene Kelly",
+"Danny Kaye",
+"Bing Crosby"
+],
+"konu": "canlı aksiyon"
+},
+{
+"soru": "'Fantasia'daki 'Büyücünün Çırağı' bölümünün müziğini besteleyen kimdir?",
+"cevap": "Paul Dukas",
+"sahte": [
+"Igor Stravinsky",
+"Camille Saint-Saëns",
+"Modest Mussorgsky",
+"Maurice Ravel"
+],
+"konu": "Disney müzikleri"
+},
+{
+"soru": "'Raya ve Son Ejderha'daki su ejderhasının adı nedir?",
+"cevap": "Sisu",
+"sahte": [
+"Mushu",
+"Elliott",
+"Namaari",
+"Tuk Tuk"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "Disney filmlerindeki kendi aklı olan yarış arabası Herbie hangi modeldir?",
+"cevap": "Volkswagen Beetle",
+"sahte": [
+"Fiat 500",
+"Mini Cooper",
+"Ford Mustang",
+"Citroën 2CV"
+],
+"konu": "canlı aksiyon"
+},
+{
+"soru": "'101 Dalmaçyalı' hangi yazarın romanından uyarlanmıştır?",
+"cevap": "Dodie Smith",
+"sahte": [
+"Enid Blyton",
+"Beatrix Potter",
+"Roald Dahl",
+"Anna Sewell"
+],
+"konu": "uyarlamalar"
+},
+{
+"soru": "'Canavarlar Şirketi'ndeki canavarların yaşadığı şehrin adı nedir?",
+"cevap": "Monstropolis",
+"sahte": [
+"Scaretown",
+"Metroville",
+"Monster City",
+"Scaresville"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'Mary Poppins Returns' (2018) filminde Mary Poppins'i canlandıran oyuncu kimdir?",
+"cevap": "Emily Blunt",
+"sahte": [
+"Keira Knightley",
+"Anne Hathaway",
+"Amy Adams",
+"Rachel McAdams"
+],
+"konu": "canlı aksiyon"
+},
+{
+"soru": "'Toy Story'deki üç gözlü yeşil uzaylı oyuncakların tapındığı nesne nedir?",
+"cevap": "Pençe",
+"sahte": [
+"Lazer tabancası",
+"Roket",
+"Uçan daire",
+"Dev mıknatıs"
+],
+"konu": "Pixar"
+},
+{
+"soru": "Mickey Mouse'un iri yarı, kötü niyetli kedi düşmanının adı nedir?",
+"cevap": "Pete",
+"sahte": [
+"Lucifer",
+"Figaro",
+"Oswald",
+"Tom"
+],
+"konu": "klasik karakterler"
+},
+{
+"soru": "'Güzel ve Çirkin'de Belle'in mucit babasının adı nedir?",
+"cevap": "Maurice",
+"sahte": [
+"Gaston",
+"Jacques",
+"Philippe",
+"Lumière"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'İnanılmaz Aile'nin kötüsü Syndrome çocukken kendine hangi kahraman adını vermişti?",
+"cevap": "Incrediboy",
+"sahte": [
+"Gazerbeam",
+"Frozone",
+"Underminer",
+"Superkid"
+],
+"konu": "Pixar"
+},
+{
+"soru": "Goofy'nin oğlunun adı nedir?",
+"cevap": "Max",
+"sahte": [
+"Pete",
+"Chip",
+"Dewey",
+"Morty"
+],
+"konu": "klasik karakterler"
+},
+{
+"soru": "Disney parklarını ve eğlence araçlarını tasarlayan ekibe verilen ad nedir?",
+"cevap": "Imagineers",
+"sahte": [
+"Animators",
+"Mouseketeers",
+"Cast Members",
+"Dreamers"
+],
+"konu": "Disney parkları"
+},
+{
+"soru": "'Notre Dame'ın Kamburu'nda Quasimodo'nun dostları Victor, Hugo ve Laverne nedir?",
+"cevap": "Taş gargoyle heykelleri",
+"sahte": [
+"Güvercinler",
+"Tahta kuklalar",
+"Kilise çanları",
+"Fareler"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Pocahontas'ta Pocahontas'ın yaramaz rakun arkadaşının adı nedir?",
+"cevap": "Meeko",
+"sahte": [
+"Rocket",
+"Flit",
+"Percy",
+"Kocoum"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Herkül'de Herkül'ü eğiten Phil hangi mitolojik varlıktır?",
+"cevap": "Satir",
+"sahte": [
+"Minotor",
+"Kiklop",
+"Sentor",
+"Pegasus"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "Mulan orduya katılırken erkek kılığında hangi takma adı kullanır?",
+"cevap": "Ping",
+"sahte": [
+"Ling",
+"Chien-Po",
+"Shang",
+"Yao"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Küçük Deniz Kızı'nda çatala 'dinglehopper' diyen martının adı nedir?",
+"cevap": "Scuttle",
+"sahte": [
+"Iago",
+"Zazu",
+"Sebastian",
+"Flounder"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Güzel ve Çirkin'de (1991) Bayan Potts'u seslendiren oyuncu kimdir?",
+"cevap": "Angela Lansbury",
+"sahte": [
+"Judi Dench",
+"Maggie Smith",
+"Julie Andrews",
+"Emma Thompson"
+],
+"konu": "seslendirme"
+},
+{
+"soru": "'Orman Çocuğu' (2016) ve 'Aslan Kral' (2019) filmlerini yöneten isim kimdir?",
+"cevap": "Jon Favreau",
+"sahte": [
+"Bill Condon",
+"Kenneth Branagh",
+"Tim Burton",
+"Rob Marshall"
+],
+"konu": "canlı aksiyon"
+},
+{
+"soru": "'Arabalar'da emekli yarışçı Doc Hudson'ı seslendiren efsane oyuncu kimdir?",
+"cevap": "Paul Newman",
+"sahte": [
+"Clint Eastwood",
+"Gene Hackman",
+"Robert Redford",
+"Burt Reynolds"
+],
+"konu": "seslendirme"
+},
+{
+"soru": "'Toy Story 4'teki Kanadalı motorcu dublör oyuncak Duke Caboom'u kim seslendirmiştir?",
+"cevap": "Keanu Reeves",
+"sahte": [
+"Jim Carrey",
+"Michael J. Fox",
+"Ryan Reynolds",
+"Mike Myers"
+],
+"konu": "seslendirme"
+},
+{
+"soru": "'Coco'da Miguel'in hayranı olduğu efsanevi şarkıcının adı nedir?",
+"cevap": "Ernesto de la Cruz",
+"sahte": [
+"Héctor Rivera",
+"Pedro Infante",
+"Chicharrón",
+"Juan Rivera"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'A Dream Is a Wish Your Heart Makes' şarkısı hangi Disney filminde yer alır?",
+"cevap": "Sindirella",
+"sahte": [
+"Uyuyan Güzel",
+"Pinokyo",
+"Alice Harikalar Diyarında",
+"Pamuk Prenses"
+],
+"konu": "Disney müzikleri"
+},
+{
+"soru": "'Aladdin' filmi hangi kurgusal şehirde geçer?",
+"cevap": "Agrabah",
+"sahte": [
+"Corona",
+"Zootropolis",
+"Arendelle",
+"Baghdora"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Sindirella' (2015) canlı aksiyon filminde Sindirella'yı canlandıran oyuncu kimdir?",
+"cevap": "Lily James",
+"sahte": [
+"Amanda Seyfried",
+"Emma Watson",
+"Anne Hathaway",
+"Cate Blanchett"
+],
+"konu": "canlı aksiyon"
+},
+{
+"soru": "'Yukarı Bak'ta Carl'ın vefat eden eşinin adı nedir?",
+"cevap": "Ellie",
+"sahte": [
+"Edna",
+"Elena",
+"Emma",
+"Evelyn"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'Peter Pan'da Neverland'e uçan Wendy ve kardeşlerinin soyadı nedir?",
+"cevap": "Darling",
+"sahte": [
+"Pevensie",
+"Liddell",
+"Banks",
+"Barrie"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'6 Süper Kahraman' (Big Hero 6) hangi kurgusal şehirde geçer?",
+"cevap": "San Fransokyo",
+"sahte": [
+"Neo Tokyo",
+"Zootropolis",
+"Metroville",
+"Tokyopolis"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Ters Yüz'de Riley ve ailesi hangi şehre taşınır?",
+"cevap": "San Francisco",
+"sahte": [
+"Chicago",
+"Seattle",
+"New York",
+"Minneapolis"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'Lilo & Stitch' filmi Hawaii'nin hangi adasında geçer?",
+"cevap": "Kauai",
+"sahte": [
+"Maui",
+"Oahu",
+"Molokai",
+"Lanai"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Pinokyo'da Geppetto'yu yutan dev balinanın adı nedir?",
+"cevap": "Monstro",
+"sahte": [
+"Leviathan",
+"Willie",
+"Moby",
+"Brutus"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "Stitch'i yaratan çılgın uzaylı bilim insanı kimdir?",
+"cevap": "Jumba Jookiba",
+"sahte": [
+"Gantu",
+"Cobra Bubbles",
+"Pleakley",
+"Hämsterviel"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Prenses ve Kurbağa' filmi hangi şehirde geçer?",
+"cevap": "New Orleans",
+"sahte": [
+"Paris",
+"New York",
+"Chicago",
+"Memphis"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Arabalar'da Lightning McQueen'in yolunun düştüğü küçük kasabanın adı nedir?",
+"cevap": "Radiator Springs",
+"sahte": [
+"Motor City",
+"Rust Valley",
+"Piston Springs",
+"Gasket Creek"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'Ters Yüz'de Riley'nin pamuk şekerden yapılmış hayali arkadaşı kimdir?",
+"cevap": "Bing Bong",
+"sahte": [
+"Boo",
+"Dug",
+"Forky",
+"Fluffy"
+],
+"konu": "Pixar"
+},
+{
+"soru": "'Sindirella'da (1950) kötü üvey annenin şımarık kedisinin adı nedir?",
+"cevap": "Lucifer",
+"sahte": [
+"Figaro",
+"Si",
+"Sergeant Tibbs",
+"Duchess"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Almost There' şarkısı hangi Disney filminde yer alır?",
+"cevap": "Prenses ve Kurbağa",
+"sahte": [
+"Saçörgüsü",
+"Encanto",
+"Büyülü Aşk",
+"Moana"
+],
+"konu": "Disney müzikleri"
+},
+{
+"soru": "'Aslan Kral'da (1994) Mufasa'yı seslendiren oyuncu kimdir?",
+"cevap": "James Earl Jones",
+"sahte": [
+"Denzel Washington",
+"Morgan Freeman",
+"Samuel L. Jackson",
+"Laurence Fishburne"
+],
+"konu": "seslendirme"
+},
+{
+"soru": "'Bambi'de ayağını yere vuran tavşan arkadaşın adı nedir?",
+"cevap": "Thumper",
+"sahte": [
+"Faline",
+"Flower",
+"Hopper",
+"Bunny"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Herkül'de Hades'in beceriksiz iki yardakçısının adı nedir?",
+"cevap": "Pain ve Panic",
+"sahte": [
+"Shenzi ve Banzai",
+"Flotsam ve Jetsam",
+"Jasper ve Horace",
+"Fear ve Fright"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Oyunbozan Ralph'te Ralph hangi atari oyununun kötü karakteridir?",
+"cevap": "Fix-It Felix Jr.",
+"sahte": [
+"Pac-Man",
+"Hero's Duty",
+"Sugar Rush",
+"Turbo Time"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "Neredeyse her Pixar filminde bir karaktere ses veren, 'Pixar'ın uğuru' sayılan oyuncu kimdir?",
+"cevap": "John Ratzenberger",
+"sahte": [
+"John Goodman",
+"Bonnie Hunt",
+"Wallace Shawn",
+"Tom Hanks"
+],
+"konu": "seslendirme"
+},
+{
+"soru": "'Uyuyan Güzel' (1959) filminin müziği hangi bestecinin balesinden uyarlanmıştır?",
+"cevap": "Çaykovski",
+"sahte": [
+"Prokofiev",
+"Ravel",
+"Stravinsky",
+"Delibes"
+],
+"konu": "Disney müzikleri"
+},
+{
+"soru": "'Alice Harikalar Diyarında'da Çılgın Şapkacı'nın çay partisinde ne kutlanır?",
+"cevap": "Doğum günü olmayan gün",
+"sahte": [
+"Yeni yıl",
+"Kraliçenin doğum günü",
+"Alice'in gelişi",
+"Bahar bayramı"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Fantasia'da (1940) orkestrayı yöneten ünlü şef kimdir?",
+"cevap": "Leopold Stokowski",
+"sahte": [
+"Herbert von Karajan",
+"Leonard Bernstein",
+"Arturo Toscanini",
+"Eugene Ormandy"
+],
+"konu": "Disney müzikleri"
+},
+{
+"soru": "'Steamboat Willie'deki ilk Mickey Mouse ABD'de hangi yıl kamu malı oldu?",
+"cevap": "2024",
+"sahte": [
+"2019",
+"2028",
+"2014",
+"2022"
+],
+"konu": "Disney tarihi"
+},
+{
+"soru": "'İnanılmaz Aile'de Bay İnanılmaz'ın sivil hayattaki adı nedir?",
+"cevap": "Bob Parr",
+"sahte": [
+"Buddy Pine",
+"Rick Dicker",
+"Lucius Best",
+"Tony Rydinger"
+],
+"konu": "Pixar"
+},
+{
+"soru": "Disney'in 'Bambi' filmi hangi yazarın romanından uyarlanmıştır?",
+"cevap": "Felix Salten",
+"sahte": [
+"Rudyard Kipling",
+"Jack London",
+"Erich Kästner",
+"Hermann Hesse"
+],
+"konu": "uyarlamalar"
+},
+{
+"soru": "'Zootropolis'te trafik müdürlüğünde çalışan çok yavaş tembel hayvanın adı nedir?",
+"cevap": "Flash",
+"sahte": [
+"Sid",
+"Finnick",
+"Bellwether",
+"Speedy"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "Walt Disney World'deki Hollywood Studios parkının açılıştaki adı neydi?",
+"cevap": "Disney-MGM Studios",
+"sahte": [
+"Disney Movie World",
+"Disney-Universal Studios",
+"Disney-Warner Studios",
+"Disney Hollywood Lot"
+],
+"konu": "Disney parkları"
+},
+{
+"soru": "'Saçörgüsü'nde Flynn Rider'ın peşine düşen inatçı saray atının adı nedir?",
+"cevap": "Maximus",
+"sahte": [
+"Achilles",
+"Samson",
+"Philippe",
+"Khan"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Büyülü Aşk' (2007) filminde masal prensesi Giselle'i oynayan oyuncu kimdir?",
+"cevap": "Amy Adams",
+"sahte": [
+"Anne Hathaway",
+"Emma Stone",
+"Kristen Bell",
+"Isla Fisher"
+],
+"konu": "canlı aksiyon"
+},
+{
+"soru": "Donald Duck'ın sesini 50 yılı aşkın süre veren seslendirme sanatçısı kimdir?",
+"cevap": "Clarence Nash",
+"sahte": [
+"Mel Blanc",
+"Pinto Colvig",
+"Jim Cummings",
+"Tony Anselmo"
+],
+"konu": "seslendirme"
+},
+{
+"soru": "'Toy Story'nin 'You've Got a Friend in Me' şarkısını yazan müzisyen kimdir?",
+"cevap": "Randy Newman",
+"sahte": [
+"Alan Menken",
+"Elton John",
+"Phil Collins",
+"Billy Joel"
+],
+"konu": "Disney müzikleri"
+},
+{
+"soru": "EPCOT'un simgesi olan dev küre yapının adı nedir?",
+"cevap": "Spaceship Earth",
+"sahte": [
+"Big Thunder",
+"Tree of Life",
+"Space Mountain",
+"Future Sphere"
+],
+"konu": "Disney parkları"
+},
+{
+"soru": "'İmparatorun Yeni Groove'u' filminde İmparator Kuzco hangi hayvana dönüşür?",
+"cevap": "Lama",
+"sahte": [
+"Deve",
+"Keçi",
+"Kondor",
+"Kapibara"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "'Küçük Deniz Kızı' ve 'Güzel ve Çirkin'in şarkılarını besteleyen isim kimdir?",
+"cevap": "Alan Menken",
+"sahte": [
+"Elton John",
+"Phil Collins",
+"Randy Newman",
+"Stephen Schwartz"
+],
+"konu": "Disney müzikleri"
+},
+{
+"soru": "'Aladdin' filminde Jasmine'in evcil kaplanının adı nedir?",
+"cevap": "Rajah",
+"sahte": [
+"Iago",
+"Sultan",
+"Shere Khan",
+"Sabu"
+],
+"konu": "Disney animasyon"
+},
+{
+"soru": "Disney, Pixar'ı hangi yıl satın almıştır?",
+"cevap": "2006",
+"sahte": [
+"1998",
+"2001",
+"2012",
+"2009"
+],
+"konu": "Pixar"
+}
+]

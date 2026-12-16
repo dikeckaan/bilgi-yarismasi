@@ -1,0 +1,728 @@
+[
+ {
+  "soru": "'C' programlama dilini geliştiren kişi kimdir?",
+  "cevap": "Dennis Ritchie",
+  "sahte": [
+   "Ken Thompson",
+   "Brian Kernighan",
+   "Niklaus Wirth",
+   "John Backus"
+  ],
+  "konu": "yazılım"
+ },
+ {
+  "soru": "Python programlama dilini oluşturan kişi kimdir?",
+  "cevap": "Guido van Rossum",
+  "sahte": [
+   "Bjarne Stroustrup",
+   "James Gosling",
+   "Larry Wall",
+   "Yukihiro Matsumoto"
+  ],
+  "konu": "yazılım"
+ },
+ {
+  "soru": "1973'te ilk el tipi cep telefonu görüşmesini yapan Motorola mühendisi kimdir?",
+  "cevap": "Martin Cooper",
+  "sahte": [
+   "Andy Rubin",
+   "Steve Sasson",
+   "Joel Engel",
+   "Richard Frenkiel"
+  ],
+  "konu": "telefon"
+ },
+ {
+  "soru": "Cebindeki çikolatanın erimesini fark edip mikrodalga fırının icadına öncülük eden mühendis kimdir?",
+  "cevap": "Percy Spencer",
+  "sahte": [
+   "Robert Watson-Watt",
+   "John Randall",
+   "Lee de Forest",
+   "Edwin Armstrong"
+  ],
+  "konu": "icat"
+ },
+ {
+  "soru": "Minecraft'ta Nether portalının çerçevesi hangi bloktan yapılır?",
+  "cevap": "Obsidyen",
+  "sahte": [
+   "Kırıktaş",
+   "Netherrack",
+   "Bazalt",
+   "Ametist"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "Apple hangi yıl kuruldu?",
+  "cevap": "1976",
+  "sahte": [
+   "1972",
+   "1979",
+   "1981",
+   "1984"
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "Tetris oyununu yaratan programcı kimdir?",
+  "cevap": "Alexey Pajitnov",
+  "sahte": [
+   "Vadim Gerasimov",
+   "Dmitry Pavlovsky",
+   "Markus Persson",
+   "Toru Iwatani"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "1920'lerde ilk mekanik televizyonu halka gösteren İskoç mucit kimdir?",
+  "cevap": "John Logie Baird",
+  "sahte": [
+   "Philo Farnsworth",
+   "Vladimir Zworykin",
+   "Paul Nipkow",
+   "Charles Jenkins"
+  ],
+  "konu": "icat"
+ },
+ {
+  "soru": "Unix zamanı (epoch) hangi tarihten itibaren geçen saniyeleri sayar?",
+  "cevap": "1 Ocak 1970",
+  "sahte": [
+   "1 Ocak 1980",
+   "1 Ocak 1900",
+   "1 Ocak 1960",
+   "1 Ocak 1969"
+  ],
+  "konu": "yazılım"
+ },
+ {
+  "soru": "IPv6 adresleri kaç bit uzunluğundadır?",
+  "cevap": "128",
+  "sahte": [
+   "64",
+   "96",
+   "256",
+   "48"
+  ],
+  "konu": "ağ"
+ },
+ {
+  "soru": "Google hangi yıl şirket olarak kuruldu?",
+  "cevap": "1998",
+  "sahte": [
+   "1994",
+   "1996",
+   "2000",
+   "2001"
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "Pixar'ı 1986'da Lucasfilm'den satın alarak bağımsız şirket yapan kişi kimdir?",
+  "cevap": "Steve Jobs",
+  "sahte": [
+   "Bill Gates",
+   "Michael Eisner",
+   "Paul Allen",
+   "Larry Ellison"
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "Program ve verinin aynı bellekte tutulduğu mimari hangi bilim insanının adıyla anılır?",
+  "cevap": "John von Neumann",
+  "sahte": [
+   "Claude Shannon",
+   "Alan Turing",
+   "Howard Aiken",
+   "Konrad Zuse"
+  ],
+  "konu": "donanım"
+ },
+ {
+  "soru": "SMS yoluyla yapılan oltalama saldırılarına ne ad verilir?",
+  "cevap": "Smishing",
+  "sahte": [
+   "Vishing",
+   "Pharming",
+   "Whaling",
+   "Spoofing"
+  ],
+  "konu": "güvenlik"
+ },
+ {
+  "soru": "IBM'in yaygın takma adı nedir?",
+  "cevap": "Big Blue",
+  "sahte": [
+   "Blue Giant",
+   "Old Iron",
+   "Big Box",
+   "Mother Board"
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "Ünlü 'Konami kodu' hangi tuşlarla başlar?",
+  "cevap": "Yukarı, yukarı, aşağı, aşağı",
+  "sahte": [
+   "A, B, A, B",
+   "Sol, sağ, sol, sağ",
+   "Aşağı, aşağı, yukarı, yukarı",
+   "Sağ, sağ, sol, sol"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "Apollo programının uçuş yazılımını geliştiren ekibi yöneten bilgisayar bilimci kimdir?",
+  "cevap": "Margaret Hamilton",
+  "sahte": [
+   "Grace Hopper",
+   "Katherine Johnson",
+   "Radia Perlman",
+   "Frances Allen"
+  ],
+  "konu": "tarih"
+ },
+ {
+  "soru": "COBOL'un gelişiminde büyük rol oynayan ABD'li bilgisayar bilimci amiral kimdir?",
+  "cevap": "Grace Hopper",
+  "sahte": [
+   "Ada Lovelace",
+   "Hedy Lamarr",
+   "Jean Sammet",
+   "Margaret Hamilton"
+  ],
+  "konu": "tarih"
+ },
+ {
+  "soru": "İlk Xbox oyun konsolu hangi yıl piyasaya çıktı?",
+  "cevap": "2001",
+  "sahte": [
+   "1998",
+   "1999",
+   "2003",
+   "2005"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "JavaScript'i 1995'te Netscape'te geliştiren kişi kimdir?",
+  "cevap": "Brendan Eich",
+  "sahte": [
+   "James Gosling",
+   "Marc Andreessen",
+   "Douglas Crockford",
+   "Ken Thompson"
+  ],
+  "konu": "yazılım"
+ },
+ {
+  "soru": "'The Legend of Zelda' oyunlarının çoğunun geçtiği krallığın adı nedir?",
+  "cevap": "Hyrule",
+  "sahte": [
+   "Tamriel",
+   "Termina",
+   "Azeroth",
+   "Lordran"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "Telegram'ın kurucularından olan Rus girişimci kimdir?",
+  "cevap": "Pavel Durov",
+  "sahte": [
+   "Jan Koum",
+   "Yuri Milner",
+   "Arkady Volozh",
+   "Eugene Kaspersky"
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "'SIM kart' kısaltmasındaki 'S' harfi neyi ifade eder?",
+  "cevap": "Subscriber",
+  "sahte": [
+   "Secure",
+   "Signal",
+   "System",
+   "Standard"
+  ],
+  "konu": "telefon"
+ },
+ {
+  "soru": "'Yapay zekâ' teriminin ilk kullanıldığı 1956 konferansı hangi kurumda yapıldı?",
+  "cevap": "Dartmouth Koleji",
+  "sahte": [
+   "Cambridge Üniversitesi",
+   "Bell Laboratuvarları",
+   "Stanford Üniversitesi",
+   "Princeton Üniversitesi"
+  ],
+  "konu": "yapay zekâ"
+ },
+ {
+  "soru": "Transistör 1947'de hangi kurumda icat edildi?",
+  "cevap": "Bell Laboratuvarları",
+  "sahte": [
+   "IBM",
+   "MIT",
+   "Xerox PARC",
+   "General Electric"
+  ],
+  "konu": "donanım"
+ },
+ {
+  "soru": "Dünyanın ilk web sitesi hangi yıl yayına girdi?",
+  "cevap": "1991",
+  "sahte": [
+   "1986",
+   "1989",
+   "1994",
+   "1995"
+  ],
+  "konu": "internet"
+ },
+ {
+  "soru": "Standart bir SMS mesajının karakter sınırı kaçtır?",
+  "cevap": "160",
+  "sahte": [
+   "120",
+   "140",
+   "200",
+   "180"
+  ],
+  "konu": "telefon"
+ },
+ {
+  "soru": "Google Chrome ilk kez hangi yıl yayımlandı?",
+  "cevap": "2008",
+  "sahte": [
+   "2004",
+   "2006",
+   "2010",
+   "2011"
+  ],
+  "konu": "internet"
+ },
+ {
+  "soru": "Türkiye internete ilk kez hangi yıl bağlandı?",
+  "cevap": "1993",
+  "sahte": [
+   "1989",
+   "1991",
+   "1995",
+   "1997"
+  ],
+  "konu": "internet"
+ },
+ {
+  "soru": "'Piksel' kelimesi hangi İngilizce ifadeden türemiştir?",
+  "cevap": "Picture element",
+  "sahte": [
+   "Pixel cell",
+   "Print element",
+   "Picture cell",
+   "Point select"
+  ],
+  "konu": "terim"
+ },
+ {
+  "soru": "Linux'un maskotu olan penguenin adı nedir?",
+  "cevap": "Tux",
+  "sahte": [
+   "Pingu",
+   "Tuxedo",
+   "Linny",
+   "Kernel"
+  ],
+  "konu": "yazılım"
+ },
+ {
+  "soru": "Türk mobil oyun şirketi Peak Games 2020'de hangi şirkete satıldı?",
+  "cevap": "Zynga",
+  "sahte": [
+   "Supercell",
+   "King",
+   "Rovio",
+   "Playrix"
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "Microsoft'un sesli asistanı Cortana adını hangi oyundaki yapay zekâdan alır?",
+  "cevap": "Halo",
+  "sahte": [
+   "Half-Life",
+   "Portal",
+   "Mass Effect",
+   "Metroid"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "İlk IBM PC hangi yıl tanıtıldı?",
+  "cevap": "1981",
+  "sahte": [
+   "1975",
+   "1977",
+   "1984",
+   "1979"
+  ],
+  "konu": "donanım"
+ },
+ {
+  "soru": "Türkçe F klavye düzenini geliştiren kişi kimdir?",
+  "cevap": "İhsan Sıtkı Yener",
+  "sahte": [
+   "Cahit Arf",
+   "Kerim Erim",
+   "Hasan Âli Yücel",
+   "Ratip Berker"
+  ],
+  "konu": "Türkiye"
+ },
+ {
+  "soru": "The Sims oyunlarında karakterlerin konuştuğu uydurma dilin adı nedir?",
+  "cevap": "Simlish",
+  "sahte": [
+   "Simtalk",
+   "Simese",
+   "Simspeak",
+   "Plumbob"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "Half-Life serisinin gözlüklü fizikçi kahramanı kimdir?",
+  "cevap": "Gordon Freeman",
+  "sahte": [
+   "Barney Calhoun",
+   "Isaac Clarke",
+   "Eli Vance",
+   "Adrian Shephard"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "İlk PlayStation Japonya'da hangi yıl piyasaya çıktı?",
+  "cevap": "1994",
+  "sahte": [
+   "1990",
+   "1992",
+   "1996",
+   "1998"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "Android'i geliştirip 2005'te Google'a satan şirketin kurucularından biri kimdir?",
+  "cevap": "Andy Rubin",
+  "sahte": [
+   "Tony Fadell",
+   "Andy Grove",
+   "Phil Schiller",
+   "Rich Miner Jr."
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "Kısa sürede dünyaca popüler olan Flappy Bird hangi ülkeden bir geliştiricinin eseridir?",
+  "cevap": "Vietnam",
+  "sahte": [
+   "Endonezya",
+   "Güney Kore",
+   "Tayland",
+   "Filipinler"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "Spotify hangi ülkede kuruldu?",
+  "cevap": "İsveç",
+  "sahte": [
+   "Norveç",
+   "Danimarka",
+   "Hollanda",
+   "Finlandiya"
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "'The Legend of Zelda' serisinde oyuncunun kontrol ettiği kahramanın adı nedir?",
+  "cevap": "Link",
+  "sahte": [
+   "Ganon",
+   "Navi",
+   "Epona",
+   "Sheik"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "Moore Yasası'na adını veren Gordon Moore hangi şirketin kurucularındandır?",
+  "cevap": "Intel",
+  "sahte": [
+   "AMD",
+   "IBM",
+   "Texas Instruments",
+   "Fairchild"
+  ],
+  "konu": "donanım"
+ },
+ {
+  "soru": "Android sürümlerine 2018'e kadar ne tür takma adlar verilirdi?",
+  "cevap": "Tatlı adları",
+  "sahte": [
+   "Şehir adları",
+   "Gezegen adları",
+   "Hayvan adları",
+   "Robot adları"
+  ],
+  "konu": "yazılım"
+ },
+ {
+  "soru": "Wikipedia hangi yıl yayına başladı?",
+  "cevap": "2001",
+  "sahte": [
+   "1997",
+   "1999",
+   "2003",
+   "2004"
+  ],
+  "konu": "internet"
+ },
+ {
+  "soru": "Bir mesajı resim ya da sesin içine fark edilmeden gizleme yöntemine ne denir?",
+  "cevap": "Steganografi",
+  "sahte": [
+   "Kriptografi",
+   "Tipografi",
+   "Holografi",
+   "Obfuskasyon"
+  ],
+  "konu": "güvenlik"
+ },
+ {
+  "soru": "Java programlama dili hangi şirkette geliştirildi?",
+  "cevap": "Sun Microsystems",
+  "sahte": [
+   "IBM",
+   "Oracle",
+   "Silicon Graphics",
+   "Netscape"
+  ],
+  "konu": "yazılım"
+ },
+ {
+  "soru": "GTA: San Andreas oyununun ana karakteri kimdir?",
+  "cevap": "Carl Johnson",
+  "sahte": [
+   "Tommy Vercetti",
+   "Niko Bellic",
+   "Claude Speed",
+   "Franklin Clinton"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "3,5 inçlik standart bir disketin yaygın kapasitesi ne kadardı?",
+  "cevap": "1,44 MB",
+  "sahte": [
+   "2,88 MB",
+   "720 KB",
+   "1,2 MB",
+   "360 KB"
+  ],
+  "konu": "donanım"
+ },
+ {
+  "soru": "İlk dijital fotoğraf makinesi 1975'te hangi şirketin mühendisince geliştirildi?",
+  "cevap": "Kodak",
+  "sahte": [
+   "Sony",
+   "Canon",
+   "Fujifilm",
+   "Polaroid"
+  ],
+  "konu": "icat"
+ },
+ {
+  "soru": "Pac-Man'in yaratıcısı olan oyun tasarımcısı kimdir?",
+  "cevap": "Toru Iwatani",
+  "sahte": [
+   "Yuji Naka",
+   "Hideo Kojima",
+   "Tomohiro Nishikado",
+   "Masaya Nakamura"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "MP3 biçiminin geliştirildiği Fraunhofer Enstitüsü hangi ülkededir?",
+  "cevap": "Almanya",
+  "sahte": [
+   "Hollanda",
+   "İsviçre",
+   "Avusturya",
+   "Danimarka"
+  ],
+  "konu": "icat"
+ },
+ {
+  "soru": "iPad ilk kez hangi yıl tanıtıldı?",
+  "cevap": "2010",
+  "sahte": [
+   "2007",
+   "2008",
+   "2012",
+   "2013"
+  ],
+  "konu": "cihaz"
+ },
+ {
+  "soru": "Wi-Fi kablosuz ağ standartları hangi IEEE numarasıyla anılır?",
+  "cevap": "802.11",
+  "sahte": [
+   "802.3",
+   "802.15",
+   "1394",
+   "802.16"
+  ],
+  "konu": "ağ"
+ },
+ {
+  "soru": "Windows'un ilk sürümü Windows 1.0 hangi yıl çıktı?",
+  "cevap": "1985",
+  "sahte": [
+   "1981",
+   "1983",
+   "1987",
+   "1990"
+  ],
+  "konu": "yazılım"
+ },
+ {
+  "soru": "Apple dizüstülerinde mıknatısla tutunan şarj konnektörünün adı nedir?",
+  "cevap": "MagSafe",
+  "sahte": [
+   "MagLock",
+   "Lightning",
+   "PowerSnap",
+   "MagCharge"
+  ],
+  "konu": "cihaz"
+ },
+ {
+  "soru": "'The Witcher' serisini geliştiren CD Projekt Red hangi ülkenin şirketidir?",
+  "cevap": "Polonya",
+  "sahte": [
+   "Macaristan",
+   "Çekya",
+   "Ukrayna",
+   "Romanya"
+  ],
+  "konu": "oyun"
+ },
+ {
+  "soru": "C++ dilini yaratan Danimarkalı bilgisayar bilimci kimdir?",
+  "cevap": "Bjarne Stroustrup",
+  "sahte": [
+   "Niklaus Wirth",
+   "Ken Thompson",
+   "Anders Hejlsberg",
+   "Dennis Ritchie"
+  ],
+  "konu": "yazılım"
+ },
+ {
+  "soru": "Google'ın sayfaları aldıkları bağlantılara göre sıralayan ilk temel algoritmasının adı nedir?",
+  "cevap": "PageRank",
+  "sahte": [
+   "LinkScore",
+   "SiteRank",
+   "WebIndex",
+   "Hummingbird"
+  ],
+  "konu": "internet"
+ },
+ {
+  "soru": "İlk e-postayı gönderip adreslerde '@' işaretini kullanan kişi kimdir?",
+  "cevap": "Ray Tomlinson",
+  "sahte": [
+   "Vint Cerf",
+   "Marc Andreessen",
+   "Bob Kahn",
+   "Larry Roberts"
+  ],
+  "konu": "internet"
+ },
+ {
+  "soru": "Apple'ın Orwell'e gönderme yapan '1984' Super Bowl reklamını yöneten yönetmen kimdir?",
+  "cevap": "Ridley Scott",
+  "sahte": [
+   "James Cameron",
+   "Steven Spielberg",
+   "David Fincher",
+   "Tony Scott"
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "Her cep telefonuna özgü, *#06# ile görüntülenen 15 haneli numaraya ne denir?",
+  "cevap": "IMEI",
+  "sahte": [
+   "PUK",
+   "MAC",
+   "ICCID",
+   "IMSI"
+  ],
+  "konu": "telefon"
+ },
+ {
+  "soru": "YouTube'un üç kurucusu daha önce hangi şirkette birlikte çalışıyordu?",
+  "cevap": "PayPal",
+  "sahte": [
+   "Google",
+   "eBay",
+   "Yahoo",
+   "Netscape"
+  ],
+  "konu": "şirket"
+ },
+ {
+  "soru": "1839'da kendi adını taşıyan fotoğraf yöntemini tanıtan Fransız kimdir?",
+  "cevap": "Louis Daguerre",
+  "sahte": [
+   "Nicéphore Niépce",
+   "Louis Lumière",
+   "Hippolyte Bayard",
+   "Félix Nadar"
+  ],
+  "konu": "icat"
+ },
+ {
+  "soru": "İngiliz kod kırıcıların Enigma üzerinde çalıştığı gizli merkezin adı nedir?",
+  "cevap": "Bletchley Park",
+  "sahte": [
+   "Porton Down",
+   "Greenwich Hall",
+   "Hanslope Park",
+   "Dollis Hill"
+  ],
+  "konu": "tarih"
+ },
+ {
+  "soru": "Microsoft hangi yıl kuruldu?",
+  "cevap": "1975",
+  "sahte": [
+   "1972",
+   "1978",
+   "1980",
+   "1983"
+  ],
+  "konu": "şirket"
+ }
+]

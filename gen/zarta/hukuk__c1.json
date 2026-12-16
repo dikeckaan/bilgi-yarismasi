@@ -1,0 +1,728 @@
+[
+{
+"soru": "Latince 'pacta sunt servanda' ilkesi neyi ifade eder?",
+"cevap": "Sözleşmelere uyulmalıdır",
+"sahte": [
+"Suç kişiseldir",
+"Devlet yargılanamaz",
+"Kanun herkese eşittir",
+"Hakim tarafsızdır"
+],
+"konu": "Latince terimler"
+},
+{
+"soru": "Latince 'res judicata' hukuk terimi neyi ifade eder?",
+"cevap": "Kesin hüküm",
+"sahte": [
+"Geçici tedbir",
+"Delil yetersizliği",
+"Tanık beyanı",
+"Kamu davası"
+],
+"konu": "Latince terimler"
+},
+{
+"soru": "İlk derece mahkemesi kararının bölge mahkemesinde yeniden incelenmesi yoluna ne denir?",
+"cevap": "İstinaf",
+"sahte": [
+"Islah",
+"Tashih",
+"İtiraz-ı gayr",
+"Müdahale"
+],
+"konu": "yargılama"
+},
+{
+"soru": "Hukukta Latince 'bona fide' terimi hangi kavramı ifade eder?",
+"cevap": "İyi niyet",
+"sahte": [
+"Kesin hüküm",
+"Zorunluluk hali",
+"Açık rıza",
+"Kamu yararı"
+],
+"konu": "Latince terimler"
+},
+{
+"soru": "Bir suçun birden fazla kişi tarafından birlikte işlenmesine ceza hukukunda ne denir?",
+"cevap": "İştirak",
+"sahte": [
+"Tekerrür",
+"Teşebbüs",
+"İçtima",
+"Temadi"
+],
+"konu": "ceza hukuku"
+},
+{
+"soru": "Dikkatsizlik ya da tedbirsizlik sonucu istenmeden zarara yol açmaya ceza hukukunda ne denir?",
+"cevap": "Taksir",
+"sahte": [
+"Teşebbüs",
+"Tahrik",
+"İhmal-i kast",
+"Gaflet"
+],
+"konu": "ceza hukuku"
+},
+{
+"soru": "Kişinin kendi işlemleriyle hak kazanıp borç altına girebilme yeteneğine ne denir?",
+"cevap": "Fiil ehliyeti",
+"sahte": [
+"Hak ehliyeti",
+"Hısımlık",
+"Zilyetlik",
+"Temsil yetkisi"
+],
+"konu": "medeni hukuk"
+},
+{
+"soru": "Latince 'dura lex sed lex' sözü ne anlama gelir?",
+"cevap": "Kanun serttir ama kanundur",
+"sahte": [
+"Kanunu bilmemek mazeret değil",
+"İyi niyet korunur",
+"Karşı taraf da dinlenmeli",
+"Kanun herkes içindir"
+],
+"konu": "Latince terimler"
+},
+{
+"soru": "Bir malı fiilen elinde bulundurup üzerinde egemenlik kurma durumuna hukukta ne denir?",
+"cevap": "Zilyetlik",
+"sahte": [
+"İpotek",
+"İntifa",
+"Tasarruf",
+"İrtifak"
+],
+"konu": "eşya hukuku"
+},
+{
+"soru": "Hukukun yazılı olmayan, toplumda uyulması zorunlu görülen yerleşik kurallarına ne denir?",
+"cevap": "Örf ve adet hukuku",
+"sahte": [
+"İçtihat",
+"Doktrin",
+"Yönetmelik",
+"Genelge"
+],
+"konu": "hukuk kaynakları"
+},
+{
+"soru": "Başkasının taşınmazını haksız işgal eden kişinin mal sahibine ödediği tazminata ne denir?",
+"cevap": "Ecrimisil",
+"sahte": [
+"Nafaka",
+"Diyet",
+"Muaccele",
+"Şufa"
+],
+"konu": "eşya hukuku"
+},
+{
+"soru": "Miras bırakanın, yakın mirasçılarına vasiyetle bile dokunamayacağı paya ne denir?",
+"cevap": "Saklı pay",
+"sahte": [
+"Tereke",
+"Hibe payı",
+"Muris payı",
+"İntikal payı"
+],
+"konu": "miras hukuku"
+},
+{
+"soru": "Kamu görevlisinin görevi gereği teslim edilen kamu malını kendi malı gibi edinmesi hangi suçtur?",
+"cevap": "Zimmet",
+"sahte": [
+"Rüşvet",
+"İrtikap",
+"Yağma",
+"Görevi kötüye kullanma"
+],
+"konu": "ceza hukuku"
+},
+{
+"soru": "Kira tahliye ve ortaklığın giderilmesi davalarına hangi mahkeme bakar?",
+"cevap": "Sulh hukuk mahkemesi",
+"sahte": [
+"Asliye hukuk mahkemesi",
+"Asliye ticaret mahkemesi",
+"İdare mahkemesi",
+"İcra mahkemesi"
+],
+"konu": "yargı teşkilatı"
+},
+{
+"soru": "Mahkemenin bir olayı yerinde incelemek için olay yerine gitmesine ne ad verilir?",
+"cevap": "Keşif",
+"sahte": [
+"Tebligat",
+"Talimat",
+"Celp",
+"İstinabe"
+],
+"konu": "yargılama"
+},
+{
+"soru": "Yola bağlantısı olmayan arazi sahibinin komşu araziden geçiş isteme hakkına ne denir?",
+"cevap": "Geçit hakkı",
+"sahte": [
+"İntifa hakkı",
+"Önalım hakkı",
+"Hapis hakkı",
+"Mecra hakkı"
+],
+"konu": "eşya hukuku"
+},
+{
+"soru": "1764'te 'Suçlar ve Cezalar Hakkında' eseriyle işkence ve idama karşı çıkan İtalyan düşünür kimdir?",
+"cevap": "Cesare Beccaria",
+"sahte": [
+"Niccolò Machiavelli",
+"Giambattista Vico",
+"Cesare Lombroso",
+"Enrico Ferri"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "Baronların baskısıyla Magna Carta'yı mühürlemek zorunda kalan İngiliz kralı kimdir?",
+"cevap": "Yurtsuz John",
+"sahte": [
+"Fatih William",
+"Aslan Yürekli Richard",
+"VIII. Henry",
+"III. Henry"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "Uyuşmazlığı devlet mahkemesi yerine tarafların seçtiği kişilere bağlayıcı biçimde çözdürmeye ne denir?",
+"cevap": "Tahkim",
+"sahte": [
+"Arabuluculuk",
+"Uzlaştırma",
+"Sulh",
+"Hakemlik bürosu"
+],
+"konu": "yargılama"
+},
+{
+"soru": "Sözleşmenin tehdit veya korkutma altında yapılmasıyla iradenin sakatlanmasına ne denir?",
+"cevap": "İkrah",
+"sahte": [
+"Gabin",
+"Hata",
+"Hile",
+"Muvazaa"
+],
+"konu": "borçlar hukuku"
+},
+{
+"soru": "'Uluslararası hukukun babası' olarak anılan, denizlerin serbestliğini savunan Hollandalı hukukçu kimdir?",
+"cevap": "Hugo Grotius",
+"sahte": [
+"Hans Kelsen",
+"Spinoza",
+"Erasmus",
+"Emer de Vattel"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "Ombudsman (kamu denetçiliği) kurumu ilk kez hangi ülkede kurulmuştur?",
+"cevap": "İsveç",
+"sahte": [
+"İngiltere",
+"Hollanda",
+"Fransa",
+"Danimarka"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "İyi hâlli hükümlünün cezasının bir kısmını dışarıda geçirmek üzere bırakılmasına ne denir?",
+"cevap": "Koşullu salıverilme",
+"sahte": [
+"Genel af",
+"Cezaevi izni",
+"Erteleme",
+"Tahliye"
+],
+"konu": "ceza hukuku"
+},
+{
+"soru": "ABD'de gözaltındakine 'susma hakkınız var' diye haklarının okunması hangi davadan gelir?",
+"cevap": "Miranda - Arizona",
+"sahte": [
+"Marbury - Madison",
+"Gideon - Wainwright",
+"Brown - Eğitim Kurulu",
+"Roe - Wade"
+],
+"konu": "karşılaştırmalı hukuk"
+},
+{
+"soru": "Bir ülkenin topraklarında doğan herkesin vatandaş sayılması ilkesinin Latince adı nedir?",
+"cevap": "Jus soli",
+"sahte": [
+"Jus sanguinis",
+"Jus cogens",
+"Lex loci",
+"Jus gentium"
+],
+"konu": "Latince terimler"
+},
+{
+"soru": "Kriminolojide Latince 'modus operandi' neyi ifade eder?",
+"cevap": "Suç işleme yöntemi",
+"sahte": [
+"Mağdurun ifadesi",
+"Suçun nedeni",
+"Suçun işlendiği yer",
+"Failin kimliği"
+],
+"konu": "Latince terimler"
+},
+{
+"soru": "Interpol'ün genel merkezi hangi şehirdedir?",
+"cevap": "Lyon",
+"sahte": [
+"Brüksel",
+"Paris",
+"Cenevre",
+"Viyana"
+],
+"konu": "uluslararası kurumlar"
+},
+{
+"soru": "Anayasa Mahkemesi üst düzey görevlileri görev suçlarından yargılarken hangi adı alır?",
+"cevap": "Yüce Divan",
+"sahte": [
+"Divan-ı Hümayun",
+"Uyuşmazlık Mahkemesi",
+"Yargıtay Ceza Genel Kurulu",
+"Divan-ı Ahkâm"
+],
+"konu": "anayasa hukuku"
+},
+{
+"soru": "Satın alınan maldaki, alıcının bilmediği ve değerini azaltan kusura hukukta ne ad verilir?",
+"cevap": "Ayıp",
+"sahte": [
+"Muvazaa",
+"Gabin",
+"Temerrüt",
+"Hasar"
+],
+"konu": "borçlar hukuku"
+},
+{
+"soru": "Borçlunun iflastan kurtulmak için alacaklılarıyla yaptığı, mahkemece onaylanan anlaşmaya ne denir?",
+"cevap": "Konkordato",
+"sahte": [
+"Temlik",
+"Tecdit",
+"İbra",
+"Moratoryum"
+],
+"konu": "ticaret hukuku"
+},
+{
+"soru": "Justinianus döneminde derlenen büyük Roma hukuku külliyatının adı nedir?",
+"cevap": "Corpus Iuris Civilis",
+"sahte": [
+"Oniki Levha Kanunları",
+"Lex Salica",
+"Code civil",
+"Codex Theodosianus"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "Kesinleşmiş davada sonradan çıkan önemli yeni delil nedeniyle davanın yeniden görülmesine ne denir?",
+"cevap": "Yargılamanın yenilenmesi",
+"sahte": [
+"Hakimin reddi",
+"Kanun yararına bozma",
+"Eski hale getirme",
+"Karar düzeltme"
+],
+"konu": "yargılama"
+},
+{
+"soru": "Yeni Zelanda 2017'de hangi doğal varlığa tüzel kişilik tanımıştır?",
+"cevap": "Whanganui Nehri",
+"sahte": [
+"Cook Boğazı",
+"Rotorua Gölü",
+"Tasman Denizi",
+"Taupo Gölü"
+],
+"konu": "ilginç yasalar"
+},
+{
+"soru": "Avrupa İnsan Hakları Sözleşmesi hangi uluslararası örgüt bünyesinde hazırlanmıştır?",
+"cevap": "Avrupa Konseyi",
+"sahte": [
+"AGİT",
+"NATO",
+"Avrupa Birliği",
+"Birleşmiş Milletler"
+],
+"konu": "uluslararası kurumlar"
+},
+{
+"soru": "Davacının dava konusu talebinden tamamen vazgeçmesine ne denir?",
+"cevap": "Feragat",
+"sahte": [
+"İkrar",
+"Sulh",
+"Kabul",
+"Islah"
+],
+"konu": "yargılama"
+},
+{
+"soru": "Antik Roma'da ailedeki herkes üzerinde geniş yetkiye sahip aile reisine ne denirdi?",
+"cevap": "Pater familias",
+"sahte": [
+"Konsül",
+"Praetor",
+"Patricius",
+"Tribun"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "İnsan Hakları Evrensel Beyannamesi'ni hazırlayan komisyona başkanlık eden isim kimdir?",
+"cevap": "Eleanor Roosevelt",
+"sahte": [
+"Eleanor Rathbone",
+"Golda Meir",
+"Eva Perón",
+"René Cassin"
+],
+"konu": "insan hakları"
+},
+{
+"soru": "Milletvekillerinin Meclis'teki oy ve sözlerinden sorumlu tutulamamasına ne denir?",
+"cevap": "Yasama sorumsuzluğu",
+"sahte": [
+"Yasama dokunulmazlığı",
+"Diplomatik dokunulmazlık",
+"Kesin hüküm",
+"Meclis ayrıcalığı"
+],
+"konu": "anayasa hukuku"
+},
+{
+"soru": "Dava sonuçlanana kadar hak kaybını önlemek için mahkemenin verdiği geçici koruma kararına ne denir?",
+"cevap": "İhtiyati tedbir",
+"sahte": [
+"İstinabe",
+"Delil tespiti",
+"Kesin hüküm",
+"Tespit kararı"
+],
+"konu": "yargılama"
+},
+{
+"soru": "Soruşturmalarda sorulan Latince 'cui bono?' sorusunun anlamı nedir?",
+"cevap": "Kimin yararına?",
+"sahte": [
+"Kanıt nerede?",
+"Kim gördü?",
+"Ne zaman oldu?",
+"Kim suçlu?"
+],
+"konu": "Latince terimler"
+},
+{
+"soru": "Türkiye'de son idam cezası infazı hangi yıl gerçekleştirilmiştir?",
+"cevap": "1984",
+"sahte": [
+"1971",
+"1999",
+"1960",
+"1980"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "Latince 'in flagrante delicto' ifadesi hangi Türkçe kavrama karşılık gelir?",
+"cevap": "Suçüstü",
+"sahte": [
+"Suç ortaklığı",
+"Suç örgütü",
+"Suç duyurusu",
+"Suç delili"
+],
+"konu": "Latince terimler"
+},
+{
+"soru": "Hammurabi Kanunları'nın yazılı olduğu dikilitaş bugün hangi müzede sergilenmektedir?",
+"cevap": "Louvre",
+"sahte": [
+"Pergamon Müzesi",
+"İstanbul Arkeoloji Müzeleri",
+"British Museum",
+"Bağdat Ulusal Müzesi"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "Avukatı olmayan şüpheliye baro tarafından görevlendirilen avukata ne ad verilir?",
+"cevap": "Zorunlu müdafi",
+"sahte": [
+"Vasi",
+"Kayyım",
+"Fer'i müdahil",
+"Kamu avukatı"
+],
+"konu": "ceza muhakemesi"
+},
+{
+"soru": "İşverenin işçileri topluca ve geçici olarak işten uzaklaştırıp işyerini kapatmasına ne denir?",
+"cevap": "Lokavt",
+"sahte": [
+"Fesih",
+"Boykot",
+"Grev",
+"Toplu çıkış"
+],
+"konu": "iş hukuku"
+},
+{
+"soru": "Mülkiyet başkasında kalmak üzere bir maldan tam yararlanma hakkı veren sınırlı ayni hakka ne denir?",
+"cevap": "İntifa hakkı",
+"sahte": [
+"Rehin hakkı",
+"Önalım hakkı",
+"Kat irtifakı",
+"Üst hakkı"
+],
+"konu": "eşya hukuku"
+},
+{
+"soru": "Ölüm tehlikesinde kaybolan veya uzun süredir haber alınamayan kişi hakkında verilen karara ne denir?",
+"cevap": "Gaiplik kararı",
+"sahte": [
+"Velayet kararı",
+"Kısıtlama kararı",
+"Vesayet kararı",
+"Tespit kararı"
+],
+"konu": "medeni hukuk"
+},
+{
+"soru": "Türk Medeni Kanunu kabul edildiğinde Adalet Bakanı olan kişi kimdir?",
+"cevap": "Mahmut Esat Bozkurt",
+"sahte": [
+"Recep Peker",
+"Saffet Arıkan",
+"Şükrü Saracoğlu",
+"Yusuf Kemal Tengirşenk"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "Paylı mülkiyette bir paydaş payını yabancıya satınca diğerlerinin öncelikle satın alma hakkına ne denir?",
+"cevap": "Önalım hakkı",
+"sahte": [
+"İntifa hakkı",
+"Geri alım hakkı",
+"Alım hakkı",
+"Sükna hakkı"
+],
+"konu": "eşya hukuku"
+},
+{
+"soru": "Darda kalma veya deneyimsizlikten yararlanılarak edimler arasında açık oransızlık yaratılmasına ne denir?",
+"cevap": "Gabin",
+"sahte": [
+"Muvazaa",
+"İkrah",
+"Temerrüt",
+"Tağrir"
+],
+"konu": "borçlar hukuku"
+},
+{
+"soru": "1924'te Türkiye'de hangi mahkemeler kaldırılarak yargı birliği sağlanmıştır?",
+"cevap": "Şer'iye mahkemeleri",
+"sahte": [
+"Ticaret mahkemeleri",
+"Konsolosluk mahkemeleri",
+"Nizamiye mahkemeleri",
+"İstiklal mahkemeleri"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "Hukukta aksi ispat edilmedikçe doğru kabul edilen varsayıma ne ad verilir?",
+"cevap": "Karine",
+"sahte": [
+"İçtihat",
+"Mütalaa",
+"Fetva",
+"Emare"
+],
+"konu": "hukuk kavramları"
+},
+{
+"soru": "Hukuk kurallarını 'normlar hiyerarşisi' ile açıklayan Avusturyalı hukukçu kimdir?",
+"cevap": "Hans Kelsen",
+"sahte": [
+"Hugo Grotius",
+"Montesquieu",
+"Cesare Beccaria",
+"Carl Schmitt"
+],
+"konu": "hukuk felsefesi"
+},
+{
+"soru": "Bir belgenin başka bir ülkede geçerli sayılması için konan uluslararası onay şerhine ne denir?",
+"cevap": "Apostil",
+"sahte": [
+"Vize",
+"Tasdikname",
+"Muhtıra",
+"Noterlik şerhi"
+],
+"konu": "uluslararası hukuk"
+},
+{
+"soru": "Avrupa İnsan Hakları Mahkemesi hangi şehirde bulunur?",
+"cevap": "Strazburg",
+"sahte": [
+"Lahey",
+"Brüksel",
+"Lüksemburg",
+"Cenevre"
+],
+"konu": "uluslararası kurumlar"
+},
+{
+"soru": "Finlandiya'da hız cezası gibi bazı para cezalarının miktarı neye göre belirlenir?",
+"cevap": "Kişinin gelirine",
+"sahte": [
+"Suçun işlendiği şehre",
+"Kişinin yaşına",
+"Aracın markasına",
+"Ehliyet yaşına"
+],
+"konu": "ilginç yasalar"
+},
+{
+"soru": "Borçlunun borcunu vadesinde ifa etmemesine borçlar hukukunda ne ad verilir?",
+"cevap": "Temerrüt",
+"sahte": [
+"Takas",
+"Tecdit",
+"İbra",
+"İmkânsızlık"
+],
+"konu": "borçlar hukuku"
+},
+{
+"soru": "BM Çocuk Haklarına Dair Sözleşme hangi yıl kabul edilmiştir?",
+"cevap": "1989",
+"sahte": [
+"1948",
+"1966",
+"1959",
+"1979"
+],
+"konu": "insan hakları"
+},
+{
+"soru": "Tarafların gerçek iradelerini gizleyip görünüşte başka bir işlem yapmasına ne denir?",
+"cevap": "Muvazaa",
+"sahte": [
+"İkrah",
+"Hile",
+"Gabin",
+"Temlik"
+],
+"konu": "borçlar hukuku"
+},
+{
+"soru": "Bir malvarlığının belli bir amaca kalıcı olarak özgülenmesiyle kurulan tüzel kişiye ne denir?",
+"cevap": "Vakıf",
+"sahte": [
+"Kollektif şirket",
+"Sendika",
+"Kooperatif",
+"Dernek"
+],
+"konu": "medeni hukuk"
+},
+{
+"soru": "Ölen kişinin geride bıraktığı mal, hak ve borçlarının tümüne ne ad verilir?",
+"cevap": "Tereke",
+"sahte": [
+"Muris",
+"Vasiyet",
+"Saklı pay",
+"Mirasçılık belgesi"
+],
+"konu": "miras hukuku"
+},
+{
+"soru": "Cengiz Han'ın koyduğu ve Moğol İmparatorluğu'nda uygulanan kanunlar bütününe ne ad verilir?",
+"cevap": "Yasa",
+"sahte": [
+"Kanunname",
+"Töre",
+"Kutadgu Bilig",
+"Yarlık"
+],
+"konu": "hukuk tarihi"
+},
+{
+"soru": "Avrupa Birliği Adalet Divanı hangi şehirde bulunur?",
+"cevap": "Lüksemburg",
+"sahte": [
+"Brüksel",
+"Strazburg",
+"Lahey",
+"Frankfurt"
+],
+"konu": "uluslararası kurumlar"
+},
+{
+"soru": "Başka bir kişiyi suç işlemeye karar verdirmeye ceza hukukunda ne ad verilir?",
+"cevap": "Azmettirme",
+"sahte": [
+"Teşebbüs",
+"Tekerrür",
+"Yardım etme",
+"Tahrik"
+],
+"konu": "ceza hukuku"
+},
+{
+"soru": "Fransa'da 2017'de yürürlüğe giren, mesai dışı iş e-postalarını yanıtlamama hakkına ne ad verilir?",
+"cevap": "Bağlantıyı kesme hakkı",
+"sahte": [
+"Unutulma hakkı",
+"Cayma hakkı",
+"Dinlenme hakkı",
+"Sessizlik hakkı"
+],
+"konu": "ilginç yasalar"
+},
+{
+"soru": "Tutuklama yerine yurt dışı yasağı veya imza yükümlülüğü gibi tedbirlerin uygulanmasına ne denir?",
+"cevap": "Adli kontrol",
+"sahte": [
+"Gözaltı",
+"Denetimli serbestlik",
+"Koşullu salıverilme",
+"Konutta gözetim"
+],
+"konu": "ceza muhakemesi"
+}
+]

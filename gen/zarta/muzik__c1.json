@@ -1,0 +1,1454 @@
+[
+ {
+  "soru": "'Mavi Tuna' valsinin bestecisi kimdir?",
+  "cevap": "Johann Strauss II",
+  "sahte": [
+   "Johann Strauss I",
+   "Franz Lehár",
+   "Joseph Lanner",
+   "Emile Waldteufel"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Bebop cazının öncülerinden 'Bird' lakaplı alto saksofoncu kimdir?",
+  "cevap": "Charlie Parker",
+  "sahte": [
+   "Sonny Stitt",
+   "Cannonball Adderley",
+   "Johnny Hodges",
+   "Art Pepper"
+  ],
+  "konu": "caz"
+ },
+ {
+  "soru": "'A Love Supreme' albümüyle ünlü tenor saksofoncu kimdir?",
+  "cevap": "John Coltrane",
+  "sahte": [
+   "Sonny Rollins",
+   "Stan Getz",
+   "Dexter Gordon",
+   "Coleman Hawkins"
+  ],
+  "konu": "caz"
+ },
+ {
+  "soru": "'Clair de Lune' eserinin bestecisi olan Fransız kimdir?",
+  "cevap": "Claude Debussy",
+  "sahte": [
+   "Maurice Ravel",
+   "Gabriel Fauré",
+   "Erik Satie",
+   "Camille Saint-Saëns"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "1948'de özel bir kanunla küçük yaşta Avrupa'ya eğitime gönderilen Türk piyanist kimdir?",
+  "cevap": "İdil Biret",
+  "sahte": [
+   "Gülsin Onay",
+   "Ayşegül Sarıca",
+   "Verda Erman",
+   "Fazıl Say"
+  ],
+  "konu": "Türk klasik"
+ },
+ {
+  "soru": "Türkiye'de arabesk müziğin oluşumunda hangi ülkenin film müziklerinin etkisi büyüktür?",
+  "cevap": "Mısır",
+  "sahte": [
+   "Hindistan",
+   "Yunanistan",
+   "İran",
+   "Lübnan"
+  ],
+  "konu": "arabesk"
+ },
+ {
+  "soru": "Kenan Doğulu 2007 Eurovision'da hangi şarkıyı seslendirdi?",
+  "cevap": "Shake It Up Şekerim",
+  "sahte": [
+   "Düm Tek Tek",
+   "For Real",
+   "Gel Bana",
+   "Love Me Back"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "'Gezegenler' süitinin bestecisi olan İngiliz kimdir?",
+  "cevap": "Gustav Holst",
+  "sahte": [
+   "Ralph Vaughan Williams",
+   "Edward Elgar",
+   "Benjamin Britten",
+   "Frederick Delius"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Atlantic Records'un kurucularından olan Türk müzik yapımcısı kimdir?",
+  "cevap": "Ahmet Ertegün",
+  "sahte": [
+   "Arif Mardin",
+   "Nesuhi Ertegün",
+   "İlhan Mimaroğlu",
+   "Selahattin Pınar"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "Türk sanat müziğinde sahnede ayakta şarkı söyleme geleneğini başlatan sanatçı kimdir?",
+  "cevap": "Münir Nurettin Selçuk",
+  "sahte": [
+   "Hafız Burhan",
+   "Zeki Müren",
+   "Safiye Ayla",
+   "Hamiyet Yüceses"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "Nâzım Hikmet'in 'Karlı Kayın Ormanında' şiirini besteleyen müzisyen kimdir?",
+  "cevap": "Zülfü Livaneli",
+  "sahte": [
+   "Ruhi Su",
+   "Fikret Kızılok",
+   "Timur Selçuk",
+   "Cem Karaca"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "Moğolistan ve Tuva'da bir kişinin aynı anda birden fazla ses çıkardığı şarkı tekniğine ne denir?",
+  "cevap": "Gırtlak şarkısı",
+  "sahte": [
+   "Yodel",
+   "Kulning",
+   "Melizma",
+   "Burun şarkısı"
+  ],
+  "konu": "dünya müziği"
+ },
+ {
+  "soru": "'Nikah Masası' şarkısıyla tanınan arabesk-pop sanatçısı kimdir?",
+  "cevap": "Ümit Besen",
+  "sahte": [
+   "Hakkı Bulut",
+   "Coşkun Sabah",
+   "Ferdi Tayfur",
+   "Cengiz Kurtoğlu"
+  ],
+  "konu": "arabesk"
+ },
+ {
+  "soru": "'Onuncu Yıl Marşı'nın bestecisi kimdir?",
+  "cevap": "Cemal Reşit Rey",
+  "sahte": [
+   "Ahmed Adnan Saygun",
+   "Ulvi Cemal Erkin",
+   "Hasan Ferit Alnar",
+   "Necil Kazım Akses"
+  ],
+  "konu": "Türk klasik"
+ },
+ {
+  "soru": "'Lüküs Hayat' operetinin bestecisi kimdir?",
+  "cevap": "Cemal Reşit Rey",
+  "sahte": [
+   "Hasan Ferit Alnar",
+   "Ulvi Cemal Erkin",
+   "Muhlis Sabahattin",
+   "Necil Kazım Akses"
+  ],
+  "konu": "Türk klasik"
+ },
+ {
+  "soru": "'Man in Black' lakaplı country efsanesi kimdir?",
+  "cevap": "Johnny Cash",
+  "sahte": [
+   "Hank Williams",
+   "Willie Nelson",
+   "Kenny Rogers",
+   "Waylon Jennings"
+  ],
+  "konu": "country"
+ },
+ {
+  "soru": "Bir eser boyunca ısrarla tekrarlanan kısa ezgi ya da ritim kalıbına ne denir?",
+  "cevap": "Ostinato",
+  "sahte": [
+   "Koda",
+   "Kadans",
+   "Rubato",
+   "Fermata"
+  ],
+  "konu": "teori"
+ },
+ {
+  "soru": "'Hallelujah' şarkısının bestecisi olan Kanadalı şair-şarkıcı kimdir?",
+  "cevap": "Leonard Cohen",
+  "sahte": [
+   "Neil Young",
+   "Joni Mitchell",
+   "Gordon Lightfoot",
+   "Jeff Buckley"
+  ],
+  "konu": "pop-rock"
+ },
+ {
+  "soru": "'Olmaz ilaç sine-i sad pareme' eserinin bestecisi kimdir?",
+  "cevap": "Hacı Arif Bey",
+  "sahte": [
+   "Itri",
+   "Dede Efendi",
+   "Şevki Bey",
+   "Lemi Atlı"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "Tanbur, kemençe ve viyolonseldeki virtüözlüğüyle ünlü 20. yüzyıl başı müzisyeni kimdir?",
+  "cevap": "Tanburi Cemil Bey",
+  "sahte": [
+   "Tanburi Mustafa Çavuş",
+   "Kemani Tatyos",
+   "Udi Nevres",
+   "Ney Azmi"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "'Senfoninin babası' olarak anılan, 100'ü aşkın senfoni besteleyen kimdir?",
+  "cevap": "Joseph Haydn",
+  "sahte": [
+   "Carl Stamitz",
+   "Georg Philipp Telemann",
+   "Luigi Boccherini",
+   "Carl Philipp Emanuel Bach"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Perdesiz klasik gitarı geliştirerek Türk müziğine uyarlayan müzisyen kimdir?",
+  "cevap": "Erkan Oğur",
+  "sahte": [
+   "Arif Sağ",
+   "Yavuz Bingöl",
+   "Okay Temiz",
+   "Cengiz Özkan"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "'Dağ Kralının Sarayında' bölümünün bestecisi olan Norveçli kimdir?",
+  "cevap": "Edvard Grieg",
+  "sahte": [
+   "Ole Bull",
+   "Jean Sibelius",
+   "Carl Nielsen",
+   "Johan Svendsen"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Mevlevi müziğinde kullanılan bakır gövdeli küçük çift davula ne denir?",
+  "cevap": "Kudüm",
+  "sahte": [
+   "Bendir",
+   "Nakkare",
+   "Def",
+   "Zil"
+  ],
+  "konu": "çalgı"
+ },
+ {
+  "soru": "'Selvi Boylum Al Yazmalım' filminin müziğini yapan Moğollar kurucusu kimdir?",
+  "cevap": "Cahit Berkay",
+  "sahte": [
+   "Attila Özdemiroğlu",
+   "Fikret Kızılok",
+   "Murat Ertel",
+   "Taner Öngür"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "'İstanbul İstanbul Olalı' şarkısıyla tanınan sanatçı kimdir?",
+  "cevap": "Erol Evgin",
+  "sahte": [
+   "Özdemir Erdoğan",
+   "Erol Büyükburç",
+   "Tanju Okan",
+   "Fecri Ebcioğlu"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "'Gesi Bağları' türküsü hangi ile aittir?",
+  "cevap": "Kayseri",
+  "sahte": [
+   "Niğde",
+   "Sivas",
+   "Konya",
+   "Yozgat"
+  ],
+  "konu": "türkü"
+ },
+ {
+  "soru": "1974 tarihli 'Benimle Oynar mısın' albümüyle dönüm noktası sayılan sanatçı kimdir?",
+  "cevap": "Bülent Ortaçgil",
+  "sahte": [
+   "Timur Selçuk",
+   "Fikret Kızılok",
+   "Zülfü Livaneli",
+   "Ali Rıza Binboğa"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "Klasik Türk müziğinde fasılların başında çalınan sözsüz saz eserine ne denir?",
+  "cevap": "Peşrev",
+  "sahte": [
+   "Gazel",
+   "Kâr",
+   "Yürük semai",
+   "Ayin"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "'Cumhuriyetin Divası' olarak anılan sanat müziği sanatçısı kimdir?",
+  "cevap": "Müzeyyen Senar",
+  "sahte": [
+   "Safiye Ayla",
+   "Hamiyet Yüceses",
+   "Perihan Altındağ",
+   "Mualla Mukadder"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "Abdurrahim Karakoç'un 'Mihriban' şiirini besteleyip seslendiren sanatçı kimdir?",
+  "cevap": "Musa Eroğlu",
+  "sahte": [
+   "Arif Sağ",
+   "Belkıs Akkale",
+   "Mahzuni Şerif",
+   "Yavuz Top"
+  ],
+  "konu": "türkü"
+ },
+ {
+  "soru": "Mozart'ın son senfonisi olan 41. senfoni hangi adla bilinir?",
+  "cevap": "Jüpiter",
+  "sahte": [
+   "Haffner",
+   "Linz",
+   "Prag",
+   "Paris"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "1936'da Adana ve çevresinde halk ezgileri derleyen Macar besteci kimdir?",
+  "cevap": "Béla Bartók",
+  "sahte": [
+   "Zoltán Kodály",
+   "Ernő Dohnányi",
+   "György Ligeti",
+   "Franz Lehár"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "Beethoven'ın kır yaşamını anlatan 6. senfonisi hangi adla bilinir?",
+  "cevap": "Pastoral",
+  "sahte": [
+   "Patetik",
+   "Eroica",
+   "Kader",
+   "Koral"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Bir müzik eserinin sonuna eklenen kapanış bölümüne ne denir?",
+  "cevap": "Koda",
+  "sahte": [
+   "Prelüd",
+   "İntermezzo",
+   "Kadans",
+   "Kodetta"
+  ],
+  "konu": "teori"
+ },
+ {
+  "soru": "Ajda Pekkan 1980 Eurovision'da hangi şarkıyı seslendirdi?",
+  "cevap": "Petr'oil",
+  "sahte": [
+   "Halley",
+   "Dönme Dolap",
+   "Opera",
+   "Pet Rock"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Türk sanat müziğinde şarkı formunun ezginin farklı seyre girdiği bölümüne ne denir?",
+  "cevap": "Meyan",
+  "sahte": [
+   "Zemin",
+   "Nakarat",
+   "Teslim",
+   "Hane"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "'She' ve 'La Bohème' şarkılarıyla tanınan Ermeni asıllı Fransız şarkıcı kimdir?",
+  "cevap": "Charles Aznavour",
+  "sahte": [
+   "Yves Montand",
+   "Jacques Brel",
+   "Gilbert Bécaud",
+   "Michel Legrand"
+  ],
+  "konu": "dünya"
+ },
+ {
+  "soru": "Elvis Presley'nin Memphis'teki ünlü malikânesinin adı nedir?",
+  "cevap": "Graceland",
+  "sahte": [
+   "Paisley Park",
+   "Neverland",
+   "Xanadu",
+   "Tupelo Hall"
+  ],
+  "konu": "rock"
+ },
+ {
+  "soru": "Türkiye'yi 2012 Eurovision'da 'Love Me Back' ile temsil eden sanatçı kimdir?",
+  "cevap": "Can Bonomo",
+  "sahte": [
+   "Murat Boz",
+   "Gökhan Özoğuz",
+   "Kenan Doğulu",
+   "Emre Aydın"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Astor Piazzolla hangi çalgıyla özdeşleşmiştir?",
+  "cevap": "Bandoneon",
+  "sahte": [
+   "Akordeon",
+   "Konçertina",
+   "Armonika",
+   "Melodika"
+  ],
+  "konu": "çalgı"
+ },
+ {
+  "soru": "Yidiş kökenli bir ezgiyle 'Memleketim' şarkısını ünlendiren sanatçı kimdir?",
+  "cevap": "Ayten Alpman",
+  "sahte": [
+   "Gönül Yazar",
+   "Nilüfer",
+   "Tülay German",
+   "Semiha Yankı"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "'Alev Alev' şarkısıyla tanınan şarkıcı-söz yazarı kimdir?",
+  "cevap": "Feridun Düzağaç",
+  "sahte": [
+   "Teoman",
+   "Kıraç",
+   "Haluk Levent",
+   "Bulutsuz Özlem"
+  ],
+  "konu": "Türk rock"
+ },
+ {
+  "soru": "Osmanlı'da harflere dayalı nota sistemi geliştiren Boğdan prensi kimdir?",
+  "cevap": "Dimitri Kantemir",
+  "sahte": [
+   "Ali Ufki",
+   "Hamparsum Limonciyan",
+   "Abdülbaki Nasır Dede",
+   "Vlad Basarab"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "'Messiah' oratoryosunun bestecisi kimdir?",
+  "cevap": "Georg Friedrich Händel",
+  "sahte": [
+   "Henry Purcell",
+   "Joseph Haydn",
+   "Georg Philipp Telemann",
+   "Antonio Vivaldi"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "'I Will Always Love You' şarkısını ilk yazıp seslendiren country sanatçısı kimdir?",
+  "cevap": "Dolly Parton",
+  "sahte": [
+   "Patsy Cline",
+   "Loretta Lynn",
+   "Tammy Wynette",
+   "Emmylou Harris"
+  ],
+  "konu": "country"
+ },
+ {
+  "soru": "1990'larda 'Nostalji' albüm serisiyle tanınan sanatçı kimdir?",
+  "cevap": "Muazzez Ersoy",
+  "sahte": [
+   "Emel Sayın",
+   "Gönül Yazar",
+   "Zerrin Özer",
+   "Belkıs Özener"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "Müslüm Gürses'in yorumladığı 'Paramparça' şarkısı aslen kime aittir?",
+  "cevap": "Teoman",
+  "sahte": [
+   "Şebnem Ferah",
+   "Haluk Levent",
+   "Kıraç",
+   "Sezen Aksu"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "Blues müziğinde en yaygın akor kalıbı kaç ölçülüktür?",
+  "cevap": "12",
+  "sahte": [
+   "8",
+   "16",
+   "24",
+   "10"
+  ],
+  "konu": "blues"
+ },
+ {
+  "soru": "Yaylı çalgılarda tellerin parmakla çekilerek çalınmasına ne denir?",
+  "cevap": "Pizzicato",
+  "sahte": [
+   "Legato",
+   "Glissando",
+   "Staccato",
+   "Spiccato"
+  ],
+  "konu": "teori"
+ },
+ {
+  "soru": "Joseph Haydn'ın bir melodisi bugün hangi ülkenin milli marşında kullanılır?",
+  "cevap": "Almanya",
+  "sahte": [
+   "Avusturya",
+   "Macaristan",
+   "İsviçre",
+   "Lihtenştayn"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "'First Lady of Song' olarak anılan Amerikalı caz şarkıcısı kimdir?",
+  "cevap": "Ella Fitzgerald",
+  "sahte": [
+   "Sarah Vaughan",
+   "Etta James",
+   "Dinah Washington",
+   "Peggy Lee"
+  ],
+  "konu": "caz"
+ },
+ {
+  "soru": "'Haydar Haydar' deyişinin sahibi olan halk ozanı kimdir?",
+  "cevap": "Ali Ekber Çiçek",
+  "sahte": [
+   "Mahzuni Şerif",
+   "Davut Sulari",
+   "Hacı Taşan",
+   "Âşık Daimi"
+  ],
+  "konu": "türkü"
+ },
+ {
+  "soru": "Norah Jones ve Aretha Franklin'in yapımcılığını üstlenen Türk asıllı yapımcı kimdir?",
+  "cevap": "Arif Mardin",
+  "sahte": [
+   "İlhan Mimaroğlu",
+   "Nesuhi Ertegün",
+   "Ahmet Ertegün",
+   "Selçuk Başar"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "MFÖ 1988 Eurovision'da hangi şarkıyla yarıştı?",
+  "cevap": "Sufi",
+  "sahte": [
+   "Peki Peki Anladık",
+   "Ele Güne Karşı",
+   "Bodrum Bodrum",
+   "Mazeretim Var"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Zeki Müren hangi şehirde doğdu?",
+  "cevap": "Bursa",
+  "sahte": [
+   "İzmir",
+   "İstanbul",
+   "Bodrum",
+   "Edirne"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "Bağımsız ezgilerin aynı anda uyumlu ilerlemesi tekniğine ne denir?",
+  "cevap": "Kontrpuan",
+  "sahte": [
+   "Armoni",
+   "Monofoni",
+   "Heterofoni",
+   "Kadans"
+  ],
+  "konu": "teori"
+ },
+ {
+  "soru": "'I Feel Love' ile elektronik dans müziğine öncülük eden 'Disko Kraliçesi' kimdir?",
+  "cevap": "Donna Summer",
+  "sahte": [
+   "Gloria Gaynor",
+   "Diana Ross",
+   "Grace Jones",
+   "Chaka Khan"
+  ],
+  "konu": "pop"
+ },
+ {
+  "soru": "Beethoven'ın 'Türk Marşı' hangi sahne eserinin müziğinde yer alır?",
+  "cevap": "Atina Harabeleri",
+  "sahte": [
+   "Egmont",
+   "Fidelio",
+   "Coriolan",
+   "Kral Stephan"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Ünlü 'Nessun dorma' aryası hangi operadadır?",
+  "cevap": "Turandot",
+  "sahte": [
+   "Tosca",
+   "La Bohème",
+   "Manon Lescaut",
+   "Rigoletto"
+  ],
+  "konu": "opera"
+ },
+ {
+  "soru": "'Ceddin Deden' mehter marşının bestecisi kimdir?",
+  "cevap": "Ali Rıza Şengel",
+  "sahte": [
+   "Osman Zeki Üngör",
+   "İsmail Hakkı Bey",
+   "Dede Efendi",
+   "Hacı Arif Bey"
+  ],
+  "konu": "mehter"
+ },
+ {
+  "soru": "'2001: Uzay Macerası' ile ünlenen 'Böyle Buyurdu Zerdüşt'ün bestecisi kimdir?",
+  "cevap": "Richard Strauss",
+  "sahte": [
+   "Richard Wagner",
+   "Gustav Mahler",
+   "Anton Bruckner",
+   "Johann Strauss II"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Caz şarkıcılarının anlamsız hecelerle doğaçlama yaptığı tekniğe ne denir?",
+  "cevap": "Scat",
+  "sahte": [
+   "Yodel",
+   "Falsetto",
+   "Vocalese",
+   "Beatbox"
+  ],
+  "konu": "caz"
+ },
+ {
+  "soru": "Kanunda perdelere ince ayar yapan küçük metal parçalara ne denir?",
+  "cevap": "Mandal",
+  "sahte": [
+   "Burgu",
+   "Eşik",
+   "Kulak",
+   "Tırnak"
+  ],
+  "konu": "çalgı"
+ },
+ {
+  "soru": "'Lady Day' lakaplı, 'Strange Fruit' yorumuyla tanınan caz şarkıcısı kimdir?",
+  "cevap": "Billie Holiday",
+  "sahte": [
+   "Nina Simone",
+   "Sarah Vaughan",
+   "Bessie Smith",
+   "Ella Fitzgerald"
+  ],
+  "konu": "caz"
+ },
+ {
+  "soru": "Java ve Bali'de metal vurmalı çalgılardan oluşan geleneksel topluluğa ne denir?",
+  "cevap": "Gamelan",
+  "sahte": [
+   "Kecak",
+   "Angklung",
+   "Kulintang",
+   "Taiko"
+  ],
+  "konu": "dünya müziği"
+ },
+ {
+  "soru": "Dvořák'ın Amerika'da bestelediği 9. senfoni hangi adla bilinir?",
+  "cevap": "Yeni Dünya",
+  "sahte": [
+   "Amerikan",
+   "Prairie",
+   "Atlantik",
+   "Özgürlük"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Binbir Gece Masalları'ndan esinlenen 'Şehrazat' süitinin bestecisi kimdir?",
+  "cevap": "Rimsky-Korsakov",
+  "sahte": [
+   "Borodin",
+   "Balakirev",
+   "Mussorgsky",
+   "Glazunov"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Türk sanat müziğinde aynı makamdaki eserlerin sırayla art arda icrasına ne denir?",
+  "cevap": "Fasıl",
+  "sahte": [
+   "Ayin",
+   "Meşk",
+   "Seyir",
+   "Taksim"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "Mehter takımında deve ya da fil sırtında taşınan en büyük davula ne denir?",
+  "cevap": "Kös",
+  "sahte": [
+   "Nakkare",
+   "Tabl",
+   "Dümbelek",
+   "Kudüm"
+  ],
+  "konu": "mehter"
+ },
+ {
+  "soru": "Tarkan'ın 2006'da yayımlanan İngilizce albümünün adı nedir?",
+  "cevap": "Come Closer",
+  "sahte": [
+   "Touch",
+   "Kiss Kiss",
+   "Unstoppable",
+   "Dance with Me"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "Sûzidilârâ makamını bulan besteci Osmanlı padişahı kimdir?",
+  "cevap": "III. Selim",
+  "sahte": [
+   "IV. Murad",
+   "II. Mahmud",
+   "II. Bayezid",
+   "Abdülaziz"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "'Öyle Kolaysa' şarkısıyla tanınan pop sanatçısı kimdir?",
+  "cevap": "Mabel Matiz",
+  "sahte": [
+   "Gökhan Türkmen",
+   "Edis",
+   "Emre Aydın",
+   "Mustafa Ceceli"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "'Rhapsody in Blue' ile caz ve klasiği birleştiren Amerikalı besteci kimdir?",
+  "cevap": "George Gershwin",
+  "sahte": [
+   "Aaron Copland",
+   "Cole Porter",
+   "Irving Berlin",
+   "Duke Ellington"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "'Running Up That Hill' şarkısıyla tanınan İngiliz şarkıcı kimdir?",
+  "cevap": "Kate Bush",
+  "sahte": [
+   "Annie Lennox",
+   "Siouxsie Sioux",
+   "Sade",
+   "Alison Moyet"
+  ],
+  "konu": "pop"
+ },
+ {
+  "soru": "19. yüzyılın 'Kemani' lakaplı Ermeni asıllı Osmanlı bestecisi kimdir?",
+  "cevap": "Tatyos Efendi",
+  "sahte": [
+   "Hamparsum",
+   "Nikogos Ağa",
+   "Bimen Şen",
+   "Zaharya"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "'Euphoria' ve 'Tattoo' ile Eurovision'u iki kez kazanan İsveçli kimdir?",
+  "cevap": "Loreen",
+  "sahte": [
+   "Carola",
+   "Charlotte Perrelli",
+   "Måns Zelmerlöw",
+   "Agnetha"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "'Dağ Başını Duman Almış' marşının ezgisi hangi ülkenin öğrenci şarkısından uyarlanmıştır?",
+  "cevap": "İsveç",
+  "sahte": [
+   "Almanya",
+   "Fransa",
+   "İsviçre",
+   "Norveç"
+  ],
+  "konu": "marş"
+ },
+ {
+  "soru": "'Dönersen Islık Çal' şarkısıyla tanınan sanatçı kimdir?",
+  "cevap": "Manuş Baba",
+  "sahte": [
+   "Cem Adrian",
+   "Kıraç",
+   "Can Ozan",
+   "Fettah Can"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "Zuğaşi Berepe grubunun solisti olan Karadenizli sanatçı kimdir?",
+  "cevap": "Kazım Koyuncu",
+  "sahte": [
+   "Fuat Saka",
+   "Volkan Konak",
+   "Erkan Ocaklı",
+   "Birol Topaloğlu"
+  ],
+  "konu": "Türk rock"
+ },
+ {
+  "soru": "Mozart'ı çocukken turnelere çıkaran besteci babasının adı nedir?",
+  "cevap": "Leopold",
+  "sahte": [
+   "Johann",
+   "Franz",
+   "Joseph",
+   "Anton"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Viyana Yeni Yıl Konseri'ni kapatan 'Radetzky Marşı'nın bestecisi kimdir?",
+  "cevap": "Johann Strauss I",
+  "sahte": [
+   "Johann Strauss II",
+   "Josef Strauss",
+   "Franz Lehár",
+   "Carl Michael Ziehrer"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Türkiye Eurovision'a ilk kez hangi yıl katıldı?",
+  "cevap": "1975",
+  "sahte": [
+   "1965",
+   "1978",
+   "1980",
+   "1971"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Gitarına 'Lucille' adını veren 'Blues'un Kralı' kimdir?",
+  "cevap": "B.B. King",
+  "sahte": [
+   "Muddy Waters",
+   "John Lee Hooker",
+   "Albert King",
+   "Buddy Guy"
+  ],
+  "konu": "blues"
+ },
+ {
+  "soru": "'Buena Vista Social Club' hangi ülkenin müzik geleneğini dünyaya tanıttı?",
+  "cevap": "Küba",
+  "sahte": [
+   "Meksika",
+   "Brezilya",
+   "Kolombiya",
+   "Porto Riko"
+  ],
+  "konu": "dünya müziği"
+ },
+ {
+  "soru": "Sezen Aksu'nun aranjörü olan, 1996'da uçak kazasında ölen müzisyen kimdir?",
+  "cevap": "Onno Tunç",
+  "sahte": [
+   "Garo Mafyan",
+   "Uzay Heparı",
+   "Attila Özdemiroğlu",
+   "Arto Tunç Boyacıyan"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "Tek melodinin giderek güçlenerek tekrarlandığı 'Bolero'nun bestecisi kimdir?",
+  "cevap": "Maurice Ravel",
+  "sahte": [
+   "Claude Debussy",
+   "Manuel de Falla",
+   "Camille Saint-Saëns",
+   "Emmanuel Chabrier"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "'Macar Dansları' ve ünlü 'Ninni'siyle tanınan Alman besteci kimdir?",
+  "cevap": "Johannes Brahms",
+  "sahte": [
+   "Robert Schumann",
+   "Felix Mendelssohn",
+   "Max Bruch",
+   "Carl Maria von Weber"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "'Pata Pata' şarkısıyla tanınan 'Mama Afrika' kimdir?",
+  "cevap": "Miriam Makeba",
+  "sahte": [
+   "Cesária Évora",
+   "Angélique Kidjo",
+   "Brenda Fassie",
+   "Oumou Sangaré"
+  ],
+  "konu": "dünya müziği"
+ },
+ {
+  "soru": "Türkiye'yi 1997'de 'Dinle' ile Eurovision'da üçüncü yapan sanatçı kimdir?",
+  "cevap": "Şebnem Paker",
+  "sahte": [
+   "Nilüfer",
+   "Sertab Erener",
+   "Sibel Tüzün",
+   "Grup Etnik"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "Bağlamayı mızrap yerine parmaklarla çalma tekniğine ne denir?",
+  "cevap": "Şelpe",
+  "sahte": [
+   "Tezene",
+   "Fiske",
+   "Tavır",
+   "Çırpma"
+  ],
+  "konu": "çalgı"
+ },
+ {
+  "soru": "Ruhunu kavşakta şeytana satarak gitar yeteneği kazandığı anlatılan blues müzisyeni kimdir?",
+  "cevap": "Robert Johnson",
+  "sahte": [
+   "Muddy Waters",
+   "Howlin' Wolf",
+   "Son House",
+   "Lead Belly"
+  ],
+  "konu": "blues"
+ },
+ {
+  "soru": "'Petya ile Kurt' eserinin bestecisi kimdir?",
+  "cevap": "Sergey Prokofiev",
+  "sahte": [
+   "Dmitri Şostakoviç",
+   "Rimsky-Korsakov",
+   "Aram Haçaturyan",
+   "İgor Stravinski"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "'Zorba'nın Dansı' müziğinin bestecisi olan Yunan kimdir?",
+  "cevap": "Mikis Theodorakis",
+  "sahte": [
+   "Manos Hadjidakis",
+   "Vangelis",
+   "Yanni",
+   "Stavros Xarchakos"
+  ],
+  "konu": "dünya"
+ },
+ {
+  "soru": "'Yemin Ettim' ve 'Odalarda Işıksızım'ın söz ve müziği kime aittir?",
+  "cevap": "Kayahan",
+  "sahte": [
+   "Özdemir Erdoğan",
+   "Fikret Kızılok",
+   "Selami Şahin",
+   "Garo Mafyan"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "'Sevil Berberi' operasının bestecisi kimdir?",
+  "cevap": "Gioachino Rossini",
+  "sahte": [
+   "Gaetano Donizetti",
+   "Vincenzo Bellini",
+   "Domenico Cimarosa",
+   "Giovanni Paisiello"
+  ],
+  "konu": "opera"
+ },
+ {
+  "soru": "Devlet Operası'nda çalıştıktan sonra türküleri kendine özgü yorumlayan sanatçı kimdir?",
+  "cevap": "Ruhi Su",
+  "sahte": [
+   "Musa Eroğlu",
+   "Sabahat Akkiraz",
+   "Fuat Saka",
+   "Nida Tüfekçi"
+  ],
+  "konu": "türkü"
+ },
+ {
+  "soru": "Düğünlerde çalınan 'Düğün Marşı'nı 'Bir Yaz Gecesi Rüyası' için kim besteledi?",
+  "cevap": "Felix Mendelssohn",
+  "sahte": [
+   "Richard Wagner",
+   "Robert Schumann",
+   "Franz Schubert",
+   "Johannes Brahms"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Türk müziğinde bir şiirin usulsüz ve doğaçlama okunmasına ne denir?",
+  "cevap": "Gazel",
+  "sahte": [
+   "Semai",
+   "Kâr",
+   "Murabba",
+   "Kaside"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "'Şaşkın' ve 'Estarabim' şarkılarıyla tanınan Türk rock öncüsü gitarist kimdir?",
+  "cevap": "Erkin Koray",
+  "sahte": [
+   "Cahit Berkay",
+   "Murat Ses",
+   "Fikret Kızılok",
+   "Edip Akbayram"
+  ],
+  "konu": "Türk rock"
+ },
+ {
+  "soru": "'Doğu'nun Yıldızı' lakaplı Mısırlı efsane şarkıcı kimdir?",
+  "cevap": "Ümmü Gülsüm",
+  "sahte": [
+   "Fairuz",
+   "Warda",
+   "Asmahan",
+   "Şadiye"
+  ],
+  "konu": "dünya müziği"
+ },
+ {
+  "soru": "1936'da Ankara Devlet Konservatuvarı'nın planlanmasında görev alan Alman besteci kimdir?",
+  "cevap": "Paul Hindemith",
+  "sahte": [
+   "Carl Orff",
+   "Richard Strauss",
+   "Kurt Weill",
+   "Ernst Praetorius"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "Radyoda 'Yurttan Sesler' topluluğunu kuran müzisyen kimdir?",
+  "cevap": "Muzaffer Sarısözen",
+  "sahte": [
+   "Nida Tüfekçi",
+   "Neriman Altındağ",
+   "Halil Bedii Yönetken",
+   "Mahmut Ragıp Gazimihal"
+  ],
+  "konu": "türkü"
+ },
+ {
+  "soru": "'Brandenburg Konçertoları'nın bestecisi kimdir?",
+  "cevap": "Johann Sebastian Bach",
+  "sahte": [
+   "Georg Friedrich Händel",
+   "Antonio Vivaldi",
+   "Georg Philipp Telemann",
+   "Arcangelo Corelli"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Aynı ezginin farklı seslerce aralıklarla art arda başlanarak söylendiği forma ne denir?",
+  "cevap": "Kanon",
+  "sahte": [
+   "Füg",
+   "Rondo",
+   "Kantat",
+   "Madrigal"
+  ],
+  "konu": "teori"
+ },
+ {
+  "soru": "'Bu Kalp Seni Unutur mu' şarkısıyla tanınan Anadolu pop öncüsü kimdir?",
+  "cevap": "Fikret Kızılok",
+  "sahte": [
+   "Cem Karaca",
+   "Bülent Ortaçgil",
+   "Timur Selçuk",
+   "Selda Bağcan"
+  ],
+  "konu": "Türk"
+ },
+ {
+  "soru": "Bayram namazlarında okunan Tekbir'in bestecisi kabul edilen Osmanlı bestecisi kimdir?",
+  "cevap": "Itri",
+  "sahte": [
+   "Dede Efendi",
+   "Hacı Arif Bey",
+   "Zaharya",
+   "Hafız Post"
+  ],
+  "konu": "sanat müziği"
+ },
+ {
+  "soru": "'West Side Story' müzikalinin bestecisi kimdir?",
+  "cevap": "Leonard Bernstein",
+  "sahte": [
+   "Richard Rodgers",
+   "Stephen Sondheim",
+   "Cole Porter",
+   "Frederick Loewe"
+  ],
+  "konu": "müzikal"
+ },
+ {
+  "soru": "'We Are the World'ü Michael Jackson ile birlikte yazan sanatçı kimdir?",
+  "cevap": "Lionel Richie",
+  "sahte": [
+   "Quincy Jones",
+   "Stevie Wonder",
+   "Bruce Springsteen",
+   "Bob Geldof"
+  ],
+  "konu": "pop"
+ },
+ {
+  "soru": "1847'de İstanbul'a gelip Sultan Abdülmecid'e konser veren piyano virtüözü kimdir?",
+  "cevap": "Franz Liszt",
+  "sahte": [
+   "Frédéric Chopin",
+   "Anton Rubinstein",
+   "Clara Schumann",
+   "Sigismond Thalberg"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "Kahire doğumlu, 'Bambino' ve 'Gigi l'amoroso' ile tanınan şarkıcı kimdir?",
+  "cevap": "Dalida",
+  "sahte": [
+   "Sylvie Vartan",
+   "Édith Piaf",
+   "Mireille Mathieu",
+   "Nana Mouskouri"
+  ],
+  "konu": "dünya"
+ },
+ {
+  "soru": "'Üç Tenor'lar Pavarotti, Domingo ve kimdir?",
+  "cevap": "José Carreras",
+  "sahte": [
+   "Andrea Bocelli",
+   "Alfredo Kraus",
+   "Juan Diego Flórez",
+   "Roberto Alagna"
+  ],
+  "konu": "opera"
+ },
+ {
+  "soru": "Tarkan'ın 'Şımarık' şarkısının da yer aldığı 1997 albümünün adı nedir?",
+  "cevap": "Ölürüm Sana",
+  "sahte": [
+   "Aacayipsin",
+   "Karma",
+   "Metamorfoz",
+   "Yine Sensiz"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "Riffi stadyumlarda tezahürat olan 'Seven Nation Army' hangi grubun şarkısıdır?",
+  "cevap": "The White Stripes",
+  "sahte": [
+   "The Black Keys",
+   "The Strokes",
+   "The Hives",
+   "Kings of Leon"
+  ],
+  "konu": "rock"
+ },
+ {
+  "soru": "'Finlandia' senfonik şiirinin bestecisi kimdir?",
+  "cevap": "Jean Sibelius",
+  "sahte": [
+   "Edvard Grieg",
+   "Carl Nielsen",
+   "Einojuhani Rautavaara",
+   "Leevi Madetoja"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "'Göreceksin Kendini' şarkısıyla tanınan sanatçı kimdir?",
+  "cevap": "Nilüfer",
+  "sahte": [
+   "Ajda Pekkan",
+   "Nükhet Duru",
+   "Seyyal Taner",
+   "Füsun Önal"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "Türkiye'yi 2006 Eurovision'da 'Süperstar' ile temsil eden sanatçı kimdir?",
+  "cevap": "Sibel Tüzün",
+  "sahte": [
+   "Hadise",
+   "Gülseren",
+   "Athena",
+   "Kenan Doğulu"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "II. Mahmud döneminde Mızıka-i Hümayun'un başına getirilen İtalyan kimdir?",
+  "cevap": "Giuseppe Donizetti",
+  "sahte": [
+   "Callisto Guatelli",
+   "Gaetano Donizetti",
+   "Luigi Arditi",
+   "Paolo Lambelet"
+  ],
+  "konu": "Osmanlı"
+ },
+ {
+  "soru": "'Ateş Arabaları' filminin müziğiyle Oscar kazanan Yunan besteci kimdir?",
+  "cevap": "Vangelis",
+  "sahte": [
+   "Yanni",
+   "Mikis Theodorakis",
+   "Manos Hadjidakis",
+   "Eleni Karaindrou"
+  ],
+  "konu": "film müziği"
+ },
+ {
+  "soru": "Arel-Ezgi-Uzdilek sisteminde bir tam ses kaç komaya bölünür?",
+  "cevap": "9",
+  "sahte": [
+   "12",
+   "6",
+   "8",
+   "4"
+  ],
+  "konu": "teori"
+ },
+ {
+  "soru": "'La Divina' lakaplı Yunan asıllı soprano kimdir?",
+  "cevap": "Maria Callas",
+  "sahte": [
+   "Renata Tebaldi",
+   "Joan Sutherland",
+   "Montserrat Caballé",
+   "Leyla Gencer"
+  ],
+  "konu": "opera"
+ },
+ {
+  "soru": "'Acıların Kadını' lakaplı arabesk sanatçısı kimdir?",
+  "cevap": "Bergen",
+  "sahte": [
+   "Kibariye",
+   "Muazzez Ersoy",
+   "Ebru Gündeş",
+   "Gülden Karaböcek"
+  ],
+  "konu": "arabesk"
+ },
+ {
+  "soru": "'Peri' şarkısıyla tanınan, Fransızca-Türkçe karışık sözleriyle bilinen sanatçı kimdir?",
+  "cevap": "Nil Karaibrahimgil",
+  "sahte": [
+   "Göksel",
+   "Candan Erçetin",
+   "Sıla",
+   "Yonca Evcimik"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "1980'lerde arabeskin pop öğeleriyle hafifletilmiş biçimine ne ad verilir?",
+  "cevap": "Fantezi",
+  "sahte": [
+   "Taverna",
+   "Aranjman",
+   "Arabesk-pop",
+   "Slow"
+  ],
+  "konu": "arabesk"
+ },
+ {
+  "soru": "'Believe' şarkısıyla Auto-Tune efektini popülerleştiren şarkıcı kimdir?",
+  "cevap": "Cher",
+  "sahte": [
+   "Madonna",
+   "Kylie Minogue",
+   "Celine Dion",
+   "Janet Jackson"
+  ],
+  "konu": "pop"
+ },
+ {
+  "soru": "'O Fortuna' bölümüyle tanınan 'Carmina Burana'nın bestecisi kimdir?",
+  "cevap": "Carl Orff",
+  "sahte": [
+   "Paul Hindemith",
+   "Richard Strauss",
+   "Kurt Weill",
+   "Ferruccio Busoni"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "'Didi' ve 'Aïcha' şarkılarıyla tanınan 'Raï'nin Kralı' kimdir?",
+  "cevap": "Khaled",
+  "sahte": [
+   "Rachid Taha",
+   "Cheb Mami",
+   "Faudel",
+   "Cheb Hasni"
+  ],
+  "konu": "dünya müziği"
+ },
+ {
+  "soru": "'Levels' parçasıyla tanınan, genç yaşta ölen İsveçli DJ kimdir?",
+  "cevap": "Avicii",
+  "sahte": [
+   "Alesso",
+   "Axwell",
+   "Eric Prydz",
+   "Basshunter"
+  ],
+  "konu": "elektronik"
+ },
+ {
+  "soru": "'Medcezir' ve 'Zalim' şarkılarıyla tanınan, Sezen Aksu vokalistliğinden yetişen sanatçı kimdir?",
+  "cevap": "Levent Yüksel",
+  "sahte": [
+   "Harun Kolçak",
+   "Hakan Peker",
+   "Burak Kut",
+   "Yaşar"
+  ],
+  "konu": "Türk pop"
+ },
+ {
+  "soru": "Çaykovski'nin son senfonisi olan 6. senfoni hangi adla bilinir?",
+  "cevap": "Patetik",
+  "sahte": [
+   "Trajik",
+   "Manfred",
+   "Kış Düşleri",
+   "Küçük Rus"
+  ],
+  "konu": "klasik"
+ },
+ {
+  "soru": "İstanbul'daki 2004 Eurovision'u 'Wild Dances' ile kazanan Ukraynalı kimdir?",
+  "cevap": "Ruslana",
+  "sahte": [
+   "Verka Serduchka",
+   "Jamala",
+   "Ani Lorak",
+   "Tina Karol"
+  ],
+  "konu": "Eurovision"
+ },
+ {
+  "soru": "'Kind of Blue' albümüyle caz tarihine geçen trompetçi kimdir?",
+  "cevap": "Miles Davis",
+  "sahte": [
+   "Chet Baker",
+   "Dizzy Gillespie",
+   "Clifford Brown",
+   "Freddie Hubbard"
+  ],
+  "konu": "caz"
+ }
+]
