@@ -11,6 +11,8 @@ services:
       BILGI_DATA_DIR: /data
       EVREN_BASE_URL: http://router:8790/v1
       PUBLIC_URL: https://bilgi.kaandikec.com
+      POOL_EVREN_WORKER: "1"   # 7/24 bedava sunucu-tarafı üretim (düşük eşzamanlılık)
+      EVREN_CONCURRENCY: "2"
     extra_hosts:
       - "host.docker.internal:host-gateway"   # host'taki docker-mailserver :587 için
     volumes:
