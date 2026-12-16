@@ -1,0 +1,223 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Paris'teki Élysée Sarayı kimin resmî makamıdır?",
+  "secenekler": [
+   "Fransa Ulusal Meclisi",
+   "Fransa Başbakanı",
+   "Fransa Cumhurbaşkanı",
+   "Paris Belediye Başkanı"
+  ],
+  "dogru": 2,
+  "aciklama": "Élysée Sarayı, Fransa cumhurbaşkanlarının resmî makam ve konutudur.",
+  "konu": "Devlet binaları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Londra'daki '10 Downing Street' kimin resmî konutu ve çalışma ofisidir?",
+  "secenekler": [
+   "İngiltere Kralı",
+   "Avam Kamarası Başkanı",
+   "Londra Belediye Başkanı",
+   "Birleşik Krallık Başbakanı"
+  ],
+  "dogru": 3,
+  "aciklama": "10 Downing Street, İngiliz başbakanlarının resmî konutu ve ofisidir.",
+  "konu": "Devlet binaları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Berlin'deki cam kubbeli Reichstag binası bugün hangi kuruma ev sahipliği yapar?",
+  "secenekler": [
+   "Almanya Federal Meclisi (Bundestag)",
+   "Almanya Federal Anayasa Mahkemesi",
+   "Avrupa Merkez Bankası",
+   "Almanya Cumhurbaşkanlığı"
+  ],
+  "dogru": 0,
+  "aciklama": "Reichstag binası 1999'dan beri Alman Federal Meclisi Bundestag'ın toplantı yeridir.",
+  "konu": "Devlet binaları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Rusya Federal Meclisi'nin alt kanadı hangi adla anılır?",
+  "secenekler": [
+   "Knesset",
+   "Sejm",
+   "Storting",
+   "Devlet Duması"
+  ],
+  "dogru": 3,
+  "aciklama": "Rusya'nın alt meclisi Devlet Duması'dır; Knesset İsrail'in, Sejm Polonya'nın, Storting Norveç'in meclisidir.",
+  "konu": "Siyasi kurumlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pembe rengiyle bilinen ve 'Casa Rosada' diye anılan devlet başkanlığı binası hangi ülkededir?",
+  "secenekler": [
+   "İspanya",
+   "Arjantin",
+   "Şili",
+   "Meksika"
+  ],
+  "dogru": 1,
+  "aciklama": "Casa Rosada, Buenos Aires'teki Arjantin devlet başkanlığı binasıdır.",
+  "konu": "Devlet binaları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kanada'nın ulusal günü 'Canada Day' hangi tarihte kutlanır?",
+  "secenekler": [
+   "1 Ağustos",
+   "1 Temmuz",
+   "4 Temmuz",
+   "14 Temmuz"
+  ],
+  "dogru": 1,
+  "aciklama": "Kanada Günü, 1867'de Kanada Konfederasyonu'nun kuruluşunu anmak için 1 Temmuz'da kutlanır.",
+  "konu": "Ulusal günler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Meksika'da kutlanan 'Cinco de Mayo' (5 Mayıs) hangi olayı anar?",
+  "secenekler": [
+   "Meksika Anayasası'nın kabul edilmesini",
+   "Meksika Devrimi'nin başlamasını",
+   "Meksika'nın bağımsızlığını ilan etmesini",
+   "1862'de Fransız ordusunun Puebla'da yenilmesini"
+  ],
+  "dogru": 3,
+  "aciklama": "Cinco de Mayo, 1862 Puebla Muharebesi'ndeki zaferi anar; Meksika'nın bağımsızlık günü ise 16 Eylül'dür.",
+  "konu": "Ulusal günler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Almanya kaç federal eyaletten oluşur?",
+  "secenekler": [
+   "20",
+   "9",
+   "16",
+   "12"
+  ],
+  "dogru": 2,
+  "aciklama": "Almanya, 1990'daki birleşmeden bu yana 16 federal eyaletten (Land) oluşur.",
+  "konu": "Ülkeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Halkının kendi dilinde 'Suomi' adıyla andığı ülke hangisidir?",
+  "secenekler": [
+   "Finlandiya",
+   "Litvanya",
+   "İsveç",
+   "Estonya"
+  ],
+  "dogru": 0,
+  "aciklama": "Fince'de Finlandiya'nın adı 'Suomi'dir.",
+  "konu": "Ülke adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kendi dilinde 'Shqipëria' adıyla anılan ülke hangisidir?",
+  "secenekler": [
+   "Arnavutluk",
+   "Karadağ",
+   "Bulgaristan",
+   "Slovenya"
+  ],
+  "dogru": 0,
+  "aciklama": "Shqipëria, Arnavutluk'un Arnavutça adıdır ve genellikle 'kartallar ülkesi' olarak yorumlanır.",
+  "konu": "Ülke adları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1958 Dünya Fuarı için yapılan ve büyütülmüş bir demir kristalini andıran Atomium hangi şehirdedir?",
+  "secenekler": [
+   "Viyana",
+   "Brüksel",
+   "Paris",
+   "Amsterdam"
+  ],
+  "dogru": 1,
+  "aciklama": "Atomium, Brüksel'deki 1958 Dünya Fuarı için inşa edilmiştir.",
+  "konu": "Yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1843'te açılan ve dünyanın en eski eğlence parklarından biri olan Tivoli Bahçeleri hangi şehirdedir?",
+  "secenekler": [
+   "Stockholm",
+   "Helsinki",
+   "Kopenhag",
+   "Oslo"
+  ],
+  "dogru": 2,
+  "aciklama": "Tivoli Bahçeleri, Danimarka'nın başkenti Kopenhag'ın merkezindedir.",
+  "konu": "Yapılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aborjinler için kutsal olan ve eski adı Ayers Rock olan dev kaya Uluru hangi ülkededir?",
+  "secenekler": [
+   "Güney Afrika",
+   "Namibya",
+   "Yeni Zelanda",
+   "Avustralya"
+  ],
+  "dogru": 3,
+  "aciklama": "Uluru, Avustralya'nın Kuzey Bölgesi'nde yer alan dev bir kumtaşı kütlesidir.",
+  "konu": "Doğal miraslar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Trans-Sibirya Demiryolu, Moskova'yı hangi Pasifik kıyısı şehrine bağlar?",
+  "secenekler": [
+   "Vladivostok",
+   "Murmansk",
+   "Novosibirsk",
+   "Irkutsk"
+  ],
+  "dogru": 0,
+  "aciklama": "Trans-Sibirya hattı Moskova'dan başlayıp Japon Denizi kıyısındaki Vladivostok'ta sona erer.",
+  "konu": "Ulaşım"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdakilerden hangisi Belçika'nın resmî dillerinden biri değildir?",
+  "secenekler": [
+   "Lüksemburgca",
+   "Fransızca",
+   "Almanca",
+   "Felemenkçe"
+  ],
+  "dogru": 0,
+  "aciklama": "Belçika'nın resmî dilleri Felemenkçe, Fransızca ve Almancadır.",
+  "konu": "Diller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Arı kovanına benzeyen biçimi nedeniyle 'The Beehive' (Arı Kovanı) diye anılan hükümet binası hangi ülkededir?",
+  "secenekler": [
+   "Kanada",
+   "İrlanda",
+   "Yeni Zelanda",
+   "Avustralya"
+  ],
+  "dogru": 2,
+  "aciklama": "The Beehive, Yeni Zelanda'nın başkenti Wellington'daki parlamento yapılarından biridir.",
+  "konu": "Devlet binaları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "930 yılında kurulan ve dünyanın en eski parlamentolarından sayılan 'Althing' hangi ülkenindir?",
+  "secenekler": [
+   "Norveç",
+   "İzlanda",
+   "Danimarka",
+   "İsveç"
+  ],
+  "dogru": 1,
+  "aciklama": "Althing, 930'da Thingvellir'de toplanmaya başlayan İzlanda parlamentosudur.",
+  "konu": "Siyasi kurumlar"
+ }
+]

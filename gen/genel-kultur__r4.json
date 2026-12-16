@@ -1,0 +1,301 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "Standart bir okey takımında toplam kaç taş bulunur?",
+  "secenekler": [
+   "106",
+   "104",
+   "108",
+   "112"
+  ],
+  "dogru": 0,
+  "aciklama": "Dört renkte 1-13 arası ikişer taş (104) ile iki sahte okey taşı toplam 106 eder.",
+  "konu": "Oyunlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "9×9'luk ızgarada her satır, sütun ve 3×3'lük kutuya 1-9 arası rakamların birer kez yerleştirildiği bulmaca hangisidir?",
+  "secenekler": [
+   "Tangram",
+   "Sudoku",
+   "Nonogram",
+   "Kakuro"
+  ],
+  "dogru": 1,
+  "aciklama": "Sudoku, adını Japoncadan alan ve 1-9 rakamlarının tekrarsız yerleştirildiği sayı bulmacasıdır.",
+  "konu": "Bulmacalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yedi geometrik parçayla çeşitli şekillerin oluşturulduğu Çin kökenli bulmaca hangisidir?",
+  "secenekler": [
+   "Mahjong",
+   "Go",
+   "Tangram",
+   "Sudoku"
+  ],
+  "dogru": 2,
+  "aciklama": "Tangram; beş üçgen, bir kare ve bir paralelkenardan oluşan yedi parçalı bir bulmacadır.",
+  "konu": "Bulmacalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Evliliğin 40. yılı geleneksel olarak hangi değerli taşla anılır?",
+  "secenekler": [
+   "Zümrüt",
+   "Safir",
+   "Yakut",
+   "İnci"
+  ],
+  "dogru": 2,
+  "aciklama": "40. yıl yakut yıl dönümüdür; inci 30, safir 45, zümrüt 55. yılı simgeler.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Eski bir sayma birimi olan 'gros' kaç adede karşılık gelir?",
+  "secenekler": [
+   "72",
+   "144",
+   "100",
+   "120"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir gros, on iki düzine yani 144 adettir.",
+  "konu": "Ölçüler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kızılay'ın Osmanlı dönemindeki adı nedir?",
+  "secenekler": [
+   "Himaye-i Etfal",
+   "Darülaceze",
+   "Darüşşafaka",
+   "Hilal-i Ahmer"
+  ],
+  "dogru": 3,
+  "aciklama": "Hilal-i Ahmer 'kızıl hilal' anlamına gelir ve Kızılay'ın 1935'e kadar kullandığı addır.",
+  "konu": "Kurumlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1920'de İstanbul'da kurulan ve bağımlılıklarla mücadele eden Türk sivil toplum kuruluşu hangisidir?",
+  "secenekler": [
+   "Kızılay",
+   "Darüşşafaka",
+   "Türk Hava Kurumu",
+   "Yeşilay"
+  ],
+  "dogru": 3,
+  "aciklama": "Yeşilay, alkol başta olmak üzere bağımlılıklarla mücadele amacıyla 1920'de kurulmuştur.",
+  "konu": "Kurumlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Filateli' hangi hobinin adıdır?",
+  "secenekler": [
+   "Madeni para koleksiyonculuğu",
+   "Kartpostal koleksiyonculuğu",
+   "Pul koleksiyonculuğu",
+   "Kuş gözlemciliği"
+  ],
+  "dogru": 2,
+  "aciklama": "Filateli, posta pullarını toplama ve inceleme uğraşıdır.",
+  "konu": "Hobiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski ve tarihî madeni paraları, sikkeleri inceleyen bilim dalına ne ad verilir?",
+  "secenekler": [
+   "Epigrafi",
+   "Paleografya",
+   "Filateli",
+   "Nümismatik"
+  ],
+  "dogru": 3,
+  "aciklama": "Nümismatik sikke ve madalya bilimidir; epigrafi yazıtları, paleografya eski yazıları inceler.",
+  "konu": "Hobiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bayrakları inceleyen bilim dalına ne ad verilir?",
+  "secenekler": [
+   "Veksiloloji",
+   "Kartografya",
+   "Heraldik",
+   "Semiyoloji"
+  ],
+  "dogru": 0,
+  "aciklama": "Veksiloloji bayrak bilimidir; heraldik ise armaları inceler.",
+  "konu": "Bilim dalları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Standart dart tahtasının tam merkezindeki küçük daireye (iç bull) isabet eden atış kaç puan getirir?",
+  "secenekler": [
+   "100",
+   "50",
+   "25",
+   "60"
+  ],
+  "dogru": 1,
+  "aciklama": "İç bull 50, onu çevreleyen dış halka ise 25 puandır.",
+  "konu": "Oyunlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Pound (libre) ağırlık biriminin 'lb' kısaltması hangi Latince sözcükten gelir?",
+  "secenekler": [
+   "Lapis",
+   "Libra",
+   "Lumen",
+   "Libertas"
+  ],
+  "dogru": 1,
+  "aciklama": "Kısaltma, Roma ağırlık birimi 'libra pondo' ifadesindeki 'libra' sözcüğünden gelir.",
+  "konu": "Ölçüler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kabak' ya da 'Ey Edip Adana'da pide ye' gibi tersten okunuşu da aynı olan sözcük veya cümleye ne denir?",
+  "secenekler": [
+   "Akrostiş",
+   "Onomatope",
+   "Anagram",
+   "Palindrom"
+  ],
+  "dogru": 3,
+  "aciklama": "Baştan ve sondan aynı okunan ifadelere palindrom denir.",
+  "konu": "Dil oyunları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir sözcüğün harflerinin yerleri değiştirilerek yeni bir sözcük türetilmesine ne denir?",
+  "secenekler": [
+   "Kafiye",
+   "Akronim",
+   "Palindrom",
+   "Anagram"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kalem' sözcüğünden 'kelam' türetmek gibi harf yer değiştirmelerine anagram denir; akronim ise baş harflerden oluşan kısaltmadır.",
+  "konu": "Dil oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dizelerin ilk harfleri yukarıdan aşağıya okunduğunda bir ad ya da sözcük oluşturan şiire ne ad verilir?",
+  "secenekler": [
+   "Akrostiş",
+   "Sone",
+   "Rubai",
+   "Haiku"
+  ],
+  "dogru": 0,
+  "aciklama": "Akrostiş şiirlerde dizelerin baş harfleri genellikle bir kişinin adını verir.",
+  "konu": "Dil oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünya Çevre Günü her yıl hangi tarihte kutlanır?",
+  "secenekler": [
+   "22 Nisan",
+   "5 Haziran",
+   "16 Ekim",
+   "21 Mart"
+  ],
+  "dogru": 1,
+  "aciklama": "Birleşmiş Milletler, 5 Haziran'ı Dünya Çevre Günü olarak ilan etmiştir; 22 Nisan ise Dünya Günü'dür.",
+  "konu": "Özel günler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünya Hayvanları Koruma Günü her yıl hangi tarihte kutlanır?",
+  "secenekler": [
+   "4 Ekim",
+   "4 Kasım",
+   "1 Mayıs",
+   "5 Haziran"
+  ],
+  "dogru": 0,
+  "aciklama": "4 Ekim, hayvanların koruyucusu sayılan Assisili Aziz Francesco'nun anma günü olduğu için Hayvanları Koruma Günü olarak kutlanır.",
+  "konu": "Özel günler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de Anneler Günü hangi gün kutlanır?",
+  "secenekler": [
+   "Mayıs ayının ikinci pazarı",
+   "Mart ayının ilk pazarı",
+   "Haziran ayının üçüncü pazarı",
+   "Nisan ayının son pazarı"
+  ],
+  "dogru": 0,
+  "aciklama": "Anneler Günü Türkiye'de mayısın ikinci pazar günü kutlanır; haziranın üçüncü pazarı ise Babalar Günü'dür.",
+  "konu": "Özel günler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de Ulusal Egemenlik ve Çocuk Bayramı olarak kutlanan 23 Nisan, UNESCO tarafından hangi gün olarak da ilan edilmiştir?",
+  "secenekler": [
+   "Dünya Müzik Günü",
+   "Dünya Çevre Günü",
+   "Dünya Kitap ve Telif Hakkı Günü",
+   "Dünya Tiyatro Günü"
+  ],
+  "dogru": 2,
+  "aciklama": "UNESCO 23 Nisan'ı, Shakespeare ve Cervantes gibi yazarların ölüm yıl dönümü olması nedeniyle Dünya Kitap ve Telif Hakkı Günü ilan etmiştir.",
+  "konu": "Özel günler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Saksafonun mucidi Adolphe Sax hangi ülkelidir?",
+  "secenekler": [
+   "Fransa",
+   "Belçika",
+   "Almanya",
+   "Avusturya"
+  ],
+  "dogru": 1,
+  "aciklama": "Adolphe Sax, Belçika'nın Dinant kentinde doğmuş ve saksafonu 1840'larda geliştirmiştir.",
+  "konu": "Mucitler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Farsçadaki 'çehâr' (dört) sözcüğünden türeyen gün adı hangisidir?",
+  "secenekler": [
+   "Salı",
+   "Perşembe",
+   "Çarşamba",
+   "Cumartesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Çarşamba, Farsça 'çehâr-şenbe' ifadesinden gelir; perşembe ise 'penc' (beş) sözcüğünden türemiştir.",
+  "konu": "Sözcük kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İngilizcede 'Turkish delight' olarak bilinen Türk tatlısı hangisidir?",
+  "secenekler": [
+   "Lokum",
+   "Helva",
+   "Baklava",
+   "Kadayıf"
+  ],
+  "dogru": 0,
+  "aciklama": "Lokum, İngilizcede 'Turkish delight' adıyla tanınır.",
+  "konu": "Sözcük kökenleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güneş saatinde gölgesi düşerek saati gösteren çubuğa ne ad verilir?",
+  "secenekler": [
+   "Yelkovan",
+   "Sarkaç",
+   "Gnomon",
+   "Kadran"
+  ],
+  "dogru": 2,
+  "aciklama": "Güneş saatinin gölge düşüren çubuğuna gnomon denir; gölgenin kadran üzerindeki konumu saati gösterir.",
+  "konu": "Zaman ölçümü"
+ }
+]

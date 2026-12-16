@@ -1,0 +1,197 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "II. Murad'ın 1448'de Macar komutan Hunyadi Yanoş'u yendiği savaş hangisidir?",
+  "secenekler": [
+   "Varna Savaşı",
+   "II. Kosova Savaşı",
+   "Niğbolu Savaşı",
+   "Mohaç Meydan Muharebesi"
+  ],
+  "dogru": 1,
+  "aciklama": "1448'deki II. Kosova Savaşı ile Haçlıların Balkanlarda Osmanlı'yı durdurma umudu büyük ölçüde sona ermiştir.",
+  "konu": "Osmanlı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yavuz Sultan Selim'in 1517'de Kahire yakınlarında Memlükleri yenerek Mısır'ı aldığı savaş hangisidir?",
+  "secenekler": [
+   "Çaldıran Savaşı",
+   "Otlukbeli Savaşı",
+   "Ridaniye Savaşı",
+   "Mercidabık Savaşı"
+  ],
+  "dogru": 2,
+  "aciklama": "Ridaniye Savaşı'nın ardından Memlük Devleti yıkılmış ve Mısır Osmanlı'ya katılmıştır.",
+  "konu": "Osmanlı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Piyale Paşa komutasındaki Osmanlı donanmasının 1560'ta Haçlı donanmasını yendiği deniz savaşı hangisidir?",
+  "secenekler": [
+   "Cerbe Deniz Savaşı",
+   "İnebahtı Deniz Savaşı",
+   "Çeşme Baskını",
+   "Preveze Deniz Savaşı"
+  ],
+  "dogru": 0,
+  "aciklama": "Tunus açıklarındaki Cerbe Adası'nda kazanılan zafer, Osmanlı'nın Akdeniz'deki üstünlüğünü pekiştirmiştir.",
+  "konu": "Osmanlı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Avusturya arşidükünün Osmanlı padişahına denk sayıldığı 1606 antlaşması hangisidir?",
+  "secenekler": [
+   "Belgrad Antlaşması",
+   "Karlofça Antlaşması",
+   "Zitvatorok Antlaşması",
+   "Pasarofça Antlaşması"
+  ],
+  "dogru": 2,
+  "aciklama": "Zitvatorok ile Avusturya'nın yıllık vergisi kaldırılmış ve Habsburg hükümdarı protokolde padişaha eşit kabul edilmiştir.",
+  "konu": "Osmanlı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı'nın 1838'de İngiltere ile imzaladığı ve İngiliz tüccarlara geniş ticari ayrıcalıklar tanıyan antlaşma hangisidir?",
+  "secenekler": [
+   "Balta Limanı Antlaşması",
+   "Paris Antlaşması",
+   "Hünkâr İskelesi Antlaşması",
+   "Londra Antlaşması"
+  ],
+  "dogru": 0,
+  "aciklama": "Balta Limanı Ticaret Antlaşması, tekelleri kaldırıp İngiliz mallarına düşük gümrükle pazar açmıştır.",
+  "konu": "Osmanlı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kırım Savaşı'nı sona erdiren 1856 antlaşması hangisidir?",
+  "secenekler": [
+   "Ayastefanos Antlaşması",
+   "Viyana Antlaşması",
+   "Berlin Antlaşması",
+   "Paris Antlaşması"
+  ],
+  "dogru": 3,
+  "aciklama": "1856 Paris Antlaşması ile Kırım Savaşı sona ermiş ve Karadeniz tarafsız hâle getirilmiştir.",
+  "konu": "19. yüzyıl"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mustafa Kemal'in başkanlığında 23 Temmuz 1919'da toplanan, doğu illerinin temsilcilerinden oluşan kongre hangisidir?",
+  "secenekler": [
+   "Alaşehir Kongresi",
+   "Sivas Kongresi",
+   "Erzurum Kongresi",
+   "Balıkesir Kongresi"
+  ],
+  "dogru": 2,
+  "aciklama": "Erzurum Kongresi, 23 Temmuz-7 Ağustos 1919 tarihleri arasında toplanmıştır.",
+  "konu": "Kurtuluş Savaşı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Temmuz 1921'deki yenilginin ardından Türk ordusunun Sakarya Nehri'nin doğusuna çekilmesine yol açan muharebeler hangileridir?",
+  "secenekler": [
+   "Dumlupınar Muharebesi",
+   "Afyon Muharebesi",
+   "Kütahya-Eskişehir Muharebeleri",
+   "II. İnönü Muharebesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Kütahya-Eskişehir Muharebeleri'nden sonra ordu Sakarya'nın doğusuna çekilmiş, ardından Sakarya Meydan Muharebesi kazanılmıştır.",
+  "konu": "Kurtuluş Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gandhi'nin 1930'da İngiliz tekeline ve vergisine karşı başlattığı ünlü yürüyüş hangi ürünle ilgilidir?",
+  "secenekler": [
+   "Çay",
+   "Afyon",
+   "Pamuk",
+   "Tuz"
+  ],
+  "dogru": 3,
+  "aciklama": "Tuz Yürüyüşü'nde Gandhi ve destekçileri Dandi kıyısına yürüyerek kendi tuzlarını üretmiştir.",
+  "konu": "20. yüzyıl"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mao Zedong önderliğindeki Kızıl Ordu'nun 1934-1935'te binlerce kilometre süren stratejik geri çekilmesine ne ad verilir?",
+  "secenekler": [
+   "Uzun Yürüyüş",
+   "Yüz Çiçek Kampanyası",
+   "Büyük İleri Atılım",
+   "Kültür Devrimi"
+  ],
+  "dogru": 0,
+  "aciklama": "Uzun Yürüyüş, Çin Komünist Partisi'nin Milliyetçilerden kaçarak kuzeye çekilmesidir.",
+  "konu": "20. yüzyıl"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1911 devrimine önderlik eden ve Çin'de 'ulusun babası' olarak anılan devlet adamı kimdir?",
+  "secenekler": [
+   "Mao Zedong",
+   "Sun Yat-sen",
+   "Çan Kay-şek",
+   "Puyi"
+  ],
+  "dogru": 1,
+  "aciklama": "Sun Yat-sen, Qing Hanedanı'nın yıkılmasında öncü rol oynamış ve Çin Cumhuriyeti'nin geçici cumhurbaşkanı olmuştur.",
+  "konu": "20. yüzyıl"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "I. Dünya Savaşı'ndan sonra 1919-1933 arasında Almanya'da kurulan cumhuriyet rejimi, anayasasının hazırlandığı şehre atfen hangi adla anılır?",
+  "secenekler": [
+   "Weimar Cumhuriyeti",
+   "Potsdam Cumhuriyeti",
+   "Frankfurt Cumhuriyeti",
+   "Bonn Cumhuriyeti"
+  ],
+  "dogru": 0,
+  "aciklama": "Ulusal meclis 1919'da Weimar'da toplandığı için dönem Weimar Cumhuriyeti olarak anılır.",
+  "konu": "20. yüzyıl"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "II. Dünya Savaşı'nda 1942'de İngiliz General Montgomery'nin Rommel komutasındaki Mihver kuvvetlerini Mısır'da yendiği muharebe hangisidir?",
+  "secenekler": [
+   "Tobruk",
+   "El Alamein",
+   "Monte Cassino",
+   "Kursk"
+  ],
+  "dogru": 1,
+  "aciklama": "İkinci El Alamein Muharebesi, Kuzey Afrika'da Mihver ilerleyişini durduran dönüm noktasıdır.",
+  "konu": "II. Dünya Savaşı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD'nin 1947'de ilan ettiği ve ilk olarak Türkiye ile Yunanistan'a askerî ve ekonomik yardımı öngören politika hangisidir?",
+  "secenekler": [
+   "Eisenhower Doktrini",
+   "Truman Doktrini",
+   "Marshall Planı",
+   "Monroe Doktrini"
+  ],
+  "dogru": 1,
+  "aciklama": "Truman Doktrini, Türkiye ve Yunanistan'a yardımı öngörmüş; Marshall Planı ise daha sonra Avrupa'nın kalkınması için uygulanmıştır.",
+  "konu": "Soğuk Savaş"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Malazgirt'ten sonra Sivas, Tokat ve Niksar çevresinde kurulan Türk beyliği hangisidir?",
+  "secenekler": [
+   "Saltuklular",
+   "Artuklular",
+   "Mengücekliler",
+   "Danişmentliler"
+  ],
+  "dogru": 3,
+  "aciklama": "Danişmend Gazi'nin kurduğu beylik Sivas, Tokat, Niksar ve Amasya yöresine hâkim olmuştur.",
+  "konu": "Anadolu beylikleri"
+ }
+]
