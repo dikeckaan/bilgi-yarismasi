@@ -1,0 +1,1421 @@
+[
+ {
+  "soru": "'Atın iyisine ___, yiğidin iyisine deli derler' sözündeki eksik kelime nedir?",
+  "cevap": "doru",
+  "sahte": [
+   "kır",
+   "yağız",
+   "kula",
+   "demirkır"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Kör ___ yuvasını Allah yapar' sözündeki eksik kelime nedir?",
+  "cevap": "kuşun",
+  "sahte": [
+   "karıncanın",
+   "arının",
+   "serçenin",
+   "leyleğin"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Haydan gelen ___ gider' sözündeki eksik kelime nedir?",
+  "cevap": "huya",
+  "sahte": [
+   "suya",
+   "boşa",
+   "toza",
+   "dumana"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Kel başa ___ tarak' sözündeki eksik kelime nedir?",
+  "cevap": "şimşir",
+  "sahte": [
+   "fildişi",
+   "sedef",
+   "gümüş",
+   "abanoz"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Ölme eşeğim ölme, yaz gelir ___ biter' sözündeki eksik kelime nedir?",
+  "cevap": "yonca",
+  "sahte": [
+   "arpa",
+   "kenger",
+   "fiğ",
+   "ayrık"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Yarım elma, ___ alma' sözündeki eksik kelime nedir?",
+  "cevap": "gönül",
+  "sahte": [
+   "dil",
+   "kapı",
+   "el",
+   "yüz"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Fakirin ___ tek tek yumurtlar' sözündeki eksik kelime nedir?",
+  "cevap": "tavuğu",
+  "sahte": [
+   "kazı",
+   "ördeği",
+   "bıldırcını",
+   "hindisi"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Ayının kırk türküsü varmış, kırkı da ___ üstüne' sözündeki eksik kelime nedir?",
+  "cevap": "armut",
+  "sahte": [
+   "bal",
+   "ceviz",
+   "dut",
+   "kestane"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Eşeğin aklına ___ kabuğu düşürmek' sözündeki eksik kelime nedir?",
+  "cevap": "karpuz",
+  "sahte": [
+   "kavun",
+   "ceviz",
+   "portakal",
+   "kabak"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Bayram değil seyran değil, ___ beni niye öptü?' sözündeki eksik kelime nedir?",
+  "cevap": "eniştem",
+  "sahte": [
+   "dayım",
+   "amcam",
+   "komşum",
+   "kayınçom"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'___ kızında da kusur olur' sözündeki eksik kelime nedir?",
+  "cevap": "Kadı",
+  "sahte": [
+   "Paşa",
+   "Ağa",
+   "Vezir",
+   "Bey"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'___ öldü, ortaklık bozuldu' sözündeki eksik kelime nedir?",
+  "cevap": "Öküz",
+  "sahte": [
+   "Eşek",
+   "Katır",
+   "Manda",
+   "Deve"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Ekmek elden, su ___' sözündeki eksik kelime nedir?",
+  "cevap": "gölden",
+  "sahte": [
+   "dereden",
+   "çeşmeden",
+   "pınardan",
+   "kuyudan"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'El elin eşeğini ___ arar' sözündeki eksik kelime nedir?",
+  "cevap": "türkü çağırarak",
+  "sahte": [
+   "ıslık çalarak",
+   "ağır ağır",
+   "gülerek",
+   "kahve içerek"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'İnsanoğlu ___ süt emmiştir' sözündeki eksik kelime nedir?",
+  "cevap": "çiğ",
+  "sahte": [
+   "acı",
+   "ekşi",
+   "kara",
+   "kesik"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Karga yavrusuna bakmış, \"Benim ___ yavrum\" demiş' sözündeki eksik kelime nedir?",
+  "cevap": "ak pak",
+  "sahte": [
+   "güzel",
+   "tombul",
+   "kara gözlü",
+   "altın"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Anasına bak kızını al, ___ bak bezini al' sözündeki eksik kelime nedir?",
+  "cevap": "kenarına",
+  "sahte": [
+   "rengine",
+   "ucuna",
+   "tezgâhına",
+   "dokumacısına"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'___ çok olan köyde sabah geç olur' sözündeki eksik kelime nedir?",
+  "cevap": "Horoz",
+  "sahte": [
+   "İmam",
+   "Muhtar",
+   "Bekçi",
+   "Ağa"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'___ evinden aş, ölü gözünden yaş çıkmaz' sözündeki eksik kelime nedir?",
+  "cevap": "İmam",
+  "sahte": [
+   "Kadı",
+   "Ağa",
+   "Cimri",
+   "Bakkal"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'___ köşkte oturan, komşusuna taş atmamalı' sözündeki eksik kelime nedir?",
+  "cevap": "Sırça",
+  "sahte": [
+   "Mermer",
+   "Fildişi",
+   "Ahşap",
+   "Altın"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Dilenciye ___ vermişler, eğri diye beğenmemiş' sözündeki eksik kelime nedir?",
+  "cevap": "hıyar",
+  "sahte": [
+   "armut",
+   "havuç",
+   "ekmek",
+   "elma"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Bitli ___ kör alıcısı olur' sözündeki eksik kelime nedir?",
+  "cevap": "baklanın",
+  "sahte": [
+   "nohudun",
+   "mercimeğin",
+   "bulgurun",
+   "pirincin"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Her sakaldan bir kıl, ___ sakal olur' sözündeki eksik kelime nedir?",
+  "cevap": "köseye",
+  "sahte": [
+   "dedeye",
+   "imama",
+   "kele",
+   "çocuğa"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Bülbülü ___ kafese koymuşlar, \"Ah vatanım!\" demiş' sözündeki eksik kelime nedir?",
+  "cevap": "altın",
+  "sahte": [
+   "gümüş",
+   "fildişi",
+   "sedef",
+   "elmas"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'İt dişi, ___ derisi' sözündeki eksik kelime nedir?",
+  "cevap": "domuz",
+  "sahte": [
+   "öküz",
+   "keçi",
+   "ayı",
+   "kurt"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Kırkından sonra azanı ___ paklar' sözündeki eksik kelime nedir?",
+  "cevap": "teneşir",
+  "sahte": [
+   "mezar",
+   "kefen",
+   "toprak",
+   "imam"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Söz ola kese ___, söz ola kestire başı' sözündeki eksik kelime nedir?",
+  "cevap": "savaşı",
+  "sahte": [
+   "yolu",
+   "bağı",
+   "derdi",
+   "aşı"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'___ hırsız ev sahibini bastırır' sözündeki eksik kelime nedir?",
+  "cevap": "Yavuz",
+  "sahte": [
+   "Usta",
+   "Kurnaz",
+   "Azılı",
+   "Arsız"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'At binenin, ___ kuşananın' sözündeki eksik kelime nedir?",
+  "cevap": "kılıç",
+  "sahte": [
+   "kalkan",
+   "kemer",
+   "yay",
+   "hançer"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'At bulunur ___ bulunmaz, ___ bulunur at bulunmaz' sözündeki eksik kelime nedir?",
+  "cevap": "meydan",
+  "sahte": [
+   "eyer",
+   "binici",
+   "yol",
+   "yem"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Acıkan doymam, susayan ___ sanır' sözündeki eksik kelime nedir?",
+  "cevap": "kanmam",
+  "sahte": [
+   "bitmem",
+   "içmem",
+   "dinmem",
+   "kurtulmam"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Avcı ne kadar hile bilirse ___ o kadar yol bilir' sözündeki eksik kelime nedir?",
+  "cevap": "ayı",
+  "sahte": [
+   "kurt",
+   "geyik",
+   "tavşan",
+   "keklik"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Baş başa vermeyince ___ yerinden kalkmaz' sözündeki eksik kelime nedir?",
+  "cevap": "taş",
+  "sahte": [
+   "kütük",
+   "direk",
+   "tekne",
+   "sandık"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Bedava ___ baldan tatlıdır' sözündeki eksik kelime nedir?",
+  "cevap": "sirke",
+  "sahte": [
+   "pekmez",
+   "üzüm",
+   "tuz",
+   "su"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Bin ___ bir borç ödemez' sözündeki eksik kelime nedir?",
+  "cevap": "tasa",
+  "sahte": [
+   "yemin",
+   "dua",
+   "söz",
+   "umut"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Bir koyundan iki ___ çıkmaz' sözündeki eksik kelime nedir?",
+  "cevap": "post",
+  "sahte": [
+   "kuzu",
+   "kelle",
+   "yün",
+   "kuyruk"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Cami yıkılsa da ___ yerinde kalır' sözündeki eksik kelime nedir?",
+  "cevap": "mihrap",
+  "sahte": [
+   "minber",
+   "kubbe",
+   "minare",
+   "kürsü"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Dünya bir ___, gelen baktı geçti' sözündeki eksik kelime nedir?",
+  "cevap": "pencere",
+  "sahte": [
+   "ayna",
+   "çeşme",
+   "pazar",
+   "oda"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Gelen ağam, giden ___' sözündeki eksik kelime nedir?",
+  "cevap": "paşam",
+  "sahte": [
+   "beyim",
+   "efendim",
+   "sultanım",
+   "hanım"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Hatır için ___ yenir' sözündeki eksik kelime nedir?",
+  "cevap": "çiğ tavuk",
+  "sahte": [
+   "acı biber",
+   "kuru ekmek",
+   "ekşi elma",
+   "zehir"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Kılıç ___ keser' sözündeki eksik kelime nedir?",
+  "cevap": "kınını",
+  "sahte": [
+   "elini",
+   "sapını",
+   "kendini",
+   "kemerini"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Öfke ___ tatlıdır' sözündeki eksik kelime nedir?",
+  "cevap": "baldan",
+  "sahte": [
+   "şekerden",
+   "lokumdan",
+   "helvadan",
+   "pekmezden"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Yazın gölge hoş, kışın ___ boş' sözündeki eksik kelime nedir?",
+  "cevap": "çuval",
+  "sahte": [
+   "ambar",
+   "kiler",
+   "sandık",
+   "ahır"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Olacakla ___ çare bulunmaz' sözündeki eksik kelime nedir?",
+  "cevap": "öleceğe",
+  "sahte": [
+   "gideceğe",
+   "yanacağa",
+   "sevdaya",
+   "ayrılığa"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Söz var iş bitirir, söz var ___ yitirir' sözündeki eksik kelime nedir?",
+  "cevap": "baş",
+  "sahte": [
+   "dost",
+   "mal",
+   "yol",
+   "ad"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Su akarken ___ doldurmalı' sözündeki eksik kelime nedir?",
+  "cevap": "testiyi",
+  "sahte": [
+   "kovayı",
+   "bardağı",
+   "tası",
+   "matarayı"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Eğri ___ doğru çizgi çıkmaz' sözündeki eksik kelime nedir?",
+  "cevap": "cetvelden",
+  "sahte": [
+   "kalemden",
+   "ipten",
+   "elden",
+   "tahtadan"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'El için ağlayan ___ olur' sözündeki eksik kelime nedir?",
+  "cevap": "gözden",
+  "sahte": [
+   "dilden",
+   "candan",
+   "yüzden",
+   "saçtan"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Elden gelen ___ olmaz' sözündeki eksik kelime nedir?",
+  "cevap": "öğün",
+  "sahte": [
+   "kazanç",
+   "servet",
+   "para",
+   "mal"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Erken öten ___ başını keserler' sözündeki eksik kelime nedir?",
+  "cevap": "horozun",
+  "sahte": [
+   "kuşun",
+   "bülbülün",
+   "kazın",
+   "ördeğin"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Gelin ata binmiş, \"___\" demiş' sözündeki eksik kelime nedir?",
+  "cevap": "Ya nasip",
+  "sahte": [
+   "Bismillah",
+   "Elveda",
+   "Kolay gelsin",
+   "Hadi bakalım"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Danışan ___ aşmış, danışmayan düz yolda şaşmış' sözündeki eksik kelime nedir?",
+  "cevap": "dağı",
+  "sahte": [
+   "denizi",
+   "çölü",
+   "nehri",
+   "karı"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Davetsiz gelen ___ oturur' sözündeki eksik kelime nedir?",
+  "cevap": "döşeksiz",
+  "sahte": [
+   "aşsız",
+   "susuz",
+   "sofrasız",
+   "selamsız"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Değirmen iki taştan, ___ iki baştan' sözündeki eksik kelime nedir?",
+  "cevap": "muhabbet",
+  "sahte": [
+   "kavga",
+   "ticaret",
+   "nikâh",
+   "pazarlık"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Boş ___ dik durur' sözündeki eksik kelime nedir?",
+  "cevap": "başak",
+  "sahte": [
+   "testi",
+   "fıçı",
+   "kafa",
+   "sap"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Sabır ile koruk helva olur, dut yaprağı ___ olur' sözündeki eksik kelime nedir?",
+  "cevap": "atlas",
+  "sahte": [
+   "kadife",
+   "çuha",
+   "keten",
+   "pamuk"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Yanlış hesap ___ döner' sözündeki eksik kelime nedir?",
+  "cevap": "Bağdat'tan",
+  "sahte": [
+   "Şam'dan",
+   "Halep'ten",
+   "Basra'dan",
+   "Mısır'dan"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Pişmiş ___ gibi sırıtmak' sözündeki eksik kelime nedir?",
+  "cevap": "kelle",
+  "sahte": [
+   "kabak",
+   "ayva",
+   "patlıcan",
+   "kavun"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'___ altından değnek göstermek' sözündeki eksik kelime nedir?",
+  "cevap": "Aba",
+  "sahte": [
+   "Kepenek",
+   "Hırka",
+   "Cübbe",
+   "Kaftan"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Bir baba ___ oğul besler, ___ oğul bir babayı beslemez' sözündeki eksik kelime nedir?",
+  "cevap": "dokuz",
+  "sahte": [
+   "yedi",
+   "kırk",
+   "beş",
+   "on"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Ayvaz ___, hep bir hesap' sözündeki eksik kelime nedir?",
+  "cevap": "kasap",
+  "sahte": [
+   "bakkal",
+   "kâtip",
+   "çırak",
+   "tellal"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Ağır ol, ___ desinler' sözündeki eksik kelime nedir?",
+  "cevap": "molla",
+  "sahte": [
+   "paşa",
+   "ağa",
+   "bey",
+   "kadı"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'Öküzün altında ___ aramak' sözündeki eksik kelime nedir?",
+  "cevap": "buzağı",
+  "sahte": [
+   "kuzu",
+   "oğlak",
+   "tay",
+   "yumurta"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "'___ millet' deyimi 'dünyadaki bütün uluslar' anlamında kullanılır. Eksik sayı nedir?",
+  "cevap": "yetmiş iki",
+  "sahte": [
+   "kırk bir",
+   "doksan dokuz",
+   "otuz iki",
+   "yetmiş yedi"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "Huysuz, aksi, ters kişi için kullanılan '___ kızı' deyimindeki eksik isim nedir?",
+  "cevap": "Nemrudun",
+  "sahte": [
+   "Firavunun",
+   "Karun'un",
+   "Şeddadın",
+   "Hâmanın"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "Olacak bir şeyi önceden sezmeyi anlatan '___ malum olmak' deyimindeki eksik kelime nedir?",
+  "cevap": "abdala",
+  "sahte": [
+   "dervişe",
+   "hocaya",
+   "kâhine",
+   "falcıya"
+  ],
+  "konu": "eksik kelime"
+ },
+ {
+  "soru": "Masal tekerlemesindeki 'Cinler ___ oynarken, eski hamam içinde' dizesinde eksik kelime nedir?",
+  "cevap": "cirit",
+  "sahte": [
+   "top",
+   "aşık",
+   "saklambaç",
+   "körebe"
+  ],
+  "konu": "masal/tekerleme"
+ },
+ {
+  "soru": "Masal tekerlemesindeki 'Pireler ___ iken, develer tellal iken' dizesinde pireler ne iken?",
+  "cevap": "berber",
+  "sahte": [
+   "hamal",
+   "terzi",
+   "bakkal",
+   "kadı"
+  ],
+  "konu": "masal/tekerleme"
+ },
+ {
+  "soru": "Masal tekerlemesinde 'Ben annemin beşiğini ___ sallar iken' dizesindeki ikileme nedir?",
+  "cevap": "tıngır mıngır",
+  "sahte": [
+   "hoppa hoppa",
+   "mışıl mışıl",
+   "tıkır tıkır",
+   "ninni ninni"
+  ],
+  "konu": "masal/tekerleme"
+ },
+ {
+  "soru": "Masal sonu tekerlemesi 'Onlar ermiş muradına, biz çıkalım ___' diye biter. Eksik kelime nedir?",
+  "cevap": "kerevetine",
+  "sahte": [
+   "tahtına",
+   "minderine",
+   "köşküne",
+   "eyvanına"
+  ],
+  "konu": "masal/tekerleme"
+ },
+ {
+  "soru": "'Şu köşe yaz köşesi, şu köşe kış köşesi, ortada ___' tekerlemesinde ortada ne vardır?",
+  "cevap": "su şişesi",
+  "sahte": [
+   "yağ şişesi",
+   "sirke şişesi",
+   "boş şişe",
+   "süt şişesi"
+  ],
+  "konu": "masal/tekerleme"
+ },
+ {
+  "soru": "'Portakalı soydum, başucuma koydum, ben bir yalan uydurdum...' sayışmacası nasıl biter?",
+  "cevap": "Duymayan kalmasın",
+  "sahte": [
+   "Herkes inansın",
+   "Kimse duymasın",
+   "Sen de bir uydur",
+   "Ebe sen ol"
+  ],
+  "konu": "masal/tekerleme"
+ },
+ {
+  "soru": "Nasreddin Hoca'nın 'Ya tutarsa!' dediği fıkrada Hoca göle ne çalmaktadır?",
+  "cevap": "Maya",
+  "sahte": [
+   "Süt",
+   "Şeker",
+   "Tuz",
+   "Sirke"
+  ],
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "soru": "Ödünç aldığı kazanı geri getirmeyen Nasreddin Hoca, komşusuna kazanın başına ne geldiğini söyler?",
+  "cevap": "Öldü",
+  "sahte": [
+   "Çalındı",
+   "Delindi",
+   "Kaçtı",
+   "Eridi"
+  ],
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "soru": "Nasreddin Hoca eşeğine neden ters biner?",
+  "cevap": "Öğrencilere sırt dönmemek için",
+  "sahte": [
+   "Yolu geriye doğru ezberlemek için",
+   "Güneş gözünü almasın diye",
+   "Eşek yolu kendi bulsun diye",
+   "Arkadan gelen hırsızı görmek için"
+  ],
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "soru": "Köylülerle Timur'un filinden şikâyete giden Nasreddin Hoca, köylüler kaçınca Timur'dan ne ister?",
+  "cevap": "Fil için bir dişi fil",
+  "sahte": [
+   "Filin köyden götürülmesi",
+   "Fil için bir bekçi",
+   "Köye vergi muafiyeti",
+   "Fil için ayrı bir ahır"
+  ],
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "soru": "Nasreddin Hoca, eşeğine kitap okumayı öğretmek için sayfaların arasına ne koyar?",
+  "cevap": "Arpa",
+  "sahte": [
+   "Yonca",
+   "Havuç",
+   "Saman",
+   "Şeker"
+  ],
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "soru": "Vaaz öncesi cemaatin yarısı 'Biliyoruz', yarısı 'Bilmiyoruz' deyince Nasreddin Hoca ne der?",
+  "cevap": "Bilenler bilmeyenlere anlatsın",
+  "sahte": [
+   "O hâlde yarısını anlatayım",
+   "Önce siz kendi aranızda anlaşın",
+   "Yarınız evine gidebilir",
+   "Kalanı gelecek cumaya"
+  ],
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "soru": "Kadılık yaparken iki tarafa da 'Haklısın' diyen Nasreddin Hoca, buna itiraz eden karısına ne der?",
+  "cevap": "Sen de haklısın",
+  "sahte": [
+   "Kadı her zaman haklıdır",
+   "Hak yerini bulur",
+   "Ya ikisi de haksızsa?",
+   "Sen karışma hanım"
+  ],
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "soru": "Karısı eti yiyip suçu kediye atınca Nasreddin Hoca ne yapar?",
+  "cevap": "Kediyi tartar",
+  "sahte": [
+   "Kediyi kadıya götürür",
+   "Kasabı çağırır",
+   "Kedinin karnını yoklar",
+   "Kediyi oruç tutturur"
+  ],
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "soru": "Nasreddin Hoca fıkrasından doğan ve çok uzak, sözde bir yakınlığı anlatan deyim hangisidir?",
+  "cevap": "Tavşanın suyunun suyu",
+  "sahte": [
+   "Kuzunun yününün yünü",
+   "Kazın tüyünün tüyü",
+   "Ekmeğin kırıntısının kırıntısı",
+   "Çorbanın tuzunun tuzu"
+  ],
+  "konu": "Nasreddin Hoca"
+ },
+ {
+  "soru": "Hamamdan çıkan ya da yeni tıraş olmuş birine söylenen kalıp söz nedir?",
+  "cevap": "Sıhhatler olsun",
+  "sahte": [
+   "Hayırlı olsun",
+   "Bereketli olsun",
+   "Geçmiş olsun",
+   "Ferahlık olsun"
+  ],
+  "konu": "kalıp söz"
+ },
+ {
+  "soru": "Kendisine su getirip veren birine teşekkür için söylenen geleneksel kalıp söz nedir?",
+  "cevap": "Su gibi aziz ol",
+  "sahte": [
+   "Pınar gibi gür ol",
+   "Su gibi berrak ol",
+   "Derya gibi coş",
+   "Testin hep dolsun"
+  ],
+  "konu": "kalıp söz"
+ },
+ {
+  "soru": "Hapşıran kişi, kendisine 'Çok yaşa' diyene geleneksel olarak ne karşılık verir?",
+  "cevap": "Sen de gör",
+  "sahte": [
+   "Sen de yaşa",
+   "Hep beraber",
+   "Ömrün dolsun",
+   "Sen de çok gül"
+  ],
+  "konu": "kalıp söz"
+ },
+ {
+  "soru": "Yeni doğan bebek ya da yeni alınan eşya için 'uğurlu gelsin' anlamında söylenen, 'adım' kökenli kalıp dilek nedir?",
+  "cevap": "Kademli olsun",
+  "sahte": [
+   "Ayağı sağlam olsun",
+   "Adımı açık olsun",
+   "Basamaklı olsun",
+   "Yolu düz olsun"
+  ],
+  "konu": "kalıp söz"
+ },
+ {
+  "soru": "Zahmet edip bir yere kadar gelen birine teşekkür için söylenen kalıp söz nedir?",
+  "cevap": "Ayağına sağlık",
+  "sahte": [
+   "Yoluna sağlık",
+   "Dizine sağlık",
+   "Adımına bereket",
+   "Yorgunluğun geçsin"
+  ],
+  "konu": "kalıp söz"
+ },
+ {
+  "soru": "Uzun süredir beklenen birinin dönüşü ya da sevindirici bir haber üzerine söylenen kutlama sözü nedir?",
+  "cevap": "Gözün aydın",
+  "sahte": [
+   "Yüzün ak olsun",
+   "Kapın açık olsun",
+   "Gönlün ferah olsun",
+   "Yolun açık olsun"
+  ],
+  "konu": "kalıp söz"
+ },
+ {
+  "soru": "Eskiden çocuğunu okula ya da bir ustanın yanına veren velinin söylediği kalıp söz nedir?",
+  "cevap": "Eti senin, kemiği benim",
+  "sahte": [
+   "Aklı senin, canı benim",
+   "Eli senin, dili benim",
+   "Emeği senin, hayrı benim",
+   "Huyu senin, suyu benim"
+  ],
+  "konu": "kalıp söz"
+ },
+ {
+  "soru": "Eskiden zenginlerin iftar sofrasına çağırdığı konuklara verdiği para ya da armağana ne denirdi?",
+  "cevap": "Diş kirası",
+  "sahte": [
+   "Sofra hakkı",
+   "Lokma parası",
+   "Kaşık bahşişi",
+   "Oruç kesesi"
+  ],
+  "konu": "kalıp söz"
+ },
+ {
+  "soru": "Daha bebekken birbirine söz verilip nişanlanan çocukların nişanına ne ad verilir?",
+  "cevap": "Beşik kertmesi",
+  "sahte": [
+   "Kundak nişanı",
+   "Süt sözü",
+   "Salıncak yemini",
+   "Ninni bağı"
+  ],
+  "konu": "kalıp söz"
+ },
+ {
+  "soru": "Yerine getiremeyeceği vaatleri pervasızca dağıtan kişi için hangi deyim kullanılır?",
+  "cevap": "Bol keseden atmak",
+  "sahte": [
+   "Kesenin ağzını büzmek",
+   "Eli açık olmak",
+   "Atıp tutmak",
+   "Havadan sudan konuşmak"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Hırsızlık huyu olan kişi için hangi deyim kullanılır?",
+  "cevap": "Eli uzun",
+  "sahte": [
+   "Eli sıkı",
+   "Eli boş",
+   "Eli ayağı tutmaz",
+   "Eli kulağında"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "İçinde biriktirdiği kırgınlık ve sitemleri sonunda açıkça söylemek hangi deyimle anlatılır?",
+  "cevap": "Eteğindeki taşları dökmek",
+  "sahte": [
+   "Taşı gediğine koymak",
+   "Kesenin ağzını açmak",
+   "Ağzından baklayı çıkarmak",
+   "Defteri kapatmak"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Çok kurnaz, hilekâr kişi için kullanılan deyim nedir?",
+  "cevap": "Anasının gözü",
+  "sahte": [
+   "Ağzı var dili yok",
+   "Anasının kuzusu",
+   "Göz bebeği",
+   "Dünya güzeli"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Bir şeyden hiç yılmamak, kimseden çekinmemek anlamındaki pabuçlu deyim nedir?",
+  "cevap": "Pabuç bırakmamak",
+  "sahte": [
+   "Pabucu dama atılmak",
+   "Pabuç eskitmek",
+   "Pabucunu ters giydirmek",
+   "Pabucu yarım"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Bir yere ya da birinin kapısına defalarca gidip gelmek anlamındaki pabuçlu deyim nedir?",
+  "cevap": "Pabuç eskitmek",
+  "sahte": [
+   "Pabuç bırakmamak",
+   "Pabucu dama atılmak",
+   "Pabucunu ters giydirmek",
+   "Pabucunu çevirmek"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Hep kötü haber getiren, kötü haber yaymaktan hoşlanan kişi için hangi deyim kullanılır?",
+  "cevap": "Ağzı kara",
+  "sahte": [
+   "Ağzı sıkı",
+   "Ağzı pek",
+   "Ağzı bozuk",
+   "Dili uzun"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Çok para kazandıran iş yeri ya da patron için hangi deyim kullanılır?",
+  "cevap": "Yağlı kapı",
+  "sahte": [
+   "Kaymaklı kapı",
+   "Altın tepsi",
+   "Bal küpü",
+   "Sırça köşk"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Gençliğin verdiği boş heves ve hayallere kapılmak hangi deyimle anlatılır?",
+  "cevap": "Başında kavak yelleri esmek",
+  "sahte": [
+   "Başı bulutlarda olmak",
+   "Kafası kazan olmak",
+   "Saman alevi gibi parlamak",
+   "Burnu havada olmak"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "'Uç' deyince 'Deveyim', 'Yük taşı' deyince 'Kuşum' diyerek işten kaçan kişi hangi hayvana benzetilir?",
+  "cevap": "Deve kuşu",
+  "sahte": [
+   "Yarasa",
+   "Kirpi",
+   "Ağustos böceği",
+   "Kaplumbağa"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Yoksulluktan kurtulup durumunu düzeltmek, zenginleşmek hangi deyimle anlatılır?",
+  "cevap": "Çulunu sudan çıkarmak",
+  "sahte": [
+   "Eli yağa bala batmak",
+   "İşi tıkırında olmak",
+   "Tuzu kuru olmak",
+   "Kesesini doldurmak"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Yolculuktan gelir gelmez, hiç dinlenmeden anlamındaki deyim nedir?",
+  "cevap": "Ayağının tozuyla",
+  "sahte": [
+   "Ayak üstü",
+   "Yol yorgunu",
+   "Atının terini kurutmadan",
+   "Kapı eşiğinden"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Aynı yerde, aynı patronun yanında çalışan kişiler birbirinin nesidir?",
+  "cevap": "Kapı yoldaşı",
+  "sahte": [
+   "Ekmek kardeşi",
+   "Tezgâh arkadaşı",
+   "Sofra ortağı",
+   "Yol bacısı"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Her şeye ağzı açık bakan, şaşkın ve saf kişi için hangi deyim kullanılır?",
+  "cevap": "Ağzı açık ayran delisi",
+  "sahte": [
+   "Ayranı kabarmış",
+   "Ağzı süt kokan",
+   "Saman altından su yürüten",
+   "Aval aval bakan aval"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Hiçbir karşılık beklemeden, gönüllü olarak yapılan iş için hangi deyim kullanılır?",
+  "cevap": "Pir aşkına",
+  "sahte": [
+   "Kaş göz arasında",
+   "Gönül hoşluğuna",
+   "Göz hakkı",
+   "Bedavadan bedava"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Her türlü yiyeceğin bulunduğu çok zengin bir sofra için hangi deyim kullanılır?",
+  "cevap": "Kuş sütü eksik",
+  "sahte": [
+   "Ağız tadıyla",
+   "Sofrası açık",
+   "Mideye bayram",
+   "Lokması bol"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Her şeyi en küçük ayrıntısına kadar, tümüyle anlamındaki deyim nedir?",
+  "cevap": "İğneden ipliğe",
+  "sahte": [
+   "Şöyle böyle",
+   "Ucundan kıyısından",
+   "Baştan savma",
+   "Yarım yamalak"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Kişinin herkese kendini sevdiren, açıklanamaz çekiciliği için hangi deyim kullanılır?",
+  "cevap": "Şeytan tüyü",
+  "sahte": [
+   "Peri dokunuşu",
+   "Melek kanadı",
+   "Cin fikri",
+   "Bülbül sesi"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Birinin geçimini, parasını nereden sağladığını merak edenler hangi kalıp soruyu sorar?",
+  "cevap": "Değirmenin suyu nereden geliyor?",
+  "sahte": [
+   "Kervan nereden geçiyor?",
+   "Ekmeği kimin fırınından?",
+   "Kazan kimin ocağında kaynıyor?",
+   "Çeşmenin başı nerede?"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Kim olduğu bilinmeyen, belirsiz bir kişi için hangi deyim kullanılır?",
+  "cevap": "Sarı çizmeli Mehmet Ağa",
+  "sahte": [
+   "Kara cübbeli Hasan Efendi",
+   "Kırmızı fesli Ali Bey",
+   "Yeşil sarıklı Osman Hoca",
+   "Mor kaftanlı Rıza Paşa"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Birinden bir şey istemek için en uygun, en keyifli an hangi deyimle anlatılır?",
+  "cevap": "Eşref saati",
+  "sahte": [
+   "Kandil gecesi",
+   "Kuşluk vakti",
+   "Altın dakika",
+   "Hatır saati"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Çabuk parlayıp çabuk sönen heves ya da öfke neye benzetilir?",
+  "cevap": "Saman alevi",
+  "sahte": [
+   "Kibrit çöpü",
+   "Mum ışığı",
+   "Çıra közü",
+   "Barut tozu"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "İki tarafı birbirine kışkırtan ikiyüzlü kişinin davranışı hangi deyimle anlatılır?",
+  "cevap": "Tavşana kaç, tazıya tut demek",
+  "sahte": [
+   "Hem nalına hem mıhına vurmak",
+   "Ateşe benzin dökmek",
+   "İki cami arasında kalmak",
+   "Kurt ile kuzuyu barıştırmak"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Evladının düğün, başarı gibi sevinçlerini görmek hangi deyimle anlatılır?",
+  "cevap": "Mürüvvetini görmek",
+  "sahte": [
+   "Kısmetini görmek",
+   "Bahtını açmak",
+   "Hayrını görmek",
+   "Ocağını tüttürmek"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Başkalarına danışmadan bir işin kendi istediği gibi olacağını sanmak hangi deyimle anlatılır?",
+  "cevap": "Kendi kendine gelin güvey olmak",
+  "sahte": [
+   "Kendi çalıp kendi oynamak",
+   "Kendi göbeğini kendi kesmek",
+   "Kendini dev aynasında görmek",
+   "Hesapsız kitapsız atılmak"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "İyi şeyleri seçip beğenen, iyiden anlayan kişi için hangi deyim kullanılır?",
+  "cevap": "Ağzının tadını bilmek",
+  "sahte": [
+   "Burnu havada olmak",
+   "Ağzına layık olmak",
+   "Dili damağı kurumak",
+   "Gözü tok olmak"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "Bir tüccarın iflas edip batması halk dilinde hangi deyimle anlatılır?",
+  "cevap": "Topu atmak",
+  "sahte": [
+   "Topa tutmak",
+   "Topu taca atmak",
+   "Tası tarağı toplamak",
+   "Pabucu dama atılmak"
+  ],
+  "konu": "deyim (durum)"
+ },
+ {
+  "soru": "'Kambersiz düğün olmaz' sözündeki Kamber, rivayete göre kimin hizmetkârıdır?",
+  "cevap": "Hz. Ali",
+  "sahte": [
+   "Hz. Ömer",
+   "Hz. Süleyman",
+   "Yavuz Sultan Selim",
+   "Nasreddin Hoca"
+  ],
+  "konu": "deyim kökeni"
+ },
+ {
+  "soru": "İsyan etmek anlamındaki 'kazan kaldırmak' deyimi hangi Osmanlı askerî ocağının geleneğinden gelir?",
+  "cevap": "Yeniçeri Ocağı",
+  "sahte": [
+   "Sipahiler",
+   "Akıncılar",
+   "Cebeciler",
+   "Bostancılar"
+  ],
+  "konu": "deyim kökeni"
+ },
+ {
+  "soru": "'Gölge etme, başka ihsan istemem' sözünü rivayete göre Büyük İskender'e hangi filozof söylemiştir?",
+  "cevap": "Diyojen",
+  "sahte": [
+   "Sokrates",
+   "Platon",
+   "Aristoteles",
+   "Zenon"
+  ],
+  "konu": "deyim kökeni"
+ },
+ {
+  "soru": "'Hem kel hem fodul' sözündeki 'fodul' ne demektir?",
+  "cevap": "Kendini beğenmiş, kibirli",
+  "sahte": [
+   "Cimri, pinti",
+   "Saçsız, dazlak",
+   "Geveze, boşboğaz",
+   "Beceriksiz, sakar"
+  ],
+  "konu": "eski kelime"
+ },
+ {
+  "soru": "'Ateş olsa cürmü kadar yer yakar' sözündeki 'cürüm' burada ne anlama gelir?",
+  "cevap": "Hacim, büyüklük",
+  "sahte": [
+   "Kıvılcım",
+   "Öfke, hırs",
+   "Yakıt, odun",
+   "Kor, köz"
+  ],
+  "konu": "eski kelime"
+ },
+ {
+  "soru": "Eski halk sözlerinde geçen 'batman' kelimesi neyi ifade eder?",
+  "cevap": "Eski bir ağırlık ölçüsü",
+  "sahte": [
+   "Eski bir uzunluk ölçüsü",
+   "Kalın bir kilim türü",
+   "Ağır demir tokmak",
+   "Köy meydanı"
+  ],
+  "konu": "eski kelime"
+ },
+ {
+  "soru": "'Pösteki saydırmak' deyimindeki 'pösteki' nedir?",
+  "cevap": "Koyun ya da keçi postu",
+  "sahte": [
+   "Bir tür tespih",
+   "Kuru üzüm tanesi",
+   "Darı tanesi",
+   "Bozuk para kesesi"
+  ],
+  "konu": "eski kelime"
+ },
+ {
+  "soru": "'Parsayı toplamak' deyimindeki 'parsa' aslen nedir?",
+  "cevap": "Gösteri sonrası toplanan para",
+  "sahte": [
+   "Hasattan kalan başak",
+   "Düğünde saçılan şeker",
+   "Pazarda kalan son mal",
+   "Avdan pay edilen et"
+  ],
+  "konu": "eski kelime"
+ },
+ {
+  "soru": "'Kantarın topuzunu kaçırmak' deyimindeki 'topuz' nedir?",
+  "cevap": "Kantar kolundaki kayar ağırlık",
+  "sahte": [
+   "Kantarın askı kancası",
+   "Kantarcının mührü",
+   "Kantarın ayar vidası",
+   "Kantarcının sopası"
+  ],
+  "konu": "eski kelime"
+ },
+ {
+  "soru": "Halk dilinde 'ahmak ıslatan' denen şey nedir?",
+  "cevap": "İnce, çiseleyen yağmur",
+  "sahte": [
+   "Ani yaz sağanağı",
+   "Deniz serpintisi",
+   "Bahar seli",
+   "Sabah sisi"
+  ],
+  "konu": "eski kelime"
+ },
+ {
+  "soru": "'Tekne kazıntısı' deyimi kimi anlatır?",
+  "cevap": "Ailenin en son doğan çocuğu",
+  "sahte": [
+   "Ailenin ilk doğan çocuğu",
+   "Evlatlık alınan çocuk",
+   "Ustanın son çırağı",
+   "Mirastan pay almayan evlat"
+  ],
+  "konu": "eski kelime"
+ },
+ {
+  "soru": "Halk dilinde 'ince hastalık' denen hastalık hangisidir?",
+  "cevap": "Verem",
+  "sahte": [
+   "Sıtma",
+   "Şeker",
+   "Kolera",
+   "Tifo"
+  ],
+  "konu": "eski kelime"
+ }
+]
