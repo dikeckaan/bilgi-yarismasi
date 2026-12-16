@@ -1,0 +1,613 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Plaka kodu 65 olan il hangisidir?",
+  "secenekler": [
+   "Hakkari",
+   "Van",
+   "Bitlis",
+   "Muş"
+  ],
+  "dogru": 1,
+  "aciklama": "Van'ın trafik plaka kodu 65'tir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Plaka kodu 48 olan il hangisidir?",
+  "secenekler": [
+   "Manisa",
+   "Muğla",
+   "Mersin",
+   "Aydın"
+  ],
+  "dogru": 1,
+  "aciklama": "48 plaka kodu Muğla iline aittir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Plaka kodu 37 olan il hangisidir?",
+  "secenekler": [
+   "Kars",
+   "Kırklareli",
+   "Kastamonu",
+   "Karaman"
+  ],
+  "dogru": 2,
+  "aciklama": "Kastamonu'nun plaka kodu 37'dir; Kırklareli 39, Kars 36, Karaman 70'tir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Her yıl 30 Ağustos'ta kutlanan millî bayram hangisidir?",
+  "secenekler": [
+   "Gençlik ve Spor Bayramı",
+   "Zafer Bayramı",
+   "Cumhuriyet Bayramı",
+   "Ulusal Egemenlik ve Çocuk Bayramı"
+  ],
+  "dogru": 1,
+  "aciklama": "30 Ağustos, 1922'deki Başkomutanlık Meydan Muharebesi zaferinin yıl dönümü olarak Zafer Bayramı diye kutlanır.",
+  "konu": "Bayramlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk karasularında taşımacılık hakkının Türk gemilerine verilmesinin yıl dönümü olarak her yıl 1 Temmuz'da kutlanan bayram hangisidir?",
+  "secenekler": [
+   "Zafer Bayramı",
+   "Deniz Kuvvetleri Günü",
+   "Hıdırellez",
+   "Denizcilik ve Kabotaj Bayramı"
+  ],
+  "dogru": 3,
+  "aciklama": "1 Temmuz 1926'da yürürlüğe giren Kabotaj Kanunu'nun yıl dönümü Denizcilik ve Kabotaj Bayramı olarak kutlanır.",
+  "konu": "Bayramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de yıllık ortalama en fazla yağış alan il hangisidir?",
+  "secenekler": [
+   "Muğla",
+   "Rize",
+   "Bursa",
+   "Trabzon"
+  ],
+  "dogru": 1,
+  "aciklama": "Doğu Karadeniz kıyısındaki Rize, yıllık 2.000 mm'yi aşan yağışıyla Türkiye'nin en yağışlı ilidir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sucuğu, kaymağı ve lokumuyla ünlü olan, adını şehrin ortasındaki kayalık kaleden alan ilimiz hangisidir?",
+  "secenekler": [
+   "Isparta",
+   "Kütahya",
+   "Afyonkarahisar",
+   "Uşak"
+  ],
+  "dogru": 2,
+  "aciklama": "Afyonkarahisar adındaki 'Karahisar', şehrin simgesi olan kayalık kara kaleden gelir.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dadaş' sözcüğü en çok hangi ilin insanlarıyla özdeşleşmiştir?",
+  "secenekler": [
+   "Sivas",
+   "Kayseri",
+   "Trabzon",
+   "Erzurum"
+  ],
+  "dogru": 3,
+  "aciklama": "'Dadaş', Erzurumlular için kullanılan ve yiğit, delikanlı anlamı taşıyan bir sözcüktür.",
+  "konu": "Yöresel kültür"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yüzölçümü bakımından Türkiye'nin en geniş ovası hangisidir?",
+  "secenekler": [
+   "Konya Ovası",
+   "Bafra Ovası",
+   "Çukurova",
+   "Harran Ovası"
+  ],
+  "dogru": 0,
+  "aciklama": "İç Anadolu'daki Konya Ovası, Türkiye'nin en geniş düzlüğüdür.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Doğu Anadolu'daki tektonik Hazar Gölü hangi ilimizdedir?",
+  "secenekler": [
+   "Malatya",
+   "Tunceli",
+   "Elazığ",
+   "Bingöl"
+  ],
+  "dogru": 2,
+  "aciklama": "Hazar Gölü, Elazığ il merkezinin güneydoğusunda yer alan tektonik bir göldür.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sakarya Nehri hangi denize dökülür?",
+  "secenekler": [
+   "Marmara Denizi",
+   "Karadeniz",
+   "Akdeniz",
+   "Ege Denizi"
+  ],
+  "dogru": 1,
+  "aciklama": "Sakarya Nehri, Eskişehir'den doğup kuzeye akarak Karasu yakınlarında Karadeniz'e dökülür.",
+  "konu": "Akarsular"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Artvin'den geçen Çoruh Nehri hangi ülke topraklarında denize dökülür?",
+  "secenekler": [
+   "Gürcistan",
+   "Azerbaycan",
+   "Ermenistan",
+   "Rusya"
+  ],
+  "dogru": 0,
+  "aciklama": "Çoruh Nehri, Türkiye'den çıktıktan sonra Gürcistan'da Batum yakınlarında Karadeniz'e dökülür.",
+  "konu": "Akarsular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Denizin içindeki adacıkta yer alan ünlü Kızkalesi hangi ilimizdedir?",
+  "secenekler": [
+   "Muğla",
+   "Mersin",
+   "Antalya",
+   "Hatay"
+  ],
+  "dogru": 1,
+  "aciklama": "Kızkalesi, Mersin'in Erdemli ilçesine bağlı aynı adlı beldenin açığındaki kalıntıdır.",
+  "konu": "Tarihî yapılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Damlataş Mağarası, Antalya'nın hangi ilçesindedir?",
+  "secenekler": [
+   "Alanya",
+   "Kaş",
+   "Manavgat",
+   "Kemer"
+  ],
+  "dogru": 0,
+  "aciklama": "Damlataş Mağarası, Alanya'da Kleopatra Plajı yakınında yer alır ve havasının astıma iyi geldiğine inanılır.",
+  "konu": "Doğal güzellikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1229'da I. Alaeddin Keykubad tarafından yaptırılan ünlü Sultanhanı Kervansarayı hangi ilimizdedir?",
+  "secenekler": [
+   "Kırşehir",
+   "Karaman",
+   "Niğde",
+   "Aksaray"
+  ],
+  "dogru": 3,
+  "aciklama": "Konya-Aksaray yolu üzerindeki Sultanhanı, Anadolu'nun en büyük Selçuklu kervansaraylarındandır.",
+  "konu": "Selçuklu yapıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Selçuklu dönemine ait Yivli Minare hangi şehrin simgelerinden biridir?",
+  "secenekler": [
+   "Sivas",
+   "Konya",
+   "Erzurum",
+   "Antalya"
+  ],
+  "dogru": 3,
+  "aciklama": "Yivli Minare, Kaleiçi'nin girişinde yükselen ve Antalya'nın simgesi sayılan Selçuklu yapısıdır.",
+  "konu": "Selçuklu yapıları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hacı Bayram Camii ile hemen bitişiğindeki antik Augustus Tapınağı hangi şehirdedir?",
+  "secenekler": [
+   "Konya",
+   "Kayseri",
+   "Ankara",
+   "Bursa"
+  ],
+  "dogru": 2,
+  "aciklama": "Ankara'nın Ulus semtinde Hacı Bayram Camii, Roma dönemine ait Augustus Tapınağı'nın yanı başında yer alır.",
+  "konu": "Tarihî yapılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fenike ve Luvi dillerindeki çift dilli yazıtlarıyla Hitit hiyeroglifinin çözülmesine katkı sağlayan Karatepe-Aslantaş Açık Hava Müzesi hangi ilimizdedir?",
+  "secenekler": [
+   "Kahramanmaraş",
+   "Adana",
+   "Hatay",
+   "Osmaniye"
+  ],
+  "dogru": 3,
+  "aciklama": "Karatepe-Aslantaş, Osmaniye'nin Kadirli ilçesi sınırlarındadır.",
+  "konu": "Arkeoloji"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Asurlu tüccarların ticaret merkezi olan antik Kaniş kenti, yani Kültepe, hangi ilimizdedir?",
+  "secenekler": [
+   "Sivas",
+   "Kayseri",
+   "Yozgat",
+   "Çorum"
+  ],
+  "dogru": 1,
+  "aciklama": "Kültepe (Kaniş-Karum), Kayseri'nin yaklaşık 20 km kuzeydoğusundadır.",
+  "konu": "Arkeoloji"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Antik çağda 'Smyrna' adıyla bilinen şehir hangisidir?",
+  "secenekler": [
+   "İzmit",
+   "Bursa",
+   "Antalya",
+   "İzmir"
+  ],
+  "dogru": 3,
+  "aciklama": "Smyrna, İzmir'in antik çağdaki adıdır.",
+  "konu": "Şehirlerin eski adları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Antik çağda 'Prusa' adıyla anılan şehir hangisidir?",
+  "secenekler": [
+   "Kütahya",
+   "Edirne",
+   "Bursa",
+   "Balıkesir"
+  ],
+  "dogru": 2,
+  "aciklama": "Bursa'nın adı, kenti kurduğu kabul edilen Bitinya kralı Prusias'tan gelen Prusa adından türemiştir.",
+  "konu": "Şehirlerin eski adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik çağda 'İkonion' adıyla bilinen ve Selçuklulara başkentlik yapan şehir hangisidir?",
+  "secenekler": [
+   "Sivas",
+   "Aksaray",
+   "Konya",
+   "Kayseri"
+  ],
+  "dogru": 2,
+  "aciklama": "İkonion (Latince Iconium), Konya'nın antik adıdır.",
+  "konu": "Şehirlerin eski adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik çağda 'Amida' adıyla bilinen, siyah bazalt surlarıyla ünlü şehir hangisidir?",
+  "secenekler": [
+   "Diyarbakır",
+   "Batman",
+   "Şanlıurfa",
+   "Mardin"
+  ],
+  "dogru": 0,
+  "aciklama": "Amida, Diyarbakır'ın Roma ve Bizans dönemindeki adıdır.",
+  "konu": "Şehirlerin eski adları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kurtuluş Savaşı'ndaki direnişleri nedeniyle Antep'e 'Gazi', Maraş'a 'Kahraman' unvanı verilmiştir. Urfa'ya verilen unvan hangisidir?",
+  "secenekler": [
+   "Ulu",
+   "Mert",
+   "Şanlı",
+   "Yiğit"
+  ],
+  "dogru": 2,
+  "aciklama": "Urfa'nın Fransız işgaline karşı direnişi nedeniyle 1984'te kente 'Şanlı' unvanı verilmiştir.",
+  "konu": "Şehir unvanları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Damat İbrahim Paşa'nın doğduğu ve onun eliyle şehre dönüştürülen Muşkara köyü bugün hangi ilimizdir?",
+  "secenekler": [
+   "Nevşehir",
+   "Aksaray",
+   "Niğde",
+   "Kırşehir"
+  ],
+  "dogru": 0,
+  "aciklama": "Lale Devri sadrazamı Damat İbrahim Paşa, doğduğu Muşkara'yı imar ettirmiş ve kent 'Nevşehir' (yeni şehir) adını almıştır.",
+  "konu": "Şehirlerin eski adları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski adı 'Meğri' olan Muğla ilçesi hangisidir?",
+  "secenekler": [
+   "Milas",
+   "Fethiye",
+   "Marmaris",
+   "Bodrum"
+  ],
+  "dogru": 1,
+  "aciklama": "Meğri, 1934'te şehit pilot Fethi Bey'in anısına Fethiye adını almıştır.",
+  "konu": "Şehirlerin eski adları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Anadolu'da yapımına ilk başlanan demiryolu hattı, 1856'da hangi iki şehir arasında inşa edilmeye başlanmıştır?",
+  "secenekler": [
+   "İzmir-Aydın",
+   "Samsun-Sivas",
+   "Ankara-Eskişehir",
+   "İstanbul-Edirne"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir İngiliz şirketine verilen imtiyazla 1856'da yapımına başlanan İzmir-Aydın hattı, Anadolu'nun ilk demiryoludur.",
+  "konu": "Ulaşım tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kurtuluş Savaşı yıllarında, TBMM açılmadan kısa süre önce 6 Nisan 1920'de kurulan haber ajansı hangisidir?",
+  "secenekler": [
+   "İrade-i Milliye Ajansı",
+   "Anadolu Ajansı",
+   "Türk Haber Ajansı",
+   "Hakimiyet Ajansı"
+  ],
+  "dogru": 1,
+  "aciklama": "Anadolu Ajansı, Millî Mücadele'yi dünyaya duyurmak amacıyla 6 Nisan 1920'de kurulmuştur.",
+  "konu": "Cumhuriyet tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Eminönü'nde, Yeni Cami külliyesinin parçası olan ünlü baharat çarşısı halk arasında hangi adla bilinir?",
+  "secenekler": [
+   "Sahaflar Çarşısı",
+   "Kapalıçarşı",
+   "Mısır Çarşısı",
+   "Arasta Çarşısı"
+  ],
+  "dogru": 2,
+  "aciklama": "Yapımı Mısır'dan gelen gelirlerle karşılandığı için baharat çarşısı 'Mısır Çarşısı' adıyla anılır.",
+  "konu": "İstanbul"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sultan Abdülaziz döneminde Boğaz'ın Anadolu yakasında yaptırılan saray hangisidir?",
+  "secenekler": [
+   "Dolmabahçe Sarayı",
+   "Topkapı Sarayı",
+   "Beylerbeyi Sarayı",
+   "Çırağan Sarayı"
+  ],
+  "dogru": 2,
+  "aciklama": "1861-1865 yılları arasında yapılan Beylerbeyi Sarayı, Üsküdar'da Boğaz kıyısındadır; diğerleri Avrupa yakasındadır.",
+  "konu": "İstanbul"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bizans döneminden beri 'yedi tepeli şehir' olarak anılan şehrimiz hangisidir?",
+  "secenekler": [
+   "Bursa",
+   "Ankara",
+   "Trabzon",
+   "İstanbul"
+  ],
+  "dogru": 3,
+  "aciklama": "İstanbul'un tarihî yarımadası, Roma'ya benzetilerek yedi tepe üzerine kurulduğu kabul edilir.",
+  "konu": "İstanbul"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Antik çağda 'İda' adıyla bilinen ve mitolojide Paris'in güzellik yargısının geçtiği dağ hangisidir?",
+  "secenekler": [
+   "Tahtalı Dağı",
+   "Erciyes Dağı",
+   "Kaz Dağları",
+   "Uludağ"
+  ],
+  "dogru": 2,
+  "aciklama": "Balıkesir ile Çanakkale arasındaki Kaz Dağları'nın antik adı İda'dır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bursa'daki Uludağ'ın eskiden kullanılan Türkçe adı nedir?",
+  "secenekler": [
+   "Kaz Dağı",
+   "Murat Dağı",
+   "Ilgaz Dağı",
+   "Keşiş Dağı"
+  ],
+  "dogru": 3,
+  "aciklama": "Uludağ, eskiden burada yaşayan keşişler nedeniyle 'Keşiş Dağı' olarak anılıyordu.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ilgaz Dağları hangi iki il arasında uzanır?",
+  "secenekler": [
+   "Kastamonu ile Çankırı",
+   "Çorum ile Amasya",
+   "Sinop ile Samsun",
+   "Bolu ile Düzce"
+  ],
+  "dogru": 0,
+  "aciklama": "Ilgaz Dağları, Kastamonu ile Çankırı illerinin sınırında yükselir.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Antik Asklepion'u ve akropolüyle ünlü Bergama hangi ilin ilçesidir?",
+  "secenekler": [
+   "Balıkesir",
+   "İzmir",
+   "Manisa",
+   "Aydın"
+  ],
+  "dogru": 1,
+  "aciklama": "Bergama, İzmir'in kuzeyindeki bir ilçedir ve antik Pergamon kentinin kalıntılarına ev sahipliği yapar.",
+  "konu": "Arkeoloji"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İyi korunmuş Zeus Tapınağı'yla bilinen antik Aizanoi kenti hangi ilimizdedir?",
+  "secenekler": [
+   "Kütahya",
+   "Uşak",
+   "Eskişehir",
+   "Afyonkarahisar"
+  ],
+  "dogru": 0,
+  "aciklama": "Aizanoi, Kütahya'nın Çavdarhisar ilçesindedir.",
+  "konu": "Arkeoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İzmir'de simit hangi adla anılır?",
+  "secenekler": [
+   "Kandil",
+   "Halka",
+   "Çörek",
+   "Gevrek"
+  ],
+  "dogru": 3,
+  "aciklama": "İzmir'de simide geleneksel olarak 'gevrek' denir.",
+  "konu": "Yöresel kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atatürk'ün 1925'te kurdurduğu Atatürk Orman Çiftliği hangi şehirdedir?",
+  "secenekler": [
+   "Ankara",
+   "İzmir",
+   "İstanbul",
+   "Bursa"
+  ],
+  "dogru": 0,
+  "aciklama": "Atatürk Orman Çiftliği, örnek bir tarım işletmesi olarak Ankara'da kurulmuştur.",
+  "konu": "Cumhuriyet tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "23 Nisan 1920'de açılan ilk TBMM binası bugün hangi müze olarak hizmet vermektedir?",
+  "secenekler": [
+   "Etnografya Müzesi",
+   "Cumhuriyet Müzesi",
+   "Kurtuluş Savaşı Müzesi",
+   "Anadolu Medeniyetleri Müzesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Ulus'taki ilk Meclis binası Kurtuluş Savaşı Müzesi'dir; ikinci Meclis binası ise Cumhuriyet Müzesi'dir.",
+  "konu": "Cumhuriyet tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kurtuluş Savaşı'nda cephanenin kağnılarla Ankara'ya taşındığı İstiklal Yolu hangi limandan başlar?",
+  "secenekler": [
+   "Samsun",
+   "Sinop",
+   "İnebolu",
+   "Zonguldak"
+  ],
+  "dogru": 2,
+  "aciklama": "İstiklal Yolu, Kastamonu'nun İnebolu limanından başlayıp Ankara'ya uzanır.",
+  "konu": "Kurtuluş Savaşı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türbesi Eskişehir'in kendi adını taşıyan ilçesinde bulunan destan kahramanı kimdir?",
+  "secenekler": [
+   "Ahi Evran",
+   "Somuncu Baba",
+   "Danişmend Gazi",
+   "Seyyid Battal Gazi"
+  ],
+  "dogru": 3,
+  "aciklama": "Seyitgazi ilçesindeki külliyede Battalnâme'nin kahramanı Seyyid Battal Gazi'nin türbesi bulunur.",
+  "konu": "Halk kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1877-1878 Osmanlı-Rus Savaşı'nda Erzurum'daki Aziziye Tabyası savunmasına katılarak destanlaşan kadın kahraman kimdir?",
+  "secenekler": [
+   "Nene Hatun",
+   "Gördesli Makbule",
+   "Kara Fatma",
+   "Halime Çavuş"
+  ],
+  "dogru": 0,
+  "aciklama": "Nene Hatun, 93 Harbi'nde Aziziye Tabyası'nı Ruslara karşı savunanlar arasında yer almıştır.",
+  "konu": "Tarih"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Antep savunmasında Fransızlara karşı direnişin simgesi olan ve adı bir ilçeye verilen kahraman kimdir?",
+  "secenekler": [
+   "Sütçü İmam",
+   "Şahin Bey",
+   "Hasan Tahsin",
+   "Yörük Ali Efe"
+  ],
+  "dogru": 1,
+  "aciklama": "1920'de şehit düşen Şahin Bey'in adı Gaziantep'in Şahinbey ilçesine verilmiştir.",
+  "konu": "Kurtuluş Savaşı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mersin'deki ünlü Cennet ve Cehennem obrukları hangi ilçededir?",
+  "secenekler": [
+   "Anamur",
+   "Tarsus",
+   "Mut",
+   "Silifke"
+  ],
+  "dogru": 3,
+  "aciklama": "Cennet ve Cehennem obrukları, Silifke'nin Narlıkuyu yakınlarındadır.",
+  "konu": "Doğal güzellikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çanakkale'ye bağlı Gökçeada'nın eski adı nedir?",
+  "secenekler": [
+   "Limni",
+   "İmroz",
+   "Midilli",
+   "Tenedos"
+  ],
+  "dogru": 1,
+  "aciklama": "Gökçeada'nın eski adı İmroz'dur; adı 1970'te Gökçeada olarak değiştirilmiştir. Tenedos ise Bozcaada'nın eski adıdır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İstanbul'un Anadolu yakasında, Bağdat Demiryolu'nun başlangıç noktası olarak yapılan tarihî gar hangisidir?",
+  "secenekler": [
+   "Haydarpaşa Garı",
+   "Sirkeci Garı",
+   "Halkalı Garı",
+   "Bakırköy Garı"
+  ],
+  "dogru": 0,
+  "aciklama": "Kadıköy'deki Haydarpaşa Garı, 20. yüzyılın başında Anadolu-Bağdat demiryolunun başlangıç istasyonu olarak açılmıştır.",
+  "konu": "İstanbul"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ünlü Doğu Ekspresi'nin (Orient Express) İstanbul'daki son durağı olan gar hangisidir?",
+  "secenekler": [
+   "Sirkeci Garı",
+   "Halkalı Garı",
+   "Haydarpaşa Garı",
+   "Ankara Garı"
+  ],
+  "dogru": 0,
+  "aciklama": "Paris'ten gelen Orient Express'in son durağı, Eminönü'ndeki Sirkeci Garı'ydı.",
+  "konu": "İstanbul"
+ }
+]
