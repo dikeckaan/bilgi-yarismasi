@@ -17,7 +17,7 @@ async def pick_questions(user_id: int, category: Optional[str], difficulty: Opti
                          count: int, exclude: Optional[set[int]] = None) -> list[int]:
     """Kullanıcının görmediği, az servis edilmiş sorulardan seçer."""
     exclude = exclude or set()
-    cats = [category] if category and category != "karisik" else config.CATEGORY_KEYS
+    cats = [category] if category and category != "karisik" else config.SAFE_CATEGORY_KEYS
     # argo/18+ tek kovada (kolay) tutulur → zorluk filtresi uygulama
     if category and category in config.NSFW_CATEGORIES:
         diffs = config.DIFFICULTIES
@@ -255,7 +255,9 @@ async def daily_set() -> list[int]:
     # günü tohumdan sabit seç (herkes aynı 10 soru)
     rnd = random.Random(day)
     rows = await db.query(
-        "SELECT id FROM questions WHERE status='active' ORDER BY id"
+        f"SELECT id FROM questions WHERE status='active' AND category IN "
+        f"({','.join('?' * len(config.SAFE_CATEGORY_KEYS))}) ORDER BY id",
+        tuple(config.SAFE_CATEGORY_KEYS),
     )
     ids = [r["id"] for r in rows]
     if len(ids) < config.QUIZ_LEN:
