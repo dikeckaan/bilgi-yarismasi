@@ -1,0 +1,1432 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "Malezya'nın başkenti Kuala Lumpur'un adı Malaycada ne anlama gelir?",
+  "secenekler": [
+   "Çamurlu nehir ağzı",
+   "Yeşil vadi",
+   "Kraliyet limanı",
+   "Aslan şehri"
+  ],
+  "dogru": 0,
+  "aciklama": "Kuala 'nehir ağzı/kavşağı', lumpur 'çamurlu' demektir; şehir iki nehrin birleştiği yerde kuruldu.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Budapeşte 1873'te hangi şehirlerin birleşmesiyle oluşmuştur?",
+  "secenekler": [
+   "Buda, Peşte ve Esztergom",
+   "Buda, Peşte ve Debrecen",
+   "Buda, Óbuda ve Peşte",
+   "Buda, Peşte ve Szentendre"
+  ],
+  "dogru": 2,
+  "aciklama": "Tuna'nın batısındaki Buda ve Óbuda ile doğusundaki Peşte 1873'te tek şehir oldu.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Almanya'nın Bavyera eyaletinin başkenti neresidir?",
+  "secenekler": [
+   "Stuttgart",
+   "Münih",
+   "Augsburg",
+   "Nürnberg"
+  ],
+  "dogru": 1,
+  "aciklama": "Münih Bavyera'nın başkentidir; Stuttgart ise Baden-Württemberg'in başkentidir.",
+  "konu": "Bölge ve eyalet başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye Büyük Millet Meclisi 23 Nisan 1920'de hangi şehirde açıldı?",
+  "secenekler": [
+   "Sivas",
+   "İstanbul",
+   "Erzurum",
+   "Ankara"
+  ],
+  "dogru": 3,
+  "aciklama": "TBMM 23 Nisan 1920'de Ankara'da açıldı ve Kurtuluş Savaşı buradan yönetildi.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Brasília'dan önce, 1960'a kadar Brezilya'nın başkenti olan şehir hangisidir?",
+  "secenekler": [
+   "Salvador",
+   "Belo Horizonte",
+   "Rio de Janeiro",
+   "São Paulo"
+  ],
+  "dogru": 2,
+  "aciklama": "Rio de Janeiro, 1763'ten 1960'ta Brasília'nın açılmasına kadar başkentti.",
+  "konu": "Eski başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bağımsız ülkelerin başkentleri arasında en kuzeyde olanı hangisidir?",
+  "secenekler": [
+   "Reykjavik",
+   "Tallinn",
+   "Helsinki",
+   "Oslo"
+  ],
+  "dogru": 0,
+  "aciklama": "Yaklaşık 64° kuzey enlemindeki Reykjavik, egemen devletlerin en kuzeydeki başkentidir.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Anadolu Selçuklu Devleti'nin ilk başkenti hangi şehirdi?",
+  "secenekler": [
+   "Bursa",
+   "Kayseri",
+   "Konya",
+   "İznik"
+  ],
+  "dogru": 3,
+  "aciklama": "Süleyman Şah 1075 civarında İznik'i başkent yaptı; şehir Haçlılarca alınınca başkent Konya'ya taşındı.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Angola'nın başkenti neresidir?",
+  "secenekler": [
+   "Lobito",
+   "Luanda",
+   "Maputo",
+   "Huambo"
+  ],
+  "dogru": 1,
+  "aciklama": "Luanda, Atlas Okyanusu kıyısındaki Angola'nın başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güney Kore'nin başkenti Seul'ün (Seoul) adı Korecede ne anlama gelir?",
+  "secenekler": [
+   "Başkent",
+   "Sakin sabah",
+   "Aslan şehri",
+   "Kuzey kalesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Seoul sözcüğü Korecede doğrudan 'başkent' anlamına gelir.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Seyşeller'in başkenti neresidir?",
+  "secenekler": [
+   "Moroni",
+   "Male",
+   "Victoria",
+   "Port Louis"
+  ],
+  "dogru": 2,
+  "aciklama": "Victoria, Mahé Adası'ndaki Seyşeller'in başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hindistan'ın başkenti Yeni Delhi'nin planlanmasına önderlik eden İngiliz mimar kimdir?",
+  "secenekler": [
+   "Norman Foster",
+   "Edwin Lutyens",
+   "Le Corbusier",
+   "Christopher Wren"
+  ],
+  "dogru": 1,
+  "aciklama": "Yeni Delhi, Edwin Lutyens ve Herbert Baker önderliğinde planlanarak 1931'de açıldı.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Romulus ile Remus efsanesiyle kuruluşu anlatılan başkent hangisidir?",
+  "secenekler": [
+   "Atina",
+   "Napoli",
+   "Kartaca",
+   "Roma"
+  ],
+  "dogru": 3,
+  "aciklama": "Efsaneye göre Roma'yı, bir dişi kurdun emzirdiği ikizlerden Romulus kurdu.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Singapur adı ne anlama gelir?",
+  "secenekler": [
+   "Ejder limanı",
+   "Kaplan adası",
+   "Aslan şehri",
+   "Fil şehri"
+  ],
+  "dogru": 2,
+  "aciklama": "Singapura adı Sanskritçe singa (aslan) ve pura (şehir) sözcüklerinden gelir.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hitit İmparatorluğu'nun başkenti olan antik şehir hangisidir?",
+  "secenekler": [
+   "Hattuşa",
+   "Sardes",
+   "Gordion",
+   "Tuşpa"
+  ],
+  "dogru": 0,
+  "aciklama": "Hattuşa, bugünkü Çorum Boğazkale'de bulunan Hitit başkentidir.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kazakistan'ın 1997'ye kadar başkenti olan şehir hangisidir?",
+  "secenekler": [
+   "Şımkent",
+   "Karaganda",
+   "Aktav",
+   "Almatı"
+  ],
+  "dogru": 3,
+  "aciklama": "Almatı, 1997'de başkent Akmola'ya (bugünkü Astana) taşınana kadar Kazakistan'ın başkentiydi.",
+  "konu": "Eski başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1978'de Krakov ile birlikte UNESCO Dünya Mirası Listesi'ne ilk alınan şehirlerden olan Güney Amerika başkenti hangisidir?",
+  "secenekler": [
+   "Caracas",
+   "Quito",
+   "Lima",
+   "Bogota"
+  ],
+  "dogru": 1,
+  "aciklama": "Ekvador'un başkenti Quito'nun tarihi merkezi, listeye ilk girenler arasındadır.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Torino'dan sonra, Roma'dan önce (1865-1871) İtalya'nın başkenti olan şehir hangisidir?",
+  "secenekler": [
+   "Floransa",
+   "Venedik",
+   "Napoli",
+   "Milano"
+  ],
+  "dogru": 0,
+  "aciklama": "Floransa, Roma'nın 1870'te alınmasının ardından başkent taşınana kadar İtalya'nın başkentiydi.",
+  "konu": "Eski başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Moritanya'nın başkenti neresidir?",
+  "secenekler": [
+   "Bamako",
+   "Dakar",
+   "Nuakşot",
+   "Nouadhibou"
+  ],
+  "dogru": 2,
+  "aciklama": "Nuakşot (Nouakchott), Atlas Okyanusu kıyısındaki Moritanya'nın başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mısır'ın başkenti Kahire yakınlarındaki ünlü piramitler hangi bölgededir?",
+  "secenekler": [
+   "Asvan",
+   "Gize",
+   "İskenderiye",
+   "Luksor"
+  ],
+  "dogru": 1,
+  "aciklama": "Keops, Kefren ve Mikerinos piramitleri Kahire'nin batısındaki Gize platosundadır.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çad'ın başkenti neresidir?",
+  "secenekler": [
+   "Niamey",
+   "Moundou",
+   "Bangui",
+   "N'Djamena"
+  ],
+  "dogru": 3,
+  "aciklama": "N'Djamena, Çad'ın başkenti ve en büyük şehridir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Papua Yeni Gine'nin başkenti neresidir?",
+  "secenekler": [
+   "Honiara",
+   "Jayapura",
+   "Port Moresby",
+   "Lae"
+  ],
+  "dogru": 2,
+  "aciklama": "Port Moresby, Yeni Gine Adası'nın güney kıyısındaki Papua Yeni Gine'nin başkentidir.",
+  "konu": "Okyanusya başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Moğolistan'ın başkenti Ulan Batur'un adı ne anlama gelir?",
+  "secenekler": [
+   "Kızıl Kahraman",
+   "Altın Kartal",
+   "Büyük Bozkır",
+   "Mavi Gök"
+  ],
+  "dogru": 0,
+  "aciklama": "Ulaanbaatar Moğolcada 'Kızıl Kahraman' demektir; ad 1924'te verildi.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Arnavutluk'un başkenti neresidir?",
+  "secenekler": [
+   "Draç",
+   "Podgorica",
+   "Üsküp",
+   "Tiran"
+  ],
+  "dogru": 3,
+  "aciklama": "Tiran, 1920'den beri Arnavutluk'un başkentidir.",
+  "konu": "Avrupa başkentleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1549-1763 arasında sömürge Brezilyası'nın ilk başkenti olan şehir hangisidir?",
+  "secenekler": [
+   "São Paulo",
+   "Salvador",
+   "Recife",
+   "Rio de Janeiro"
+  ],
+  "dogru": 1,
+  "aciklama": "Salvador (Bahia), 1763'te başkentin Rio de Janeiro'ya taşınmasına kadar Brezilya'nın ilk başkentiydi.",
+  "konu": "Eski başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Paris'in içinden geçen nehir hangisidir?",
+  "secenekler": [
+   "Seine (Sen)",
+   "Loire",
+   "Rhône",
+   "Ren"
+  ],
+  "dogru": 0,
+  "aciklama": "Seine Nehri Paris'i ikiye böler ve Manş Denizi'ne dökülür.",
+  "konu": "Başkentler ve nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Harare hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Mozambik",
+   "Malavi",
+   "Zimbabve",
+   "Zambiya"
+  ],
+  "dogru": 2,
+  "aciklama": "Harare Zimbabve'nin başkentidir; 1982'ye kadar adı Salisbury idi.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Doğu Timor'un başkenti neresidir?",
+  "secenekler": [
+   "Baucau",
+   "Dili",
+   "Port Moresby",
+   "Kupang"
+  ],
+  "dogru": 1,
+  "aciklama": "Dili, 2002'de bağımsızlığını kazanan Doğu Timor'un başkentidir.",
+  "konu": "Asya başkentleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Wellington'dan önce, 1865'e kadar Yeni Zelanda'nın başkenti olan şehir hangisidir?",
+  "secenekler": [
+   "Christchurch",
+   "Dunedin",
+   "Hamilton",
+   "Auckland"
+  ],
+  "dogru": 3,
+  "aciklama": "Auckland 1841-1865 arasında başkentti; ardından daha merkezi konumdaki Wellington seçildi.",
+  "konu": "Eski başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnka İmparatorluğu'nun başkenti hangi şehirdi?",
+  "secenekler": [
+   "Machu Picchu",
+   "Bogota",
+   "Cusco",
+   "Lima"
+  ],
+  "dogru": 2,
+  "aciklama": "Cusco (Cuzco), And Dağları'nda yer alan İnka İmparatorluğu'nun başkentiydi.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tuvalu'nun başkenti neresidir?",
+  "secenekler": [
+   "Funafuti",
+   "Güney Tarawa",
+   "Apia",
+   "Majuro"
+  ],
+  "dogru": 0,
+  "aciklama": "Funafuti, Pasifik'teki küçük ada ülkesi Tuvalu'nun başkentidir.",
+  "konu": "Okyanusya başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ankara'nın antik çağdaki adı nedir?",
+  "secenekler": [
+   "Ikonion",
+   "Kaisareia",
+   "Gordion",
+   "Ankyra"
+  ],
+  "dogru": 3,
+  "aciklama": "Ankara antik çağda Ankyra adıyla anılırdı; Ikonion Konya'nın, Kaisareia Kayseri'nin eski adıdır.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Myanmar'ın 2005-2006'da Naypyidaw'a taşınmadan önceki başkenti hangisidir?",
+  "secenekler": [
+   "Mandalay",
+   "Yangon",
+   "Mawlamyine",
+   "Bagan"
+  ],
+  "dogru": 1,
+  "aciklama": "Yangon (Rangoon), Naypyidaw'a geçilene kadar Myanmar'ın başkentiydi.",
+  "konu": "Eski başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Danimarka'nın başkenti Kopenhag'ın adı ne anlama gelir?",
+  "secenekler": [
+   "Tüccarlar limanı",
+   "Kral sarayı",
+   "Buzlu körfez",
+   "Kuzey kapısı"
+  ],
+  "dogru": 0,
+  "aciklama": "København, Danca 'tüccarların limanı' anlamına gelir.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Paris'in Roma dönemindeki adı nedir?",
+  "secenekler": [
+   "Massilia",
+   "Lugdunum",
+   "Lutetia",
+   "Burdigala"
+  ],
+  "dogru": 2,
+  "aciklama": "Paris Roma döneminde Lutetia olarak anılıyordu; Lugdunum Lyon, Massilia Marsilya, Burdigala Bordeaux'dur.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Londra'da İngiliz Parlamentosu'nun bulunduğu sarayın adı nedir?",
+  "secenekler": [
+   "Kensington Sarayı",
+   "Westminster Sarayı",
+   "Buckingham Sarayı",
+   "Windsor Kalesi"
+  ],
+  "dogru": 1,
+  "aciklama": "Parlamento, Big Ben saat kulesinin de bulunduğu Westminster Sarayı'nda toplanır.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Karadağ'ın 'eski kraliyet başkenti' unvanını taşıyan tarihi şehri hangisidir?",
+  "secenekler": [
+   "Kotor",
+   "Budva",
+   "Bar",
+   "Cetinje"
+  ],
+  "dogru": 3,
+  "aciklama": "Cetinje, Karadağ Prensliği ve Krallığı'nın tarihi başkentidir ve bugün de bazı devlet kurumlarına ev sahipliği yapar.",
+  "konu": "Eski başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Berlin Duvarı hangi yıl yıkıldı?",
+  "secenekler": [
+   "1961",
+   "1985",
+   "1989",
+   "1991"
+  ],
+  "dogru": 2,
+  "aciklama": "Berlin Duvarı 9 Kasım 1989'da açıldı; 1961 ise duvarın inşa edildiği yıldır.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Washington D.C. hangi nehrin kıyısındadır?",
+  "secenekler": [
+   "Potomac",
+   "Delaware",
+   "Hudson",
+   "Mississippi"
+  ],
+  "dogru": 0,
+  "aciklama": "ABD başkenti, Potomac Nehri'nin kuzey kıyısında yer alır.",
+  "konu": "Başkentler ve nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Abbasi Halifesi Mansur tarafından 762'de kurulan ve halifeliğin başkenti olan şehir hangisidir?",
+  "secenekler": [
+   "Kufe",
+   "Şam",
+   "Basra",
+   "Bağdat"
+  ],
+  "dogru": 3,
+  "aciklama": "Mansur, Dicle kıyısında 'Medînetü's-Selâm' adıyla Bağdat'ı kurdu.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Palau'nun başkenti neresidir?",
+  "secenekler": [
+   "Koror",
+   "Ngerulmud",
+   "Palikir",
+   "Majuro"
+  ],
+  "dogru": 1,
+  "aciklama": "Palau'nun başkenti 2006'da Koror'dan Babeldaob Adası'ndaki Ngerulmud'a taşındı.",
+  "konu": "Okyanusya başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Uganda'nın başkenti neresidir?",
+  "secenekler": [
+   "Kampala",
+   "Entebbe",
+   "Kigali",
+   "Nairobi"
+  ],
+  "dogru": 0,
+  "aciklama": "Kampala Uganda'nın başkentidir; Entebbe ise sömürge döneminin yönetim merkeziydi.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya'nın başkenti Canberra'nın planını uluslararası yarışmayı kazanarak hazırlayan Amerikalı mimar kimdir?",
+  "secenekler": [
+   "Le Corbusier",
+   "Frank Lloyd Wright",
+   "Walter Burley Griffin",
+   "Oscar Niemeyer"
+  ],
+  "dogru": 2,
+  "aciklama": "Walter Burley Griffin, eşi Marion Mahony Griffin ile birlikte 1912'deki Canberra tasarım yarışmasını kazandı.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tacikistan'ın başkenti Duşanbe'nin adı Tacikçede ne anlama gelir?",
+  "secenekler": [
+   "Pazar yeri",
+   "Pazartesi",
+   "Dağ eteği",
+   "Cuma"
+  ],
+  "dogru": 1,
+  "aciklama": "Şehir, pazartesi günleri kurulan ünlü bir pazar nedeniyle Duşanbe (pazartesi) adını almıştır.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanada'nın Britanya Kolumbiyası eyaletinin başkenti neresidir?",
+  "secenekler": [
+   "Surrey",
+   "Kelowna",
+   "Vancouver",
+   "Victoria"
+  ],
+  "dogru": 3,
+  "aciklama": "Eyalet başkenti, Vancouver Adası'nın güney ucundaki Victoria'dır.",
+  "konu": "Bölge ve eyalet başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İzlanda'nın başkenti Reykjavik'in adı ne anlama gelir?",
+  "secenekler": [
+   "Kuzey ışığı",
+   "Ateş dağı",
+   "Dumanlı koy",
+   "Buzlu liman"
+  ],
+  "dogru": 2,
+  "aciklama": "Reykjavik, ilk yerleşimcilerin gördüğü kaplıca buharları nedeniyle 'dumanlı koy' adını almıştır.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Anadolu Selçuklu Devleti'ne en uzun süre başkentlik yapan şehir hangisidir?",
+  "secenekler": [
+   "Konya",
+   "Kayseri",
+   "Sivas",
+   "Erzurum"
+  ],
+  "dogru": 0,
+  "aciklama": "Konya, Anadolu Selçuklularının 12. yüzyıldan itibaren başkentiydi.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Adı Çincede 'güney başkent' anlamına gelen ve pek çok dönemde Çin'e başkentlik yapmış şehir hangisidir?",
+  "secenekler": [
+   "Şanghay",
+   "Guangzhou (Kanton)",
+   "Xi'an",
+   "Nanjing (Nankin)"
+  ],
+  "dogru": 3,
+  "aciklama": "Nanjing 'güney başkent' anlamına gelir; Ming hanedanının ilk başkenti ve Çin Cumhuriyeti'nin başkentiydi.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Azerbaycan'ın başkenti Bakü hangi denizin kıyısındadır?",
+  "secenekler": [
+   "Aral Gölü",
+   "Hazar Denizi",
+   "Kızıldeniz",
+   "Karadeniz"
+  ],
+  "dogru": 1,
+  "aciklama": "Bakü, Abşeron Yarımadası'nda Hazar Denizi kıyısında yer alır.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Berlin'in içinden geçen nehir hangisidir?",
+  "secenekler": [
+   "Spree",
+   "Weser",
+   "Main",
+   "Ren"
+  ],
+  "dogru": 0,
+  "aciklama": "Spree Nehri Berlin'in merkezinden geçer ve şehrin batısında Havel'e katılır.",
+  "konu": "Başkentler ve nehirler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Peru'nun başkenti Lima'ya kurucusu Francisco Pizarro'nun verdiği ilk ad nedir?",
+  "secenekler": [
+   "Kutsal Şehir",
+   "Gümüş Şehir",
+   "Krallar Şehri",
+   "Güneş Şehri"
+  ],
+  "dogru": 2,
+  "aciklama": "Pizarro 1535'te Lima'yı 'Ciudad de los Reyes' (Krallar Şehri) adıyla kurdu.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Meksika'nın başkenti Mexico City, hangi uygarlığın başkenti Tenochtitlan'ın üzerine kurulmuştur?",
+  "secenekler": [
+   "Maya",
+   "Aztek",
+   "Olmek",
+   "İnka"
+  ],
+  "dogru": 1,
+  "aciklama": "İspanyollar 1521'de Aztek başkenti Tenochtitlan'ı ele geçirip yerine Mexico City'yi kurdu.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Moldova'nın başkenti neresidir?",
+  "secenekler": [
+   "Odessa",
+   "Bükreş",
+   "Tiraspol",
+   "Kişinev"
+  ],
+  "dogru": 3,
+  "aciklama": "Kişinev (Chișinău), Moldova'nın başkenti ve en büyük şehridir.",
+  "konu": "Avrupa başkentleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bangui hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Çad",
+   "Gabon",
+   "Orta Afrika Cumhuriyeti",
+   "Kongo Cumhuriyeti"
+  ],
+  "dogru": 2,
+  "aciklama": "Bangui, Ubangi Nehri kıyısındaki Orta Afrika Cumhuriyeti'nin başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Honduras'ın başkenti neresidir?",
+  "secenekler": [
+   "Tegucigalpa",
+   "San Salvador",
+   "Managua",
+   "San Pedro Sula"
+  ],
+  "dogru": 0,
+  "aciklama": "Tegucigalpa Honduras'ın başkentidir; San Pedro Sula ise ülkenin sanayi merkezidir.",
+  "konu": "Amerika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1923'te Tokyo'yu büyük ölçüde yıkan felaketin adı nedir?",
+  "secenekler": [
+   "Ansei Depremi",
+   "Tohoku Depremi",
+   "Kobe Depremi",
+   "Büyük Kanto Depremi"
+  ],
+  "dogru": 3,
+  "aciklama": "1 Eylül 1923'teki Büyük Kanto Depremi ve yangınlar Tokyo ile Yokohama'yı yıktı.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "São Tomé ve Príncipe'nin başkenti neresidir?",
+  "secenekler": [
+   "Santo António",
+   "São Tomé",
+   "Libreville",
+   "Malabo"
+  ],
+  "dogru": 1,
+  "aciklama": "São Tomé, Gine Körfezi'ndeki bu ada ülkesinin başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Moskova'nın kalbindeki tarihi kale ve yönetim kompleksinin adı nedir?",
+  "secenekler": [
+   "Kremlin",
+   "Peterhof",
+   "Ermitaj",
+   "Kızıl Ordu Sarayı"
+  ],
+  "dogru": 0,
+  "aciklama": "Kremlin, Moskova'daki tarihi kale ve Rus devlet yönetiminin simgesidir; Ermitaj ise St. Petersburg'dadır.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Barbados'un başkenti neresidir?",
+  "secenekler": [
+   "Castries",
+   "Speightstown",
+   "Bridgetown",
+   "Kingstown"
+  ],
+  "dogru": 2,
+  "aciklama": "Bridgetown, Barbados'un başkenti ve ana limanıdır.",
+  "konu": "Amerika başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kanada'nın başkenti Ottawa hangi eyalettedir?",
+  "secenekler": [
+   "Quebec",
+   "Ontario",
+   "Nova Scotia",
+   "Manitoba"
+  ],
+  "dogru": 1,
+  "aciklama": "Ottawa, Quebec sınırındaki Ottawa Nehri kıyısında, Ontario eyaletindedir.",
+  "konu": "Bölge ve eyalet başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Guatemala'nın başkenti neresidir?",
+  "secenekler": [
+   "Quetzaltenango",
+   "San Salvador",
+   "Escuintla",
+   "Guatemala şehri"
+  ],
+  "dogru": 3,
+  "aciklama": "Guatemala'nın başkenti, ülkeyle aynı adı taşıyan Guatemala şehridir (Ciudad de Guatemala).",
+  "konu": "Amerika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Washington D.C. hangi iki ABD eyaletinin arasında yer alır?",
+  "secenekler": [
+   "Delaware ve New Jersey",
+   "Pennsylvania ve Ohio",
+   "Maryland ve Virginia",
+   "Kentucky ve Tennessee"
+  ],
+  "dogru": 2,
+  "aciklama": "Federal bölge Potomac Nehri boyunca Maryland ile Virginia arasında yer alır.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yeşil Burun Adaları'nın başkenti neresidir?",
+  "secenekler": [
+   "Praia",
+   "Dakar",
+   "Bissau",
+   "Mindelo"
+  ],
+  "dogru": 0,
+  "aciklama": "Praia, Santiago Adası'nda bulunan Yeşil Burun Adaları'nın başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gürcistan'ın başkenti Tiflis'in adı ne anlama gelir?",
+  "secenekler": [
+   "Yüksek kale",
+   "Kırmızı tepe",
+   "Soğuk su",
+   "Sıcak (ılık) yer"
+  ],
+  "dogru": 3,
+  "aciklama": "Tbilisi adı Gürcüce 'sıcak' sözcüğünden gelir ve şehrin kaplıcalarına işaret eder.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'nin Kaliforniya eyaletinin başkenti neresidir?",
+  "secenekler": [
+   "Los Angeles",
+   "Sacramento",
+   "San Diego",
+   "San Francisco"
+  ],
+  "dogru": 1,
+  "aciklama": "Kaliforniya'nın başkenti Sacramento'dur; en büyük şehir ise Los Angeles'tır.",
+  "konu": "Bölge ve eyalet başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD'nin New York eyaletinin başkenti neresidir?",
+  "secenekler": [
+   "Albany",
+   "New York City",
+   "Buffalo",
+   "Rochester"
+  ],
+  "dogru": 0,
+  "aciklama": "New York eyaletinin başkenti Hudson Nehri kıyısındaki Albany'dir.",
+  "konu": "Bölge ve eyalet başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "San Marino'nun başkenti neresidir?",
+  "secenekler": [
+   "Rimini",
+   "Serravalle",
+   "San Marino şehri",
+   "Borgo Maggiore"
+  ],
+  "dogru": 2,
+  "aciklama": "San Marino'nun başkenti, Titano Dağı üzerindeki San Marino şehridir (Città di San Marino).",
+  "konu": "Avrupa başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Canberra hazır olana kadar (1901-1927) Avustralya federal parlamentosu hangi şehirde toplandı?",
+  "secenekler": [
+   "Brisbane",
+   "Melbourne",
+   "Adelaide",
+   "Sidney"
+  ],
+  "dogru": 1,
+  "aciklama": "Melbourne, 1927'de parlamento Canberra'ya taşınana kadar geçici federal merkezdi.",
+  "konu": "Eski başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdaki başkentlerden hangisi Baltık Denizi kıyısındadır?",
+  "secenekler": [
+   "Minsk",
+   "Varşova",
+   "Vilnius",
+   "Tallinn"
+  ],
+  "dogru": 3,
+  "aciklama": "Tallinn Finlandiya Körfezi kıyısındadır; Vilnius, Minsk ve Varşova ise denize kıyısı olmayan iç kesimlerdedir.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ankara hangi tarihte Türkiye'nin başkenti ilan edildi?",
+  "secenekler": [
+   "29 Ekim 1923",
+   "23 Nisan 1920",
+   "13 Ekim 1923",
+   "3 Mart 1924"
+  ],
+  "dogru": 2,
+  "aciklama": "Ankara, 13 Ekim 1923'te kabul edilen kanunla başkent ilan edildi; Cumhuriyet bundan iki hafta sonra ilan edildi.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kingston hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Jamaika",
+   "Barbados",
+   "Bahamalar",
+   "Trinidad ve Tobago"
+  ],
+  "dogru": 0,
+  "aciklama": "Kingston, Jamaika'nın başkenti ve en büyük şehridir.",
+  "konu": "Amerika başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rusya Federasyonu'na bağlı Tataristan Cumhuriyeti'nin başkenti neresidir?",
+  "secenekler": [
+   "Samara",
+   "Çeboksarı",
+   "Ufa",
+   "Kazan"
+  ],
+  "dogru": 3,
+  "aciklama": "Kazan, Volga kıyısındaki Tataristan'ın başkentidir; Ufa ise Başkurdistan'ın başkentidir.",
+  "konu": "Bölge ve eyalet başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kahire hangi nehrin kıyısındadır?",
+  "secenekler": [
+   "Fırat",
+   "Nil",
+   "Kongo",
+   "Nijer"
+  ],
+  "dogru": 1,
+  "aciklama": "Mısır'ın başkenti Kahire, Nil Deltası'nın hemen güneyinde Nil kıyısında kuruludur.",
+  "konu": "Başkentler ve nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Londra hangi nehrin kıyısındadır?",
+  "secenekler": [
+   "Thames",
+   "Seine",
+   "Ren",
+   "Tuna"
+  ],
+  "dogru": 0,
+  "aciklama": "Thames Nehri Londra'nın ortasından geçerek Kuzey Denizi'ne dökülür.",
+  "konu": "Başkentler ve nehirler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Vanuatu'nun başkenti neresidir?",
+  "secenekler": [
+   "Luganville",
+   "Nouméa",
+   "Port Vila",
+   "Honiara"
+  ],
+  "dogru": 2,
+  "aciklama": "Port Vila, Efate Adası'ndaki Vanuatu'nun başkentidir.",
+  "konu": "Okyanusya başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD'nin Teksas eyaletinin başkenti neresidir?",
+  "secenekler": [
+   "Dallas",
+   "Austin",
+   "San Antonio",
+   "Houston"
+  ],
+  "dogru": 1,
+  "aciklama": "Teksas'ın başkenti Austin'dir; en kalabalık şehir Houston'dır.",
+  "konu": "Bölge ve eyalet başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Lüksemburg'un başkentinin adı nedir?",
+  "secenekler": [
+   "Brüksel",
+   "Strazburg",
+   "Esch-sur-Alzette",
+   "Lüksemburg"
+  ],
+  "dogru": 3,
+  "aciklama": "Lüksemburg Büyük Dükalığı'nın başkenti, ülkeyle aynı adı taşıyan Lüksemburg şehridir.",
+  "konu": "Avrupa başkentleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Gambiya'nın başkenti neresidir?",
+  "secenekler": [
+   "Bissau",
+   "Dakar",
+   "Banjul",
+   "Serekunda"
+  ],
+  "dogru": 2,
+  "aciklama": "Banjul, Gambiya Nehri'nin ağzındaki bir adada kurulu Gambiya'nın başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1755'te Lizbon'u büyük ölçüde yıkan doğal afet hangisidir?",
+  "secenekler": [
+   "Deprem ve tsunami",
+   "Volkan patlaması",
+   "Kasırga",
+   "Sel"
+  ],
+  "dogru": 0,
+  "aciklama": "1 Kasım 1755 Lizbon depremi ve ardından gelen tsunami ile yangınlar şehri büyük ölçüde yıktı.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Windhoek hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Angola",
+   "Zambiya",
+   "Botsvana",
+   "Namibya"
+  ],
+  "dogru": 3,
+  "aciklama": "Windhoek, Namibya'nın başkenti ve en büyük şehridir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kongo Cumhuriyeti'nin başkenti neresidir?",
+  "secenekler": [
+   "Kinşasa",
+   "Brazzaville",
+   "Pointe-Noire",
+   "Libreville"
+  ],
+  "dogru": 1,
+  "aciklama": "Brazzaville Kongo Cumhuriyeti'nin başkentidir; Kinşasa ise komşu Kongo Demokratik Cumhuriyeti'nin başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuzey Kore'nin başkenti neresidir?",
+  "secenekler": [
+   "Pyongyang",
+   "Seul",
+   "Kaesong",
+   "Wonsan"
+  ],
+  "dogru": 0,
+  "aciklama": "Pyongyang, Kuzey Kore'nin başkenti ve en büyük şehridir.",
+  "konu": "Asya başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Togo'nun başkenti neresidir?",
+  "secenekler": [
+   "Kara",
+   "Akra",
+   "Lomé",
+   "Kotonu"
+  ],
+  "dogru": 2,
+  "aciklama": "Lomé, Gine Körfezi kıyısındaki Togo'nun başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanada'nın başkenti olarak Ottawa'yı 1857'de seçen kişi kimdir?",
+  "secenekler": [
+   "John A. Macdonald",
+   "Kraliçe Victoria",
+   "Kral III. George",
+   "Kraliçe I. Elizabeth"
+  ],
+  "dogru": 1,
+  "aciklama": "Kraliçe Victoria, Toronto, Montreal, Quebec ve Kingston arasındaki rekabeti Ottawa'yı seçerek çözdü.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lizbon hangi nehrin Atlas Okyanusu'na döküldüğü yerde kuruludur?",
+  "secenekler": [
+   "Ebro",
+   "Douro",
+   "Guadalquivir",
+   "Tejo (Tagus)"
+  ],
+  "dogru": 3,
+  "aciklama": "Lizbon, İber Yarımadası'nın en uzun nehri Tejo'nun ağzında yer alır.",
+  "konu": "Başkentler ve nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vatikan hangi başkentin içinde yer alır?",
+  "secenekler": [
+   "Napoli",
+   "Milano",
+   "Roma",
+   "Floransa"
+  ],
+  "dogru": 2,
+  "aciklama": "Dünyanın en küçük ülkesi Vatikan, tamamen İtalya'nın başkenti Roma ile çevrilidir.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Lesotho'nun başkenti neresidir?",
+  "secenekler": [
+   "Maseru",
+   "Gaborone",
+   "Bloemfontein",
+   "Mbabane"
+  ],
+  "dogru": 0,
+  "aciklama": "Maseru, tamamen Güney Afrika ile çevrili Lesotho'nun başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bolivya'da hükümetin ve meclisin bulunduğu fiilî yönetim merkezi hangi şehirdir?",
+  "secenekler": [
+   "Cochabamba",
+   "Santa Cruz",
+   "Sucre",
+   "La Paz"
+  ],
+  "dogru": 3,
+  "aciklama": "Sucre anayasal başkent olsa da hükümet ve meclis La Paz'dadır.",
+  "konu": "Birden fazla başkent"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Samoa'nın başkenti neresidir?",
+  "secenekler": [
+   "Pago Pago",
+   "Apia",
+   "Nuku'alofa",
+   "Suva"
+  ],
+  "dogru": 1,
+  "aciklama": "Apia Samoa'nın başkentidir; Pago Pago ise ABD'ye bağlı Amerikan Samoası'ndadır.",
+  "konu": "Okyanusya başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bizans İmparatorluğu'nun başkenti hangi şehirdi?",
+  "secenekler": [
+   "Konstantinopolis",
+   "İskenderiye",
+   "Roma",
+   "Atina"
+  ],
+  "dogru": 0,
+  "aciklama": "Bizans (Doğu Roma) İmparatorluğu'nun başkenti, bugünkü İstanbul olan Konstantinopolis'ti.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İngiliz Hindistanı'nın 1911'de Delhi'ye taşınmadan önceki başkenti hangi şehirdi?",
+  "secenekler": [
+   "Bombay",
+   "Agra",
+   "Kalküta",
+   "Madras"
+  ],
+  "dogru": 2,
+  "aciklama": "Kalküta (Kolkata), 1911'de başkent Delhi'ye taşınana kadar İngiliz Hindistanı'nın başkentiydi.",
+  "konu": "Eski başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ruanda'nın başkenti neresidir?",
+  "secenekler": [
+   "Gitega",
+   "Kigali",
+   "Kampala",
+   "Butare"
+  ],
+  "dogru": 1,
+  "aciklama": "Kigali, ülkenin ortasındaki tepeler üzerine kurulu Ruanda'nın başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1914'te Avusturya-Macaristan veliahdı Franz Ferdinand hangi şehirde suikaste kurban gitti?",
+  "secenekler": [
+   "Belgrad",
+   "Viyana",
+   "Zagreb",
+   "Saraybosna"
+  ],
+  "dogru": 3,
+  "aciklama": "Saraybosna suikastı Birinci Dünya Savaşı'nı başlatan kıvılcım oldu.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya'nın Batı Avustralya eyaletinin başkenti neresidir?",
+  "secenekler": [
+   "Adelaide",
+   "Darwin",
+   "Perth",
+   "Broome"
+  ],
+  "dogru": 2,
+  "aciklama": "Perth, Hint Okyanusu kıyısındaki Batı Avustralya'nın başkentidir.",
+  "konu": "Bölge ve eyalet başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdaki başkentlerden hangisi Tuna Nehri kıyısında DEĞİLDİR?",
+  "secenekler": [
+   "Prag",
+   "Budapeşte",
+   "Viyana",
+   "Belgrad"
+  ],
+  "dogru": 0,
+  "aciklama": "Prag Vltava Nehri kıyısındadır; Viyana, Budapeşte ve Belgrad ise Tuna üzerindedir.",
+  "konu": "Başkentler ve nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kinşasa hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Ruanda",
+   "Kongo Cumhuriyeti",
+   "Angola",
+   "Kongo Demokratik Cumhuriyeti"
+  ],
+  "dogru": 3,
+  "aciklama": "Kinşasa, Kongo Demokratik Cumhuriyeti'nin başkenti ve Afrika'nın en büyük şehirlerinden biridir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Khmer İmparatorluğu'nun başkenti olan ve ünlü tapınak kompleksiyle bilinen yer hangisidir?",
+  "secenekler": [
+   "Luang Prabang",
+   "Angkor",
+   "Bagan",
+   "Ayutthaya"
+  ],
+  "dogru": 1,
+  "aciklama": "Angkor, Kamboçya'daki Khmer başkentidir ve Angkor Wat tapınağıyla ünlüdür.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İrlanda'nın başkenti Dublin'in adı İrlandacada ne anlama gelir?",
+  "secenekler": [
+   "Kara gölet",
+   "Kuzey limanı",
+   "Rüzgârlı koy",
+   "Yeşil tepe"
+  ],
+  "dogru": 0,
+  "aciklama": "Dubh Linn, 'kara gölet' demektir ve şehrin kurulduğu yerdeki bir gölete işaret eder.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski adı Chang'an olan, Tang dahil birçok Çin hanedanına başkentlik yapmış ve Terracotta Ordusu'yla ünlü şehir hangisidir?",
+  "secenekler": [
+   "Luoyang",
+   "Nanjing",
+   "Xi'an",
+   "Kaifeng"
+  ],
+  "dogru": 2,
+  "aciklama": "Xi'an (Chang'an), İpek Yolu'nun doğu ucu ve Çin'in en eski başkentlerinden biridir.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tokyo adı ne anlama gelir?",
+  "secenekler": [
+   "Batı başkent",
+   "Doğu başkent",
+   "Yükselen güneş",
+   "Kuzey başkent"
+  ],
+  "dogru": 1,
+  "aciklama": "To 'doğu', kyo 'başkent' demektir; Tokyo, Kyoto'nun doğusundaki yeni başkent olarak bu adı aldı.",
+  "konu": "Başkent adlarının anlamı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Zambiya'nın başkenti neresidir?",
+  "secenekler": [
+   "Lilongwe",
+   "Ndola",
+   "Harare",
+   "Lusaka"
+  ],
+  "dogru": 3,
+  "aciklama": "Lusaka, Zambiya'nın başkenti ve en büyük şehridir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Londra'nın Roma dönemindeki adı nedir?",
+  "secenekler": [
+   "Deva",
+   "Aquae Sulis",
+   "Londinium",
+   "Eboracum"
+  ],
+  "dogru": 2,
+  "aciklama": "Romalılar Thames kıyısında Londinium'u kurdu; Eboracum York, Aquae Sulis ise Bath'tır.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Trinidad ve Tobago'nun başkenti neresidir?",
+  "secenekler": [
+   "Port of Spain",
+   "Georgetown",
+   "San Fernando",
+   "Bridgetown"
+  ],
+  "dogru": 0,
+  "aciklama": "Port of Spain, Trinidad Adası'ndaki Trinidad ve Tobago'nun başkentidir.",
+  "konu": "Amerika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vatikan-Roma çifti dışında birbirine en yakın iki başkent Kongo Nehri'nin iki yakasındadır; bunlar hangileridir?",
+  "secenekler": [
+   "Lusaka ve Harare",
+   "Kampala ve Nairobi",
+   "Lomé ve Akra",
+   "Kinşasa ve Brazzaville"
+  ],
+  "dogru": 3,
+  "aciklama": "Kinşasa (KDC) ile Brazzaville (Kongo Cumhuriyeti) Kongo Nehri'nin karşılıklı kıyılarında yer alır.",
+  "konu": "Başkentler ve nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Riga hangi ülkenin başkentidir?",
+  "secenekler": [
+   "Belarus",
+   "Letonya",
+   "Litvanya",
+   "Estonya"
+  ],
+  "dogru": 1,
+  "aciklama": "Riga, Daugava Nehri'nin Baltık Denizi'ne döküldüğü yerde kurulu Letonya'nın başkentidir.",
+  "konu": "Avrupa başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Brasília'nın Ulusal Kongre binası ve katedrali gibi simge yapılarını tasarlayan Brezilyalı mimar kimdir?",
+  "secenekler": [
+   "Oscar Niemeyer",
+   "Frank Lloyd Wright",
+   "Antoni Gaudí",
+   "Le Corbusier"
+  ],
+  "dogru": 0,
+  "aciklama": "Oscar Niemeyer Brasília'nın başlıca yapılarını tasarladı; şehir planı ise Lúcio Costa'ya aittir.",
+  "konu": "Başkent bilgileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Antik Mısır'da Yeni Krallık döneminin başkenti olan ve bugün Luksor'un bulunduğu şehir hangisidir?",
+  "secenekler": [
+   "Memfis",
+   "İskenderiye",
+   "Teb (Thebes)",
+   "Gize"
+  ],
+  "dogru": 2,
+  "aciklama": "Teb, Karnak ve Luksor tapınaklarıyla Yeni Krallık'ın başkentiydi.",
+  "konu": "Tarihi başkentler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Laos'un başkenti neresidir?",
+  "secenekler": [
+   "Phnom Penh",
+   "Vientiane",
+   "Luang Prabang",
+   "Pakse"
+  ],
+  "dogru": 1,
+  "aciklama": "Vientiane, Mekong Nehri kıyısındaki Laos'un başkentidir; Luang Prabang ise eski kraliyet başkentidir.",
+  "konu": "Asya başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Galler'in başkenti neresidir?",
+  "secenekler": [
+   "Swansea",
+   "Newport",
+   "Bangor",
+   "Cardiff"
+  ],
+  "dogru": 3,
+  "aciklama": "Cardiff, Galler'in başkenti ve en büyük şehridir.",
+  "konu": "Bölge ve eyalet başkentleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Somali'nin başkenti neresidir?",
+  "secenekler": [
+   "Cibuti",
+   "Hargeysa",
+   "Mogadişu",
+   "Kismayo"
+  ],
+  "dogru": 2,
+  "aciklama": "Mogadişu, Hint Okyanusu kıyısındaki Somali'nin başkentidir.",
+  "konu": "Afrika başkentleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dodoma'dan önce Tanzanya'nın başkenti olan liman şehri hangisidir?",
+  "secenekler": [
+   "Darüsselam",
+   "Mombasa",
+   "Arusha",
+   "Zanzibar"
+  ],
+  "dogru": 0,
+  "aciklama": "Darüsselam uzun süre başkentti ve bugün de Tanzanya'nın en büyük şehridir.",
+  "konu": "Eski başkentler"
+ }
+]

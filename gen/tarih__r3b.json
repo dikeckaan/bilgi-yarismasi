@@ -1,0 +1,2667 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'de sivil haklar mücadelesinin önderi olan ve \"Bir hayalim var\" konuşmasıyla tanınan kişi kimdir?",
+  "secenekler": [
+   "Malcolm X",
+   "Nelson Mandela",
+   "Frederick Douglass",
+   "Martin Luther King Jr."
+  ],
+  "dogru": 3,
+  "aciklama": "King bu ünlü konuşmayı 28 Ağustos 1963'te Washington Yürüyüşü'nde yaptı.",
+  "konu": "20. yüzyıl"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanuni, II. Selim ve III. Murad dönemlerinde sadrazamlık yapan ve Don-Volga Kanalı projesiyle bilinen devlet adamı kimdir?",
+  "secenekler": [
+   "Pargalı İbrahim Paşa",
+   "Köprülü Mehmed Paşa",
+   "Sokullu Mehmed Paşa",
+   "Rüstem Paşa"
+  ],
+  "dogru": 2,
+  "aciklama": "Sokullu Mehmed Paşa yaklaşık 14 yıl üç padişaha sadrazamlık yaptı.",
+  "konu": "Osmanlı yükselişi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Milli Mücadele'deki direnişi nedeniyle TBMM tarafından \"Gazi\" unvanı verilen şehir hangisidir?",
+  "secenekler": [
+   "Adana",
+   "Maraş",
+   "Urfa",
+   "Antep"
+  ],
+  "dogru": 3,
+  "aciklama": "Antep'e 1921'de \"Gazi\" unvanı verildi; Maraş \"Kahraman\", Urfa ise \"Şanlı\" unvanını sonradan aldı.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Avrupa Hun İmparatorluğu'nun kurucusu kabul edilen hükümdar kimdir?",
+  "secenekler": [
+   "Attila",
+   "Rua",
+   "Uldız",
+   "Balamir"
+  ],
+  "dogru": 3,
+  "aciklama": "Balamir önderliğindeki Hunlar 375'te İtil Nehri'ni geçerek Avrupa'ya girdi.",
+  "konu": "İlk Türk devletleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hoca Ahmed Yesevi'nin tasavvufi şiirlerinin toplandığı eser hangisidir?",
+  "secenekler": [
+   "Mesnevi",
+   "Divan-ı Hikmet",
+   "Kutadgu Bilig",
+   "Atabetü'l-Hakayık"
+  ],
+  "dogru": 1,
+  "aciklama": "Divan-ı Hikmet, Ahmed Yesevi'nin \"hikmet\" adı verilen tasavvufi şiirlerinden oluşur.",
+  "konu": "Türk-İslam devletleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kolomb'un 1492'deki seferini destekleyen İspanyol hükümdarlar kimlerdir?",
+  "secenekler": [
+   "XVI. Louis ve Marie Antoinette",
+   "VIII. Henry ve Catherine",
+   "V. Karl ve II. Felipe",
+   "Ferdinand ve İsabella"
+  ],
+  "dogru": 3,
+  "aciklama": "Aragon Kralı Ferdinand ve Kastilya Kraliçesi İsabella, Kolomb'un batıdan Asya'ya ulaşma planını finanse etti.",
+  "konu": "Keşifler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Savaştan sonra Nazi liderlerinin yargılandığı uluslararası askerî mahkeme hangi Alman şehrinde kurulmuştur?",
+  "secenekler": [
+   "Hamburg",
+   "Münih",
+   "Berlin",
+   "Nürnberg"
+  ],
+  "dogru": 3,
+  "aciklama": "Nürnberg Mahkemeleri 1945-1946'da savaş suçlarını yargılayarak uluslararası hukukta bir dönüm noktası oldu.",
+  "konu": "II. Dünya Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Napolyon'un son sürgününde gönderildiği ve öldüğü Atlantik'teki ada hangisidir?",
+  "secenekler": [
+   "Saint Helena",
+   "Elba",
+   "Korsika",
+   "Malta"
+  ],
+  "dogru": 0,
+  "aciklama": "Napolyon, Waterloo'dan sonra Saint Helena'ya sürüldü ve 1821'de orada öldü.",
+  "konu": "Napolyon"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Jül Sezar'ın Pontus Kralı Farnakes'i Zile'de yendikten sonra söylediği ünlü söz hangisidir?",
+  "secenekler": [
+   "Alea iacta est (Zar atıldı)",
+   "Et tu, Brute? (Sen de mi Brütüs?)",
+   "Veni, vidi, vici (Geldim, gördüm, yendim)",
+   "Carpe diem (Anı yaşa)"
+  ],
+  "dogru": 2,
+  "aciklama": "Sezar MÖ 47'de bugünkü Tokat Zile'de kazandığı hızlı zaferi bu sözle Roma'ya bildirdi.",
+  "konu": "Antik Roma"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Anadolu Selçuklu Devleti'nin ilk başkenti hangi şehirdir?",
+  "secenekler": [
+   "İznik",
+   "Kayseri",
+   "Sivas",
+   "Konya"
+  ],
+  "dogru": 0,
+  "aciklama": "İznik, Birinci Haçlı Seferi sırasında 1097'de kaybedilince başkent Konya'ya taşındı.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yedi harikadan biri olan ve \"mozole\" kelimesine adını veren anıt mezar hangi antik kentteydi?",
+  "secenekler": [
+   "Sardes",
+   "Halikarnas",
+   "Efes",
+   "Side"
+  ],
+  "dogru": 1,
+  "aciklama": "Kral Mausolos için yapılan anıt mezar, bugünkü Bodrum olan Halikarnas'taydı ve \"mozole\" sözcüğü buradan gelir.",
+  "konu": "Antik Anadolu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1916'da Fransa ile Almanya arasında yaklaşık 10 ay süren ve Batı Cephesi'nin en kanlı muharebelerinden olan savaş hangisidir?",
+  "secenekler": [
+   "Stalingrad Muharebesi",
+   "Verdun Muharebesi",
+   "Normandiya Çıkarması",
+   "Waterloo Savaşı"
+  ],
+  "dogru": 1,
+  "aciklama": "Şubat-Aralık 1916 arasında süren Verdun'da yüz binlerce asker hayatını kaybetti.",
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "II. Meşrutiyet hangi yıl ilan edilmiştir?",
+  "secenekler": [
+   "1912",
+   "1908",
+   "1923",
+   "1876"
+  ],
+  "dogru": 1,
+  "aciklama": "II. Abdülhamid, İttihat ve Terakki'nin baskısıyla Temmuz 1908'de Kanun-i Esasi'yi yeniden yürürlüğe koydu.",
+  "konu": "Osmanlı son dönem"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye, Yunanistan, Romanya ve Yugoslavya arasında 1934'te kurulan ittifak hangisidir?",
+  "secenekler": [
+   "Sadabat Paktı",
+   "Balkan Antantı",
+   "Küçük Antant",
+   "Varşova Paktı"
+  ],
+  "dogru": 1,
+  "aciklama": "Balkan Antantı, bölgede statükoyu korumak amacıyla 9 Şubat 1934'te Atina'da imzalandı.",
+  "konu": "Cumhuriyet dış politika"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Anadolu'daki en eski yazılı belgeler olan Kültepe tabletlerini kim yazmıştır?",
+  "secenekler": [
+   "Lidyalı tacirler",
+   "Sümer kâtipleri",
+   "Asurlu tüccarlar",
+   "Hitit rahipleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Kayseri Kültepe'de (Kaniş) bulunan tabletler, Asur ticaret kolonileri döneminde Asurlu tüccarlarca yazılmıştır.",
+  "konu": "Antik Anadolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İngiltere Hong Kong'u hangi yıl Çin'e devretmiştir?",
+  "secenekler": [
+   "1984",
+   "1949",
+   "1997",
+   "1999"
+  ],
+  "dogru": 2,
+  "aciklama": "Hong Kong, 1 Temmuz 1997'de İngiltere'den Çin'e devredildi.",
+  "konu": "20. yüzyıl"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ptolemaios hanedanının son hükümdarı olan ve ölümüyle Mısır'ın Roma eyaleti olduğu kraliçe kimdir?",
+  "secenekler": [
+   "Nefertiti",
+   "VII. Kleopatra",
+   "II. Arsinoe",
+   "Hatşepsut"
+  ],
+  "dogru": 1,
+  "aciklama": "VII. Kleopatra MÖ 30'da öldü ve Mısır Octavianus tarafından Roma'ya bağlandı.",
+  "konu": "Antik Mısır"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1141'de Katvan Savaşı'nda Karahitaylara yenilen Büyük Selçuklu sultanı kimdir?",
+  "secenekler": [
+   "Melikşah",
+   "Sultan Sencer",
+   "Tuğrul Bey",
+   "Berkyaruk"
+  ],
+  "dogru": 1,
+  "aciklama": "Sultan Sencer'in Katvan'daki yenilgisi Büyük Selçuklu'nun zayıflama sürecini hızlandırdı.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk Tarih Kurumu'nun ilk adıyla Türk Tarihi Tetkik Cemiyeti kuruluş yılı hangisidir?",
+  "secenekler": [
+   "1932",
+   "1938",
+   "1931",
+   "1923"
+  ],
+  "dogru": 2,
+  "aciklama": "Türk Tarihi Tetkik Cemiyeti 15 Nisan 1931'de Atatürk'ün direktifiyle kuruldu.",
+  "konu": "Atatürk inkılapları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İtalyan birliğinin kurulmasında \"Kızıl Gömlekliler\"e önderlik eden lider kimdir?",
+  "secenekler": [
+   "Benito Mussolini",
+   "Giuseppe Garibaldi",
+   "Camillo Cavour",
+   "Victor Emmanuel"
+  ],
+  "dogru": 1,
+  "aciklama": "Garibaldi 1860'ta Binler Seferi ile Sicilya ve Napoli'yi alarak İtalyan birliğine büyük katkı yaptı.",
+  "konu": "19. yüzyıl"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1415'te İngilizlerin Fransızları okçular sayesinde yendiği Yüz Yıl Savaşları muharebesi hangisidir?",
+  "secenekler": [
+   "Waterloo Savaşı",
+   "Orléans Kuşatması",
+   "Hastings Muharebesi",
+   "Azincourt Muharebesi"
+  ],
+  "dogru": 3,
+  "aciklama": "V. Henry komutasındaki İngilizler Azincourt'ta uzun yaylarla sayıca üstün Fransız ordusunu yendi.",
+  "konu": "Orta Çağ"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Amerika kıtasına adını veren İtalyan denizci kimdir?",
+  "secenekler": [
+   "Amerigo Vespucci",
+   "Giovanni da Verrazzano",
+   "John Cabot",
+   "Kristof Kolomb"
+  ],
+  "dogru": 0,
+  "aciklama": "Vespucci, ulaşılan toprakların Asya değil yeni bir kıta olduğunu savunduğu için kıtaya onun adı verildi.",
+  "konu": "Keşifler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Osmanlı'da sınır boylarında akınlar yapan hafif süvari birliklerine ne ad verilir?",
+  "secenekler": [
+   "Yeniçeriler",
+   "Sipahiler",
+   "Levendler",
+   "Akıncılar"
+  ],
+  "dogru": 3,
+  "aciklama": "Akıncılar, düşman topraklarına keşif ve yıpratma amaçlı akınlar düzenlerdi.",
+  "konu": "Osmanlı yönetimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birinci Dünya Savaşı'ndan sonra dünya barışını korumak amacıyla 1920'de kurulan örgüt hangisidir?",
+  "secenekler": [
+   "NATO",
+   "Milletler Cemiyeti",
+   "Avrupa Konseyi",
+   "Birleşmiş Milletler"
+  ],
+  "dogru": 1,
+  "aciklama": "Merkezi Cenevre'de olan Milletler Cemiyeti, II. Dünya Savaşı'nı önleyemedi ve yerini BM'ye bıraktı.",
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı Devleti'nin Ruslarla imzaladığı ve Prut Nehri kıyısında kuşatılan Rus Çarı I. Petro'nun kurtulduğu 1711 antlaşması hangisidir?",
+  "secenekler": [
+   "Küçük Kaynarca Antlaşması",
+   "Yaş Antlaşması",
+   "Prut Antlaşması",
+   "İstanbul Antlaşması"
+  ],
+  "dogru": 2,
+  "aciklama": "Baltacı Mehmed Paşa'nın kuşattığı Rus ordusu, Prut Antlaşması ile imha edilmekten kurtuldu.",
+  "konu": "Osmanlı duraklama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uluslararası ölçü birimlerine geçilerek metre ve kilogramın kabul edildiği kanun hangi yıl çıkarılmıştır?",
+  "secenekler": [
+   "1931",
+   "1925",
+   "1928",
+   "1938"
+  ],
+  "dogru": 0,
+  "aciklama": "1931'de kabul edilen Ölçüler Kanunu ile okka, arşın gibi eski birimlerin yerini metre ve kilogram aldı.",
+  "konu": "Atatürk inkılapları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kırım Savaşı sırasında İstanbul'daki Selimiye Kışlası'nda yaralılara bakan ve modern hemşireliğin kurucusu sayılan kadın kimdir?",
+  "secenekler": [
+   "Edith Cavell",
+   "Marie Curie",
+   "Florence Nightingale",
+   "Clara Barton"
+  ],
+  "dogru": 2,
+  "aciklama": "\"Lambalı Kadın\" lakaplı Nightingale, Üsküdar'daki Selimiye Kışlası'nda hastane düzenini kurdu.",
+  "konu": "19. yüzyıl"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Göktürklerden sonra Orta Asya'da 744'te kurulan ve başkenti Ordu-Balık olan Türk devleti hangisidir?",
+  "secenekler": [
+   "Uygur Kağanlığı",
+   "Kırgızlar",
+   "Türgişler",
+   "Karluklar"
+  ],
+  "dogru": 0,
+  "aciklama": "Kutluk Bilge Kül Kağan, 744'te Göktürk Devleti'ni yıkarak Uygur Kağanlığı'nı kurdu.",
+  "konu": "İlk Türk devletleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Batı Roma İmparatorluğu hangi yıl yıkılmıştır?",
+  "secenekler": [
+   "395",
+   "1453",
+   "476",
+   "330"
+  ],
+  "dogru": 2,
+  "aciklama": "Batı Roma 476'da son imparatorun tahttan indirilmesiyle yıkıldı; bu tarih Orta Çağ'ın başlangıcı sayılır.",
+  "konu": "Antik Roma"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "750'de Emevilerin yerine geçen ve başkentini Bağdat'a taşıyan halifelik hangisidir?",
+  "secenekler": [
+   "Eyyubiler",
+   "Fatımiler",
+   "Abbasiler",
+   "Memlükler"
+  ],
+  "dogru": 2,
+  "aciklama": "Abbasiler 762'de Bağdat'ı kurarak burayı halifeliğin merkezi yaptı.",
+  "konu": "İslam tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "26 Ağustos 1922'de Büyük Taarruz'un Mustafa Kemal tarafından yönetildiği tepe hangisidir?",
+  "secenekler": [
+   "Kocatepe",
+   "Dumlupınar",
+   "Çal Dağı",
+   "Mangaltepe"
+  ],
+  "dogru": 0,
+  "aciklama": "Afyonkarahisar'daki Kocatepe, Büyük Taarruz'un başladığı ve yönetildiği karargâh oldu.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "15. yüzyılda İngiltere'de York ve Lancaster hanedanları arasında yaşanan taht savaşlarına ne ad verilir?",
+  "secenekler": [
+   "Güller Savaşları",
+   "Yedi Yıl Savaşları",
+   "Otuz Yıl Savaşları",
+   "Yüz Yıl Savaşları"
+  ],
+  "dogru": 0,
+  "aciklama": "Adını iki hanedanın armasındaki beyaz ve kırmızı güllerden alan savaşlar Tudor hanedanının iktidara gelmesiyle sona erdi.",
+  "konu": "Orta Çağ"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kurtuba'da yaşayan ve Aristoteles şerhleriyle Avrupa'da \"Averroes\" adıyla tanınan filozof kimdir?",
+  "secenekler": [
+   "İbn Rüşd",
+   "Gazali",
+   "Farabi",
+   "İbn Sina"
+  ],
+  "dogru": 0,
+  "aciklama": "İbn Rüşd'ün Aristoteles yorumları Orta Çağ Avrupa düşüncesini derinden etkiledi.",
+  "konu": "İslam tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı Devleti'nin I. Dünya Savaşı'na girmesinde rol oynayan Alman gemileri Goeben ve Breslau'ya verilen Türkçe adlar nelerdir?",
+  "secenekler": [
+   "Hamidiye ve Mecidiye",
+   "Yavuz ve Midilli",
+   "Barbaros ve Turgut Reis",
+   "Nusret ve Muavenet"
+  ],
+  "dogru": 1,
+  "aciklama": "Osmanlı bayrağı altındaki Yavuz ve Midilli, Ekim 1914'te Rus limanlarını bombalayarak Osmanlı'yı savaşa soktu.",
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yavuz Sultan Selim'in 1514'te Safevi hükümdarı Şah İsmail'i yendiği savaş hangisidir?",
+  "secenekler": [
+   "Otlukbeli Savaşı",
+   "Çaldıran Savaşı",
+   "Mercidabık Savaşı",
+   "Ridaniye Savaşı"
+  ],
+  "dogru": 1,
+  "aciklama": "Çaldıran Zaferi ile Doğu Anadolu'nun önemli bir bölümü Osmanlı'ya katıldı.",
+  "konu": "Osmanlı yükselişi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Malazgirt'ten sonra Erzurum merkezli kurulan Türk beyliği hangisidir?",
+  "secenekler": [
+   "Danişmentliler",
+   "Saltuklular",
+   "Mengücekliler",
+   "Artuklular"
+  ],
+  "dogru": 1,
+  "aciklama": "Saltuklular, Erzurum ve çevresinde 1072'den 1202'ye kadar hüküm sürdü.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sakarya Meydan Muharebesi'nin ardından TBMM'nin Mustafa Kemal'e verdiği unvan ve rütbe hangisidir?",
+  "secenekler": [
+   "Paşa unvanı ve albay rütbesi",
+   "Gazi unvanı ve mareşal rütbesi",
+   "Atatürk soyadı ve mareşal rütbesi",
+   "Başkomutan unvanı ve general rütbesi"
+  ],
+  "dogru": 1,
+  "aciklama": "TBMM 19 Eylül 1921'de Mustafa Kemal'e \"Gazi\" unvanı ile mareşal rütbesini verdi.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fransız Devrimi'nin 1789'da kabul ettiği temel hak belgesi hangisidir?",
+  "secenekler": [
+   "Haklar Bildirgesi (Bill of Rights)",
+   "Napolyon Kanunu",
+   "İnsan ve Yurttaş Hakları Bildirgesi",
+   "Magna Carta"
+  ],
+  "dogru": 2,
+  "aciklama": "Ağustos 1789'da kabul edilen bildirge, insanların özgür ve eşit doğduğunu ilan etti.",
+  "konu": "Devrimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı Devleti'nde toprağın vergi geliri karşılığında sipahilere verildiği ve onların asker beslediği sisteme ne ad verilir?",
+  "secenekler": [
+   "Malikâne sistemi",
+   "Lonca sistemi",
+   "İltizam sistemi",
+   "Tımar sistemi"
+  ],
+  "dogru": 3,
+  "aciklama": "Tımar sistemiyle hem toprak işletildi hem de masrafsız büyük bir atlı ordu hazır tutuldu.",
+  "konu": "Osmanlı yönetimi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "IV. Murad döneminde İran ile imzalanan ve bugünkü Türkiye-İran sınırının temelini oluşturan 1639 antlaşması hangisidir?",
+  "secenekler": [
+   "Serav Antlaşması",
+   "Nasuh Paşa Antlaşması",
+   "Amasya Antlaşması",
+   "Kasr-ı Şirin Antlaşması"
+  ],
+  "dogru": 3,
+  "aciklama": "Kasr-ı Şirin Antlaşması ile çizilen sınır, küçük değişikliklerle günümüze kadar korunmuştur.",
+  "konu": "Osmanlı duraklama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Haçlıların 1204'te Kudüs yerine saldırıp yağmaladıkları şehir hangisidir?",
+  "secenekler": [
+   "Şam",
+   "Antakya",
+   "Konstantinopolis",
+   "İskenderiye"
+  ],
+  "dogru": 2,
+  "aciklama": "Dördüncü Haçlı Seferi'nde Haçlılar Konstantinopolis'i yağmalayıp burada Latin İmparatorluğu'nu kurdu.",
+  "konu": "Haçlı Seferleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1901'de Atlas Okyanusu'nun ötesine ilk telsiz sinyalini gönderen İtalyan mucit kimdir?",
+  "secenekler": [
+   "Alessandro Volta",
+   "Thomas Edison",
+   "Guglielmo Marconi",
+   "Nikola Tesla"
+  ],
+  "dogru": 2,
+  "aciklama": "Marconi, telsiz telgrafın geliştirilmesindeki katkılarıyla 1909'da Nobel Fizik Ödülü aldı.",
+  "konu": "İcatlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atina Akropolisi'nde tanrıça Athena'ya adanmış ünlü tapınak hangisidir?",
+  "secenekler": [
+   "Kolezyum",
+   "Parthenon",
+   "Pantheon",
+   "Erektheion"
+  ],
+  "dogru": 1,
+  "aciklama": "Parthenon, MÖ 5. yüzyılda Atina'nın koruyucusu Athena için yapılmıştır.",
+  "konu": "Antik Yunan"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Düşünceleri yüzyıllarca Doğu Asya'yı etkileyen Konfüçyüs hangi ülkenin düşünürüdür?",
+  "secenekler": [
+   "Çin",
+   "Kore",
+   "Japonya",
+   "Hindistan"
+  ],
+  "dogru": 0,
+  "aciklama": "Konfüçyüs MÖ 6-5. yüzyıllarda Çin'de yaşamış bir düşünür ve öğretmendir.",
+  "konu": "Antik dünya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1066'da Hastings Savaşı'nı kazanarak İngiltere'yi fetheden Normandiya dükü kimdir?",
+  "secenekler": [
+   "Fatih William",
+   "Kral Arthur",
+   "Aslan Yürekli Richard",
+   "I. Edward"
+  ],
+  "dogru": 0,
+  "aciklama": "Normandiya Dükü William, 1066'da Hastings'te kazanarak İngiltere kralı oldu ve \"Fatih\" lakabını aldı.",
+  "konu": "Orta Çağ"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kurtuluş Savaşı'nda Doğu Cephesi'nde başarı kazanarak Gümrü Antlaşması'nın imzalanmasını sağlayan komutan kimdir?",
+  "secenekler": [
+   "Kazım Karabekir",
+   "Fevzi Çakmak",
+   "Ali Fuat Cebesoy",
+   "Refet Bele"
+  ],
+  "dogru": 0,
+  "aciklama": "Kazım Karabekir'in kazandığı zaferler sonucunda 1920'de Gümrü Antlaşması imzalandı.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Napolyon Bonapart hangi adada doğmuştur?",
+  "secenekler": [
+   "Sardinya",
+   "Korsika",
+   "Elba",
+   "Sicilya"
+  ],
+  "dogru": 1,
+  "aciklama": "Napolyon 1769'da Korsika'nın Ajaccio kentinde doğdu.",
+  "konu": "Napolyon"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Alparslan'ın oğlu olan ve Büyük Selçuklu Devleti'nin en geniş sınırlara ulaştığı dönemin sultanı kimdir?",
+  "secenekler": [
+   "Sultan Sencer",
+   "Melikşah",
+   "Berkyaruk",
+   "Tuğrul Bey"
+  ],
+  "dogru": 1,
+  "aciklama": "Melikşah döneminde (1072-1092) devlet Orta Asya'dan Akdeniz'e kadar uzandı.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "II. Dünya Savaşı'ndan sonra ABD'nin Avrupa'nın yeniden kalkınması için uyguladığı ekonomik yardım programı hangisidir?",
+  "secenekler": [
+   "Truman Doktrini",
+   "Marshall Planı",
+   "New Deal",
+   "Monroe Doktrini"
+  ],
+  "dogru": 1,
+  "aciklama": "ABD Dışişleri Bakanı George Marshall'ın adını taşıyan plandan Türkiye de yararlandı.",
+  "konu": "Soğuk Savaş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "93 Harbi'nde Plevne savunmasıyla ün kazanan Osmanlı komutanı kimdir?",
+  "secenekler": [
+   "Gazi Osman Paşa",
+   "Midhat Paşa",
+   "Enver Paşa",
+   "Gazi Ahmed Muhtar Paşa"
+  ],
+  "dogru": 0,
+  "aciklama": "Osman Paşa'nın aylarca süren Plevne savunması, \"Plevne Marşı\" ile de ölümsüzleşti.",
+  "konu": "Osmanlı yenileşme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dinamiti icat eden ve servetini kendi adını taşıyan ödüllere bırakan kişi kimdir?",
+  "secenekler": [
+   "Albert Einstein",
+   "Thomas Edison",
+   "Alfred Nobel",
+   "Nikola Tesla"
+  ],
+  "dogru": 2,
+  "aciklama": "İsveçli kimyager Alfred Nobel 1867'de dinamitin patentini aldı ve vasiyetiyle Nobel Ödülleri kuruldu.",
+  "konu": "İcatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "\"Mukaddime\" adlı eseriyle tarih felsefesinin ve sosyolojinin öncülerinden sayılan düşünür kimdir?",
+  "secenekler": [
+   "İbn Sina",
+   "Biruni",
+   "İbn Haldun",
+   "Farabi"
+  ],
+  "dogru": 2,
+  "aciklama": "14. yüzyılda yaşayan İbn Haldun, Mukaddime'de toplumların yükseliş ve çöküşünü inceledi.",
+  "konu": "İslam tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Napolyon Savaşları'ndan sonra Avrupa'nın yeniden düzenlendiği 1814-1815 toplantısı hangisidir?",
+  "secenekler": [
+   "Paris Barış Konferansı",
+   "Berlin Kongresi",
+   "Viyana Kongresi",
+   "Vestfalya Kongresi"
+  ],
+  "dogru": 2,
+  "aciklama": "Metternich'in öncülük ettiği Viyana Kongresi, Avrupa'da uzun süre korunacak bir güç dengesi kurdu.",
+  "konu": "Napolyon"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye hangi yıl Milletler Cemiyeti'ne üye olmuştur?",
+  "secenekler": [
+   "1923",
+   "1932",
+   "1945",
+   "1936"
+  ],
+  "dogru": 1,
+  "aciklama": "Türkiye, Milletler Cemiyeti'nin daveti üzerine 18 Temmuz 1932'de üye oldu.",
+  "konu": "Cumhuriyet dış politika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı Devleti'nin I. Dünya Savaşı'nda Kafkas Cephesi'nde Ruslara karşı büyük kayıp verdiği 1914-1915 kış harekâtı hangisidir?",
+  "secenekler": [
+   "Çanakkale Savaşları",
+   "Kut'ül-Amare Kuşatması",
+   "Sarıkamış Harekâtı",
+   "Kanal Harekâtı"
+  ],
+  "dogru": 2,
+  "aciklama": "Allahuekber Dağları'nda ağır kış koşulları nedeniyle on binlerce asker donarak şehit oldu.",
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1957'de Sputnik 2 ile Dünya yörüngesine çıkan ilk canlı olan köpeğin adı nedir?",
+  "secenekler": [
+   "Lassie",
+   "Laika",
+   "Balto",
+   "Hachiko"
+  ],
+  "dogru": 1,
+  "aciklama": "Moskova sokaklarından bulunan Laika, yörüngeye çıkan ilk hayvan oldu.",
+  "konu": "Uzay tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Osmanlı Devleti'nde padişahtan sonra gelen en yetkili devlet adamı hangisidir?",
+  "secenekler": [
+   "Şeyhülislam",
+   "Sadrazam",
+   "Defterdar",
+   "Kaptan-ı Derya"
+  ],
+  "dogru": 1,
+  "aciklama": "Sadrazam, padişahın mutlak vekili olarak mührünü taşırdı.",
+  "konu": "Osmanlı yönetimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mısır'da kurulan ilk Türk-İslam devleti hangisidir?",
+  "secenekler": [
+   "Eyyubiler",
+   "Memlükler",
+   "İhşidiler",
+   "Tolunoğulları"
+  ],
+  "dogru": 3,
+  "aciklama": "Abbasi valisi Ahmed bin Tolun 868'de Mısır'da Tolunoğulları Devleti'ni kurdu.",
+  "konu": "Türk-İslam devletleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "I. Dünya Savaşı'nda Medine'yi savaş bittikten sonra bile aylarca teslim etmeyen ve \"Çöl Kaplanı\" diye anılan komutan kimdir?",
+  "secenekler": [
+   "Fahreddin Paşa",
+   "Cevat Paşa",
+   "Halil Paşa",
+   "Enver Paşa"
+  ],
+  "dogru": 0,
+  "aciklama": "Fahreddin Paşa Medine'yi Ocak 1919'a kadar savundu ve ancak emir üzerine teslim etti.",
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "6 Haziran 1944'te (\"D-Day\") Müttefiklerin Fransa'ya büyük çıkarma yaptığı bölge hangisidir?",
+  "secenekler": [
+   "Normandiya",
+   "Alsas",
+   "Bretanya",
+   "Provence"
+  ],
+  "dogru": 0,
+  "aciklama": "Normandiya Çıkarması, tarihin en büyük amfibi harekâtı olarak Batı Avrupa'nın kurtuluşunu başlattı.",
+  "konu": "II. Dünya Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kısa ve uzun sinyallerden oluşan ünlü alfabeyi geliştirerek telgrafı yaygınlaştıran mucit kimdir?",
+  "secenekler": [
+   "Samuel Morse",
+   "Guglielmo Marconi",
+   "Alexander Graham Bell",
+   "Thomas Edison"
+  ],
+  "dogru": 0,
+  "aciklama": "Samuel Morse 1844'te Washington ile Baltimore arasında ilk uzun mesafeli telgraf mesajını gönderdi.",
+  "konu": "İcatlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Roma İmparatorluğu hangi yıl kesin olarak Doğu ve Batı olmak üzere ikiye ayrılmıştır?",
+  "secenekler": [
+   "476",
+   "330",
+   "313",
+   "395"
+  ],
+  "dogru": 3,
+  "aciklama": "I. Theodosius'un 395'te ölümüyle imparatorluk iki oğlu arasında kesin olarak bölündü.",
+  "konu": "Antik Roma"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Osmanlı'da tahta hanedanın en yaşlı erkek üyesinin geçmesini öngören \"ekber ve erşed\" sistemini getiren padişah kimdir?",
+  "secenekler": [
+   "Kanuni Sultan Süleyman",
+   "IV. Murad",
+   "I. Ahmed",
+   "III. Mehmed"
+  ],
+  "dogru": 2,
+  "aciklama": "I. Ahmed'in 1617'de ölümüyle tahta kardeşi I. Mustafa geçti ve bu yeni bir uygulamanın başlangıcı oldu.",
+  "konu": "Osmanlı duraklama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Rusya'yı 1613'ten 1917'ye kadar yöneten hanedan hangisidir?",
+  "secenekler": [
+   "Rurik",
+   "Romanov",
+   "Hohenzollern",
+   "Habsburg"
+  ],
+  "dogru": 1,
+  "aciklama": "Romanov hanedanı 1917 Şubat Devrimi'ne kadar 300 yılı aşkın süre Rusya'yı yönetti.",
+  "konu": "Rusya tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Anadolu Selçuklu Devleti'nin 1243'te Moğollara yenilerek dağılma sürecine girdiği savaş hangisidir?",
+  "secenekler": [
+   "Kösedağ Savaşı",
+   "Yassıçemen Savaşı",
+   "Miryokefalon Savaşı",
+   "Ankara Savaşı"
+  ],
+  "dogru": 0,
+  "aciklama": "Sivas yakınlarındaki Kösedağ yenilgisinden sonra Anadolu Selçukluları İlhanlılara bağımlı hâle geldi.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1776 Amerikan Bağımsızlık Bildirgesi'nin başlıca yazarı kimdir?",
+  "secenekler": [
+   "George Washington",
+   "Abraham Lincoln",
+   "Thomas Jefferson",
+   "John Adams"
+  ],
+  "dogru": 2,
+  "aciklama": "Bildirgenin metnini büyük ölçüde Thomas Jefferson kaleme aldı.",
+  "konu": "Devrimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "\"Rocket\" lokomotifini tasarlayan ve \"demiryollarının babası\" sayılan İngiliz mühendis kimdir?",
+  "secenekler": [
+   "George Stephenson",
+   "James Watt",
+   "Robert Fulton",
+   "Isambard Brunel"
+  ],
+  "dogru": 0,
+  "aciklama": "George Stephenson ve oğlu Robert'ın Rocket lokomotifi 1829'da düzenlenen yarışmayı kazandı.",
+  "konu": "İcatlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rönesans hareketi ilk olarak hangi ülkede başlamıştır?",
+  "secenekler": [
+   "Fransa",
+   "Almanya",
+   "İtalya",
+   "İngiltere"
+  ],
+  "dogru": 2,
+  "aciklama": "Rönesans 14-15. yüzyıllarda Floransa başta olmak üzere İtalyan şehirlerinde başladı.",
+  "konu": "Rönesans"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atina'nın altın çağına adını veren ve Parthenon'un yapımını başlatan devlet adamı kimdir?",
+  "secenekler": [
+   "Perikles",
+   "Temistokles",
+   "Drakon",
+   "Solon"
+  ],
+  "dogru": 0,
+  "aciklama": "MÖ 5. yüzyıl Atina'sına damgasını vuran Perikles, Akropolis'teki büyük imar programını başlattı.",
+  "konu": "Antik Yunan"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Osmanlı Devleti'nin batıda en geniş sınırlarına ulaştığı kabul edilen 1672 antlaşması hangisidir?",
+  "secenekler": [
+   "Karlofça Antlaşması",
+   "Zitvatorok Antlaşması",
+   "Bucaş Antlaşması",
+   "Vasvar Antlaşması"
+  ],
+  "dogru": 2,
+  "aciklama": "Lehistan ile imzalanan Bucaş Antlaşması ile Podolya Osmanlı'ya bırakıldı.",
+  "konu": "Osmanlı duraklama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "18 Mart 1915 öncesinde Çanakkale Boğazı'na mayın döşeyerek düşman gemilerinin batmasını sağlayan mayın gemisi hangisidir?",
+  "secenekler": [
+   "Ertuğrul",
+   "Yavuz",
+   "Hamidiye",
+   "Nusret"
+  ],
+  "dogru": 3,
+  "aciklama": "Nusret'in döktüğü mayınlar 18 Mart'ta Bouvet, Irresistible ve Ocean zırhlılarının batmasında rol oynadı.",
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Harf İnkılabından sonra halka yeni harflerle okuma yazma öğretmek için açılan okullara ne ad verilir?",
+  "secenekler": [
+   "Darülmuallimin",
+   "Halkevleri",
+   "Köy Enstitüleri",
+   "Millet Mektepleri"
+  ],
+  "dogru": 3,
+  "aciklama": "1929 başında açılan Millet Mektepleri'nde birkaç yıl içinde yüz binlerce kişiye okuma yazma öğretildi.",
+  "konu": "Atatürk inkılapları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İtalya'da 1922'de iktidara gelerek faşist rejimi kuran lider kimdir?",
+  "secenekler": [
+   "António Salazar",
+   "Benito Mussolini",
+   "Giuseppe Garibaldi",
+   "Francisco Franco"
+  ],
+  "dogru": 1,
+  "aciklama": "Mussolini, 1922'deki Roma Yürüyüşü'nün ardından başbakan oldu.",
+  "konu": "20. yüzyıl"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tarihte bilinen ilk Türk devleti olarak kabul edilen devlet hangisidir?",
+  "secenekler": [
+   "Uygur Devleti",
+   "Karahanlılar",
+   "Asya Hun Devleti",
+   "Göktürk Devleti"
+  ],
+  "dogru": 2,
+  "aciklama": "Asya Hun Devleti MÖ 3. yüzyılda Orta Asya'da kurulmuş bilinen ilk Türk devletidir.",
+  "konu": "İlk Türk devletleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Selçuklu hanedanının hangi Türk boyundan geldiği kabul edilir?",
+  "secenekler": [
+   "Uygurlar",
+   "Oğuzlar (Kınık boyu)",
+   "Karluklar",
+   "Kıpçaklar"
+  ],
+  "dogru": 1,
+  "aciklama": "Selçuklular, Oğuzların Kınık boyundan gelmektedir.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fatih Sultan Mehmet'in İstanbul kuşatmasından önce Boğaz'ın Avrupa yakasında yaptırdığı hisar hangisidir?",
+  "secenekler": [
+   "Anadolu Hisarı",
+   "Rumeli Hisarı",
+   "Yedikule Hisarı",
+   "Galata Kulesi"
+  ],
+  "dogru": 1,
+  "aciklama": "Rumeli Hisarı 1452'de yaklaşık dört ayda tamamlandı.",
+  "konu": "Osmanlı yükselişi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İber Yarımadası'ndaki son Müslüman devlet olan Gırnata (Granada) hangi yıl düştü?",
+  "secenekler": [
+   "1453",
+   "1517",
+   "1389",
+   "1492"
+  ],
+  "dogru": 3,
+  "aciklama": "Gırnata 1492'de Katolik hükümdarlar Ferdinand ve İsabella'ya teslim oldu.",
+  "konu": "Orta Çağ"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fransa'yı 1804'ten itibaren imparator olarak yöneten Napolyon'un çıkardığı ve birçok ülkenin hukukunu etkileyen kanunname hangisidir?",
+  "secenekler": [
+   "Jüstinyen Kodu",
+   "Magna Carta",
+   "Hammurabi Kanunları",
+   "Napolyon Kanunu (Code Civil)"
+  ],
+  "dogru": 3,
+  "aciklama": "1804'te yürürlüğe giren Fransız Medeni Kanunu, kanun önünde eşitlik ilkesini yaygınlaştırdı.",
+  "konu": "Napolyon"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Edirne hangi padişah döneminde fethedilerek Osmanlı topraklarına katılmıştır?",
+  "secenekler": [
+   "Fatih Sultan Mehmet",
+   "Orhan Bey",
+   "Yıldırım Bayezid",
+   "I. Murad"
+  ],
+  "dogru": 3,
+  "aciklama": "Edirne I. Murad döneminde alındı ve 1453'e kadar Osmanlı'nın başkenti oldu.",
+  "konu": "Osmanlı kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Urartu Krallığı'nın başkenti Tuşpa bugün hangi ilimizin sınırları içindedir?",
+  "secenekler": [
+   "Van",
+   "Malatya",
+   "Erzurum",
+   "Kars"
+  ],
+  "dogru": 0,
+  "aciklama": "Urartuların başkenti Tuşpa, Van Kalesi ve çevresinde yer alır.",
+  "konu": "Antik Anadolu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Amerika kıtasına Kolomb'dan yaklaşık 500 yıl önce ulaştığı kabul edilen Viking denizci kimdir?",
+  "secenekler": [
+   "Harald Hardrada",
+   "Leif Erikson",
+   "Kızıl Erik",
+   "Ragnar Lodbrok"
+  ],
+  "dogru": 1,
+  "aciklama": "Leif Erikson 1000 yılı civarında bugünkü Kanada kıyılarına (Vinland) ulaşmıştır.",
+  "konu": "Keşifler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atatürk'ün naaşı Etnografya Müzesi'ndeki geçici kabrinden Anıtkabir'e hangi yıl nakledilmiştir?",
+  "secenekler": [
+   "1938",
+   "1944",
+   "1960",
+   "1953"
+  ],
+  "dogru": 3,
+  "aciklama": "Atatürk'ün naaşı 10 Kasım 1953'te büyük bir törenle Anıtkabir'e nakledildi.",
+  "konu": "Atatürk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1909'da İstanbul'da çıkan ve II. Abdülhamid'in tahttan indirilmesiyle sonuçlanan ayaklanma hangisidir?",
+  "secenekler": [
+   "Patrona Halil İsyanı",
+   "Kuleli Vakası",
+   "31 Mart Vakası",
+   "Kabakçı Mustafa İsyanı"
+  ],
+  "dogru": 2,
+  "aciklama": "Selanik'ten gelen Hareket Ordusu ayaklanmayı bastırdı ve II. Abdülhamid tahttan indirildi.",
+  "konu": "Osmanlı son dönem"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kendi yaptığı mikroskoplarla bakterileri ilk kez gözlemleyen Hollandalı bilim insanı kimdir?",
+  "secenekler": [
+   "Robert Hooke",
+   "Christiaan Huygens",
+   "Robert Koch",
+   "Antonie van Leeuwenhoek"
+  ],
+  "dogru": 3,
+  "aciklama": "Van Leeuwenhoek 1670'lerde mikroorganizmaları gözlemleyerek \"mikrobiyolojinin babası\" unvanını aldı.",
+  "konu": "Bilim tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bilinen en eski anıtsal tapınak alanı kabul edilen ve Şanlıurfa'da bulunan ören yeri hangisidir?",
+  "secenekler": [
+   "Alacahöyük",
+   "Göbeklitepe",
+   "Hasankeyf",
+   "Çatalhöyük"
+  ],
+  "dogru": 1,
+  "aciklama": "Göbeklitepe yaklaşık 11.500 yıl öncesine tarihlenen dikilitaşlarıyla bilinen en eski tapınak alanıdır.",
+  "konu": "Tarih öncesi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Antik Mısır'da hükümdarlara verilen unvan nedir?",
+  "secenekler": [
+   "Sultan",
+   "Çar",
+   "Firavun",
+   "Kayzer"
+  ],
+  "dogru": 2,
+  "aciklama": "Antik Mısır hükümdarları \"firavun\" unvanını taşır ve tanrısal kabul edilirdi.",
+  "konu": "Antik Mısır"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik Mısır'da firavun olarak hüküm süren ve Deir el-Bahri'deki tapınağıyla tanınan kadın hükümdar kimdir?",
+  "secenekler": [
+   "Nefertiti",
+   "Nefertari",
+   "Kleopatra",
+   "Hatşepsut"
+  ],
+  "dogru": 3,
+  "aciklama": "Hatşepsut, MÖ 15. yüzyılda firavun unvanıyla hüküm sürmüş ve Deir el-Bahri'de görkemli bir tapınak yaptırmıştır.",
+  "konu": "Antik Mısır"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünya yörüngesine 1957'de fırlatılan ilk yapay uydu hangisidir?",
+  "secenekler": [
+   "Sputnik 1",
+   "Explorer 1",
+   "Vostok 1",
+   "Apollo 11"
+  ],
+  "dogru": 0,
+  "aciklama": "Sovyetler Birliği'nin 4 Ekim 1957'de fırlattığı Sputnik 1, uzay çağını başlattı.",
+  "konu": "Uzay tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Waterloo'da Napolyon'u yenen İngiliz komutan kimdir?",
+  "secenekler": [
+   "Oliver Cromwell",
+   "Wellington Dükü",
+   "Horatio Nelson",
+   "John Churchill"
+  ],
+  "dogru": 1,
+  "aciklama": "Wellington Dükü Arthur Wellesley, Prusyalı Blücher'in desteğiyle 1815'te Waterloo'da zafer kazandı.",
+  "konu": "Napolyon"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kırım'ın Osmanlı'dan ayrılarak bağımsız olmasını öngören 1774 antlaşması hangisidir?",
+  "secenekler": [
+   "Yaş Antlaşması",
+   "Pasarofça Antlaşması",
+   "Küçük Kaynarca Antlaşması",
+   "Karlofça Antlaşması"
+  ],
+  "dogru": 2,
+  "aciklama": "Küçük Kaynarca ile Kırım bağımsız oldu ve Rusya Osmanlı Ortodoksları üzerinde söz hakkı elde etti.",
+  "konu": "Osmanlı gerileme"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Akdeniz'i Kızıldeniz'e bağlayan Süveyş Kanalı hangi yıl açılmıştır?",
+  "secenekler": [
+   "1856",
+   "1839",
+   "1914",
+   "1869"
+  ],
+  "dogru": 3,
+  "aciklama": "Süveyş Kanalı 17 Kasım 1869'da büyük bir törenle açıldı.",
+  "konu": "19. yüzyıl"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atatürk'ün annesinin adı nedir?",
+  "secenekler": [
+   "Makbule Hanım",
+   "Fikriye Hanım",
+   "Zübeyde Hanım",
+   "Latife Hanım"
+  ],
+  "dogru": 2,
+  "aciklama": "Zübeyde Hanım 1923'te İzmir'de vefat etti.",
+  "konu": "Atatürk"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atlas ve Büyük Okyanusları birbirine bağlayan Panama Kanalı hangi yıl açılmıştır?",
+  "secenekler": [
+   "1914",
+   "1899",
+   "1936",
+   "1869"
+  ],
+  "dogru": 0,
+  "aciklama": "Panama Kanalı ABD tarafından tamamlanıp 1914'te gemi trafiğine açıldı.",
+  "konu": "20. yüzyıl"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Orta Çağ Avrupa'sında toprak sahibi soylular ile onlara bağlı köylüler arasındaki düzene ne ad verilir?",
+  "secenekler": [
+   "Sosyalizm",
+   "Kapitalizm",
+   "Feodalite",
+   "Merkantilizm"
+  ],
+  "dogru": 2,
+  "aciklama": "Feodalitede toprak senyörlere aitti; serfler bu toprağı işleyip karşılığında koruma görürdü.",
+  "konu": "Orta Çağ"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı Divanı'nda devletin mali işlerinden sorumlu olan üye kimdir?",
+  "secenekler": [
+   "Nişancı",
+   "Kaptan-ı Derya",
+   "Defterdar",
+   "Kazasker"
+  ],
+  "dogru": 2,
+  "aciklama": "Defterdar, devletin gelir ve giderlerini düzenleyen hazine sorumlusuydu.",
+  "konu": "Osmanlı yönetimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Truva kalıntılarını 1870'lerde kazarak dünyaya tanıtan Alman amatör arkeolog kimdir?",
+  "secenekler": [
+   "Arthur Evans",
+   "Howard Carter",
+   "Jean-François Champollion",
+   "Heinrich Schliemann"
+  ],
+  "dogru": 3,
+  "aciklama": "Heinrich Schliemann 1871'den itibaren Hisarlık Tepe'de kazılar yaparak Truva'yı ortaya çıkardı.",
+  "konu": "Arkeoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hz. Muhammed'in Mekke'den Medine'ye göçü (Hicret) hangi yılda gerçekleşmiştir?",
+  "secenekler": [
+   "632",
+   "610",
+   "570",
+   "622"
+  ],
+  "dogru": 3,
+  "aciklama": "622'deki Hicret, Hicri takvimin başlangıcı kabul edilir.",
+  "konu": "İslam tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lale Devri'nde sadrazamlık yapan ve dönemin simgesi olan devlet adamı kimdir?",
+  "secenekler": [
+   "Çandarlı Halil Paşa",
+   "Merzifonlu Kara Mustafa Paşa",
+   "Nevşehirli Damat İbrahim Paşa",
+   "Mustafa Reşid Paşa"
+  ],
+  "dogru": 2,
+  "aciklama": "Damat İbrahim Paşa, III. Ahmed döneminde 12 yıl sadrazamlık yaptı.",
+  "konu": "Osmanlı duraklama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Almanya'nın Sovyet ordusuna teslim olmasıyla 1943 başında sona eren ve savaşın dönüm noktası sayılan muharebe hangisidir?",
+  "secenekler": [
+   "Berlin Muharebesi",
+   "Moskova Muharebesi",
+   "Stalingrad Muharebesi",
+   "Kursk Muharebesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Stalingrad'da General Paulus komutasındaki Alman 6. Ordusu Şubat 1943'te teslim oldu.",
+  "konu": "II. Dünya Savaşı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye, İran, Irak ve Afganistan arasında 1937'de imzalanan pakt hangisidir?",
+  "secenekler": [
+   "Balkan Antantı",
+   "Sadabat Paktı",
+   "Montrö Sözleşmesi",
+   "Bağdat Paktı"
+  ],
+  "dogru": 1,
+  "aciklama": "Sadabat Paktı, adını Tahran'daki Sadabat Sarayı'ndan alır.",
+  "konu": "Cumhuriyet dış politika"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1924 yılında kabul edilen ve Cumhuriyet döneminin ilk kapsamlı anayasası olan metin hangisidir?",
+  "secenekler": [
+   "1961 Anayasası",
+   "Teşkilat-ı Esasiye Kanunu (1924 Anayasası)",
+   "Sened-i İttifak",
+   "Kanun-i Esasi"
+  ],
+  "dogru": 1,
+  "aciklama": "1924 Anayasası, 1961 Anayasası kabul edilene kadar yürürlükte kaldı.",
+  "konu": "Cumhuriyet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1054'te Hristiyan dünyasının Katolik ve Ortodoks kiliseleri olarak ikiye ayrılmasına ne ad verilir?",
+  "secenekler": [
+   "Büyük Ayrılık (Doğu-Batı Şizması)",
+   "Engizisyon",
+   "Karşı Reform",
+   "Reform"
+  ],
+  "dogru": 0,
+  "aciklama": "1054'te Roma ve Konstantinopolis kiliseleri birbirini aforoz ederek kesin olarak ayrıldı.",
+  "konu": "Orta Çağ"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Osmanlı Devleti'nde Hristiyan ailelerin çocuklarının alınıp eğitilerek asker ve devlet adamı yetiştirilmesi sistemine ne ad verilir?",
+  "secenekler": [
+   "Müsadere",
+   "İltizam",
+   "Tımar",
+   "Devşirme"
+  ],
+  "dogru": 3,
+  "aciklama": "Devşirme sistemiyle alınan çocuklar Acemi Ocağı veya Enderun'da yetiştirilirdi.",
+  "konu": "Osmanlı yönetimi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "\"El-Kanun fi't-Tıb\" adlı eseri yüzyıllarca Avrupa üniversitelerinde ders kitabı olarak okutulan hekim kimdir?",
+  "secenekler": [
+   "Farabi",
+   "Harezmi",
+   "İbn Sina",
+   "İbn Rüşd"
+  ],
+  "dogru": 2,
+  "aciklama": "Batı'da Avicenna olarak bilinen İbn Sina'nın Kanun'u, tıp eğitiminin temel kaynağı oldu.",
+  "konu": "İslam tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çanakkale Savaşı'nda 275 kilogramlık top mermisini sırtlayarak topa sürdüğü anlatılan kahraman asker kimdir?",
+  "secenekler": [
+   "Hasan Tahsin",
+   "Mehmetçik Halil",
+   "Sütçü İmam",
+   "Seyit Onbaşı"
+  ],
+  "dogru": 3,
+  "aciklama": "Seyit Onbaşı'nın kahramanlığı 18 Mart Deniz Zaferi'nin simgelerinden biri oldu.",
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yerleşik hayata geçen ilk Türk devleti olarak kabul edilen devlet hangisidir?",
+  "secenekler": [
+   "Göktürkler",
+   "Uygurlar",
+   "Avarlar",
+   "Hazarlar"
+  ],
+  "dogru": 1,
+  "aciklama": "Uygurlar Maniheizm'in etkisiyle yerleşik hayata geçip şehirler kurdu.",
+  "konu": "İlk Türk devletleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İstanbul'daki Dolmabahçe Sarayı'nı yaptıran padişah kimdir?",
+  "secenekler": [
+   "II. Abdülhamid",
+   "II. Mahmud",
+   "Abdülaziz",
+   "Abdülmecid"
+  ],
+  "dogru": 3,
+  "aciklama": "Dolmabahçe Sarayı 1843-1856 yılları arasında Abdülmecid tarafından yaptırıldı.",
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Selçuklu Sultanı Tuğrul Bey'e Abbasi halifesinin 1058'de verdiği unvan hangisidir?",
+  "secenekler": [
+   "Emirü'l-Ümera",
+   "Halife-i Rûy-i Zemin",
+   "Doğunun ve Batının Sultanı",
+   "Kayser-i Rum"
+  ],
+  "dogru": 2,
+  "aciklama": "Bağdat'ı Büveyhilerden kurtaran Tuğrul Bey'e halife \"Doğunun ve Batının Sultanı\" unvanını verdi.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Japonya'da 1868'de başlayan ve ülkeyi hızla modernleştiren dönem hangisidir?",
+  "secenekler": [
+   "Showa Dönemi",
+   "Tokugawa Şogunluğu",
+   "Meiji Restorasyonu",
+   "Edo Dönemi"
+  ],
+  "dogru": 2,
+  "aciklama": "Meiji Restorasyonu ile şogunluk sona erdi ve imparatorun gücü yeniden tesis edildi.",
+  "konu": "Asya tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Brezilya'ya 1500'de ulaşarak bölgeyi Portekiz adına sahiplenen denizci kimdir?",
+  "secenekler": [
+   "Vasco da Gama",
+   "Bartolomeu Dias",
+   "Francisco Pizarro",
+   "Pedro Álvares Cabral"
+  ],
+  "dogru": 3,
+  "aciklama": "Cabral'ın filosu 1500'de Brezilya kıyılarına ulaştı ve bu yüzden Brezilya'da Portekizce konuşulur.",
+  "konu": "Keşifler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1402 Ankara Savaşı'ndan sonra Yıldırım Bayezid'in oğulları arasında yaşanan taht kavgaları dönemine ne ad verilir?",
+  "secenekler": [
+   "Kadınlar Saltanatı",
+   "Fetret Devri",
+   "Tanzimat Dönemi",
+   "Lale Devri"
+  ],
+  "dogru": 1,
+  "aciklama": "Yaklaşık on bir yıl süren Fetret Devri, 1413'te Çelebi Mehmet'in tek başına tahta geçmesiyle sona erdi.",
+  "konu": "Osmanlı kuruluş"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bergama Krallığı ile anılan ve adını bu kentten aldığı kabul edilen yazı malzemesi hangisidir?",
+  "secenekler": [
+   "Kâğıt",
+   "Kil tablet",
+   "Papirüs",
+   "Parşömen"
+  ],
+  "dogru": 3,
+  "aciklama": "Hayvan derisinden yapılan parşömen, adını Bergama'nın (Pergamon) adından alır.",
+  "konu": "Antik Anadolu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Orhan Bey döneminde basılan ilk Osmanlı gümüş parasının adı nedir?",
+  "secenekler": [
+   "Akçe",
+   "Lira",
+   "Kuruş",
+   "Kaime"
+  ],
+  "dogru": 0,
+  "aciklama": "Akçe, uzun süre Osmanlı'nın temel para birimi olarak kullanıldı.",
+  "konu": "Osmanlı kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aztek İmparatorluğu'nu 1521'de yıkan İspanyol fatih kimdir?",
+  "secenekler": [
+   "Hernán Cortés",
+   "Francisco Pizarro",
+   "Amerigo Vespucci",
+   "Vasco da Gama"
+  ],
+  "dogru": 0,
+  "aciklama": "Hernán Cortés, 1519'da başladığı seferle 1521'de Tenochtitlan'ı ele geçirdi.",
+  "konu": "Keşifler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mustafa Kemal'in ilk öğrenim gördüğü ve yeni usulle eğitim veren Selanik'teki okul hangisidir?",
+  "secenekler": [
+   "Galatasaray Mektebi",
+   "Enderun",
+   "Mahalle Mektebi",
+   "Şemsi Efendi Mektebi"
+  ],
+  "dogru": 3,
+  "aciklama": "Babası Ali Rıza Efendi'nin isteğiyle Mustafa, modern yöntemlerle eğitim veren Şemsi Efendi Okulu'na gönderildi.",
+  "konu": "Atatürk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Şapka Kanunu hangi yıl kabul edilmiştir?",
+  "secenekler": [
+   "1928",
+   "1925",
+   "1923",
+   "1934"
+  ],
+  "dogru": 1,
+  "aciklama": "Şapka Kanunu 25 Kasım 1925'te TBMM'de kabul edildi.",
+  "konu": "Atatürk inkılapları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1915'te bir Alman denizaltısınca batırılması ABD kamuoyunu Almanya'ya karşı çeviren İngiliz yolcu gemisi hangisidir?",
+  "secenekler": [
+   "Lusitania",
+   "Titanic",
+   "Britannic",
+   "Queen Mary"
+  ],
+  "dogru": 0,
+  "aciklama": "Lusitania'nın batırılmasında 128'i Amerikalı olmak üzere yaklaşık 1.200 kişi öldü.",
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Şam'dan Medine'ye uzanan Hicaz Demiryolu'nu yaptıran padişah kimdir?",
+  "secenekler": [
+   "V. Mehmed Reşad",
+   "Abdülmecid",
+   "II. Abdülhamid",
+   "Abdülaziz"
+  ],
+  "dogru": 2,
+  "aciklama": "Hicaz Demiryolu 1900-1908 yılları arasında büyük ölçüde halkın bağışlarıyla inşa edildi.",
+  "konu": "Osmanlı son dönem"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye Cumhuriyeti'nin ilk başbakanı kimdir?",
+  "secenekler": [
+   "Ali Fethi Okyar",
+   "İsmet İnönü",
+   "Rauf Orbay",
+   "Fevzi Çakmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Cumhuriyetin ilanının ardından 30 Ekim 1923'te ilk hükümeti İsmet Paşa kurdu.",
+  "konu": "Cumhuriyet"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İstanbul kuşatmasında kullanılan dev topları döken Macar asıllı usta kimdir?",
+  "secenekler": [
+   "Urban",
+   "Hasan",
+   "Zaganos",
+   "Giustiniani"
+  ],
+  "dogru": 0,
+  "aciklama": "Macar Urban'ın döktüğü büyük toplar İstanbul surlarının yıkılmasında önemli rol oynadı.",
+  "konu": "Osmanlı yükselişi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin üçüncü cumhurbaşkanı kimdir?",
+  "secenekler": [
+   "Cemal Gürsel",
+   "Adnan Menderes",
+   "Fevzi Çakmak",
+   "Celal Bayar"
+  ],
+  "dogru": 3,
+  "aciklama": "Celal Bayar, 1950 seçimlerinin ardından cumhurbaşkanı seçildi.",
+  "konu": "Cumhuriyet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fenikelilerin Kuzey Afrika'da kurduğu ve sonradan Roma'nın büyük rakibi olan şehir hangisidir?",
+  "secenekler": [
+   "İskenderiye",
+   "Kartaca",
+   "Atina",
+   "Bizantion"
+  ],
+  "dogru": 1,
+  "aciklama": "Bugünkü Tunus yakınlarındaki Kartaca, Fenikeli Surlu kolonistlerce kurulmuştur.",
+  "konu": "Antik dünya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hindistan'da Babür İmparatorluğu'nun kurucusu kimdir?",
+  "secenekler": [
+   "Ekber Şah",
+   "Timur",
+   "Şah Cihan",
+   "Babür Şah"
+  ],
+  "dogru": 3,
+  "aciklama": "Timur'un soyundan gelen Babür, 1526'daki Panipat Savaşı'yla Delhi'yi alarak imparatorluğu kurdu.",
+  "konu": "Türk-İslam devletleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atatürk ilkelerinin simgelendiği ve 1937'de anayasaya giren ilkelerin sayısı kaçtır?",
+  "secenekler": [
+   "Altı",
+   "Beş",
+   "Dört",
+   "Yedi"
+  ],
+  "dogru": 0,
+  "aciklama": "Cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik ve inkılapçılık 1937'de anayasaya girdi.",
+  "konu": "Atatürk inkılapları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "X ışınlarını 1895'te keşfeden Alman fizikçi kimdir?",
+  "secenekler": [
+   "Ernest Rutherford",
+   "Wilhelm Röntgen",
+   "Max Planck",
+   "Henri Becquerel"
+  ],
+  "dogru": 1,
+  "aciklama": "Röntgen bu keşfiyle 1901'de verilen ilk Nobel Fizik Ödülü'nü kazandı.",
+  "konu": "İcatlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "\"Cihannüma\" adlı coğrafya eseriyle tanınan 17. yüzyıl Osmanlı bilgini kimdir?",
+  "secenekler": [
+   "Kâtip Çelebi",
+   "Naima",
+   "Piri Reis",
+   "Evliya Çelebi"
+  ],
+  "dogru": 0,
+  "aciklama": "Kâtip Çelebi'nin Cihannüma'sı, İbrahim Müteferrika matbaasında basılan eserler arasındadır.",
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1831'de yayımlanmaya başlayan ilk Osmanlı resmî gazetesi hangisidir?",
+  "secenekler": [
+   "Tasvir-i Efkâr",
+   "Takvim-i Vekayi",
+   "Ceride-i Havadis",
+   "Tercüman-ı Ahval"
+  ],
+  "dogru": 1,
+  "aciklama": "II. Mahmud döneminde çıkarılan Takvim-i Vekayi, devletin resmî duyurularını yayımlıyordu.",
+  "konu": "Osmanlı yenileşme"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı Devleti'nde \"Kanun-i Esasi\"yi hazırlayan heyete başkanlık eden ve \"Hürriyet Babası\" diye anılan devlet adamı kimdir?",
+  "secenekler": [
+   "Fuad Paşa",
+   "Âli Paşa",
+   "Midhat Paşa",
+   "Mustafa Reşid Paşa"
+  ],
+  "dogru": 2,
+  "aciklama": "Midhat Paşa, 1876'da sadrazam olarak ilk Osmanlı anayasasının ilanında başrol oynadı.",
+  "konu": "Osmanlı yenileşme"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Musevi dinini benimseyen Türk devleti hangisidir?",
+  "secenekler": [
+   "Avarlar",
+   "Peçenekler",
+   "Kumanlar",
+   "Hazarlar"
+  ],
+  "dogru": 3,
+  "aciklama": "Hazar Kağanlığı'nın yönetici kesimi 8-9. yüzyıllarda Museviliği benimsedi.",
+  "konu": "İlk Türk devletleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yavuz Sultan Selim'in 1516'da Memlükleri Halep yakınlarında yendiği savaş hangisidir?",
+  "secenekler": [
+   "Çaldıran Savaşı",
+   "Otlukbeli Savaşı",
+   "Mercidabık Savaşı",
+   "Koyunhisar Savaşı"
+  ],
+  "dogru": 2,
+  "aciklama": "Mercidabık'tan sonra 1517'deki Ridaniye Savaşı ile Mısır alındı.",
+  "konu": "Osmanlı yükselişi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Babür İmparatorluğu'nun kurucusunun Çağatay Türkçesiyle yazdığı hatıratın adı nedir?",
+  "secenekler": [
+   "Baburnâme",
+   "Seyahatname",
+   "Şehname",
+   "Siyasetname"
+  ],
+  "dogru": 0,
+  "aciklama": "Baburnâme, Babür Şah'ın hayatını ve dönemini anlattığı Türk edebiyatının önemli eserlerindendir.",
+  "konu": "Türk-İslam devletleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hindistan'a 17 sefer düzenleyen ve \"sultan\" unvanını kullanan ilk Türk hükümdarı kabul edilen kimdir?",
+  "secenekler": [
+   "Alparslan",
+   "Tuğrul Bey",
+   "Satuk Buğra Han",
+   "Gazneli Mahmud"
+  ],
+  "dogru": 3,
+  "aciklama": "Gazneli Mahmud, 1000-1027 yılları arasında Hindistan'a 17 sefer düzenledi.",
+  "konu": "Türk-İslam devletleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "TBMM'nin ilk başkanı kimdir?",
+  "secenekler": [
+   "Mustafa Kemal Paşa",
+   "İsmet Paşa",
+   "Kazım Karabekir Paşa",
+   "Fevzi Paşa"
+  ],
+  "dogru": 0,
+  "aciklama": "Mustafa Kemal, 24 Nisan 1920'de TBMM başkanlığına seçildi.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Abbasi döneminde Bağdat'ta kurulan ünlü bilim, çeviri ve kütüphane merkezi hangisidir?",
+  "secenekler": [
+   "Beytü'l-Hikme",
+   "El-Ezher",
+   "Sahn-ı Seman",
+   "Nizamiye Medresesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Beytü'l-Hikme'de (Bilgelik Evi) Yunanca, Farsça ve Hintçe eserler Arapçaya çevrildi.",
+  "konu": "İslam tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "\"93 Harbi\" olarak bilinen savaş hangisidir?",
+  "secenekler": [
+   "1877-1878 Osmanlı-Rus Savaşı",
+   "Trablusgarp Savaşı",
+   "I. Balkan Savaşı",
+   "Kırım Savaşı"
+  ],
+  "dogru": 0,
+  "aciklama": "Adını Rumi takvimdeki 1293 yılından alan savaş Osmanlı için ağır kayıplarla sonuçlandı.",
+  "konu": "Osmanlı yenileşme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuduz aşısını geliştiren ve adıyla anılan sütü bozulmaktan koruma yöntemini bulan Fransız bilim insanı kimdir?",
+  "secenekler": [
+   "Louis Pasteur",
+   "Edward Jenner",
+   "Claude Bernard",
+   "Marie Curie"
+  ],
+  "dogru": 0,
+  "aciklama": "Pasteur 1885'te ilk kuduz aşısını uyguladı; pastörizasyon da onun adını taşır.",
+  "konu": "İcatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sovyetler Birliği'nde \"glasnost\" (açıklık) ve \"perestroyka\" (yeniden yapılanma) politikalarını başlatan lider kimdir?",
+  "secenekler": [
+   "Boris Yeltsin",
+   "Nikita Kruşçev",
+   "Leonid Brejnev",
+   "Mihail Gorbaçov"
+  ],
+  "dogru": 3,
+  "aciklama": "Gorbaçov'un 1985'ten itibaren başlattığı reformlar Soğuk Savaş'ın sona ermesine giden süreci hızlandırdı.",
+  "konu": "Soğuk Savaş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Roma'nın ilk imparatoru kabul edilen ve \"Augustus\" unvanını alan kimdir?",
+  "secenekler": [
+   "Jül Sezar",
+   "Octavianus",
+   "Neron",
+   "Marcus Antonius"
+  ],
+  "dogru": 1,
+  "aciklama": "Octavianus MÖ 27'de Senato'dan \"Augustus\" unvanını alarak Roma İmparatorluğu'nu başlattı.",
+  "konu": "Antik Roma"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Martin Luther 95 Tez'ini hangi yıl yayımlayarak Reform hareketini başlatmıştır?",
+  "secenekler": [
+   "1517",
+   "1492",
+   "1648",
+   "1453"
+  ],
+  "dogru": 0,
+  "aciklama": "Luther'in 1517'de Wittenberg'de yayımladığı 95 Tez, Protestan Reformu'nun başlangıcı sayılır.",
+  "konu": "Reform"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Malazgirt Zaferi'nden sonra Anadolu Selçuklu Devleti'ni kuran hükümdar kimdir?",
+  "secenekler": [
+   "Alparslan",
+   "Kutalmışoğlu Süleyman Şah",
+   "Melikşah",
+   "I. Kılıç Arslan"
+  ],
+  "dogru": 1,
+  "aciklama": "Süleyman Şah 1075'te İznik'i alarak Anadolu Selçuklu Devleti'ni kurdu.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik çağda Mezopotamya'da kurulan ve başkenti Ninova olan, savaşçılığıyla bilinen devlet hangisidir?",
+  "secenekler": [
+   "Asur",
+   "Elam",
+   "Babil",
+   "Akad"
+  ],
+  "dogru": 0,
+  "aciklama": "Asur İmparatorluğu'nun başkenti Ninova, bugünkü Irak'ın Musul kenti yakınlarındadır.",
+  "konu": "Mezopotamya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vatikan'daki Sistina Şapeli'nin tavan fresklerini yapan Rönesans sanatçısı kimdir?",
+  "secenekler": [
+   "Botticelli",
+   "Donatello",
+   "Michelangelo",
+   "Rafael"
+  ],
+  "dogru": 2,
+  "aciklama": "Michelangelo, Sistina Şapeli'nin tavanını 1508-1512 yılları arasında boyadı.",
+  "konu": "Rönesans"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Büyük Taarruz'un son aşaması olan 30 Ağustos 1922 muharebesinin adı nedir?",
+  "secenekler": [
+   "Başkomutan Meydan Muharebesi",
+   "Sakarya Meydan Muharebesi",
+   "Kütahya-Eskişehir Muharebesi",
+   "Afyon Muharebesi"
+  ],
+  "dogru": 0,
+  "aciklama": "30 Ağustos'taki Başkomutan Meydan Muharebesi'nin yıl dönümü Zafer Bayramı olarak kutlanır.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Anadolu Selçuklu Devleti'nin en parlak dönemini yaşadığı, Alanya'yı alıp kervansaraylar yaptıran sultan kimdir?",
+  "secenekler": [
+   "I. Kılıç Arslan",
+   "II. Gıyaseddin Keyhüsrev",
+   "I. Alaeddin Keykubad",
+   "II. Kılıç Arslan"
+  ],
+  "dogru": 2,
+  "aciklama": "Alanya'nın adı, şehri 1221'de alan I. Alaeddin Keykubad'dan gelir.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD Alaska'yı 1867'de hangi ülkeden satın almıştır?",
+  "secenekler": [
+   "İngiltere",
+   "Kanada",
+   "Rusya",
+   "Danimarka"
+  ],
+  "dogru": 2,
+  "aciklama": "ABD, Alaska'yı 1867'de Rusya'dan 7,2 milyon dolara satın aldı.",
+  "konu": "Amerika tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Heyet-i Temsiliye ile Mustafa Kemal Ankara'ya hangi tarihte gelmiştir?",
+  "secenekler": [
+   "27 Aralık 1919",
+   "23 Nisan 1920",
+   "19 Mayıs 1919",
+   "13 Ekim 1923"
+  ],
+  "dogru": 0,
+  "aciklama": "Mustafa Kemal'in Ankara'ya gelişi, şehrin Milli Mücadele'nin merkezi olmasının başlangıcı oldu.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski Türklerde ölen kişi için düzenlenen yas törenine ne ad verilir?",
+  "secenekler": [
+   "Toy",
+   "Kurultay",
+   "Şölen",
+   "Yuğ"
+  ],
+  "dogru": 3,
+  "aciklama": "Yuğ törenlerinde ölünün ardından ağıtlar yakılır ve \"sagu\" adı verilen şiirler söylenirdi.",
+  "konu": "Türk kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İngiltere'de II. James'in tahttan indirildiği 1688 olaylarına ne ad verilir?",
+  "secenekler": [
+   "Gül Devrimi",
+   "Şanlı Devrim",
+   "Püriten Devrimi",
+   "Kadife Devrim"
+  ],
+  "dogru": 1,
+  "aciklama": "Şanlı Devrim sonrasında 1689'da Haklar Bildirgesi kabul edilerek parlamentonun gücü arttı.",
+  "konu": "Devrimler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Antik Mısırlıların ölülerini bozulmadan saklamak için uyguladığı yönteme ne ad verilir?",
+  "secenekler": [
+   "Fosilleşme",
+   "Tahnitsiz gömü",
+   "Kremasyon",
+   "Mumyalama"
+  ],
+  "dogru": 3,
+  "aciklama": "Mısırlılar ölümden sonraki hayata inandıkları için bedeni mumyalayarak korumaya çalışırdı.",
+  "konu": "Antik Mısır"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nizamülmülk'ün devlet yönetimi üzerine yazdığı ünlü eser hangisidir?",
+  "secenekler": [
+   "Kutadgu Bilig",
+   "Atabetü'l-Hakayık",
+   "Kabusname",
+   "Siyasetname"
+  ],
+  "dogru": 3,
+  "aciklama": "Siyasetname, Melikşah'a sunulmuş bir devlet yönetimi rehberidir.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "19. yüzyılın büyük bölümünde Birleşik Krallık'ı 63 yıl yöneten ve döneme adını veren kraliçe kimdir?",
+  "secenekler": [
+   "Victoria",
+   "Anne",
+   "I. Elizabeth",
+   "I. Mary"
+  ],
+  "dogru": 0,
+  "aciklama": "Kraliçe Victoria 1837-1901 arasında tahtta kaldı; bu döneme \"Viktorya Dönemi\" denir.",
+  "konu": "19. yüzyıl"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Spartacus önderliğinde MÖ 73-71 yıllarında Roma'ya karşı yapılan ayaklanmanın asıl katılımcıları kimlerdi?",
+  "secenekler": [
+   "Köleler ve gladyatörler",
+   "Senatörler",
+   "Kartacalı denizciler",
+   "Pers askerleri"
+  ],
+  "dogru": 0,
+  "aciklama": "Trakyalı gladyatör Spartacus'un ayaklanması, Roma'nın en büyük köle isyanıdır.",
+  "konu": "Antik Roma"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mimar Sinan'ın \"ustalık eserim\" dediği Selimiye Camii hangi şehirdedir?",
+  "secenekler": [
+   "Konya",
+   "Bursa",
+   "Edirne",
+   "İstanbul"
+  ],
+  "dogru": 2,
+  "aciklama": "Selimiye Camii II. Selim için Edirne'de yaptırıldı ve UNESCO Dünya Mirası listesindedir.",
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vezüv Yanardağı'nın MS 79'daki patlamasıyla küller altında kalan Roma kenti hangisidir?",
+  "secenekler": [
+   "Pompeii",
+   "Ravenna",
+   "Verona",
+   "Ostia"
+  ],
+  "dogru": 0,
+  "aciklama": "Pompeii, Vezüv'ün külleri altında neredeyse bozulmadan korunarak günümüze ulaştı.",
+  "konu": "Antik Roma"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Cumhuriyet döneminde kurulan ilk muhalefet partisi hangisidir?",
+  "secenekler": [
+   "Milli Kalkınma Partisi",
+   "Terakkiperver Cumhuriyet Fırkası",
+   "Demokrat Parti",
+   "Serbest Cumhuriyet Fırkası"
+  ],
+  "dogru": 1,
+  "aciklama": "Terakkiperver Cumhuriyet Fırkası 1924'te kuruldu, 1925'te kapatıldı.",
+  "konu": "Cumhuriyet"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Antik dünyanın yedi harikasından günümüze ulaşabilen tek yapı hangisidir?",
+  "secenekler": [
+   "Giza'daki Büyük Piramit",
+   "Rodos Heykeli",
+   "İskenderiye Feneri",
+   "Babil'in Asma Bahçeleri"
+  ],
+  "dogru": 0,
+  "aciklama": "Yedi harikanın diğerleri yıkılmış, yalnızca Giza'daki Büyük Piramit ayakta kalmıştır.",
+  "konu": "Antik harikalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hristiyanlara din özgürlüğü tanıyan 313 tarihli belge hangisidir?",
+  "secenekler": [
+   "Worms Fermanı",
+   "Milano Fermanı",
+   "Nantes Fermanı",
+   "Gülhane Fermanı"
+  ],
+  "dogru": 1,
+  "aciklama": "İmparator Konstantin ve Licinius'un 313'te yayımladığı Milano Fermanı ile Hristiyanlık serbest bırakıldı.",
+  "konu": "Antik Roma"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Napolyon'un 1805'te Avusturya ve Rusya ordularını yendiği, \"Üç İmparator Savaşı\" olarak da anılan zafer hangisidir?",
+  "secenekler": [
+   "Leipzig Savaşı",
+   "Borodino Savaşı",
+   "Austerlitz Savaşı",
+   "Waterloo Savaşı"
+  ],
+  "dogru": 2,
+  "aciklama": "Austerlitz, Napolyon'un askerî dehasının en parlak örneği sayılır.",
+  "konu": "Napolyon"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Göktürk Devleti'nin batı kanadını yöneten ve Bizans ile ilişkiler kuran Bumin Kağan'ın kardeşi kimdir?",
+  "secenekler": [
+   "Tonyukuk",
+   "İstemi Yabgu",
+   "Kürşad",
+   "Mukan Kağan"
+  ],
+  "dogru": 1,
+  "aciklama": "İstemi Yabgu, Sasanilerle birlikte Akhunları yıkarak Batı Göktürklerini güçlendirdi.",
+  "konu": "İlk Türk devletleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ayasofya'yı bugünkü hâliyle 537'de inşa ettiren Bizans imparatoru kimdir?",
+  "secenekler": [
+   "I. Konstantin",
+   "Herakleios",
+   "I. Jüstinyen",
+   "Romen Diyojen"
+  ],
+  "dogru": 2,
+  "aciklama": "Ayasofya, Nika Ayaklanması'nda yanan kilisenin yerine I. Jüstinyen tarafından yaptırıldı.",
+  "konu": "Bizans"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osman Bey'in 1302'de Bizans kuvvetlerini yendiği, Osmanlı'nın ilk büyük zaferi sayılan savaş hangisidir?",
+  "secenekler": [
+   "Çirmen Savaşı",
+   "Koyunhisar (Bafeus) Savaşı",
+   "Sırpsındığı Savaşı",
+   "Maltepe (Pelekanon) Savaşı"
+  ],
+  "dogru": 1,
+  "aciklama": "Osman Bey'in Koyunhisar'daki zaferi beyliğin bölgedeki gücünü artırdı.",
+  "konu": "Osmanlı kuruluş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1453 kuşatmasında Fatih'in gemileri karadan yürüterek indirdiği koy hangisidir?",
+  "secenekler": [
+   "Kalamış Koyu",
+   "İzmit Körfezi",
+   "Haliç",
+   "Marmara Denizi"
+  ],
+  "dogru": 2,
+  "aciklama": "Fatih, zincirle kapatılan Haliç'e gemileri Galata sırtlarından kızaklarla indirdi.",
+  "konu": "Osmanlı yükselişi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Osmanlı Devleti'nde devlet adamı yetiştiren saray okuluna ne ad verilir?",
+  "secenekler": [
+   "Darülfünun",
+   "Mülkiye",
+   "Sahn-ı Seman",
+   "Enderun"
+  ],
+  "dogru": 3,
+  "aciklama": "Topkapı Sarayı'ndaki Enderun'dan pek çok sadrazam ve paşa yetişmiştir.",
+  "konu": "Osmanlı yönetimi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1968'de Çekoslovakya'da başlayan ve Varşova Paktı müdahalesiyle sona eren reform dönemine ne ad verilir?",
+  "secenekler": [
+   "Kadife Devrim",
+   "Macar Ayaklanması",
+   "Dayanışma Hareketi",
+   "Prag Baharı"
+  ],
+  "dogru": 3,
+  "aciklama": "Alexander Dubček'in başlattığı reformlar Ağustos 1968'de Sovyet tankları tarafından bastırıldı.",
+  "konu": "Soğuk Savaş"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "And Dağları'ndaki ünlü Machu Picchu kentini hangi uygarlık inşa etmiştir?",
+  "secenekler": [
+   "Aztekler",
+   "Mayalar",
+   "Olmekler",
+   "İnkalar"
+  ],
+  "dogru": 3,
+  "aciklama": "Machu Picchu, 15. yüzyılda Peru'da İnkalar tarafından yapılmıştır.",
+  "konu": "Amerika uygarlıkları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı-Mısır donanmasının 1827'de İngiliz, Fransız ve Rus donanmalarınca yakıldığı baskın hangisidir?",
+  "secenekler": [
+   "Çeşme Baskını",
+   "Preveze Baskını",
+   "Navarin Baskını",
+   "Sinop Baskını"
+  ],
+  "dogru": 2,
+  "aciklama": "Yunan isyanı sırasında yaşanan Navarin Baskını, Yunanistan'ın bağımsızlığına giden yolu açtı.",
+  "konu": "Osmanlı gerileme"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "93 Harbi'nin ardından imzalanan ve ağır şartları Berlin Antlaşması ile hafifletilen 1878 antlaşması hangisidir?",
+  "secenekler": [
+   "Ayastefanos Antlaşması",
+   "Bükreş Antlaşması",
+   "Edirne Antlaşması",
+   "Paris Antlaşması"
+  ],
+  "dogru": 0,
+  "aciklama": "İstanbul Yeşilköy'de imzalanan Ayastefanos Antlaşması, büyük devletlerin itirazı üzerine Berlin'de yeniden düzenlendi.",
+  "konu": "Osmanlı yenileşme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Büyük Selçuklu Devleti'nde Nizamiye Medreselerini kuran ünlü vezir kimdir?",
+  "secenekler": [
+   "Sadeddin Köpek",
+   "Nizamülmülk",
+   "Fahreddin Ali",
+   "Tuğrul Bey"
+  ],
+  "dogru": 1,
+  "aciklama": "Alparslan ve Melikşah'ın veziri Nizamülmülk, Nizamiye Medreseleriyle bilim hayatına damga vurdu.",
+  "konu": "Selçuklular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kurtuluş Savaşı'nda düzenli ordunun kazandığı ilk zafer hangisidir?",
+  "secenekler": [
+   "II. İnönü Muharebesi",
+   "I. İnönü Muharebesi",
+   "Dumlupınar Muharebesi",
+   "Sakarya Meydan Muharebesi"
+  ],
+  "dogru": 1,
+  "aciklama": "Ocak 1921'deki I. İnönü Zaferi'nden sonra Ankara hükümetinin uluslararası saygınlığı arttı.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Osmanlı gezgini Evliya Çelebi'nin gezdiği yerleri anlattığı on ciltlik eserin adı nedir?",
+  "secenekler": [
+   "Seyahatname",
+   "Kitab-ı Bahriye",
+   "Tarih-i Naima",
+   "Cihannüma"
+  ],
+  "dogru": 0,
+  "aciklama": "Seyahatname, 17. yüzyıl Osmanlı coğrafyası ve gündelik hayatı için eşsiz bir kaynaktır.",
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Everest'in zirvesine 1953'te ilk kez çıkan ikili kimlerdir?",
+  "secenekler": [
+   "Roald Amundsen ve Fridtjof Nansen",
+   "Edmund Hillary ve Tenzing Norgay",
+   "Reinhold Messner ve Peter Habeler",
+   "George Mallory ve Andrew Irvine"
+  ],
+  "dogru": 1,
+  "aciklama": "Yeni Zelandalı Hillary ve Şerpa Tenzing Norgay 29 Mayıs 1953'te zirveye ulaştı.",
+  "konu": "Keşifler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yüzyıllarca Avusturya'yı yöneten ve Kutsal Roma-Germen imparatorlarının çoğunu çıkaran hanedan hangisidir?",
+  "secenekler": [
+   "Tudor",
+   "Romanov",
+   "Bourbon",
+   "Habsburg"
+  ],
+  "dogru": 3,
+  "aciklama": "Habsburg hanedanı Viyana merkezli olarak 1918'e kadar Avusturya'yı yönetti.",
+  "konu": "Yeni Çağ"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Osmanlı Devleti'nde vakıf sistemiyle kurulup kimsesiz çocuklara eğitim vermek için 1863'te açılan okul hangisidir?",
+  "secenekler": [
+   "Galatasaray Mektebi",
+   "Mekteb-i Mülkiye",
+   "Darüşşafaka",
+   "Darülfünun"
+  ],
+  "dogru": 2,
+  "aciklama": "Darüşşafaka, Türk Cemiyet-i Tedrisiyesi tarafından yetim ve öksüz çocuklar için kuruldu.",
+  "konu": "Osmanlı yenileşme"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bizans donanmasının kullandığı, su ile bile sönmeyen ünlü yanıcı silaha ne ad verilir?",
+  "secenekler": [
+   "Yunan sırrı",
+   "Napalm",
+   "Kara barut",
+   "Rum ateşi"
+  ],
+  "dogru": 3,
+  "aciklama": "Grejuva olarak da bilinen Rum ateşi, 7. yüzyıldan itibaren Bizans'ın deniz savaşlarındaki gizli silahıydı.",
+  "konu": "Bizans"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "639'da Çin sarayına baskın düzenleyen ve kahramanlığıyla destanlaşan Göktürk prensi kimdir?",
+  "secenekler": [
+   "Kül Tigin",
+   "Oğuz Kağan",
+   "Mete Han",
+   "Kürşad"
+  ],
+  "dogru": 3,
+  "aciklama": "Kürşad ve 40 yiğidinin baskını, Çin esaretine karşı başkaldırının simgesi oldu.",
+  "konu": "İlk Türk devletleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Büyük İskender'in Perslere karşı Anadolu'da kazandığı ilk büyük zafer (MÖ 334) hangisidir?",
+  "secenekler": [
+   "Maraton Savaşı",
+   "Kadeş Savaşı",
+   "Gaugamela Savaşı",
+   "Granikos Savaşı"
+  ],
+  "dogru": 3,
+  "aciklama": "İskender MÖ 334'te Çanakkale Biga Çayı (Granikos) kıyısında Pers kuvvetlerini yendi.",
+  "konu": "Antik dünya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Efsaneye göre Roma'yı kuran ve bir dişi kurt tarafından emzirilen ikiz kardeşler kimlerdir?",
+  "secenekler": [
+   "Kastor ve Polluks",
+   "Apollon ve Artemis",
+   "Kabil ve Habil",
+   "Romulus ve Remus"
+  ],
+  "dogru": 3,
+  "aciklama": "Roma efsanesine göre şehir, MÖ 753'te Romulus tarafından kurulmuştur.",
+  "konu": "Antik Roma"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Uluğ Bey'in öğrencisi olup Fatih Sultan Mehmet döneminde İstanbul'a gelen ünlü astronom ve matematikçi kimdir?",
+  "secenekler": [
+   "Ali Kuşçu",
+   "Kadızade-i Rumi",
+   "Takiyüddin",
+   "Molla Gürani"
+  ],
+  "dogru": 0,
+  "aciklama": "Ali Kuşçu, Fatih'in davetiyle İstanbul'a gelerek Ayasofya Medresesi'nde ders verdi.",
+  "konu": "Osmanlı bilim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1839 Tanzimat Fermanı'nı Gülhane Parkı'nda okuyan devlet adamı kimdir?",
+  "secenekler": [
+   "Fuad Paşa",
+   "Âli Paşa",
+   "Midhat Paşa",
+   "Mustafa Reşid Paşa"
+  ],
+  "dogru": 3,
+  "aciklama": "Hariciye Nazırı Mustafa Reşid Paşa, Tanzimat'ın mimarı kabul edilir.",
+  "konu": "Osmanlı yenileşme"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Batılılaşma reformlarıyla tanınan ve Sankt Petersburg'u kuran Rus çarı kimdir?",
+  "secenekler": [
+   "II. Nikola",
+   "Korkunç İvan",
+   "I. Petro (Deli Petro)",
+   "I. Aleksandr"
+  ],
+  "dogru": 2,
+  "aciklama": "I. Petro 1703'te Sankt Petersburg'u kurdu ve sonra başkenti oraya taşıdı.",
+  "konu": "Rusya tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "15 Mayıs 1919'da İzmir'in işgali sırasında işgal kuvvetlerine ilk kurşunu atan gazeteci kimdir?",
+  "secenekler": [
+   "Hasan Tahsin",
+   "Halide Edip",
+   "Şahin Bey",
+   "Sütçü İmam"
+  ],
+  "dogru": 0,
+  "aciklama": "Asıl adı Osman Nevres olan Hasan Tahsin, ilk kurşunu attıktan sonra şehit edildi.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çin Halk Cumhuriyeti hangi yıl ilan edilmiştir?",
+  "secenekler": [
+   "1911",
+   "1966",
+   "1937",
+   "1949"
+  ],
+  "dogru": 3,
+  "aciklama": "Mao Zedong 1 Ekim 1949'da Pekin'de Çin Halk Cumhuriyeti'ni ilan etti.",
+  "konu": "20. yüzyıl"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1856'da ilan edilen ve gayrimüslimlere yeni haklar tanıyan Osmanlı fermanı hangisidir?",
+  "secenekler": [
+   "Kanun-i Esasi",
+   "Tanzimat Fermanı",
+   "Sened-i İttifak",
+   "Islahat Fermanı"
+  ],
+  "dogru": 3,
+  "aciklama": "Islahat Fermanı, Kırım Savaşı sonunda Avrupalı devletlerin baskısıyla yayımlandı.",
+  "konu": "Osmanlı yenileşme"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Eski Türklerde toplumsal düzeni sağlayan yazısız hukuk kurallarına ne ad verilir?",
+  "secenekler": [
+   "Kut",
+   "Töre",
+   "Şeriat",
+   "Yasa"
+  ],
+  "dogru": 1,
+  "aciklama": "Töre, hükümdar dahil herkesin uymak zorunda olduğu geleneksel kurallar bütünüydü.",
+  "konu": "Türk kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Napolyon'un 1812'de büyük kayıplarla sonuçlanan seferi hangi ülkeye yapılmıştır?",
+  "secenekler": [
+   "Mısır",
+   "Rusya",
+   "İspanya",
+   "İngiltere"
+  ],
+  "dogru": 1,
+  "aciklama": "Grande Armée'nin büyük kısmı Rus kışında ve geri çekilme sırasında yok oldu.",
+  "konu": "Napolyon"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hitit Devleti'nin başkenti hangisidir?",
+  "secenekler": [
+   "Hattuşa",
+   "Gordion",
+   "Sardes",
+   "Tuşpa"
+  ],
+  "dogru": 0,
+  "aciklama": "Hititlerin başkenti Hattuşa, bugünkü Çorum'un Boğazkale ilçesindedir.",
+  "konu": "Antik Anadolu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Büyük İskender'in gençliğinde hocalığını yapan filozof kimdir?",
+  "secenekler": [
+   "Diogenes",
+   "Platon",
+   "Sokrates",
+   "Aristoteles"
+  ],
+  "dogru": 3,
+  "aciklama": "Makedonya Kralı II. Filip, oğlu İskender'in eğitimi için Aristoteles'i görevlendirmişti.",
+  "konu": "Antik Yunan"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Büyük İskender'in Gaugamela Savaşı'nda yenerek Ahameniş İmparatorluğu'nun sonunu getirdiği Pers kralı kimdir?",
+  "secenekler": [
+   "Kserkses",
+   "Büyük Kiros",
+   "III. Darius",
+   "Kambises"
+  ],
+  "dogru": 2,
+  "aciklama": "İskender MÖ 331'de Gaugamela'da III. Darius'u yenerek Pers İmparatorluğu'nu çökertti.",
+  "konu": "Antik dünya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mondros Ateşkesi'nden sonra Anadolu'yu işgal eden devletlere karşı yöre halkının kendiliğinden oluşturduğu silahlı direniş gruplarına ne ad verilir?",
+  "secenekler": [
+   "Düzenli Ordu",
+   "Hareket Ordusu",
+   "Kuva-yi Milliye",
+   "Mehmetçik Tugayı"
+  ],
+  "dogru": 2,
+  "aciklama": "Kuva-yi Milliye birlikleri düzenli ordu kurulana kadar işgallere karşı direndi.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1913'te hareketli montaj bandını kullanarak otomobilde seri üretimi yaygınlaştıran sanayici kimdir?",
+  "secenekler": [
+   "Karl Benz",
+   "Henry Ford",
+   "Walter Chrysler",
+   "Enzo Ferrari"
+  ],
+  "dogru": 1,
+  "aciklama": "Ford, Model T'yi montaj bandıyla üreterek otomobili geniş kitlelerin alabileceği bir ürün hâline getirdi.",
+  "konu": "İcatlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rusya'nın son çarı kimdir?",
+  "secenekler": [
+   "I. Nikola",
+   "I. Petro",
+   "II. Nikola",
+   "III. Aleksandr"
+  ],
+  "dogru": 2,
+  "aciklama": "II. Nikola 1917'de tahttan çekildi ve 1918'de ailesiyle birlikte öldürüldü.",
+  "konu": "Rusya tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Adına yazıt dikilen ve Bilge Kağan döneminde Göktürk devletinin veziri olan devlet adamı kimdir?",
+  "secenekler": [
+   "Kürşad",
+   "Kül Tigin",
+   "Tonyukuk",
+   "İlteriş Kağan"
+  ],
+  "dogru": 2,
+  "aciklama": "Tonyukuk Yazıtı, Kül Tigin ve Bilge Kağan yazıtlarıyla birlikte Orhun Yazıtları'nı oluşturur.",
+  "konu": "İlk Türk devletleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çiçek hastalığına karşı ilk aşıyı 1796'da geliştiren İngiliz hekim kimdir?",
+  "secenekler": [
+   "Edward Jenner",
+   "Louis Pasteur",
+   "Alexander Fleming",
+   "Robert Koch"
+  ],
+  "dogru": 0,
+  "aciklama": "Jenner, inek çiçeğinin insanları çiçek hastalığından koruduğunu göstererek aşıyı geliştirdi.",
+  "konu": "İcatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lozan Antlaşması'nın ardından Türkiye ile Yunanistan arasında gerçekleştirilen karşılıklı nüfus aktarımına ne ad verilir?",
+  "secenekler": [
+   "Mübadele",
+   "Tehcir",
+   "Muhacirlik",
+   "İskân"
+  ],
+  "dogru": 0,
+  "aciklama": "1923 Türk-Yunan nüfus mübadelesiyle yaklaşık 1,2 milyon Rum ve 400 bin Türk yer değiştirdi.",
+  "konu": "Cumhuriyet"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İngiltere'nin 1588'de yenilgiye uğrattığı İspanyol donanması hangi adla anılır?",
+  "secenekler": [
+   "Kara Filo",
+   "Yenilmez Armada",
+   "Kutsal İttifak",
+   "Altın Filo"
+  ],
+  "dogru": 1,
+  "aciklama": "I. Elizabeth döneminde İngilizlerin Yenilmez Armada'yı yenmesi, İspanya'nın deniz gücünü sarstı.",
+  "konu": "Yeni Çağ"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atatürk'ün babasının adı nedir?",
+  "secenekler": [
+   "Ragıp Bey",
+   "Mehmet Efendi",
+   "Hüseyin Efendi",
+   "Ali Rıza Efendi"
+  ],
+  "dogru": 3,
+  "aciklama": "Ali Rıza Efendi, Selanik'te gümrük memurluğu ve kereste ticareti yapmıştı.",
+  "konu": "Atatürk"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1963'te uzaya giden ilk kadın kimdir?",
+  "secenekler": [
+   "Svetlana Savitskaya",
+   "Eileen Collins",
+   "Sally Ride",
+   "Valentina Tereşkova"
+  ],
+  "dogru": 3,
+  "aciklama": "Sovyet kozmonot Tereşkova, Vostok 6 ile yaklaşık üç gün uzayda kaldı.",
+  "konu": "Uzay tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Lozan Barış Antlaşması hangi tarihte imzalanmıştır?",
+  "secenekler": [
+   "11 Ekim 1922",
+   "29 Ekim 1923",
+   "10 Ağustos 1920",
+   "24 Temmuz 1923"
+  ],
+  "dogru": 3,
+  "aciklama": "Lozan Antlaşması 24 Temmuz 1923'te imzalanarak yeni Türk devletini uluslararası alanda tanıttı.",
+  "konu": "Milli Mücadele"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1911-1912 Trablusgarp Savaşı'nda Osmanlı Devleti hangi devletle savaşmıştır?",
+  "secenekler": [
+   "İngiltere",
+   "Fransa",
+   "İtalya",
+   "Yunanistan"
+  ],
+  "dogru": 2,
+  "aciklama": "Trablusgarp'ı işgal eden İtalya'ya karşı Mustafa Kemal ve Enver Bey gibi subaylar gönüllü olarak savaştı.",
+  "konu": "Osmanlı son dönem"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Teleskopu gökyüzüne çevirerek Jüpiter'in dört büyük uydusunu 1610'da keşfeden bilim insanı kimdir?",
+  "secenekler": [
+   "Galileo Galilei",
+   "Nikolas Kopernik",
+   "Johannes Kepler",
+   "Isaac Newton"
+  ],
+  "dogru": 0,
+  "aciklama": "Galileo'nun keşfettiği Io, Europa, Ganymede ve Callisto \"Galileo uyduları\" olarak anılır.",
+  "konu": "Bilim tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "MS 64'te Roma'yı kasıp kavuran büyük yangın sırasında tahtta olan imparator kimdir?",
+  "secenekler": [
+   "Neron",
+   "Hadrianus",
+   "Trajanus",
+   "Kaligula"
+  ],
+  "dogru": 0,
+  "aciklama": "Büyük Roma Yangını, İmparator Neron'un hükümdarlığı döneminde çıktı.",
+  "konu": "Antik Roma"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1948-1949'da Batı Berlin'e kara yolunun kapatılması üzerine şehre aylarca uçaklarla ikmal yapılan olay hangisidir?",
+  "secenekler": [
+   "Macaristan Ayaklanması",
+   "Berlin Ablukası",
+   "Küba Krizi",
+   "Prag Baharı"
+  ],
+  "dogru": 1,
+  "aciklama": "Sovyetlerin ablukasına karşı Batılı ülkeler \"Berlin Hava Köprüsü\" ile şehri besledi.",
+  "konu": "Soğuk Savaş"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çin'de Pekin'deki Yasak Şehir'i inşa ettiren ve Zheng He'nin büyük deniz seferlerini düzenleyen hanedan hangisidir?",
+  "secenekler": [
+   "Qing",
+   "Song",
+   "Ming",
+   "Yuan"
+  ],
+  "dogru": 2,
+  "aciklama": "Yasak Şehir 15. yüzyılın başında Ming hanedanı döneminde inşa edildi.",
+  "konu": "Asya tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çanakkale'de Mustafa Kemal'in \"Ben size taarruzu emretmiyorum, ölmeyi emrediyorum\" dediği ve neredeyse tamamı şehit düşen alay hangisidir?",
+  "secenekler": [
+   "57. Alay",
+   "64. Alay",
+   "27. Alay",
+   "19. Alay"
+  ],
+  "dogru": 0,
+  "aciklama": "57. Piyade Alayı, 25 Nisan 1915'te Arıburnu'nda düşmanın ilerleyişini durdurdu.",
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Doğu ve Batı Almanya hangi yıl yeniden birleşmiştir?",
+  "secenekler": [
+   "1990",
+   "1993",
+   "1989",
+   "1991"
+  ],
+  "dogru": 0,
+  "aciklama": "Almanya 3 Ekim 1990'da yeniden birleşti.",
+  "konu": "Soğuk Savaş"
+ }
+]

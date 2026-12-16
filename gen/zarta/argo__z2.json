@@ -1,0 +1,890 @@
+[
+ {
+  "soru": "'Osuruktan ___ kapmak' deyiminin eksik kelimesi nedir?",
+  "cevap": "nem",
+  "sahte": [
+   "ders",
+   "pay",
+   "hız",
+   "can",
+   "dert"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Sıçtı ___, bez getir!' sözündeki eksik isim nedir?",
+  "cevap": "Cafer",
+  "sahte": [
+   "Hasan",
+   "Memo",
+   "Rıza",
+   "Cemil",
+   "Hüsnü"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Ayranı yok içmeye, atla gider ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "sıçmaya",
+  "sahte": [
+   "düğüne",
+   "çarşıya",
+   "hamama",
+   "pazara",
+   "ava"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Aşağı tükürsem sakal, yukarı tükürsem ___' sözünün eksik kelimesi nedir?",
+  "cevap": "bıyık",
+  "sahte": [
+   "kaş",
+   "perçem",
+   "alın",
+   "kirpik",
+   "favori"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Ün için rezillik yapan kişi için söylenen deyim: '___ kuyusuna işemek'. Eksik kelime nedir?",
+  "cevap": "Zemzem",
+  "sahte": [
+   "Yusuf",
+   "Dilek",
+   "Ayazma",
+   "Kırk",
+   "Kuyu başı"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Rüzgâra karşı ___' deyimi kendi aleyhine iş yapmayı anlatır. Eksik kelime nedir?",
+  "cevap": "işemek",
+  "sahte": [
+   "koşmak",
+   "yürümek",
+   "bağırmak",
+   "ıslık çalmak",
+   "yelken açmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Bokunda ___ var sanmak' deyiminin eksik kelimesi nedir?",
+  "cevap": "boncuk",
+  "sahte": [
+   "altın",
+   "inci",
+   "yüzük",
+   "elmas",
+   "cevher"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Bok ___ kokar' sözünün eksik kelimesi nedir?",
+  "cevap": "karıştırdıkça",
+  "sahte": [
+   "bekledikçe",
+   "kurudukça",
+   "ısındıkça",
+   "büyüdükçe",
+   "sustukça"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Boka taş atarsan üstüne ___' sözünün eksik kelimesi nedir?",
+  "cevap": "sıçrar",
+  "sahte": [
+   "düşer",
+   "yapışır",
+   "döner",
+   "konar",
+   "gelir"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Yüzüne tükürsen ___ yağıyor sanır' sözünün eksik kelimesi nedir?",
+  "cevap": "yağmur",
+  "sahte": [
+   "kar",
+   "dolu",
+   "bereket",
+   "çiy",
+   "rahmet"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Salya ___ ağlamak' deyiminin eksik kelimesi nedir?",
+  "cevap": "sümük",
+  "sahte": [
+   "tükürük",
+   "gözyaşı",
+   "ter",
+   "kan",
+   "hıçkırık"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Boş üstünlük yarışını anlatan deyim: 'Sidik ___'. Eksik kelime nedir?",
+  "cevap": "yarıştırmak",
+  "sahte": [
+   "tartmak",
+   "kokutmak",
+   "saymak",
+   "kaynatmak",
+   "tutmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Çok fakir biri için: 'Kıçında ___ yok'. Eksik kelime nedir?",
+  "cevap": "donu",
+  "sahte": [
+   "çorabı",
+   "kemeri",
+   "şalvarı",
+   "yaması",
+   "minderi"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Sevinçten yerinde duramamak: 'Kıçı ___ sığmamak'. Eksik kelime nedir?",
+  "cevap": "kıçına",
+  "sahte": [
+   "koltuğuna",
+   "evine",
+   "pantolonuna",
+   "odasına",
+   "gömleğine"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Kısa bacaklı, bodur kişi için kaba tabir: 'Götten ___'. Eksik kelime nedir?",
+  "cevap": "bacaklı",
+  "sahte": [
+   "ayaklı",
+   "dizli",
+   "kollu",
+   "topuklu",
+   "boylu"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Yerinde duramayan kişi için: 'Kıçına ___ sürülmüş gibi'. Eksik kelime nedir?",
+  "cevap": "biber",
+  "sahte": [
+   "yağ",
+   "tuz",
+   "sabun",
+   "zift",
+   "katran"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Dalkavuk kişi için kaba tabir: 'Göt ___'. Eksik kelime nedir?",
+  "cevap": "yalayıcı",
+  "sahte": [
+   "kaşıyıcı",
+   "silici",
+   "ovucu",
+   "tutucu",
+   "sarıcı"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Argoda 'kenef' ne demektir?",
+  "cevap": "Tuvalet",
+  "sahte": [
+   "Hapishane",
+   "Meyhane",
+   "Kahvehane",
+   "Bodrum",
+   "Kiler"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Dışkının tıp dilindeki adı nedir?",
+  "cevap": "Gaita",
+  "sahte": [
+   "Safra",
+   "Lenf",
+   "Mukus",
+   "Plazma",
+   "Ödem"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Osurmak' fiilinin kibar karşılığı nedir?",
+  "cevap": "Yellenmek",
+  "sahte": [
+   "Geğirmek",
+   "Hıçkırmak",
+   "Hapşırmak",
+   "Esnemek",
+   "Solumak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Eski dilde 'def-i hacet' ne demektir?",
+  "cevap": "Tuvalet ihtiyacını gidermek",
+  "sahte": [
+   "Borcu kapatmak",
+   "Dua etmek",
+   "Misafir uğurlamak",
+   "Kefil olmak",
+   "Adak adamak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Argoda 'kakalamak' ne demektir?",
+  "cevap": "Kötü malı birine yutturmak",
+  "sahte": [
+   "Birinin dedikodusunu yapmak",
+   "Çocuğun altını değiştirmek",
+   "Birini aşağılamak",
+   "Veresiye borç yazdırmak",
+   "İşi yokuşa sürmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Kıçı kırık bir memur' sözünde 'kıçı kırık' ne demektir?",
+  "cevap": "Önemsiz, değersiz",
+  "sahte": [
+   "Kibirli",
+   "Sakar",
+   "Dertli",
+   "Cimri",
+   "İnatçı"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Bok püsür' ne demektir?",
+  "cevap": "Ivır zıvır, döküntü eşya",
+  "sahte": [
+   "Dedikodu",
+   "Çamur",
+   "Karmaşa",
+   "Bozuk yemek",
+   "Kirli çamaşır"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Boku bokuna' ne demektir?",
+  "cevap": "Boşuna",
+  "sahte": [
+   "Bile bile",
+   "Gizlice",
+   "Apar topar",
+   "Son anda",
+   "İsteksizce"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "İşlerin kötüye gitmesi: 'İş boka ___'. Eksik kelime nedir?",
+  "cevap": "sardı",
+  "sahte": [
+   "kaçtı",
+   "saptı",
+   "yattı",
+   "takıldı",
+   "gömüldü"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'İşemek' anlamındaki örtmece: 'Su ___'. Eksik kelime nedir?",
+  "cevap": "dökmek",
+  "sahte": [
+   "serpmek",
+   "vermek",
+   "koymak",
+   "taşımak",
+   "çekmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Bok gibi parası var' ne demektir?",
+  "cevap": "Çok parası var",
+  "sahte": [
+   "Kara parası var",
+   "Borcu çok",
+   "Parası batık",
+   "Parası çalıntı",
+   "Parası sahte"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Sözünden dönmek: 'Tükürdüğünü ___'. Eksik kelime nedir?",
+  "cevap": "yalamak",
+  "sahte": [
+   "silmek",
+   "toplamak",
+   "saklamak",
+   "yutmak",
+   "çiğnemek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "İşi berbat etmek: 'Sıçıp ___'. Eksik kelime nedir? (batırmak değil)",
+  "cevap": "sıvamak",
+  "sahte": [
+   "silmek",
+   "kurulamak",
+   "süpürmek",
+   "boyamak",
+   "yıkamak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Götüne kadar haklısın' sözünde 'götüne kadar' ne demektir?",
+  "cevap": "Sonuna kadar",
+  "sahte": [
+   "Kısmen",
+   "Biraz",
+   "Haksızca",
+   "Gizliden",
+   "Boşuna"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Gitmek bilmeyen misafir için: 'Kıçı ___ misafir'. Eksik kelime nedir?",
+  "cevap": "ağır",
+  "sahte": [
+   "kalın",
+   "yağlı",
+   "büyük",
+   "geniş",
+   "taşlı"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Rüzgâra karşı işemek' ne demektir?",
+  "cevap": "Kendi aleyhine iş yapmak",
+  "sahte": [
+   "Zorluğa meydan okumak",
+   "Yalnız kalmak",
+   "Boşuna konuşmak",
+   "Yolunu kaybetmek",
+   "Kendini övmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Birini perişan etmek, kaba: 'Ağzına ___'. Eksik kelime nedir?",
+  "cevap": "sıçmak",
+  "sahte": [
+   "osurmak",
+   "işemek",
+   "kusmak",
+   "geğirmek",
+   "sümkürmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Boşa harcanmak: 'Bok ___ gitmek'. Eksik kelime nedir?",
+  "cevap": "yoluna",
+  "sahte": [
+   "çukuruna",
+   "yerine",
+   "ardına",
+   "peşine",
+   "suyuna"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Pantolonda 'göt cebi' hangi cebe denir?",
+  "cevap": "Arka cep",
+  "sahte": [
+   "Saat cebi",
+   "Yan cep",
+   "İç cep",
+   "Diz cebi",
+   "Kemer cebi"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Koca adama yakışmayan işe küfür: 'Kalıbına ___'. Eksik kelime nedir?",
+  "cevap": "sıçayım",
+  "sahte": [
+   "işeyeyim",
+   "osurayım",
+   "kusayım",
+   "basayım",
+   "sıvayayım"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Halk inancında başına kuş sıçması neyin işaretidir?",
+  "cevap": "Uğur",
+  "sahte": [
+   "Yağmur",
+   "Ayrılık",
+   "Hastalık",
+   "Borç",
+   "Yolculuk"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Aşırıya kaçmak: 'Bir şeyin bokunu ___'. Eksik kelime nedir?",
+  "cevap": "çıkarmak",
+  "sahte": [
+   "kurutmak",
+   "toplamak",
+   "savurmak",
+   "taşırmak",
+   "kaynatmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Salyası akmak' ne demektir?",
+  "cevap": "Çok imrenmek",
+  "sahte": [
+   "Uykusu gelmek",
+   "Yorulmak",
+   "Hastalanmak",
+   "Yaşlanmak",
+   "Sinirlenmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Zehir kusmak' ne demektir?",
+  "cevap": "Kin dolu sözler söylemek",
+  "sahte": [
+   "Zehirlenmek",
+   "Yalan söylemek",
+   "Övünmek",
+   "Ağlamak",
+   "Sır vermek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'İçini kusmak' ne demektir?",
+  "cevap": "Derdini dökmek",
+  "sahte": [
+   "Kıskanmak",
+   "Sır saklamak",
+   "Midesi bozulmak",
+   "Küsmek",
+   "Pişman olmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Göt olmak' ne demektir?",
+  "cevap": "Rezil olmak",
+  "sahte": [
+   "Şımarmak",
+   "Korkmak",
+   "Yorulmak",
+   "Sarhoş olmak",
+   "Zengin olmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Göte gelmek' ne demektir?",
+  "cevap": "Kandırılmak",
+  "sahte": [
+   "Geç kalmak",
+   "Kovulmak",
+   "Şımarmak",
+   "Yorulmak",
+   "Hastalanmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Kıçını dönmek' ne demektir?",
+  "cevap": "Sırt çevirmek",
+  "sahte": [
+   "Geri gitmek",
+   "Oturmak",
+   "Dans etmek",
+   "Pişman olmak",
+   "Uyumak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Götlük etmek' ne demektir?",
+  "cevap": "Adilik etmek",
+  "sahte": [
+   "Tembellik etmek",
+   "Oburluk etmek",
+   "Gevezelik etmek",
+   "Şakacılık etmek",
+   "Cimrilik etmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Ne bok yedin yine?' sorusunda 'bok yemek' ne demektir?",
+  "cevap": "Hata yapmak",
+  "sahte": [
+   "Yalan söylemek",
+   "Kötü yemek yemek",
+   "Dedikodu yapmak",
+   "Borçlanmak",
+   "Tembellik etmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Filmi resmen bokladı' cümlesinde 'boklamak' ne demektir?",
+  "cevap": "Kötülemek",
+  "sahte": [
+   "Övmek",
+   "Saklamak",
+   "Ertelemek",
+   "Ezberlemek",
+   "Kopyalamak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Götü tutuşmak' ne demektir?",
+  "cevap": "Panik yapmak",
+  "sahte": [
+   "Sinirlenmek",
+   "Âşık olmak",
+   "Terlemek",
+   "Hastalanmak",
+   "Acıkmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Götü kalkmak' ne demektir?",
+  "cevap": "Şımarmak",
+  "sahte": [
+   "Korkmak",
+   "Sevinmek",
+   "Zenginleşmek",
+   "Sinirlenmek",
+   "Kalkıp gitmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Götünü kurtarmak' ne demektir?",
+  "cevap": "Kendi paçasını kurtarmak",
+  "sahte": [
+   "Borcunu ödemek",
+   "Hastalıktan kurtulmak",
+   "İşten istifa etmek",
+   "Yalvarmak",
+   "Kilo vermek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Göt yalamak' ne demektir?",
+  "cevap": "Dalkavukluk etmek",
+  "sahte": [
+   "Dedikodu yapmak",
+   "Özür dilemek",
+   "Yalan söylemek",
+   "İspiyonlamak",
+   "Borç istemek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'İşi bok etmek' ne demektir?",
+  "cevap": "İşi berbat etmek",
+  "sahte": [
+   "İşi bırakmak",
+   "İşi uzatmak",
+   "İşi devretmek",
+   "İşi saklamak",
+   "İşi ucuza almak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Çocukların tuvalet ihtiyacı için kullanılan kaba ne denir?",
+  "cevap": "Lazımlık",
+  "sahte": [
+   "Emzik",
+   "Mama kabı",
+   "Leğen",
+   "İbrik",
+   "Güğüm"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Halk arasında 'küçük abdest' neyi anlatır?",
+  "cevap": "İşemek",
+  "sahte": [
+   "El yıkamak",
+   "Kısa namaz",
+   "Ayak yıkamak",
+   "Gargara",
+   "Abdest tazelemek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Halk arasında 'büyük abdest' neyi anlatır?",
+  "cevap": "Dışkılamak",
+  "sahte": [
+   "Boy abdesti",
+   "Cuma namazı",
+   "Bayram namazı",
+   "Hamama gitmek",
+   "Tıraş olmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Göt' sözcüğünün resmî, tıbbi karşılığı nedir?",
+  "cevap": "Makat",
+  "sahte": [
+   "Kasık",
+   "Bel",
+   "Kalça kemiği",
+   "Leğen",
+   "Kuyruk sokumu"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Göt kadar ev' sözünde 'göt kadar' ne demektir?",
+  "cevap": "Çok küçük",
+  "sahte": [
+   "Çok büyük",
+   "Çok pahalı",
+   "Çok eski",
+   "Çok dağınık",
+   "Çok basık"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Eyvah, sıçtık!' ünlemi ne demektir?",
+  "cevap": "Mahvolduk",
+  "sahte": [
+   "Kazandık",
+   "Rahatladık",
+   "Acıktık",
+   "Yorulduk",
+   "Kurtulduk"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Osuruk kadar maaş' ne demektir?",
+  "cevap": "Çok az maaş",
+  "sahte": [
+   "Düzensiz maaş",
+   "Geç ödenen maaş",
+   "Kayıt dışı maaş",
+   "Primli maaş",
+   "Avanslı maaş"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Ne bok yerseniz yiyin!' ne demektir?",
+  "cevap": "Ne yaparsanız yapın",
+  "sahte": [
+   "Afiyet olsun",
+   "Sofraya buyurun",
+   "Bana da bırakın",
+   "Aç kalmayın",
+   "Acele edin"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Bir bok anlamadım' ne demektir?",
+  "cevap": "Hiçbir şey anlamadım",
+  "sahte": [
+   "Geç anladım",
+   "Yarım anladım",
+   "Yanlış anladım",
+   "Ters anladım",
+   "Sonradan anladım"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Argoda 'kıl olmak' ne demektir?",
+  "cevap": "Gıcık olmak",
+  "sahte": [
+   "Tüylenmek",
+   "Zayıflamak",
+   "Kurnazlaşmak",
+   "Yaşlanmak",
+   "Sinsileşmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Bu şehir bok çukuru' sözünde 'bok çukuru' ne demektir?",
+  "cevap": "Pis, berbat yer",
+  "sahte": [
+   "Kalabalık yer",
+   "Pahalı yer",
+   "Çukurda kurulu yer",
+   "Gürültülü yer",
+   "Sıkıcı yer"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Altını ıslatmak' mecazen ne demektir?",
+  "cevap": "Çok korkmak",
+  "sahte": [
+   "Ağlamak",
+   "Islanmak",
+   "Utanmak",
+   "Terlemek",
+   "Üşümek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Kaba dilde 'idrar'a ne denir?",
+  "cevap": "Sidik",
+  "sahte": [
+   "Salya",
+   "İrin",
+   "Sümük",
+   "Kusmuk",
+   "Balgam"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Göt korkusundan' bir şey yapmak: 'göt korkusu' ne korkusudur?",
+  "cevap": "Başına iş gelme korkusu",
+  "sahte": [
+   "Karanlık korkusu",
+   "Yükseklik korkusu",
+   "Sahne korkusu",
+   "Ölüm korkusu",
+   "Kalabalık korkusu"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Kıçına tekmeyi basmak' ne demektir?",
+  "cevap": "Kovmak",
+  "sahte": [
+   "Uyandırmak",
+   "Yardım etmek",
+   "Sırtını sıvazlamak",
+   "Dalga geçmek",
+   "Kandırmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Onun bokunu yine ben temizledim' ne demektir?",
+  "cevap": "Onun rezaletini toparladım",
+  "sahte": [
+   "Dedikodusunu yaptım",
+   "Onu ispiyonladım",
+   "Ona öğüt verdim",
+   "Ona iftira attım",
+   "Onu kıskandım"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "Çok korkmak: 'Ödü ___'. Eksik kelime nedir? (patlamak değil)",
+  "cevap": "kopmak",
+  "sahte": [
+   "dökülmek",
+   "sönmek",
+   "kaçmak",
+   "yanmak",
+   "donmak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Bu işten midem bulandı' ne demektir?",
+  "cevap": "Şüphelendim",
+  "sahte": [
+   "Acıktım",
+   "Sıkıldım",
+   "Sevindim",
+   "Yoruldum",
+   "Utandım"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Kıçını kollamak' ne demektir?",
+  "cevap": "Kendi çıkarını korumak",
+  "sahte": [
+   "Dinlenmek",
+   "Sağlığına bakmak",
+   "Kilo vermek",
+   "Oturup beklemek",
+   "Sırtını yaslamak"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Senin buna götün yer mi?' sorusunda 'götü yemek' ne demektir?",
+  "cevap": "Cesaret edebilmek",
+  "sahte": [
+   "Doymak",
+   "Bedavacılık etmek",
+   "Utanmazlık etmek",
+   "Oburluk etmek",
+   "Sabretmek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ },
+ {
+  "soru": "'Kıçı açıkta kalmak' ne demektir?",
+  "cevap": "Savunmasız kalmak",
+  "sahte": [
+   "Üşümek",
+   "Yanlış giyinmek",
+   "Geç kalmak",
+   "Yorulmak",
+   "Terlemek"
+  ],
+  "konu": "Argo Deyimler (18+)"
+ }
+]

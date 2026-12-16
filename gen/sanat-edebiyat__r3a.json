@@ -1,0 +1,2602 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "Şeytanın Moskova'yı ziyaretini anlatan 'Usta ile Margarita' romanının yazarı kimdir?",
+  "secenekler": [
+   "Mihail Bulgakov",
+   "Vladimir Nabokov",
+   "Maksim Gorki",
+   "Boris Pasternak"
+  ],
+  "dogru": 0,
+  "aciklama": "Usta ile Margarita, Bulgakov'un ölümünden yıllar sonra yayımlanabilen başyapıtıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gece bir lokantadaki yalnız insanları anlatan 'Gece Kuşları' (Nighthawks) tablosunun ressamı kimdir?",
+  "secenekler": [
+   "Edward Hopper",
+   "Grant Wood",
+   "Norman Rockwell",
+   "Andrew Wyeth"
+  ],
+  "dogru": 0,
+  "aciklama": "Hopper'ın 1942 tarihli tablosu, modern şehir yalnızlığının simgesi olmuştur.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Göğe Bakma Durağı' kitabının şairi kimdir?",
+  "secenekler": [
+   "Edip Cansever",
+   "Turgut Uyar",
+   "Cemal Süreya",
+   "Sezai Karakoç"
+  ],
+  "dogru": 1,
+  "aciklama": "Göğe Bakma Durağı (1970), İkinci Yeni şairi Turgut Uyar'ın kitabıdır.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uzun boyunlu, badem gözlü portreleriyle tanınan İtalyan ressam kimdir?",
+  "secenekler": [
+   "Amedeo Modigliani",
+   "Giorgio de Chirico",
+   "Marc Chagall",
+   "Umberto Boccioni"
+  ],
+  "dogru": 0,
+  "aciklama": "Modigliani'nin portreleri uzatılmış yüz ve boyunlarıyla hemen tanınır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1913'te Nobel Edebiyat Ödülü'nü alan ilk Avrupalı olmayan yazar kimdir?",
+  "secenekler": [
+   "Rudyard Kipling",
+   "Rabindranath Tagore",
+   "Mahatma Gandi",
+   "Kahlil Gibran"
+  ],
+  "dogru": 1,
+  "aciklama": "Hint şair Tagore, Gitanjali adlı eseriyle 1913'te Nobel'e layık görülmüştür.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın ilk romanlarından sayılan 'Genji'nin Hikâyesi'nin yazarı kimdir?",
+  "secenekler": [
+   "Matsuo Basho",
+   "Yasunari Kawabata",
+   "Murasaki Shikibu",
+   "Sei Shonagon"
+  ],
+  "dogru": 2,
+  "aciklama": "Genji'nin Hikâyesi, 11. yüzyılda Japon saray kadını Murasaki Shikibu tarafından yazılmıştır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tepesindeki 'oculus' adlı açıklıkla ünlü, antik Roma'nın kubbeli tapınağı hangisidir?",
+  "secenekler": [
+   "Pantheon",
+   "Forum Romanum",
+   "Kolezyum",
+   "Parthenon"
+  ],
+  "dogru": 0,
+  "aciklama": "Roma'daki Pantheon'un beton kubbesi yaklaşık 43 metre çapındadır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Willy Loman karakteriyle tanınan 'Bir Satıcının Ölümü' oyununun yazarı kimdir?",
+  "secenekler": [
+   "Tennessee Williams",
+   "Arthur Miller",
+   "Eugene O'Neill",
+   "Sam Shepard"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir Satıcının Ölümü (1949), Arthur Miller'ın Amerikan rüyasını sorgulayan oyunudur.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kasidede padişah veya devlet büyüğünün övüldüğü bölüme ne ad verilir?",
+  "secenekler": [
+   "Nesib",
+   "Methiye",
+   "Dua",
+   "Girizgâh"
+  ],
+  "dogru": 1,
+  "aciklama": "Kasidede nesib ile giriş yapılır, girizgâhla geçilir, methiye bölümünde ise övgü yer alır.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Büyük burunlu, şair ve kılıç ustası bir kahramanı anlatan 'Cyrano de Bergerac' oyununun yazarı kimdir?",
+  "secenekler": [
+   "Edmond Rostand",
+   "Alexandre Dumas",
+   "Victor Hugo",
+   "Molière"
+  ],
+  "dogru": 0,
+  "aciklama": "Cyrano de Bergerac (1897), Edmond Rostand'ın manzum oyunudur.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çalıkuşu' romanının kahramanı olan genç öğretmen kızın adı nedir?",
+  "secenekler": [
+   "Nuran",
+   "Feride",
+   "Bihter",
+   "Rabia"
+  ],
+  "dogru": 1,
+  "aciklama": "Çalıkuşu'nun kahramanı Feride, Anadolu'da öğretmenlik yapan bir İstanbul kızıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dede Korkut Kitabı'nda kaç hikâye bulunur?",
+  "secenekler": [
+   "7",
+   "9",
+   "12",
+   "40"
+  ],
+  "dogru": 2,
+  "aciklama": "Dede Korkut Kitabı'nın en eksiksiz nüshası olan Dresden nüshasında bir mukaddime ile on iki hikâye yer alır.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dostoyevski'nin 'Suç ve Ceza' romanında tefeci kadını öldüren öğrenci kimdir?",
+  "secenekler": [
+   "Prens Mışkin",
+   "Bazarov",
+   "Raskolnikov",
+   "Oblomov"
+  ],
+  "dogru": 2,
+  "aciklama": "Rodion Raskolnikov, cinayetin ardından vicdan azabıyla boğuşan romanın kahramanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Devler Gargantua ve Pantagruel'in maceralarını anlatan eserin yazarı kimdir?",
+  "secenekler": [
+   "Voltaire",
+   "Jonathan Swift",
+   "Michel de Montaigne",
+   "François Rabelais"
+  ],
+  "dogru": 3,
+  "aciklama": "Rabelais'nin bu eseri Fransız Rönesansı'nın en ünlü mizahi yapıtıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İyi bir doktor ile onun kötü ikinci kişiliğini anlatan 'Dr. Jekyll ve Bay Hyde'ın yazarı kimdir?",
+  "secenekler": [
+   "Oscar Wilde",
+   "Bram Stoker",
+   "Mary Shelley",
+   "Robert Louis Stevenson"
+  ],
+  "dogru": 3,
+  "aciklama": "Dr. Jekyll ve Bay Hyde (1886), Stevenson'un insanın ikili doğasını işleyen romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Her beytin kendi içinde uyaklı olduğu ve uzun konuları anlatmaya elverişli divan nazım biçimi hangisidir?",
+  "secenekler": [
+   "Gazel",
+   "Kaside",
+   "Rubai",
+   "Mesnevi"
+  ],
+  "dogru": 3,
+  "aciklama": "Mesnevide uyak aa, bb, cc şeklinde her beyit içinde değiştiği için uzun hikâyeler yazılabilir.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Orhan Veli ile birlikte 'Garip' akımını kuran şairlerden biri hangisidir?",
+  "secenekler": [
+   "Attilâ İlhan",
+   "Necip Fazıl Kısakürek",
+   "Oktay Rifat",
+   "Cemal Süreya"
+  ],
+  "dogru": 2,
+  "aciklama": "Garip akımı Orhan Veli, Oktay Rifat ve Melih Cevdet Anday'ın 1941'de çıkardığı kitapla başlar.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Çocuk ve Allah' kitabıyla tanınan ve çok sayıda şiir kitabı yayımlayan şair kimdir?",
+  "secenekler": [
+   "Necip Fazıl Kısakürek",
+   "Fazıl Hüsnü Dağlarca",
+   "Behçet Necatigil",
+   "Asaf Halet Çelebi"
+  ],
+  "dogru": 1,
+  "aciklama": "Çocuk ve Allah (1940), Fazıl Hüsnü Dağlarca'nın en bilinen kitaplarındandır.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir nesneyi dolaylı yoldan tarif edip adını buldurmaya dayanan söz oyununa ne denir?",
+  "secenekler": [
+   "Mani",
+   "Bilmece",
+   "Tekerleme",
+   "Atasözü"
+  ],
+  "dogru": 1,
+  "aciklama": "Bilmeceler, bir şeyi üstü kapalı anlatarak karşıdakinin tahmin etmesini ister.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sis Denizi Üzerindeki Gezgin' tablosunun ressamı kimdir?",
+  "secenekler": [
+   "Caspar David Friedrich",
+   "John Constable",
+   "Eugène Delacroix",
+   "William Turner"
+  ],
+  "dogru": 0,
+  "aciklama": "Alman romantik ressam Friedrich'in bu tablosu yaklaşık 1818 tarihlidir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Üç İstanbul' romanının yazarı kimdir?",
+  "secenekler": [
+   "Ahmet Hikmet Müftüoğlu",
+   "Abdülhak Şinasi Hisar",
+   "Mithat Cemal Kuntay",
+   "Refik Halit Karay"
+  ],
+  "dogru": 2,
+  "aciklama": "Üç İstanbul, Mithat Cemal Kuntay'ın İstanbul'un üç farklı dönemini anlatan romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Halk edebiyatında bir kişiyi veya toplumsal bir aksaklığı yeren şiir türüne ne denir?",
+  "secenekler": [
+   "Ağıt",
+   "Taşlama",
+   "Güzelleme",
+   "Koçaklama"
+  ],
+  "dogru": 1,
+  "aciklama": "Taşlama, divan edebiyatındaki hicvin halk edebiyatındaki karşılığıdır.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Borular ve tesisatları dış cepheye taşıyan Paris'teki Centre Pompidou'nun mimarları kimlerdir?",
+  "secenekler": [
+   "Renzo Piano ve Richard Rogers",
+   "Frank Gehry ve Rem Koolhaas",
+   "Norman Foster ve Zaha Hadid",
+   "I. M. Pei ve Jean Nouvel"
+  ],
+  "dogru": 0,
+  "aciklama": "Centre Pompidou 1977'de açılmış ve 'high-tech' mimarinin simgesi olmuştur.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bereketli Topraklar Üzerinde' romanının yazarı kimdir?",
+  "secenekler": [
+   "Fakir Baykurt",
+   "Orhan Kemal",
+   "Kemal Tahir",
+   "Yaşar Kemal"
+  ],
+  "dogru": 1,
+  "aciklama": "Orhan Kemal bu romanında Çukurova'ya çalışmaya giden üç köylünün yaşadıklarını anlatır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Başlığı akantus yapraklarıyla süslü olan antik Yunan sütun düzeni hangisidir?",
+  "secenekler": [
+   "Toskana",
+   "Korint",
+   "Dor",
+   "İon"
+  ],
+  "dogru": 1,
+  "aciklama": "Dor sade, İon volütlü (sarmal), Korint ise akantus yapraklı başlığıyla tanınır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Edebiyatta kişileştirme sanatının bir diğer adı nedir?",
+  "secenekler": [
+   "İstiare",
+   "Tezat",
+   "Teşhis",
+   "Teşbih"
+  ],
+  "dogru": 2,
+  "aciklama": "Teşhis, insana ait özelliklerin insan dışı varlıklara verilmesidir.",
+  "konu": "Edebî akımlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çizgi roman karelerini ve baskı noktalarını büyük tuvallere taşıyan pop art sanatçısı kimdir?",
+  "secenekler": [
+   "Roy Lichtenstein",
+   "Jasper Johns",
+   "Keith Haring",
+   "Andy Warhol"
+  ],
+  "dogru": 0,
+  "aciklama": "Lichtenstein, Ben-Day noktalarını kullanarak çizgi roman estetiğini sanata dönüştürmüştür.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sessiz Gemi' şiirinin şairi kimdir?",
+  "secenekler": [
+   "Tevfik Fikret",
+   "Cahit Sıtkı Tarancı",
+   "Ahmet Haşim",
+   "Yahya Kemal Beyatlı"
+  ],
+  "dogru": 3,
+  "aciklama": "Sessiz Gemi, Yahya Kemal'in ölümü bir yolculuk olarak işlediği şiiridir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Velázquez, Goya ve El Greco'nun başyapıtlarını barındıran Prado Müzesi hangi şehirdedir?",
+  "secenekler": [
+   "Barselona",
+   "Sevilla",
+   "Madrid",
+   "Lizbon"
+  ],
+  "dogru": 2,
+  "aciklama": "Prado Müzesi 1819'da Madrid'de açılmıştır.",
+  "konu": "Müzeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Deneme' türünün babası sayılan ve 'Denemeler' adlı eseri yazan Fransız düşünür kimdir?",
+  "secenekler": [
+   "Blaise Pascal",
+   "René Descartes",
+   "Michel de Montaigne",
+   "Voltaire"
+  ],
+  "dogru": 2,
+  "aciklama": "Montaigne'in Essais (Denemeler) eseri türe adını vermiştir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Âdem ile Havva'nın cennetten kovulmasını anlatan 'Kayıp Cennet' destanının şairi kimdir?",
+  "secenekler": [
+   "William Blake",
+   "John Milton",
+   "John Donne",
+   "Geoffrey Chaucer"
+  ],
+  "dogru": 1,
+  "aciklama": "Kayıp Cennet (1667), Milton'ın kör olduktan sonra yazdırdığı destansı şiirdir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Klasisizmde tiyatro eserlerinde uyulması gereken 'üç birlik kuralı' hangi birliklerdir?",
+  "secenekler": [
+   "Giriş, gelişme ve sonuç",
+   "Zaman, yer ve olay",
+   "Dil, üslup ve tema",
+   "Oyuncu, sahne ve seyirci"
+  ],
+  "dogru": 1,
+  "aciklama": "Kurala göre olay tek bir yerde, bir gün içinde geçmeli ve tek bir olay işlenmelidir.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tarlada başak toplayan üç köylü kadını resmeden 'Başak Toplayanlar'ın ressamı kimdir?",
+  "secenekler": [
+   "Édouard Manet",
+   "Gustave Courbet",
+   "Jean-François Millet",
+   "Camille Corot"
+  ],
+  "dogru": 2,
+  "aciklama": "Millet, köylü yaşamını resmeden Barbizon okulunun önemli ressamıdır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Beş-yedi-beş heceli üç dizeden oluşan kısa Japon şiir türüne ne ad verilir?",
+  "secenekler": [
+   "Haiku",
+   "Tanka",
+   "Sone",
+   "Rubai"
+  ],
+  "dogru": 0,
+  "aciklama": "Haiku'nun en ünlü ustası 17. yüzyılda yaşamış Matsuo Basho'dur.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Stevenson'un 'Define Adası' romanındaki tek bacaklı korsan kimdir?",
+  "secenekler": [
+   "Kaptan Kanca",
+   "Kaptan Ahab",
+   "Kara Sakal",
+   "Long John Silver"
+  ],
+  "dogru": 3,
+  "aciklama": "Long John Silver, Define Adası'nın kurnaz ve karizmatik korsan aşçısıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Victor Hugo'nun 'Sefiller' romanının eski kürek mahkûmu kahramanı kimdir?",
+  "secenekler": [
+   "Jean Valjean",
+   "Quasimodo",
+   "Javert",
+   "Edmond Dantès"
+  ],
+  "dogru": 0,
+  "aciklama": "Jean Valjean, bir somun ekmek çaldığı için yıllarca hapis yatmış bir adamdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Orta oyununun iki ana karakteri kimlerdir?",
+  "secenekler": [
+   "Karagöz ve Hacivat",
+   "Keloğlan ve Dev",
+   "Tuzsuz Deli Bekir ve Çelebi",
+   "Pişekâr ve Kavuklu"
+  ],
+  "dogru": 3,
+  "aciklama": "Orta oyunu açık alanda oynanır; başlıca kişileri Pişekâr ile Kavuklu'dur.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Cehennemde Bir Mevsim' adlı eserini 19 yaşında yazan Fransız şair kimdir?",
+  "secenekler": [
+   "Charles Baudelaire",
+   "Paul Valéry",
+   "Arthur Rimbaud",
+   "Paul Verlaine"
+  ],
+  "dogru": 2,
+  "aciklama": "Rimbaud bu eseri 1873'te yazmış ve kısa süre sonra şiiri bırakmıştır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Elinde bir mendil ve sopayla tek başına hikâye anlatan geleneksel Türk anlatıcısına ne denir?",
+  "secenekler": [
+   "Meddah",
+   "Kavuklu",
+   "Hacivat",
+   "Pişekâr"
+  ],
+  "dogru": 0,
+  "aciklama": "Meddah, kahvehanelerde mendil ve sopa kullanarak taklitli hikâyeler anlatır.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Anadolu sahasında yazılan ilk şairler tezkiresi 'Heşt Behişt'in yazarı kimdir?",
+  "secenekler": [
+   "Latifi",
+   "Kınalızade Hasan Çelebi",
+   "Âşık Çelebi",
+   "Sehi Bey"
+  ],
+  "dogru": 3,
+  "aciklama": "Sehi Bey'in Heşt Behişt (1538) eseri, Anadolu'da yazılan ilk şuara tezkiresidir.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Fareler ve İnsanlar' romanının yazarı kimdir?",
+  "secenekler": [
+   "Ernest Hemingway",
+   "John Steinbeck",
+   "William Faulkner",
+   "Mark Twain"
+  ],
+  "dogru": 1,
+  "aciklama": "Fareler ve İnsanlar (1937), Steinbeck'in iki gezgin tarım işçisini anlatan romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Narnia Günlükleri' serisinin yazarı kimdir?",
+  "secenekler": [
+   "Lewis Carroll",
+   "J. R. R. Tolkien",
+   "C. S. Lewis",
+   "Roald Dahl"
+  ],
+  "dogru": 2,
+  "aciklama": "Narnia Günlükleri, C. S. Lewis'in yedi kitaplık fantastik serisidir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nâzım Hikmet 1963'te hangi şehirde hayatını kaybetmiştir?",
+  "secenekler": [
+   "Moskova",
+   "Sofya",
+   "Paris",
+   "Varşova"
+  ],
+  "dogru": 0,
+  "aciklama": "Nâzım Hikmet 3 Haziran 1963'te Moskova'da ölmüş ve Novodeviçi Mezarlığı'na gömülmüştür.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Nasreddin Hoca'nın türbesi hangi ilçededir?",
+  "secenekler": [
+   "Kırşehir",
+   "Sivrihisar",
+   "Hacıbektaş",
+   "Akşehir"
+  ],
+  "dogru": 3,
+  "aciklama": "Nasreddin Hoca'nın türbesi Konya'nın Akşehir ilçesindedir ve her yıl orada şenlik düzenlenir.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Shakespeare'in 'Romeo ve Juliet' oyunu hangi İtalyan şehrinde geçer?",
+  "secenekler": [
+   "Floransa",
+   "Venedik",
+   "Verona",
+   "Milano"
+  ],
+  "dogru": 2,
+  "aciklama": "Oyun, Montague ve Capulet ailelerinin düşman olduğu Verona'da geçer.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Padova'daki Scrovegni Şapeli fresklerini yapan ve Rönesans resminin öncüsü sayılan ressam kimdir?",
+  "secenekler": [
+   "Fra Angelico",
+   "Giotto",
+   "Cimabue",
+   "Masaccio"
+  ],
+  "dogru": 1,
+  "aciklama": "Giotto'nun gerçekçi figürleri, Orta Çağ resminden Rönesans'a geçişin işaretidir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kötülük Çiçekleri' şiir kitabının şairi kimdir?",
+  "secenekler": [
+   "Arthur Rimbaud",
+   "Paul Verlaine",
+   "Stéphane Mallarmé",
+   "Charles Baudelaire"
+  ],
+  "dogru": 3,
+  "aciklama": "Kötülük Çiçekleri (1857), Baudelaire'in sembolizme yol açan şiir kitabıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Masalların başında dinleyiciyi hazırlamak için söylenen ritimli, uyaklı sözlere ne ad verilir?",
+  "secenekler": [
+   "Bilmece",
+   "Döşeme",
+   "Mani",
+   "Tekerleme"
+  ],
+  "dogru": 3,
+  "aciklama": "'Evvel zaman içinde kalbur saman içinde' gibi sözler masal tekerlemesine örnektir.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Parasız Yatılı' adlı öykü kitabının yazarı kimdir?",
+  "secenekler": [
+   "Füruzan",
+   "Nezihe Meriç",
+   "Tezer Özlü",
+   "Sevgi Soysal"
+  ],
+  "dogru": 0,
+  "aciklama": "Füruzan'ın Parasız Yatılı (1971) kitabı, yoksul insanların hayatını anlatan öykülerden oluşur.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kimliğini gizli tutan ve 'Balonlu Kız' gibi şablon çalışmalarıyla tanınan İngiliz sokak sanatçısı kimdir?",
+  "secenekler": [
+   "Shepard Fairey",
+   "Jean-Michel Basquiat",
+   "Banksy",
+   "Keith Haring"
+  ],
+  "dogru": 2,
+  "aciklama": "Banksy'nin eserleri dünyanın birçok şehrinde duvarlarda ortaya çıkmıştır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dorothy'nin Kansas'tan sihirli bir ülkeye savrulmasını anlatan 'Oz Büyücüsü'nün yazarı kimdir?",
+  "secenekler": [
+   "Roald Dahl",
+   "Lewis Carroll",
+   "J. M. Barrie",
+   "L. Frank Baum"
+  ],
+  "dogru": 3,
+  "aciklama": "Harika Oz Büyücüsü (1900), L. Frank Baum'un çocuk romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1919'da Weimar'da Walter Gropius tarafından kurulan ünlü sanat ve tasarım okulu hangisidir?",
+  "secenekler": [
+   "Ecole des Beaux-Arts",
+   "Bauhaus",
+   "Wiener Werkstätte",
+   "De Stijl"
+  ],
+  "dogru": 1,
+  "aciklama": "Bauhaus, sanatı zanaat ve endüstriyle birleştiren işlevselci anlayışı yaygınlaştırmıştır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Franz Kafka'nın 'Dava' romanında nedenini bilmediği bir suçla yargılanan kahraman kimdir?",
+  "secenekler": [
+   "Karl Rossmann",
+   "Hans Castorp",
+   "Gregor Samsa",
+   "Josef K."
+  ],
+  "dogru": 3,
+  "aciklama": "Dava, bir sabah tutuklanan Josef K.'nın anlamsız bürokrasi içindeki çırpınışını anlatır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Mai ve Siyah' romanının yazarı kimdir?",
+  "secenekler": [
+   "Recaizade Mahmut Ekrem",
+   "Halit Ziya Uşaklıgil",
+   "Hüseyin Rahmi Gürpınar",
+   "Mehmet Rauf"
+  ],
+  "dogru": 1,
+  "aciklama": "Mai ve Siyah (1897), Halit Ziya'nın şair Ahmet Cemil'in hayallerini ve hayal kırıklığını anlatan romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yalnızca baş, boyun ve omuzları gösteren heykel türüne ne ad verilir?",
+  "secenekler": [
+   "Büst",
+   "Totem",
+   "Rölyef",
+   "Torso"
+  ],
+  "dogru": 0,
+  "aciklama": "Büst, bir kişinin baş ve göğüs bölümünü betimleyen heykeldir.",
+  "konu": "Heykel"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Leonardo da Vinci'nin renkler ve tonlar arasında keskin çizgi olmadan yumuşak geçiş sağlayan tekniğine ne ad verilir?",
+  "secenekler": [
+   "Chiaroscuro",
+   "Fresk",
+   "Empasto",
+   "Sfumato"
+  ],
+  "dogru": 3,
+  "aciklama": "İtalyanca 'dumanlı' anlamındaki sfumato, Mona Lisa'nın yüzünde belirgindir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "New York'taki Özgürlük Heykeli'ni tasarlayan Fransız heykeltıraş kimdir?",
+  "secenekler": [
+   "Jean-Antoine Houdon",
+   "Auguste Rodin",
+   "Frédéric Auguste Bartholdi",
+   "Gustave Eiffel"
+  ],
+  "dogru": 2,
+  "aciklama": "Heykeli Bartholdi tasarlamış, iç demir iskeletini ise Gustave Eiffel yapmıştır.",
+  "konu": "Heykel"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Peter Pan'ın baş düşmanı olan korsan kaptan kimdir?",
+  "secenekler": [
+   "Kaptan Kanca",
+   "Kaptan Ahab",
+   "Long John Silver",
+   "Kaptan Nemo"
+  ],
+  "dogru": 0,
+  "aciklama": "Kaptan Kanca, Peter Pan'ın kestiği elinin yerine kanca takan korsandır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Taş üzerindeki zengin süslemeleriyle UNESCO Dünya Mirası listesindeki Divriği Ulu Camii ve Darüşşifası hangi ildedir?",
+  "secenekler": [
+   "Erzurum",
+   "Konya",
+   "Kayseri",
+   "Sivas"
+  ],
+  "dogru": 3,
+  "aciklama": "Mengücekliler döneminde 1228-1229'da yapılan yapı, 1985'te UNESCO listesine girmiştir.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gezip gördüğü yerleri 'Seyahatname' adlı on ciltlik eserinde anlatan Osmanlı gezgini kimdir?",
+  "secenekler": [
+   "Kâtip Çelebi",
+   "Seydi Ali Reis",
+   "Evliya Çelebi",
+   "Piri Reis"
+  ],
+  "dogru": 2,
+  "aciklama": "Evliya Çelebi, 17. yüzyılda yaptığı gezileri Seyahatname'de anlatmıştır.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dostoyevski'nin 'Budala' romanının saf ve iyi kalpli kahramanı kimdir?",
+  "secenekler": [
+   "Raskolnikov",
+   "Aleksey Karamazov",
+   "Pierre Bezuhov",
+   "Prens Mışkin"
+  ],
+  "dogru": 3,
+  "aciklama": "Budala'nın kahramanı Prens Lev Nikolayeviç Mışkin, iyiliği yüzünden 'budala' sanılır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Laura'ya yazdığı sonelerle tanınan İtalyan Rönesans şairi kimdir?",
+  "secenekler": [
+   "Ludovico Ariosto",
+   "Dante Alighieri",
+   "Francesco Petrarca",
+   "Giovanni Boccaccio"
+  ],
+  "dogru": 2,
+  "aciklama": "Petrarca'nın soneleri, sone türünü Avrupa'da yaygınlaştırmıştır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Holden Caulfield karakteriyle tanınan 'Çavdar Tarlasında Çocuklar'ın yazarı kimdir?",
+  "secenekler": [
+   "F. Scott Fitzgerald",
+   "J. D. Salinger",
+   "John Steinbeck",
+   "Jack Kerouac"
+  ],
+  "dogru": 1,
+  "aciklama": "Çavdar Tarlasında Çocuklar (1951), Salinger'in ergenlik bunalımını anlatan romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Victor Hugo'nun 'Notre-Dame'ın Kamburu' romanındaki çan çalıcı kambur kimdir?",
+  "secenekler": [
+   "Jean Valjean",
+   "Gringoire",
+   "Frollo",
+   "Quasimodo"
+  ],
+  "dogru": 3,
+  "aciklama": "Quasimodo, Notre-Dame Katedrali'nin çanlarını çalan kambur karakterdir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Krallığını kızları arasında paylaştırdıktan sonra onlar tarafından dışlanan Shakespeare kahramanı kimdir?",
+  "secenekler": [
+   "Prospero",
+   "Macbeth",
+   "Julius Caesar",
+   "Kral Lear"
+  ],
+  "dogru": 3,
+  "aciklama": "Kral Lear, dalkavuk kızlarına güvenip dürüst kızı Cordelia'yı reddeder.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bhagavad Gita'yı da içeren dev Hint destanı hangisidir?",
+  "secenekler": [
+   "Ramayana",
+   "Şehname",
+   "Gılgamış",
+   "Mahabharata"
+  ],
+  "dogru": 3,
+  "aciklama": "Mahabharata, dünyanın en uzun destanlarından biridir ve Bhagavad Gita onun bir bölümüdür.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Divan-ı Hikmet' adlı eserin sahibi olan tasavvuf şairi kimdir?",
+  "secenekler": [
+   "Hacı Bektaş-ı Veli",
+   "Kaygusuz Abdal",
+   "Yunus Emre",
+   "Ahmet Yesevi"
+  ],
+  "dogru": 3,
+  "aciklama": "Ahmet Yesevi'nin hikmetleri Divan-ı Hikmet'te toplanmıştır.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Londra'daki saat kulesiyle anılan 'Big Ben' adı aslında neye aittir?",
+  "secenekler": [
+   "Saatin kadranına",
+   "Kulenin mimarına",
+   "Kuledeki büyük çana",
+   "Parlamento binasının tamamına"
+  ],
+  "dogru": 2,
+  "aciklama": "Big Ben aslen kulenin içindeki büyük çanın adıdır; kule 2012'de Elizabeth Kulesi adını almıştır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Büyülü gerçekçiliğin öncü eserlerinden 'Pedro Páramo'nun yazarı kimdir?",
+  "secenekler": [
+   "Juan Rulfo",
+   "Mario Vargas Llosa",
+   "Carlos Fuentes",
+   "Julio Cortázar"
+  ],
+  "dogru": 0,
+  "aciklama": "Meksikalı yazar Juan Rulfo'nun Pedro Páramo (1955) romanı, Márquez'i de derinden etkilemiştir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Canlı ve doğal olmayan renkleri öne çıkaran 'Fovizm' akımının önderi kimdir?",
+  "secenekler": [
+   "Pablo Picasso",
+   "Wassily Kandinsky",
+   "Henri Matisse",
+   "Paul Cézanne"
+  ],
+  "dogru": 2,
+  "aciklama": "Fransızca 'vahşi hayvanlar' anlamındaki Fovizm'in önde gelen adı Matisse'dir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Genellikle yedi heceli dört dizeden oluşan ve aaxa biçiminde uyaklanan anonim halk şiiri türü hangisidir?",
+  "secenekler": [
+   "Türkü",
+   "Koşma",
+   "Mani",
+   "Destan"
+  ],
+  "dogru": 2,
+  "aciklama": "Manilerde ilk iki dize çoğu kez doldurma, asıl anlam son iki dizededir.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sis' şiiri ve 'Rübab-ı Şikeste' kitabıyla tanınan Servet-i Fünun şairi kimdir?",
+  "secenekler": [
+   "Cenap Şahabettin",
+   "Ahmet Haşim",
+   "Abdülhak Hâmit Tarhan",
+   "Tevfik Fikret"
+  ],
+  "dogru": 3,
+  "aciklama": "Tevfik Fikret, Sis şiirinde İstanbul'u eleştirir; Rübab-ı Şikeste onun en ünlü kitabıdır.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ayasofya'nın mimarları kimlerdir?",
+  "secenekler": [
+   "Vitruvius ve Apollodoros",
+   "İsidoros ve Anthemios",
+   "İktinos ve Kallikrates",
+   "Brunelleschi ve Alberti"
+  ],
+  "dogru": 1,
+  "aciklama": "Miletli İsidoros ve Trallesli Anthemios, Ayasofya'nın tasarımını yapmıştır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Mona Roza' şiirinin şairi kimdir?",
+  "secenekler": [
+   "Sezai Karakoç",
+   "Cemal Süreya",
+   "Attilâ İlhan",
+   "Ahmed Arif"
+  ],
+  "dogru": 0,
+  "aciklama": "Mona Roza, Sezai Karakoç'un gençlik yıllarında yazdığı ünlü aşk şiiridir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin ilk modern ve çağdaş sanat müzesi olarak 2004'te açılan müze hangisidir?",
+  "secenekler": [
+   "Sakıp Sabancı Müzesi",
+   "Arter",
+   "Pera Müzesi",
+   "İstanbul Modern"
+  ],
+  "dogru": 3,
+  "aciklama": "İstanbul Modern, Karaköy'de bir antrepoda açılmış, sonra yeni binasına taşınmıştır.",
+  "konu": "Müzeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Varoluşçuluğun öncülerinden Jean-Paul Sartre'ın ilk romanı hangisidir?",
+  "secenekler": [
+   "Yabancı",
+   "İkinci Cins",
+   "Veba",
+   "Bulantı"
+  ],
+  "dogru": 3,
+  "aciklama": "Bulantı (1938), Sartre'ın varoluşçu düşüncelerini işlediği romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Robinson Crusoe'nun adada kurtardığı ve arkadaş olduğu yerliye verdiği ad nedir?",
+  "secenekler": [
+   "Pazar",
+   "Salı",
+   "Cumartesi",
+   "Cuma"
+  ],
+  "dogru": 3,
+  "aciklama": "Robinson, onu bir cuma günü bulduğu için bu adı verir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ünlü 'İskender Lahdi'nin sergilendiği müze hangisidir?",
+  "secenekler": [
+   "Topkapı Sarayı Müzesi",
+   "İstanbul Arkeoloji Müzeleri",
+   "Anadolu Medeniyetleri Müzesi",
+   "Efes Müzesi"
+  ],
+  "dogru": 1,
+  "aciklama": "Sayda'da bulunan İskender Lahdi, Osman Hamdi Bey tarafından İstanbul'a getirilmiştir.",
+  "konu": "Müzeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aristoteles'in trajedinin seyircide korku ve acıma yoluyla yarattığı arınmaya verdiği ad nedir?",
+  "secenekler": [
+   "Peripeteia",
+   "Hybris",
+   "Katarsis",
+   "Mimesis"
+  ],
+  "dogru": 2,
+  "aciklama": "Aristoteles Poetika'da trajedinin amacını katarsis (arınma) olarak tanımlar.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fransa Kralı XIV. Louis'nin yaptırdığı görkemli saray hangisidir?",
+  "secenekler": [
+   "Schönbrunn Sarayı",
+   "Versay Sarayı",
+   "Louvre Sarayı",
+   "Buckingham Sarayı"
+  ],
+  "dogru": 1,
+  "aciklama": "Versay Sarayı, Avrupa'da Barok saray mimarisinin simgesi olmuştur.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fantastik ve ürkütücü sahneleriyle tanınan 'Dünyevi Zevkler Bahçesi' triptiğinin ressamı kimdir?",
+  "secenekler": [
+   "Jan van Eyck",
+   "Albrecht Dürer",
+   "Pieter Bruegel",
+   "Hieronymus Bosch"
+  ],
+  "dogru": 3,
+  "aciklama": "Bosch'un bu üç panelli eseri Madrid'deki Prado Müzesi'ndedir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Harpagon karakteriyle tanınan 'Cimri' komedisinin yazarı kimdir?",
+  "secenekler": [
+   "Voltaire",
+   "Corneille",
+   "Molière",
+   "Racine"
+  ],
+  "dogru": 2,
+  "aciklama": "Cimri (1668), Molière'in açgözlülüğü hicveden ünlü komedisidir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Trabzon'da sarp bir kayalığın yamacına inşa edilmiş ünlü manastır hangisidir?",
+  "secenekler": [
+   "Mor Gabriel Manastırı",
+   "Ani Katedrali",
+   "Sümela Manastırı",
+   "Akdamar Kilisesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Sümela Manastırı, Maçka ilçesinde Karadağ'ın yamacına kurulmuştur.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kamboçya'daki dünyanın en büyük dinî yapı kompleksi hangisidir?",
+  "secenekler": [
+   "Borobudur",
+   "Angkor Wat",
+   "Ayutthaya",
+   "Bagan"
+  ],
+  "dogru": 1,
+  "aciklama": "Angkor Wat, 12. yüzyılda Khmer İmparatorluğu döneminde yapılmıştır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Mrs Dalloway' romanının yazarı kimdir?",
+  "secenekler": [
+   "Virginia Woolf",
+   "Jane Austen",
+   "George Eliot",
+   "Doris Lessing"
+  ],
+  "dogru": 0,
+  "aciklama": "Mrs Dalloway (1925), Virginia Woolf'un tek bir günde geçen romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tahiti'ye yerleşerek oradaki insanları canlı renklerle resmeden Fransız ressam kimdir?",
+  "secenekler": [
+   "Henri Rousseau",
+   "Paul Gauguin",
+   "Henri Matisse",
+   "Paul Cézanne"
+  ],
+  "dogru": 1,
+  "aciklama": "Gauguin, Avrupa'dan uzaklaşıp Polinezya'da yaşamış ve oradaki hayatı resmetmiştir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Karadutum çatal karam' dizeleriyle tanınan, aynı zamanda ünlü bir ressam olan sanatçı kimdir?",
+  "secenekler": [
+   "Bedri Rahmi Eyüboğlu",
+   "Fikret Mualla",
+   "Nuri İyem",
+   "Abidin Dino"
+  ],
+  "dogru": 0,
+  "aciklama": "Bedri Rahmi Eyüboğlu hem ressam hem şairdir; 'Karadut' şiiri onun en bilinen eserlerindendir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk edebiyatına özgü, dört dizelik bir nazım biçimi olan 'tuyuğ'un en önemli divan temsilcisi kimdir?",
+  "secenekler": [
+   "Şeyh Gâlip",
+   "Fuzuli",
+   "Nedim",
+   "Kadı Burhaneddin"
+  ],
+  "dogru": 3,
+  "aciklama": "Kadı Burhaneddin, tuyuğ türünün divan edebiyatındaki en usta şairi sayılır.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Seramik sanatında çok renkli sırlı karolarıyla ünlü Türk şehri hangisidir?",
+  "secenekler": [
+   "Çanakkale",
+   "Kütahya",
+   "Avanos",
+   "İznik"
+  ],
+  "dogru": 3,
+  "aciklama": "16. yüzyılda İznik çinileri Osmanlı camilerinin süslemesinde yaygın olarak kullanılmıştır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Goriot Baba' romanının yazarı kimdir?",
+  "secenekler": [
+   "Gustave Flaubert",
+   "Émile Zola",
+   "Stendhal",
+   "Honoré de Balzac"
+  ],
+  "dogru": 3,
+  "aciklama": "Goriot Baba, Balzac'ın 'İnsanlık Komedyası' adlı büyük roman dizisinin parçasıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Paris'te uzun yıllar yaşayan, bohem hayatı ve canlı renkli kahve-meyhane sahneleriyle tanınan Türk ressam kimdir?",
+  "secenekler": [
+   "İbrahim Çallı",
+   "Fikret Mualla",
+   "Bedri Rahmi Eyüboğlu",
+   "Abidin Dino"
+  ],
+  "dogru": 1,
+  "aciklama": "Fikret Mualla, Paris'te yoksulluk içinde yaşamış ve Fransa'da ölmüştür.",
+  "konu": "Türk resmi ve sanatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir ressamın kendi yüzünü resmettiği tabloya ne ad verilir?",
+  "secenekler": [
+   "Otoportre",
+   "Natürmort",
+   "Peyzaj",
+   "Karikatür"
+  ],
+  "dogru": 0,
+  "aciklama": "Otoportre, sanatçının kendini konu aldığı portredir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Martin Eden' romanının yazarı kimdir?",
+  "secenekler": [
+   "Theodore Dreiser",
+   "Jack London",
+   "Upton Sinclair",
+   "Mark Twain"
+  ],
+  "dogru": 1,
+  "aciklama": "Martin Eden (1909), Jack London'ın yazar olmaya çalışan bir denizciyi anlatan romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Roma'daki 'Azize Teresa'nın Esrimesi' heykeli ve Aziz Petrus Meydanı'nın sütunlu revaklarıyla tanınan Barok sanatçı kimdir?",
+  "secenekler": [
+   "Gian Lorenzo Bernini",
+   "Antonio Canova",
+   "Donatello",
+   "Francesco Borromini"
+  ],
+  "dogru": 0,
+  "aciklama": "Bernini, Barok dönemin en büyük heykeltıraşı ve önemli bir mimarıdır.",
+  "konu": "Heykel"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Oğuz Atay'ın 'Tutunamayanlar' romanında intihar eden ve hikâyesi arkadaşı Turgut tarafından araştırılan karakter kimdir?",
+  "secenekler": [
+   "Zebercet",
+   "Hikmet Benol",
+   "Selim Işık",
+   "Mümtaz"
+  ],
+  "dogru": 2,
+  "aciklama": "Tutunamayanlar'da Turgut Özben, intihar eden arkadaşı Selim Işık'ın izini sürer.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Halk edebiyatında iki âşığın karşılıklı doğaçlama şiir söyleyerek yarıştığı geleneğe ne ad verilir?",
+  "secenekler": [
+   "Atışma",
+   "Muamma",
+   "Tekerleme",
+   "Leb değmez"
+  ],
+  "dogru": 0,
+  "aciklama": "Atışmada (karşılaşma) âşıklar saz eşliğinde karşılıklı doğaçlama yaparak üstünlük kurmaya çalışır.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Don Kişot'un yolculuklarında ona eşlik eden sadık yaveri kimdir?",
+  "secenekler": [
+   "Sancho Panza",
+   "Rocinante",
+   "Lazarillo",
+   "Dulcinea"
+  ],
+  "dogru": 0,
+  "aciklama": "Sancho Panza, saf ama pratik zekâlı bir köylüdür; Rocinante ise Don Kişot'un atıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Girit doğumlu olup İspanya'nın Toledo kentinde çalışan, uzun figürleriyle tanınan ressam kimdir?",
+  "secenekler": [
+   "Tiziano",
+   "Zurbarán",
+   "El Greco",
+   "Velázquez"
+  ],
+  "dogru": 2,
+  "aciklama": "Asıl adı Domenikos Theotokopoulos olan El Greco, 'Yunanlı' lakabıyla tanınır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Beyaz Zemin Üzerine Siyah Kare' tablosuyla Süprematizm akımını başlatan ressam kimdir?",
+  "secenekler": [
+   "Marc Chagall",
+   "Kazimir Maleviç",
+   "El Lissitzky",
+   "Wassily Kandinsky"
+  ],
+  "dogru": 1,
+  "aciklama": "Maleviç, 1915'te Siyah Kare ile saf geometrik soyutlamayı savunmuştur.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yunus Emre'nin didaktik nitelikli mesnevisinin adı nedir?",
+  "secenekler": [
+   "Divan-ı Hikmet",
+   "Risaletü'n-Nushiyye",
+   "Atabetü'l-Hakayık",
+   "Kutadgu Bilig"
+  ],
+  "dogru": 1,
+  "aciklama": "Risaletü'n-Nushiyye (Öğütler Kitabı), Yunus Emre'nin aruzla yazdığı mesnevisidir.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yataktan kalkmaya bile üşenen bir soyluyu anlatan 'Oblomov' romanının yazarı kimdir?",
+  "secenekler": [
+   "Ivan Gonçarov",
+   "Ivan Turgenyev",
+   "Anton Çehov",
+   "Nikolay Gogol"
+  ],
+  "dogru": 0,
+  "aciklama": "Oblomov (1859), Gonçarov'un tembellik ve atalet kavramına adını veren romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fin millî destanı hangisidir?",
+  "secenekler": [
+   "Kalevala",
+   "Nibelungenlied",
+   "Beowulf",
+   "Edda"
+  ],
+  "dogru": 0,
+  "aciklama": "Kalevala, Elias Lönnrot'un halk şiirlerini derleyerek 1835'te yayımladığı Fin destanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ev, içinde yaşanacak bir makinedir' sözüyle tanınan modern mimar kimdir?",
+  "secenekler": [
+   "Le Corbusier",
+   "Antoni Gaudí",
+   "Frank Lloyd Wright",
+   "Zaha Hadid"
+  ],
+  "dogru": 0,
+  "aciklama": "İsviçre doğumlu Le Corbusier, Villa Savoye gibi eserleriyle modernizmin öncüsüdür.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bremen Mızıkacıları' masalını derleyen yazarlar kimlerdir?",
+  "secenekler": [
+   "Charles Perrault",
+   "Aisopos",
+   "Grimm Kardeşler",
+   "Hans Christian Andersen"
+  ],
+  "dogru": 2,
+  "aciklama": "Jacob ve Wilhelm Grimm, Alman halk masallarını derleyerek yayımlamıştır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir pipo resminin altına 'Bu bir pipo değildir' yazan sürrealist ressam kimdir?",
+  "secenekler": [
+   "René Magritte",
+   "Joan Miró",
+   "Max Ernst",
+   "Salvador Dalí"
+  ],
+  "dogru": 0,
+  "aciklama": "Magritte'in 'İmgelerin İhaneti' tablosu, nesne ile temsili arasındaki farkı sorgular.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yahya Kemal Beyatlı hangi şehirde doğmuştur?",
+  "secenekler": [
+   "Üsküp",
+   "Priştine",
+   "Selanik",
+   "Manastır"
+  ],
+  "dogru": 0,
+  "aciklama": "Yahya Kemal 1884'te bugün Kuzey Makedonya'nın başkenti olan Üsküp'te doğmuştur.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ünlü hırsız 'Cingöz Recai' karakterini yaratan yazar kimdir?",
+  "secenekler": [
+   "Hüseyin Rahmi Gürpınar",
+   "Aziz Nesin",
+   "Ömer Seyfettin",
+   "Peyami Safa"
+  ],
+  "dogru": 3,
+  "aciklama": "Peyami Safa, Server Bedi takma adıyla Cingöz Recai polisiye dizisini yazmıştır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İspanya'nın Granada kentindeki ünlü Endülüs sarayı hangisidir?",
+  "secenekler": [
+   "Alcázar",
+   "Elhamra",
+   "Kurtuba Ulu Camii",
+   "Escorial"
+  ],
+  "dogru": 1,
+  "aciklama": "Elhamra (Alhambra), Nasrî hanedanının saray ve kale yapılarından oluşan bir komplekstir.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kurgu dünyasında 'Halikarnas Balıkçısı' takma adıyla tanınan yazarın gerçek adı nedir?",
+  "secenekler": [
+   "Azra Erhat",
+   "Sabahattin Eyüboğlu",
+   "Yaşar Nabi Nayır",
+   "Cevat Şakir Kabaağaçlı"
+  ],
+  "dogru": 3,
+  "aciklama": "Cevat Şakir Kabaağaçlı, Bodrum'a sürgün edildikten sonra Halikarnas Balıkçısı adını kullanmıştır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Pembe İncili Kaftan' hikâyesinin yazarı kimdir?",
+  "secenekler": [
+   "Memduh Şevket Esendal",
+   "Ömer Seyfettin",
+   "Refik Halit Karay",
+   "Sait Faik Abasıyanık"
+  ],
+  "dogru": 1,
+  "aciklama": "Pembe İncili Kaftan, Ömer Seyfettin'in tarihî konulu ünlü hikâyelerindendir.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Orhan Veli'nin 'Süleyman Efendi'nin nasırını konu alan ünlü şiiri hangisidir?",
+  "secenekler": [
+   "Bedava",
+   "Cımbızlı Şiir",
+   "Kitâbe-i Seng-i Mezar",
+   "Anlatamıyorum"
+  ],
+  "dogru": 2,
+  "aciklama": "Kitâbe-i Seng-i Mezar, Süleyman Efendi'nin en çok nasırından çektiğini söyleyen alaycı şiiridir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Godot'yu Beklerken' oyununun yazarı kimdir?",
+  "secenekler": [
+   "Eugène Ionesco",
+   "Samuel Beckett",
+   "Bertolt Brecht",
+   "Harold Pinter"
+  ],
+  "dogru": 1,
+  "aciklama": "Godot'yu Beklerken, absürd tiyatronun en bilinen örneği ve Beckett'in en ünlü oyunudur.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sherlock Holmes'un Londra'daki ünlü adresi nedir?",
+  "secenekler": [
+   "4 Privet Drive",
+   "221B Baker Street",
+   "12 Grimmauld Place",
+   "10 Downing Street"
+  ],
+  "dogru": 1,
+  "aciklama": "Holmes ve Dr. Watson, Baker Street 221B numarada yaşar.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Doktor Jivago' romanının yazarı kimdir?",
+  "secenekler": [
+   "Mihail Bulgakov",
+   "Boris Pasternak",
+   "Mihail Şolohov",
+   "Aleksandr Soljenitsin"
+  ],
+  "dogru": 1,
+  "aciklama": "Doktor Jivago'nun yazarı Boris Pasternak, 1958'de Nobel Edebiyat Ödülü'ne layık görülmüştür.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Eşinin ölümü üzerine yazdığı 'Makber' ile tanınan ve 'Şair-i Azam' diye anılan şair kimdir?",
+  "secenekler": [
+   "Namık Kemal",
+   "Recaizade Mahmut Ekrem",
+   "Ziya Paşa",
+   "Abdülhak Hâmit Tarhan"
+  ],
+  "dogru": 3,
+  "aciklama": "Abdülhak Hâmit, eşi Fatma Hanım'ın Beyrut'ta ölümü üzerine Makber'i yazmıştır.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Karagöz oyununda figürlerin yansıtıldığı beyaz perdeye ne ad verilir?",
+  "secenekler": [
+   "Göstermelik",
+   "Tasvir",
+   "Meydan",
+   "Ayna"
+  ],
+  "dogru": 3,
+  "aciklama": "Karagöz perdesine 'ayna' denir; oyun başlamadan önce perdede 'göstermelik' durur.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Maskeli tip karakterlerle doğaçlama oynanan, İtalya kökenli halk tiyatrosu hangisidir?",
+  "secenekler": [
+   "Kabuki",
+   "Opera buffa",
+   "Vodvil",
+   "Commedia dell'arte"
+  ],
+  "dogru": 3,
+  "aciklama": "Commedia dell'arte'de Arlecchino, Pantalone gibi maskeli tipler doğaçlamayla oynar.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Fahim Bey ve Biz' romanının yazarı kimdir?",
+  "secenekler": [
+   "Abdülhak Şinasi Hisar",
+   "Refik Halit Karay",
+   "Ahmet Hamdi Tanpınar",
+   "Mithat Cemal Kuntay"
+  ],
+  "dogru": 0,
+  "aciklama": "Fahim Bey ve Biz (1941), Abdülhak Şinasi Hisar'ın hayal dünyasında yaşayan bir adamı anlatan romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bayrak' şiiriyle tanınan ve 'Bayrak Şairi' olarak anılan şair kimdir?",
+  "secenekler": [
+   "Mehmet Âkif Ersoy",
+   "Arif Nihat Asya",
+   "Behçet Kemal Çağlar",
+   "Kemalettin Kamu"
+  ],
+  "dogru": 1,
+  "aciklama": "Arif Nihat Asya, 'Ey mavi göklerin beyaz ve kızıl süsü' dizeleriyle başlayan Bayrak şiiriyle tanınır.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Resimde ışık ile gölge arasındaki güçlü karşıtlığa dayanan tekniğe ne ad verilir?",
+  "secenekler": [
+   "Sfumato",
+   "Chiaroscuro",
+   "Puantilizm",
+   "Tempera"
+  ],
+  "dogru": 1,
+  "aciklama": "Chiaroscuro (ışık-gölge), özellikle Caravaggio ve Rembrandt'ın eserlerinde belirgindir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Han Duvarları' şiirinin şairi kimdir?",
+  "secenekler": [
+   "Kemalettin Kamu",
+   "Faruk Nafiz Çamlıbel",
+   "Ahmet Haşim",
+   "Ziya Gökalp"
+  ],
+  "dogru": 1,
+  "aciklama": "Han Duvarları, Beş Hececiler'den Faruk Nafiz Çamlıbel'in Anadolu yolculuğunu anlatan şiiridir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Goethe'nin 'Batı-Doğu Divanı'nı yazmasında büyük ölçüde etkilendiği İranlı şair kimdir?",
+  "secenekler": [
+   "Firdevsi",
+   "Mevlânâ",
+   "Hafız",
+   "Sadi Şirazi"
+  ],
+  "dogru": 2,
+  "aciklama": "Goethe, Hafız'ın Divan'ının Almanca çevirisini okuduktan sonra Batı-Doğu Divanı'nı yazmıştır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Tante Rosa' adlı eserin yazarı kimdir?",
+  "secenekler": [
+   "Füruzan",
+   "Nezihe Meriç",
+   "Sevgi Soysal",
+   "Leyla Erbil"
+  ],
+  "dogru": 2,
+  "aciklama": "Tante Rosa (1968), Sevgi Soysal'ın bir kadının hayatını parça parça anlatan eseridir.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bram Stoker'ın romanındaki Kont Drakula'nın şatosu hangi bölgededir?",
+  "secenekler": [
+   "Bavyera",
+   "Transilvanya",
+   "Toskana",
+   "Bohemya"
+  ],
+  "dogru": 1,
+  "aciklama": "Drakula'nın şatosu bugün Romanya sınırları içinde kalan Transilvanya'dadır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Şehirleri kuşbakışı ayrıntılı biçimde çizen topografik minyatürleriyle tanınan Osmanlı sanatçısı kimdir?",
+  "secenekler": [
+   "Nakkaş Osman",
+   "Piri Reis",
+   "Levni",
+   "Matrakçı Nasuh"
+  ],
+  "dogru": 3,
+  "aciklama": "Matrakçı Nasuh, Kanuni'nin seferlerindeki kentleri insansız topografik minyatürlerle resmetmiştir.",
+  "konu": "Türk resmi ve sanatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rönesans döneminde Floransa'da sanatçıları himaye eden ünlü banker aile hangisidir?",
+  "secenekler": [
+   "Borgia",
+   "Habsburg",
+   "Medici",
+   "Sforza"
+  ],
+  "dogru": 2,
+  "aciklama": "Medici ailesi, Michelangelo ve Botticelli gibi sanatçılara destek vermiştir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hitit ve Frig eserleriyle tanınan Anadolu Medeniyetleri Müzesi hangi şehirdedir?",
+  "secenekler": [
+   "Konya",
+   "Çorum",
+   "İzmir",
+   "Ankara"
+  ],
+  "dogru": 3,
+  "aciklama": "Müze, Ankara Kalesi eteklerinde iki Osmanlı yapısında hizmet verir.",
+  "konu": "Müzeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Thomas More'un ideal bir toplum düzenini anlatan ve türe adını veren eseri hangisidir?",
+  "secenekler": [
+   "Yeni Atlantis",
+   "Güneş Ülkesi",
+   "Devlet",
+   "Ütopya"
+  ],
+  "dogru": 3,
+  "aciklama": "Ütopya (1516), 'hiçbir yer' anlamına gelen ve ideal toplum kavramına adını veren eserdir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sait Faik Abasıyanık'ın evi bugün müze olarak hangi adada bulunur?",
+  "secenekler": [
+   "Kınalıada",
+   "Büyükada",
+   "Burgazada",
+   "Heybeliada"
+  ],
+  "dogru": 2,
+  "aciklama": "Sait Faik'in yıllarca yaşadığı Burgazada'daki evi, bugün onun adını taşıyan müzedir.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Rüzgâr Gibi Geçti' romanının kahramanı kimdir?",
+  "secenekler": [
+   "Daisy Buchanan",
+   "Jo March",
+   "Scarlett O'Hara",
+   "Elizabeth Bennet"
+  ],
+  "dogru": 2,
+  "aciklama": "Margaret Mitchell'in romanı, Amerikan İç Savaşı döneminde Scarlett O'Hara'nın hayatını anlatır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tanpınar'ın 'Huzur' romanında Mümtaz'ın derin bir aşkla bağlandığı kadın kimdir?",
+  "secenekler": [
+   "Nuran",
+   "Bihter",
+   "Suad",
+   "Feride"
+  ],
+  "dogru": 0,
+  "aciklama": "Huzur'da Mümtaz ile Nuran'ın aşkı, romanın merkezindeki ilişkidir.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Büyük boyutlu soyut tablolarıyla uluslararası ün kazanan Türk kadın ressam kimdir?",
+  "secenekler": [
+   "Hale Asaf",
+   "Mihri Müşfik",
+   "Fahrelnissa Zeid",
+   "Aliye Berger"
+  ],
+  "dogru": 2,
+  "aciklama": "Fahrelnissa Zeid, 1950'lerde Paris ve Londra'da soyut eserleriyle tanınmıştır.",
+  "konu": "Türk resmi ve sanatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en uzun destanlarından sayılan 'Manas Destanı' hangi Türk topluluğuna aittir?",
+  "secenekler": [
+   "Türkmenler",
+   "Kırgızlar",
+   "Kazaklar",
+   "Özbekler"
+  ],
+  "dogru": 1,
+  "aciklama": "Manas Destanı, Kırgız Türklerinin millî destanıdır.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ankara'daki Anıtkabir'in mimarları kimlerdir?",
+  "secenekler": [
+   "Clemens Holzmeister ve Bruno Taut",
+   "Sedad Hakkı Eldem ve Seyfi Arkan",
+   "Mimar Kemaleddin ve Vedat Tek",
+   "Emin Onat ve Orhan Arda"
+  ],
+  "dogru": 3,
+  "aciklama": "Anıtkabir proje yarışmasını Emin Onat ve Orhan Arda'nın tasarımı kazanmıştır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rembrandt'ın 'Gece Nöbeti'nin sergilendiği Rijksmuseum hangi şehirdedir?",
+  "secenekler": [
+   "Amsterdam",
+   "Brüksel",
+   "Lahey",
+   "Rotterdam"
+  ],
+  "dogru": 0,
+  "aciklama": "Rijksmuseum, Hollanda'nın ulusal sanat müzesidir.",
+  "konu": "Müzeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Lysistrata' ve 'Kuşlar' komedilerinin yazarı olan Antik Yunan oyun yazarı kimdir?",
+  "secenekler": [
+   "Aristophanes",
+   "Sophokles",
+   "Aiskhylos",
+   "Euripides"
+  ],
+  "dogru": 0,
+  "aciklama": "Aristophanes, Antik Yunan komedyasının en büyük temsilcisidir.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Anadolu'yu anlatan 'Memleket Hikâyeleri' kitabının yazarı kimdir?",
+  "secenekler": [
+   "Refik Halit Karay",
+   "Ömer Seyfettin",
+   "Sabahattin Ali",
+   "Memduh Şevket Esendal"
+  ],
+  "dogru": 0,
+  "aciklama": "Memleket Hikâyeleri (1919), Refik Halit Karay'ın sürgün yıllarında tanıdığı Anadolu'yu anlattığı eserdir.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Claude Monet'nin ünlü nilüfer havuzu ve bahçesinin bulunduğu Fransız köyü hangisidir?",
+  "secenekler": [
+   "Barbizon",
+   "Argenteuil",
+   "Arles",
+   "Giverny"
+  ],
+  "dogru": 3,
+  "aciklama": "Monet hayatının son 43 yılını Giverny'de geçirmiş ve Nilüferler serisini orada yapmıştır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Satranç' adlı uzun öykünün yazarı kimdir?",
+  "secenekler": [
+   "Stefan Zweig",
+   "Thomas Mann",
+   "Hermann Hesse",
+   "Franz Kafka"
+  ],
+  "dogru": 0,
+  "aciklama": "Satranç, Zweig'ın Nazi baskısı altında satrançla akıl sağlığını korumaya çalışan bir adamı anlattığı eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Büyülü gerçekçiliğin ünlü örneklerinden 'Ruhlar Evi' romanının yazarı kimdir?",
+  "secenekler": [
+   "Laura Esquivel",
+   "Isabel Allende",
+   "Gabriela Mistral",
+   "Clarice Lispector"
+  ],
+  "dogru": 1,
+  "aciklama": "Ruhlar Evi (1982), Şilili yazar Isabel Allende'nin ilk romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Canterbury Hikâyeleri'nin yazarı kimdir?",
+  "secenekler": [
+   "Geoffrey Chaucer",
+   "John Milton",
+   "Edmund Spenser",
+   "William Shakespeare"
+  ],
+  "dogru": 0,
+  "aciklama": "Chaucer'ın eseri, Canterbury'ye giden hacıların anlattığı hikâyelerden oluşur.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kurtuluş Savaşı'nı anlatan 'Şu Çılgın Türkler' adlı eserin yazarı kimdir?",
+  "secenekler": [
+   "Attilâ İlhan",
+   "Kemal Tahir",
+   "İlber Ortaylı",
+   "Turgut Özakman"
+  ],
+  "dogru": 3,
+  "aciklama": "Şu Çılgın Türkler (2005), Turgut Özakman'ın Kurtuluş Savaşı'nı anlatan belgesel romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir dil profesörünün çiçekçi kız Eliza'yı eğitmesini anlatan 'Pygmalion' oyununun yazarı kimdir?",
+  "secenekler": [
+   "George Bernard Shaw",
+   "Harold Pinter",
+   "Oscar Wilde",
+   "Noël Coward"
+  ],
+  "dogru": 0,
+  "aciklama": "Pygmalion (1913), daha sonra 'My Fair Lady' müzikaline uyarlanmıştır.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kabil'de geçen 'Uçurtma Avcısı' romanının yazarı kimdir?",
+  "secenekler": [
+   "Amin Maalouf",
+   "Salman Rushdie",
+   "Khaled Hosseini",
+   "Orhan Pamuk"
+  ],
+  "dogru": 2,
+  "aciklama": "Uçurtma Avcısı (2003), Afgan asıllı yazar Khaled Hosseini'nin ilk romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mimar Sinan'ın 'kalfalık eserim' dediği İstanbul'daki cami hangisidir?",
+  "secenekler": [
+   "Süleymaniye Camii",
+   "Rüstem Paşa Camii",
+   "Şehzade Camii",
+   "Mihrimah Sultan Camii"
+  ],
+  "dogru": 0,
+  "aciklama": "Sinan, Şehzade'yi çıraklık, Süleymaniye'yi kalfalık, Selimiye'yi ustalık eseri olarak niteler.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ermitaj Müzesi hangi şehirdedir?",
+  "secenekler": [
+   "St. Petersburg",
+   "Moskova",
+   "Viyana",
+   "Prag"
+  ],
+  "dogru": 0,
+  "aciklama": "Ermitaj, St. Petersburg'daki Kışlık Saray'da yer alan dünyanın en büyük müzelerindendir.",
+  "konu": "Müzeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ürdün'de kayalara oyulmuş, Nebatilerin başkenti olan antik kent hangisidir?",
+  "secenekler": [
+   "Petra",
+   "Palmira",
+   "Baalbek",
+   "Jerash"
+  ],
+  "dogru": 0,
+  "aciklama": "Petra'nın pembe kayalara oyulmuş Hazine binası en ünlü yapısıdır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Las Meninas' (Nedimeler) tablosunun ressamı kimdir?",
+  "secenekler": [
+   "Diego Velázquez",
+   "Francisco Goya",
+   "El Greco",
+   "Bartolomé Murillo"
+  ],
+  "dogru": 0,
+  "aciklama": "Las Meninas (1656), Velázquez'in kendisini de resmettiği ünlü saray tablosudur.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Babür İmparatoru Şah Cihan'ın eşi Mümtaz Mahal için yaptırdığı anıt mezar hangisidir?",
+  "secenekler": [
+   "Kızıl Kale",
+   "Humayun Türbesi",
+   "Altın Tapınak",
+   "Tac Mahal"
+  ],
+  "dogru": 3,
+  "aciklama": "Tac Mahal, Hindistan'ın Agra kentinde 17. yüzyılda yapılmıştır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın bilinen en eski anıtsal tapınak alanlarından sayılan Göbeklitepe hangi ildedir?",
+  "secenekler": [
+   "Şanlıurfa",
+   "Mardin",
+   "Diyarbakır",
+   "Gaziantep"
+  ],
+  "dogru": 0,
+  "aciklama": "Yaklaşık 11-12 bin yıllık Göbeklitepe, Şanlıurfa'nın kuzeydoğusundadır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Divan edebiyatında ölen birinin ardından yazılan ağıt niteliğindeki şiire ne ad verilir?",
+  "secenekler": [
+   "Mersiye",
+   "Münacat",
+   "Hicviye",
+   "Naat"
+  ],
+  "dogru": 0,
+  "aciklama": "Mersiye, divan edebiyatında ölüm üzerine yazılan yas şiiridir.",
+  "konu": "Divan edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ana' romanının yazarı olan Rus yazar kimdir?",
+  "secenekler": [
+   "Maksim Gorki",
+   "Nikolay Gogol",
+   "Mihail Şolohov",
+   "Lev Tolstoy"
+  ],
+  "dogru": 0,
+  "aciklama": "Ana (1906), Maksim Gorki'nin işçi hareketini anlatan romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çizmeli Kedi' ve 'Uyuyan Güzel' masallarını 17. yüzyılda yazıya geçiren Fransız yazar kimdir?",
+  "secenekler": [
+   "Hans Christian Andersen",
+   "Grimm Kardeşler",
+   "Charles Perrault",
+   "Jean de La Fontaine"
+  ],
+  "dogru": 2,
+  "aciklama": "Perrault'nun 1697'de yayımlanan masal kitabı bu öyküleri içerir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk edebiyatında ilk psikolojik roman olarak kabul edilen 'Eylül'ün yazarı kimdir?",
+  "secenekler": [
+   "Hüseyin Cahit Yalçın",
+   "Cenap Şahabettin",
+   "Mehmet Rauf",
+   "Halit Ziya Uşaklıgil"
+  ],
+  "dogru": 2,
+  "aciklama": "Mehmet Rauf'un Eylül (1901) romanı, Türk edebiyatının ilk psikolojik romanı sayılır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir sanatoryumda geçen 'Büyülü Dağ' romanının yazarı kimdir?",
+  "secenekler": [
+   "Hermann Hesse",
+   "Franz Kafka",
+   "Stefan Zweig",
+   "Thomas Mann"
+  ],
+  "dogru": 3,
+  "aciklama": "Büyülü Dağ (1924), Thomas Mann'ın Hans Castorp'un İsviçre Alpleri'ndeki sanatoryum yıllarını anlatan romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Moulin Rouge afişleri ve Paris gece hayatı resimleriyle tanınan ressam kimdir?",
+  "secenekler": [
+   "Pierre-Auguste Renoir",
+   "Alfons Mucha",
+   "Henri de Toulouse-Lautrec",
+   "Edgar Degas"
+  ],
+  "dogru": 2,
+  "aciklama": "Toulouse-Lautrec, Montmartre'ın kabare ve dans salonlarını resmetmiştir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mısır hiyerogliflerinin çözülmesini sağlayan Rosetta Taşı hangi müzede sergilenir?",
+  "secenekler": [
+   "Metropolitan Müzesi",
+   "Louvre",
+   "British Museum",
+   "Mısır Müzesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Rosetta Taşı 1802'den beri Londra'daki British Museum'dadır.",
+  "konu": "Müzeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hababam Sınıfı' adlı eserin yazarı kimdir?",
+  "secenekler": [
+   "Haldun Taner",
+   "Muzaffer İzgü",
+   "Rıfat Ilgaz",
+   "Aziz Nesin"
+  ],
+  "dogru": 2,
+  "aciklama": "Hababam Sınıfı, Rıfat Ilgaz'ın sonradan filmlere de uyarlanan mizahi eseridir.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "William Shakespeare hangi kasabada doğmuştur?",
+  "secenekler": [
+   "Bath",
+   "Oxford",
+   "Stratford-upon-Avon",
+   "Canterbury"
+  ],
+  "dogru": 2,
+  "aciklama": "Shakespeare 1564'te Stratford-upon-Avon'da doğmuştur.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Picasso'nun kübizmin başlangıcı sayılan 1907 tarihli tablosu hangisidir?",
+  "secenekler": [
+   "Avignonlu Kızlar",
+   "Gitarlı Yaşlı Adam",
+   "Ağlayan Kadın",
+   "Guernica"
+  ],
+  "dogru": 0,
+  "aciklama": "Avignonlu Kızlar (Les Demoiselles d'Avignon), figürleri geometrik parçalara ayırır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Huzur' romanının yazarı kimdir?",
+  "secenekler": [
+   "Kemal Tahir",
+   "Peyami Safa",
+   "Yakup Kadri Karaosmanoğlu",
+   "Ahmet Hamdi Tanpınar"
+  ],
+  "dogru": 3,
+  "aciklama": "Huzur (1949), Ahmet Hamdi Tanpınar'ın İstanbul'u ve Doğu-Batı arasındaki bocalamayı işleyen romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Duvar ve afiş görüntülerini işleyen eserleriyle tanınan, New York'ta yaşamış Türk ressam kimdir?",
+  "secenekler": [
+   "Erol Akyavaş",
+   "Fikret Mualla",
+   "Burhan Doğançay",
+   "Adnan Çoker"
+  ],
+  "dogru": 2,
+  "aciklama": "Burhan Doğançay, şehir duvarlarını konu alan 'Duvarlar' serisiyle ünlüdür.",
+  "konu": "Türk resmi ve sanatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Muhteşem Gatsby' romanının anlatıcısı kimdir?",
+  "secenekler": [
+   "Jay Gatsby",
+   "Tom Buchanan",
+   "Nick Carraway",
+   "Daisy Buchanan"
+  ],
+  "dogru": 2,
+  "aciklama": "Roman, Gatsby'nin komşusu Nick Carraway'in gözünden anlatılır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkçenin ilk sözlüğü sayılan 'Divanü Lügati't-Türk'ün yazarı kimdir?",
+  "secenekler": [
+   "Ali Şir Nevai",
+   "Ahmet Yesevi",
+   "Kaşgarlı Mahmud",
+   "Yusuf Has Hacib"
+  ],
+  "dogru": 2,
+  "aciklama": "Kaşgarlı Mahmud bu eseri Araplara Türkçeyi öğretmek amacıyla yazmıştır.",
+  "konu": "Halk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mehmet Âkif Ersoy'un şiirlerini topladığı yedi kitaplık eserin adı nedir?",
+  "secenekler": [
+   "Kendi Gök Kubbemiz",
+   "Rübab-ı Şikeste",
+   "Harabat",
+   "Safahat"
+  ],
+  "dogru": 3,
+  "aciklama": "Mehmet Âkif'in bütün şiirleri Safahat adı altında toplanmıştır.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Az, çoktur' (Less is more) sözüyle tanınan modernist mimar kimdir?",
+  "secenekler": [
+   "Ludwig Mies van der Rohe",
+   "Le Corbusier",
+   "Louis Sullivan",
+   "Frank Lloyd Wright"
+  ],
+  "dogru": 0,
+  "aciklama": "Mies van der Rohe, sade cam ve çelik yapılarıyla bu ilkeyi uygulamıştır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Orhan Kemal'in gerçek adı nedir?",
+  "secenekler": [
+   "Kemal Sadık Gökçeli",
+   "Raşit Kemal Ünlü",
+   "Mehmet Kemal Tahir",
+   "Mehmet Raşit Öğütçü"
+  ],
+  "dogru": 3,
+  "aciklama": "Orhan Kemal, Mehmet Raşit Öğütçü adıyla doğmuş, edebiyatta takma adıyla tanınmıştır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mimar Sinan'ın 'çıraklık eserim' dediği cami hangisidir?",
+  "secenekler": [
+   "Kılıç Ali Paşa Camii",
+   "Şehzade Camii",
+   "Süleymaniye Camii",
+   "Sokollu Mehmet Paşa Camii"
+  ],
+  "dogru": 1,
+  "aciklama": "Şehzade Camii, Kanuni'nin genç yaşta ölen oğlu Şehzade Mehmed adına yaptırılmıştır.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Veba salgınından kaçan gençlerin anlattığı yüz hikâyeden oluşan 'Decameron'un yazarı kimdir?",
+  "secenekler": [
+   "Francesco Petrarca",
+   "Niccolò Machiavelli",
+   "Dante Alighieri",
+   "Giovanni Boccaccio"
+  ],
+  "dogru": 3,
+  "aciklama": "Decameron'da on genç, on gün boyunca birer hikâye anlatır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tehlikeli Oyunlar' romanının yazarı kimdir?",
+  "secenekler": [
+   "Vüs'at O. Bener",
+   "Bilge Karasu",
+   "Yusuf Atılgan",
+   "Oğuz Atay"
+  ],
+  "dogru": 3,
+  "aciklama": "Tehlikeli Oyunlar (1973), Oğuz Atay'ın Hikmet Benol karakteri etrafında kurduğu romandır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Aytmatov'un 'Gün Olur Asra Bedel' romanında belleği silinip köleleştirilen insana ne ad verilir?",
+  "secenekler": [
+   "Batır",
+   "Mankurt",
+   "Kalandar",
+   "Akın"
+  ],
+  "dogru": 1,
+  "aciklama": "Mankurt, geçmişini ve kimliğini unutmuş insanı simgeleyen bir kavram olarak dile yerleşmiştir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atina Akropolisi'nde tanrıça Athena'ya adanmış ünlü tapınak hangisidir?",
+  "secenekler": [
+   "Pantheon",
+   "Artemis Tapınağı",
+   "Parthenon",
+   "Erekhtheion"
+  ],
+  "dogru": 2,
+  "aciklama": "Parthenon, MÖ 5. yüzyılda Perikles döneminde inşa edilmiştir.",
+  "konu": "Mimari"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yılanların Öcü' romanının yazarı kimdir?",
+  "secenekler": [
+   "Fakir Baykurt",
+   "Mahmut Makal",
+   "Kemal Tahir",
+   "Talip Apaydın"
+  ],
+  "dogru": 0,
+  "aciklama": "Yılanların Öcü (1959), Fakir Baykurt'un köy yaşamını anlatan romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir ortaçağ manastırında geçen polisiye 'Gülün Adı' romanının yazarı kimdir?",
+  "secenekler": [
+   "Italo Calvino",
+   "Umberto Eco",
+   "Alberto Moravia",
+   "Dino Buzzati"
+  ],
+  "dogru": 1,
+  "aciklama": "Gülün Adı (1980), göstergebilimci Umberto Eco'nun ilk romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yüzüklerin Efendisi' serisinin yazarı kimdir?",
+  "secenekler": [
+   "George R. R. Martin",
+   "J. R. R. Tolkien",
+   "C. S. Lewis",
+   "Terry Pratchett"
+  ],
+  "dogru": 1,
+  "aciklama": "Yüzüklerin Efendisi, Tolkien'in Orta Dünya'da geçen fantastik eseridir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hızı, makineyi ve teknolojiyi yücelten ve Marinetti'nin manifestosuyla başlayan akım hangisidir?",
+  "secenekler": [
+   "Sürrealizm",
+   "Empresyonizm",
+   "Dadaizm",
+   "Fütürizm"
+  ],
+  "dogru": 3,
+  "aciklama": "Marinetti'nin Fütürizm Manifestosu 1909'da yayımlanmıştır.",
+  "konu": "Edebî akımlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Jane Eyre' romanının yazarı kimdir?",
+  "secenekler": [
+   "Charlotte Brontë",
+   "Emily Brontë",
+   "Mary Shelley",
+   "George Eliot"
+  ],
+  "dogru": 0,
+  "aciklama": "Jane Eyre (1847), Charlotte Brontë'nin öksüz bir mürebbiyenin hayatını anlatan romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Manzum roman 'Yevgeni Onegin'in yazarı kimdir?",
+  "secenekler": [
+   "Lev Tolstoy",
+   "Mihail Lermontov",
+   "Fyodor Tyutçev",
+   "Aleksandr Puşkin"
+  ],
+  "dogru": 3,
+  "aciklama": "Yevgeni Onegin, Rus edebiyatının kurucusu sayılan Puşkin'in şiirle yazdığı romandır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Odysseia'da Odysseus'u yirmi yıl boyunca sadakatle bekleyen eşi kimdir?",
+  "secenekler": [
+   "Penelope",
+   "Andromakhe",
+   "Helene",
+   "Kirke"
+  ],
+  "dogru": 0,
+  "aciklama": "Penelope, taliplerini oyalamak için gündüz ördüğü kumaşı geceleri söker.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Leonardo da Vinci'nin 'Son Akşam Yemeği' freski hangi şehirdedir?",
+  "secenekler": [
+   "Floransa",
+   "Milano",
+   "Roma",
+   "Venedik"
+  ],
+  "dogru": 1,
+  "aciklama": "Fresk, Milano'daki Santa Maria delle Grazie manastırının yemekhane duvarındadır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Binbir Gece Masalları'nda ölümden kurtulmak için her gece hükümdara masal anlatan kadın kimdir?",
+  "secenekler": [
+   "Şirin",
+   "Leyla",
+   "Zühre",
+   "Şehrazat"
+  ],
+  "dogru": 3,
+  "aciklama": "Şehrazat, hikâyelerini sabaha yarım bırakarak Şehriyar'ın onu öldürmesini engeller.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ray Bradbury'nin 'Fahrenheit 451' romanında itfaiyecilerin görevi nedir?",
+  "secenekler": [
+   "Ormanları korumak",
+   "Kitapları yakmak",
+   "Şehri gözetlemek",
+   "Yangınları söndürmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Romanın distopik dünyasında itfaiyeciler yangın söndürmez, yasaklanmış kitapları yakar.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Belçikalı dedektif Hercule Poirot'yu yaratan yazar kimdir?",
+  "secenekler": [
+   "Arthur Conan Doyle",
+   "Agatha Christie",
+   "Dorothy L. Sayers",
+   "Georges Simenon"
+  ],
+  "dogru": 1,
+  "aciklama": "Hercule Poirot, Agatha Christie'nin en ünlü dedektif karakterlerindendir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Heathcliff ile Catherine'in tutkulu ilişkisini anlatan 'Uğultulu Tepeler'in yazarı kimdir?",
+  "secenekler": [
+   "Jane Austen",
+   "Charlotte Brontë",
+   "Anne Brontë",
+   "Emily Brontë"
+  ],
+  "dogru": 3,
+  "aciklama": "Uğultulu Tepeler (1847), Emily Brontë'nin yayımlanan tek romanıdır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Araba Sevdası' romanının yazarı kimdir?",
+  "secenekler": [
+   "Ahmet Mithat Efendi",
+   "Şinasi",
+   "Namık Kemal",
+   "Recaizade Mahmut Ekrem"
+  ],
+  "dogru": 3,
+  "aciklama": "Araba Sevdası, Recaizade Mahmut Ekrem'in alafranga züppeliği hicveden romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Gulliver'in Gezileri'nde Gulliver'in insanların avuç içi kadar küçük olduğu ilk ziyaret ettiği ülke hangisidir?",
+  "secenekler": [
+   "Brobdingnag",
+   "Narnia",
+   "Lilliput",
+   "Laputa"
+  ],
+  "dogru": 2,
+  "aciklama": "Lilliput'ta halk Gulliver'in yanında minicik kalır; Brobdingnag ise devler ülkesidir.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Parnasizmin 'sanat için sanat' ilkesini savunan öncü Fransız şair kimdir?",
+  "secenekler": [
+   "Paul Verlaine",
+   "Théophile Gautier",
+   "Victor Hugo",
+   "Charles Baudelaire"
+  ],
+  "dogru": 1,
+  "aciklama": "Gautier, sanatın yararlılık kaygısı taşımaması gerektiğini savunmuştur.",
+  "konu": "Edebî akımlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bülbülü Öldürmek' romanında haksız yere suçlanan siyahi bir adamı savunan avukat kimdir?",
+  "secenekler": [
+   "Boo Radley",
+   "Jem Finch",
+   "Atticus Finch",
+   "Tom Robinson"
+  ],
+  "dogru": 2,
+  "aciklama": "Atticus Finch, anlatıcı Scout'un babası ve dürüst bir avukattır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Puslu Kıtalar Atlası' romanının yazarı kimdir?",
+  "secenekler": [
+   "Orhan Pamuk",
+   "İhsan Oktay Anar",
+   "Murathan Mungan",
+   "Hasan Ali Toptaş"
+  ],
+  "dogru": 1,
+  "aciklama": "Puslu Kıtalar Atlası (1995), İhsan Oktay Anar'ın Osmanlı İstanbul'unda geçen fantastik romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Otel kâtibi Zebercet'in hikâyesini anlatan 'Anayurt Oteli'nin yazarı kimdir?",
+  "secenekler": [
+   "Oğuz Atay",
+   "Sait Faik Abasıyanık",
+   "Yusuf Atılgan",
+   "Orhan Kemal"
+  ],
+  "dogru": 2,
+  "aciklama": "Anayurt Oteli (1973), Yusuf Atılgan'ın yalnızlık ve yabancılaşmayı işleyen romanıdır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Van Gogh'un Güney Fransa'da yaşadığı ve 'Sarı Ev'i kiraladığı kasaba hangisidir?",
+  "secenekler": [
+   "Montmartre",
+   "Arles",
+   "Giverny",
+   "Nice"
+  ],
+  "dogru": 1,
+  "aciklama": "Van Gogh 1888'de Arles'a yerleşmiş, Gauguin de bir süre ona orada katılmıştır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Giydirilmiş erkeklerle çıplak bir kadını bir arada gösterip skandal yaratan 'Kır Kahvaltısı'nın ressamı kimdir?",
+  "secenekler": [
+   "Gustave Courbet",
+   "Édouard Manet",
+   "Edgar Degas",
+   "Claude Monet"
+  ],
+  "dogru": 1,
+  "aciklama": "Manet'nin 1863 tarihli bu tablosu Reddedilenler Salonu'nda sergilenmiştir.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Charlie'nin Çikolata Fabrikası' ve 'Matilda'nın yazarı kimdir?",
+  "secenekler": [
+   "Roald Dahl",
+   "Michael Ende",
+   "Enid Blyton",
+   "Lewis Carroll"
+  ],
+  "dogru": 0,
+  "aciklama": "Roald Dahl, çocuk edebiyatının en sevilen yazarlarındandır.",
+  "konu": "Dünya edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Shakespeare'in 'Bir Yaz Gecesi Rüyası' oyunundaki yaramaz peri kimdir?",
+  "secenekler": [
+   "Caliban",
+   "Puck",
+   "Ariel",
+   "Mercutio"
+  ],
+  "dogru": 1,
+  "aciklama": "Puck (Robin Goodfellow), aşk iksirini yanlış kişilere sürerek karmaşaya yol açar.",
+  "konu": "Dünya tiyatrosu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk edebiyatında ilk köy romanı olarak kabul edilen 'Karabibik'in yazarı kimdir?",
+  "secenekler": [
+   "Mehmet Rauf",
+   "Samipaşazade Sezai",
+   "Nabizade Nazım",
+   "Ebubekir Hazım Tepeyran"
+  ],
+  "dogru": 2,
+  "aciklama": "Nabizade Nazım'ın Karabibik (1890) adlı eseri, Antalya köylerini anlatan ilk köy romanı sayılır.",
+  "konu": "Türk edebiyatı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Rönesans'ın ilk serbest duran çıplak bronz heykellerinden sayılan 'Davut'un sanatçısı kimdir?",
+  "secenekler": [
+   "Donatello",
+   "Verrocchio",
+   "Bernini",
+   "Michelangelo"
+  ],
+  "dogru": 0,
+  "aciklama": "Donatello'nun bronz Davut'u 1440'larda yapılmış ve Floransa'da sergilenmektedir.",
+  "konu": "Heykel"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Memleketimden İnsan Manzaraları' adlı eserin şairi kimdir?",
+  "secenekler": [
+   "Ahmed Arif",
+   "Attilâ İlhan",
+   "Nâzım Hikmet",
+   "Enis Batur"
+  ],
+  "dogru": 2,
+  "aciklama": "Memleketimden İnsan Manzaraları, Nâzım Hikmet'in destansı uzun şiiridir.",
+  "konu": "Türk şiiri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bitişik kaşları ve saçındaki çiçeklerle kendini resmettiği otoportreleriyle tanınan Meksikalı ressam kimdir?",
+  "secenekler": [
+   "Tamara de Lempicka",
+   "Frida Kahlo",
+   "Diego Rivera",
+   "Georgia O'Keeffe"
+  ],
+  "dogru": 1,
+  "aciklama": "Frida Kahlo'nun eserlerinin önemli bir kısmı otoportredir; eşi ressam Diego Rivera'dır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Napolyon askerlerinin İspanyol sivilleri kurşuna dizmesini anlatan '3 Mayıs 1808' tablosunun ressamı kimdir?",
+  "secenekler": [
+   "Diego Velázquez",
+   "Eugène Delacroix",
+   "Francisco Goya",
+   "Édouard Manet"
+  ],
+  "dogru": 2,
+  "aciklama": "Goya'nın 1814'te yaptığı bu tablo, savaş karşıtı resmin öncüsü sayılır.",
+  "konu": "Resim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dante'nin 'İlahi Komedya'sında Cehennem ve Araf'ta ona rehberlik eden şair kimdir?",
+  "secenekler": [
+   "Homeros",
+   "Ovidius",
+   "Vergilius",
+   "Petrarca"
+  ],
+  "dogru": 2,
+  "aciklama": "Dante'ye Cehennem ve Araf'ta Vergilius, Cennet'te ise Beatrice yol gösterir.",
+  "konu": "Dünya edebiyatı"
+ }
+]

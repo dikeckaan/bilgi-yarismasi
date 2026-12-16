@@ -1,0 +1,2706 @@
+[
+ {
+  "difficulty": "zor",
+  "soru": "Batı kısmı tatlı, doğu kısmı tuzlu suyla bilinen Kazakistan'daki göl hangisidir?",
+  "secenekler": [
+   "Issık Göl",
+   "Aral Gölü",
+   "Balkaş Gölü",
+   "Zaysan Gölü"
+  ],
+  "dogru": 2,
+  "aciklama": "Balkaş Gölü'nün batı kısmı tatlı, doğu kısmı ise tuzlu sudan oluşur.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mojave Çölü hangi ülkededir?",
+  "secenekler": [
+   "ABD",
+   "Avustralya",
+   "Şili",
+   "Meksika"
+  ],
+  "dogru": 0,
+  "aciklama": "Mojave Çölü ABD'nin güneybatısında, Kaliforniya ve Nevada'da yer alır.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Denizaşırı toprakları sayesinde en fazla saat dilimini kullanan ülke hangisidir?",
+  "secenekler": [
+   "Rusya",
+   "Fransa",
+   "Birleşik Krallık",
+   "ABD"
+  ],
+  "dogru": 1,
+  "aciklama": "Fransa denizaşırı bölgeleriyle 12 farklı saat dilimine yayılır; Rusya'nın 11 saat dilimi vardır.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İsveç ile Finlandiya arasında uzanan ve kışın büyük ölçüde donan Baltık kolu hangisidir?",
+  "secenekler": [
+   "Biscay Körfezi",
+   "Lion Körfezi",
+   "Riga Körfezi",
+   "Bothnia Körfezi"
+  ],
+  "dogru": 3,
+  "aciklama": "Bothnia Körfezi Baltık Denizi'nin kuzey uzantısıdır.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Şili kıyısındaki Atacama Çölü'nün aşırı kurak olmasının başlıca nedenlerinden biri nedir?",
+  "secenekler": [
+   "Kıyı boyunca akan soğuk Humboldt Akıntısı",
+   "Sıcak Golf Akıntısı",
+   "Muson rüzgârları",
+   "Ekvatorun tam üzerinde olması"
+  ],
+  "dogru": 0,
+  "aciklama": "Soğuk Humboldt Akıntısı alt hava katmanını soğutup kararlı hale getirir ve yağışı engeller.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İsviçre'de doğup Fransa'dan geçerek Akdeniz'e dökülen nehir hangisidir?",
+  "secenekler": [
+   "Ren",
+   "Loire",
+   "Seine",
+   "Rhône"
+  ],
+  "dogru": 3,
+  "aciklama": "Rhône Nehri Cenevre Gölü'nden geçip Lyon üzerinden Akdeniz'e dökülür.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kuzey Amerika'nın en alçak noktası olan Ölüm Vadisi hangi eyalettedir?",
+  "secenekler": [
+   "Nevada",
+   "Kaliforniya",
+   "Utah",
+   "Arizona"
+  ],
+  "dogru": 1,
+  "aciklama": "Ölüm Vadisi (Death Valley) Kaliforniya'dadır ve deniz seviyesinin yaklaşık 86 m altındadır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yunanistan'ın en yüksek dağı hangisidir?",
+  "secenekler": [
+   "Pindus",
+   "Parnassos",
+   "Olimpos",
+   "Athos"
+  ],
+  "dogru": 2,
+  "aciklama": "Olimpos Dağı yaklaşık 2.918 m ile Yunanistan'ın en yüksek dağıdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1815'teki patlaması ertesi yılı Avrupa ve Kuzey Amerika'da \"yazsız yıl\" haline getiren volkan hangisidir?",
+  "secenekler": [
+   "Tambora",
+   "Vezüv",
+   "Pinatubo",
+   "Krakatau"
+  ],
+  "dogru": 0,
+  "aciklama": "Endonezya'daki Tambora'nın 1815 patlaması kayıtlı tarihin en büyük patlamasıdır; 1816 \"yazsız yıl\" olarak anılır.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hiçbir kara kıyısı olmayan, sınırlarını okyanus akıntılarının belirlediği deniz hangisidir?",
+  "secenekler": [
+   "Labrador Denizi",
+   "Norveç Denizi",
+   "Karayip Denizi",
+   "Sargasso Denizi"
+  ],
+  "dogru": 3,
+  "aciklama": "Kuzey Atlantik'teki Sargasso Denizi yüzen yosunlarıyla da bilinir.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir menderes kıvrımının ana yataktan kopmasıyla oluşan hilal biçimli göle ne ad verilir?",
+  "secenekler": [
+   "Tektonik göl",
+   "Kopuk menderes gölü (öküz boynuzu gölü)",
+   "Lagün",
+   "Kaldera gölü"
+  ],
+  "dogru": 1,
+  "aciklama": "Menderes boğumu kesildiğinde eski kıvrım hilal biçimli bir göl olarak kalır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bütün kıtaların birleşik olduğu düşünülen süper kıtanın adı nedir?",
+  "secenekler": [
+   "Atlantis",
+   "Lemurya",
+   "Pangea",
+   "Avalon"
+  ],
+  "dogru": 2,
+  "aciklama": "Pangea yaklaşık 300-200 milyon yıl önce var olan süper kıtadır.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "\"Levant\" adı genel olarak hangi bölge için kullanılır?",
+  "secenekler": [
+   "İber Yarımadası",
+   "Kafkasya",
+   "Kuzeybatı Afrika",
+   "Doğu Akdeniz kıyıları"
+  ],
+  "dogru": 3,
+  "aciklama": "Levant; Suriye, Lübnan, İsrail, Filistin ve Ürdün çevresindeki Doğu Akdeniz kıyılarını anlatır.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Japonya'nın doğu kıyısı boyunca kuzeye akan sıcak akıntı hangisidir?",
+  "secenekler": [
+   "Kaliforniya Akıntısı",
+   "Kuroşio",
+   "Oyaşio",
+   "Benguela Akıntısı"
+  ],
+  "dogru": 1,
+  "aciklama": "Kuroşio, Pasifik'te Golf Akıntısı'nın karşılığı sayılan sıcak bir akıntıdır.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Haritalarda kullanılan işaret ve renklerin anlamını açıklayan bölüme ne denir?",
+  "secenekler": [
+   "Lejant",
+   "Projeksiyon",
+   "Pafta",
+   "Ölçek"
+  ],
+  "dogru": 0,
+  "aciklama": "Lejant haritadaki sembollerin anlamını gösterir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atlas kıyısı dışında Gambiya'yı tamamen çevreleyen ülke hangisidir?",
+  "secenekler": [
+   "Moritanya",
+   "Gine",
+   "Senegal",
+   "Mali"
+  ],
+  "dogru": 2,
+  "aciklama": "Gambiya Gambiya Nehri boyunca uzanan dar bir ülkedir ve Senegal ile çevrilidir.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tamamı güney yarımkürede bulunan kıta hangisidir?",
+  "secenekler": [
+   "Asya",
+   "Afrika",
+   "Güney Amerika",
+   "Antarktika"
+  ],
+  "dogru": 3,
+  "aciklama": "Antarktika'nın tamamı güney yarımkürededir; Güney Amerika ve Afrika'nın ise kuzeyden de toprakları vardır.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sahra Çölü'nün güney kenarı boyunca uzanan yarı kurak geçiş kuşağına ne ad verilir?",
+  "secenekler": [
+   "Mağrip",
+   "Tundra",
+   "Sahel",
+   "Pampa"
+  ],
+  "dogru": 2,
+  "aciklama": "Sahel, Sahra ile güneydeki savanlar arasındaki yarı kurak kuşaktır.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pusulanın iğnesi hangi yönü gösterir?",
+  "secenekler": [
+   "Manyetik kuzeyi",
+   "Batıyı",
+   "Doğuyu",
+   "Coğrafi güneyi"
+  ],
+  "dogru": 0,
+  "aciklama": "Pusula iğnesi Dünya'nın manyetik alanına göre manyetik kuzeyi gösterir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD ile Meksika arasındaki sınırın bir bölümünü oluşturan nehir hangisidir?",
+  "secenekler": [
+   "Columbia",
+   "Rio Grande",
+   "Ohio",
+   "Missouri"
+  ],
+  "dogru": 1,
+  "aciklama": "Rio Grande, Teksas boyunca ABD-Meksika sınırını çizer.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Afrika'nın en güney ucu olan burun hangisidir?",
+  "secenekler": [
+   "Guardafui Burnu",
+   "Agulhas Burnu",
+   "Ümit Burnu",
+   "Horn Burnu"
+  ],
+  "dogru": 1,
+  "aciklama": "Afrika'nın en güney noktası Agulhas Burnu'dur; Ümit Burnu sanıldığı gibi en güney uç değildir.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Akdeniz'den Himalayalara uzanan ve dünyada depremlerin en yoğun görüldüğü ikinci kuşak hangisidir?",
+  "secenekler": [
+   "Alp-Himalaya kuşağı",
+   "Doğu Afrika kuşağı",
+   "Orta Atlantik kuşağı",
+   "Pasifik Ateş Çemberi"
+  ],
+  "dogru": 0,
+  "aciklama": "Alp-Himalaya kuşağı Afrika, Arap ve Hint levhalarının Avrasya'ya çarpmasıyla oluşmuştur.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Haritalarda aynı yükseltideki noktaları birleştiren eğrilere ne denir?",
+  "secenekler": [
+   "İzobar",
+   "İzoterm",
+   "İzohips (eşyükselti eğrisi)",
+   "İzohiyet"
+  ],
+  "dogru": 2,
+  "aciklama": "İzohipsler yer şekillerini haritada göstermek için kullanılır.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Andorra hangi iki ülke arasında yer alır?",
+  "secenekler": [
+   "Fransa ve İtalya",
+   "İsviçre ve Avusturya",
+   "İspanya ve Portekiz",
+   "Fransa ve İspanya"
+  ],
+  "dogru": 3,
+  "aciklama": "Andorra Pireneler'de Fransa ile İspanya arasındadır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Akarsuların taşıyıp biriktirdiği kum, mil ve kil karışımı malzemeye ne ad verilir?",
+  "secenekler": [
+   "Moren",
+   "Kumul",
+   "Alüvyon",
+   "Lav"
+  ],
+  "dogru": 2,
+  "aciklama": "Alüvyonlu topraklar verimli olduğu için ovalarda yoğun tarım yapılır.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Levhaların birbirinden uzaklaşmasıyla oluşan ve Etiyopya'dan Mozambik'e uzanan büyük çöküntü sistemine ne ad verilir?",
+  "secenekler": [
+   "Kongo Havzası",
+   "Sahel Kuşağı",
+   "Nil Vadisi",
+   "Doğu Afrika Rift Vadisi"
+  ],
+  "dogru": 3,
+  "aciklama": "Doğu Afrika Rift Vadisi binlerce kilometre uzunluğunda bir çöküntü sistemidir.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kalahari Çölü hangi kıtadadır?",
+  "secenekler": [
+   "Afrika",
+   "Asya",
+   "Avustralya",
+   "Güney Amerika"
+  ],
+  "dogru": 0,
+  "aciklama": "Kalahari Çölü Güney Afrika'da Botsvana, Namibya ve Güney Afrika'ya yayılır.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Monako'nun kara sınırı hangi ülkeyledir?",
+  "secenekler": [
+   "İspanya",
+   "Fransa",
+   "İsviçre",
+   "İtalya"
+  ],
+  "dogru": 1,
+  "aciklama": "Monako yalnızca Fransa ile kara sınırı bulunan bir şehir devletidir.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Victoria Gölü hangi kıtadadır?",
+  "secenekler": [
+   "Güney Amerika",
+   "Kuzey Amerika",
+   "Afrika",
+   "Asya"
+  ],
+  "dogru": 2,
+  "aciklama": "Victoria Gölü Doğu Afrika'da Uganda, Kenya ve Tanzanya arasında paylaşılır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Maya uygarlığının izlerini taşıyan ve Meksika Körfezi ile Karayip Denizi'ni ayıran yarımada hangisidir?",
+  "secenekler": [
+   "Baja California",
+   "Florida",
+   "Labrador",
+   "Yucatán"
+  ],
+  "dogru": 3,
+  "aciklama": "Yucatán Yarımadası Meksika'nın güneydoğusundadır.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güney Amerika'nın en güney ucundaki, Şili ile Arjantin arasında paylaşılan takımada hangisidir?",
+  "secenekler": [
+   "Galapagos Adaları",
+   "Ateş Toprakları (Tierra del Fuego)",
+   "Falkland Adaları",
+   "Chiloé Adası"
+  ],
+  "dogru": 1,
+  "aciklama": "Ateş Toprakları kıtanın güney ucunda, Macellan Boğazı'nın güneyindeki takımadadır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Binlerce gölü nedeniyle \"Bin Göller Ülkesi\" olarak anılan ülke hangisidir?",
+  "secenekler": [
+   "Finlandiya",
+   "Hollanda",
+   "Norveç",
+   "İrlanda"
+  ],
+  "dogru": 0,
+  "aciklama": "Finlandiya'da on binlerce göl bulunur ve ülke bu lakapla anılır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hawaii Adaları'nın oluşumu hangi jeolojik olayla açıklanır?",
+  "secenekler": [
+   "Kıtaların çarpışması",
+   "Mercan resiflerinin yükselmesi",
+   "Buzul birikimi",
+   "Sıcak nokta (manto sorgucu) volkanizması"
+  ],
+  "dogru": 3,
+  "aciklama": "Pasifik Levhası sabit bir sıcak nokta üzerinden geçtikçe art arda volkanik adalar oluşmuştur.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'nin Kaliforniya eyaletinden geçen ünlü yanal atımlı fay hangisidir?",
+  "secenekler": [
+   "Alp Fayı",
+   "Ölü Deniz Fayı",
+   "San Andreas Fayı",
+   "Kuzey Anadolu Fayı"
+  ],
+  "dogru": 2,
+  "aciklama": "San Andreas Fayı, Pasifik ile Kuzey Amerika levhaları arasındaki sınırdır.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Buzulların aşındırarak oluşturduğu çanaklarda suyun birikmesiyle oluşan göllere ne ad verilir?",
+  "secenekler": [
+   "Buzul gölü",
+   "Karstik göl",
+   "Baraj gölü",
+   "Krater gölü"
+  ],
+  "dogru": 0,
+  "aciklama": "Buzul gölleri buzul aşındırmasıyla oluşan çukurlarda suyun birikmesiyle oluşur.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD'nin kara sınırı bulunan iki ülke hangileridir?",
+  "secenekler": [
+   "Kanada ve Rusya",
+   "Kanada ve Meksika",
+   "Meksika ve Guatemala",
+   "Kanada ve Küba"
+  ],
+  "dogru": 1,
+  "aciklama": "ABD'nin yalnızca Kanada ve Meksika ile kara sınırı vardır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1:1.000.000 ölçekli bir haritada iki şehir arası 5 cm ise gerçek uzaklık kaç km'dir?",
+  "secenekler": [
+   "5.000 km",
+   "500 km",
+   "5 km",
+   "50 km"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu ölçekte 1 cm 10 km'ye karşılık geldiğinden 5 cm 50 km eder.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Su buharının geceleri soğuyan yüzeylerde küçük su damlacıkları halinde yoğunlaşmasına ne denir?",
+  "secenekler": [
+   "Sulu sepken",
+   "Çiy",
+   "Dolu",
+   "Sis"
+  ],
+  "dogru": 1,
+  "aciklama": "Çiy, su buharının soğuk yüzeylerde sıvı damlacık olarak yoğunlaşmasıdır; sıcaklık donma altındaysa kırağı oluşur.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fiji, Papua Yeni Gine ve Solomon Adaları'nı kapsayan Pasifik bölgesi hangisidir?",
+  "secenekler": [
+   "Polinezya",
+   "Endonezya",
+   "Melanezya",
+   "Mikronezya"
+  ],
+  "dogru": 2,
+  "aciklama": "Melanezya Avustralya'nın kuzeydoğusundaki ada gruplarını kapsar.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdaki ülkelerden hangisinin Kuzey Kutbu çevresindeki Arktik bölgede toprağı yoktur?",
+  "secenekler": [
+   "Polonya",
+   "Kanada",
+   "Norveç",
+   "Rusya"
+  ],
+  "dogru": 0,
+  "aciklama": "Arktik ülkeleri Kanada, Rusya, ABD, Norveç, Danimarka (Grönland), İzlanda, İsveç ve Finlandiya'dır.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Antarktika'nın en yüksek dağı hangisidir?",
+  "secenekler": [
+   "Vinson Masifi",
+   "Elbrus Dağı",
+   "Erebus Dağı",
+   "Kirkpatrick Dağı"
+  ],
+  "dogru": 0,
+  "aciklama": "Vinson Masifi yaklaşık 4.890 m ile Antarktika'nın en yüksek zirvesidir.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya ana karasının en yüksek dağı hangisidir?",
+  "secenekler": [
+   "Uluru",
+   "Cook Dağı",
+   "Wilhelm Dağı",
+   "Kosciuszko Dağı"
+  ],
+  "dogru": 3,
+  "aciklama": "Kosciuszko Dağı (yaklaşık 2.228 m) Avustralya ana karasının en yüksek noktasıdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Büyük Göller'den tamamı ABD topraklarında kalan tek göl hangisidir?",
+  "secenekler": [
+   "Superior",
+   "Ontario",
+   "Michigan",
+   "Erie"
+  ],
+  "dogru": 2,
+  "aciklama": "Michigan Gölü Büyük Göller arasında tamamen ABD'de bulunan tek göldür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İtalya'nın en uzun nehri hangisidir?",
+  "secenekler": [
+   "Adige",
+   "Po",
+   "Arno",
+   "Tiber"
+  ],
+  "dogru": 1,
+  "aciklama": "Po Nehri Alplerden doğup Adriyatik Denizi'ne dökülür ve İtalya'nın en uzun nehridir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bering Boğazı'nda Rusya ile ABD topraklarının yalnızca yaklaşık 4 km arayla karşılaştığı adalar hangileridir?",
+  "secenekler": [
+   "Kuril Adaları",
+   "Pribilof Adaları",
+   "Diomede Adaları",
+   "Aleut Adaları"
+  ],
+  "dogru": 2,
+  "aciklama": "Büyük Diomede Rusya'ya, Küçük Diomede ABD'ye aittir ve aralarından tarih değiştirme çizgisi geçer.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Okyanusal levhanın başka bir levhanın altına dalarak mantoya inmesine ne ad verilir?",
+  "secenekler": [
+   "Erozyon",
+   "Dalma-batma (subdüksiyon)",
+   "Riftleşme",
+   "Yanal atım"
+  ],
+  "dogru": 1,
+  "aciklama": "Dalma-batma zonlarında derin okyanus çukurları ve volkan dizileri oluşur.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Güney Kutbu noktasında duran biri hangi yöne yürürse yürüsün hangi yöne gitmiş olur?",
+  "secenekler": [
+   "Kuzey",
+   "Güney",
+   "Batı",
+   "Doğu"
+  ],
+  "dogru": 0,
+  "aciklama": "Güney Kutbu'ndan her yön kuzeydir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hem Baltık Denizi'ne hem Kuzey Denizi'ne kıyısı olan ülke hangisidir?",
+  "secenekler": [
+   "Hollanda",
+   "Litvanya",
+   "Polonya",
+   "Almanya"
+  ],
+  "dogru": 3,
+  "aciklama": "Almanya'nın kuzeybatısı Kuzey Denizi'ne, kuzeydoğusu Baltık'a kıyıdır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hindistan'da kutsal sayılan ve Bengal Körfezi'ne dökülen nehir hangisidir?",
+  "secenekler": [
+   "Mekong",
+   "İndus",
+   "İravadi",
+   "Ganj"
+  ],
+  "dogru": 3,
+  "aciklama": "Ganj Nehri Hinduizmde kutsal kabul edilir ve Bengal Körfezi'ne dökülür.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Toprağın alt katmanının yıl boyu donmuş olduğu, yosun ve likenlerin görüldüğü kutup çevresi bitki örtüsüne ne denir?",
+  "secenekler": [
+   "Step",
+   "Maki",
+   "Tundra",
+   "Savan"
+  ],
+  "dogru": 2,
+  "aciklama": "Tundra bölgelerinde toprağın derin kısmı sürekli donmuştur (permafrost).",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hawaii, Yeni Zelanda ve Paskalya Adası'nı köşe kabul eden büyük üçgen bölge hangisidir?",
+  "secenekler": [
+   "Polinezya",
+   "Avustralasya",
+   "Melanezya",
+   "Mikronezya"
+  ],
+  "dogru": 0,
+  "aciklama": "Polinezya Üçgeni Hawaii, Yeni Zelanda ve Paskalya Adası arasında uzanır.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sri Lanka'yı Hindistan'dan ayıran boğaz hangisidir?",
+  "secenekler": [
+   "Malakka Boğazı",
+   "Palk Boğazı",
+   "Hürmüz Boğazı",
+   "Sunda Boğazı"
+  ],
+  "dogru": 1,
+  "aciklama": "Palk Boğazı Sri Lanka ile Hindistan'ın güneydoğu ucu arasındadır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mohs ölçeği neyi ölçer?",
+  "secenekler": [
+   "Toprak nemini",
+   "Rüzgâr hızını",
+   "Minerallerin sertliğini",
+   "Deprem büyüklüğünü"
+  ],
+  "dogru": 2,
+  "aciklama": "Mohs ölçeği mineralleri 1 (talk) ile 10 (elmas) arasında sertliğe göre sıralar.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hawaii Adaları hangi okyanustadır?",
+  "secenekler": [
+   "Hint Okyanusu",
+   "Arktik Okyanusu",
+   "Atlas Okyanusu",
+   "Pasifik Okyanusu"
+  ],
+  "dogru": 3,
+  "aciklama": "Hawaii Pasifik Okyanusu'nun ortasında volkanik bir takımadadır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Norveç ile İsveç arasında uzanan sıradağ hangisidir?",
+  "secenekler": [
+   "İskandinav Dağları",
+   "Karpatlar",
+   "Ural Dağları",
+   "Grampian Dağları"
+  ],
+  "dogru": 0,
+  "aciklama": "İskandinav Dağları Norveç-İsveç sınırı boyunca kuzey-güney yönünde uzanır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çok sayıda aktif volkanıyla ünlü Kamçatka Yarımadası hangi ülkededir?",
+  "secenekler": [
+   "ABD",
+   "Rusya",
+   "Japonya",
+   "Kanada"
+  ],
+  "dogru": 1,
+  "aciklama": "Kamçatka Rusya'nın Uzak Doğusunda, Pasifik Ateş Çemberi üzerindedir.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kutup dairelerinin içinde yaz aylarında Güneş'in hiç batmamasına ne ad verilir?",
+  "secenekler": [
+   "Kutup gecesi",
+   "Gece yarısı güneşi",
+   "Ekinoks",
+   "Alacakaranlık"
+  ],
+  "dogru": 1,
+  "aciklama": "Gece yarısı güneşi, kutup dairelerinin içinde yaz gündönümü çevresinde görülür.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Karbondioksit ve su buharı gibi gazların yeryüzünden yayılan ısıyı tutarak Dünya'yı ısıtmasına ne ad verilir?",
+  "secenekler": [
+   "Sera etkisi",
+   "Enverziyon",
+   "Ozon delinmesi",
+   "Albedo"
+  ],
+  "dogru": 0,
+  "aciklama": "Sera etkisi olmasaydı Dünya'nın ortalama sıcaklığı donma noktasının çok altında olurdu.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hem Ekvator'un hem de Başlangıç (Greenwich) Meridyeni'nin geçtiği kıta hangisidir?",
+  "secenekler": [
+   "Güney Amerika",
+   "Avrupa",
+   "Afrika",
+   "Asya"
+  ],
+  "dogru": 2,
+  "aciklama": "Ekvator ile Başlangıç Meridyeni Afrika'nın batısında, Gine Körfezi'nde kesişir.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ölü Deniz'de neden balık yaşamaz?",
+  "secenekler": [
+   "Çok sığ olduğu için",
+   "Suyu çok sıcak olduğu için",
+   "Suyu sürekli donuk olduğu için",
+   "Aşırı tuzlu olduğu için"
+  ],
+  "dogru": 3,
+  "aciklama": "Ölü Deniz'in tuzluluğu okyanusun yaklaşık 9-10 katıdır; bu yüzden balık ve bitkiler yaşayamaz.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Akarsuyun dik bir basamaktan aşağıya dökülmesiyle oluşan şekle ne ad verilir?",
+  "secenekler": [
+   "Menderes",
+   "Şelale",
+   "Delta",
+   "Kanyon"
+  ],
+  "dogru": 1,
+  "aciklama": "Şelaleler genellikle sert ve yumuşak kayaçların farklı hızda aşınmasıyla oluşan basamaklarda görülür.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Büyük Kanyon (Grand Canyon) hangi ABD eyaletindedir?",
+  "secenekler": [
+   "Nevada",
+   "Teksas",
+   "Utah",
+   "Arizona"
+  ],
+  "dogru": 3,
+  "aciklama": "Büyük Kanyon Arizona'nın kuzeyinde yer alır.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vatikan ve San Marino'yu tamamen çevreleyen ülke hangisidir?",
+  "secenekler": [
+   "Avusturya",
+   "İsviçre",
+   "İtalya",
+   "Fransa"
+  ],
+  "dogru": 2,
+  "aciklama": "Her iki küçük devlet de tamamen İtalya topraklarıyla çevrilidir.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ukrayna'nın en büyük nehri olan ve Karadeniz'e dökülen nehir hangisidir?",
+  "secenekler": [
+   "Dinyeper",
+   "Vistül",
+   "Bug",
+   "Dinyester"
+  ],
+  "dogru": 0,
+  "aciklama": "Dinyeper Rusya'dan doğar, Belarus ve Ukrayna'dan geçerek Karadeniz'e dökülür.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok sayıda nehir döküldüğü ve okyanusla bağlantısı dar olduğu için tuzluluğu düşük olan Avrupa denizi hangisidir?",
+  "secenekler": [
+   "Baltık Denizi",
+   "Kuzey Denizi",
+   "Kızıldeniz",
+   "Akdeniz"
+  ],
+  "dogru": 0,
+  "aciklama": "Baltık Denizi'nin tuzluluğu okyanus ortalamasının çok altındadır.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tazmanya Adası hangi ülkeye aittir?",
+  "secenekler": [
+   "Endonezya",
+   "Avustralya",
+   "Papua Yeni Gine",
+   "Yeni Zelanda"
+  ],
+  "dogru": 1,
+  "aciklama": "Tazmanya Avustralya'nın güneyinde yer alan bir eyalet-adadır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Zirvesi Dünya'nın merkezine en uzak nokta olan dağ hangisidir?",
+  "secenekler": [
+   "Aconcagua",
+   "Kilimanjaro",
+   "Everest",
+   "Chimborazo"
+  ],
+  "dogru": 3,
+  "aciklama": "Ekvador'daki Chimborazo, Dünya'nın ekvatordaki şişkinliği nedeniyle merkeze en uzak zirvedir.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sina Yarımadası'nın iki yanındaki körfezler hangileridir?",
+  "secenekler": [
+   "Aden ve Umman körfezleri",
+   "Akabe ve Basra körfezleri",
+   "Süveyş ve Akabe körfezleri",
+   "Basra ve Aden körfezleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Kızıldeniz'in kuzey ucu Sina'nın batısında Süveyş, doğusunda Akabe körfezlerine ayrılır.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Brezilya ile sınırı bulunmayan Güney Amerika ülkeleri hangileridir?",
+  "secenekler": [
+   "Bolivya ve Paraguay",
+   "Peru ve Kolombiya",
+   "Uruguay ve Venezuela",
+   "Şili ve Ekvador"
+  ],
+  "dogru": 3,
+  "aciklama": "Brezilya, Şili ve Ekvador hariç kıtadaki tüm ülkelerle sınırdır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Haritalarda aynı yağış miktarına sahip yerleri birleştiren çizgilere ne denir?",
+  "secenekler": [
+   "İzoterm",
+   "İzohiyet",
+   "İzobat",
+   "İzobar"
+  ],
+  "dogru": 1,
+  "aciklama": "İzohiyetler eşyağış eğrileridir.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yüzölçümü bakımından en büyük tektonik levha hangisidir?",
+  "secenekler": [
+   "Kuzey Amerika Levhası",
+   "Afrika Levhası",
+   "Pasifik Levhası",
+   "Avrasya Levhası"
+  ],
+  "dogru": 2,
+  "aciklama": "Pasifik Levhası büyük ölçüde okyanus kabuğundan oluşan en büyük levhadır.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Orta Avrupa'nın en büyük gölü olan Balaton hangi ülkededir?",
+  "secenekler": [
+   "Macaristan",
+   "Çekya",
+   "Slovakya",
+   "Avusturya"
+  ],
+  "dogru": 0,
+  "aciklama": "Balaton Gölü Macaristan'da yer alır ve Orta Avrupa'nın en büyük gölüdür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çanakkale Boğazı hangi iki denizi birbirine bağlar?",
+  "secenekler": [
+   "Ege ve Akdeniz",
+   "Karadeniz ve Marmara",
+   "Karadeniz ve Ege",
+   "Marmara ve Ege"
+  ],
+  "dogru": 3,
+  "aciklama": "Çanakkale Boğazı Marmara Denizi'ni Ege Denizi'ne bağlar.",
+  "konu": "Boğazlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Rüzgâr hızını 0'dan 12'ye kadar derecelendiren ölçek hangisidir?",
+  "secenekler": [
+   "Beaufort ölçeği",
+   "Mohs ölçeği",
+   "Richter ölçeği",
+   "Mercalli ölçeği"
+  ],
+  "dogru": 0,
+  "aciklama": "Beaufort ölçeğinde 0 durgun havayı, 12 kasırga şiddetindeki rüzgârı gösterir.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya'nın en yüksek dağı ve simgesi olan volkan hangisidir?",
+  "secenekler": [
+   "Aso Dağı",
+   "Fuji Dağı",
+   "Unzen Dağı",
+   "Ontake Dağı"
+  ],
+  "dogru": 1,
+  "aciklama": "Fuji Dağı yaklaşık 3.776 m ile Japonya'nın en yüksek dağıdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bulut ve yağış gibi hava olaylarının büyük ölçüde gerçekleştiği en alt atmosfer katmanı hangisidir?",
+  "secenekler": [
+   "Mezosfer",
+   "Termosfer",
+   "Troposfer",
+   "Stratosfer"
+  ],
+  "dogru": 2,
+  "aciklama": "Troposfer atmosferin en alt katmanıdır ve su buharının büyük kısmı buradadır.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD'nin Utah eyaletinde bulunan, Batı Yarımküre'nin en büyük tuzlu gölü hangisidir?",
+  "secenekler": [
+   "Crater Gölü",
+   "Mead Gölü",
+   "Büyük Tuz Gölü (Great Salt Lake)",
+   "Tahoe Gölü"
+  ],
+  "dogru": 2,
+  "aciklama": "Büyük Tuz Gölü Utah'ta yer alan ve okyanustan daha tuzlu olabilen bir göldür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Malta takımadası hangi denizde yer alır?",
+  "secenekler": [
+   "Akdeniz",
+   "Karadeniz",
+   "Adriyatik Denizi",
+   "Baltık Denizi"
+  ],
+  "dogru": 0,
+  "aciklama": "Malta Sicilya'nın güneyinde, Akdeniz'in ortasındadır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mercator haritalarında Afrika kadar büyük görünen Grönland gerçekte Afrika'nın yaklaşık kaçta biri büyüklüğündedir?",
+  "secenekler": [
+   "Yaklaşık iki katı",
+   "Yaklaşık 14'te biri",
+   "Yaklaşık aynı",
+   "Yaklaşık yarısı"
+  ],
+  "dogru": 1,
+  "aciklama": "Grönland yaklaşık 2,2 milyon km², Afrika ise yaklaşık 30 milyon km²'dir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kutuplara yaklaştıkça alanları aşırı büyüten ve denizcilikte yaygın kullanılan ünlü harita projeksiyonu hangisidir?",
+  "secenekler": [
+   "Winkel tripel projeksiyonu",
+   "Gall-Peters projeksiyonu",
+   "Robinson projeksiyonu",
+   "Mercator projeksiyonu"
+  ],
+  "dogru": 3,
+  "aciklama": "Mercator projeksiyonu açıları korur ama kutuplara yakın alanları olduğundan çok büyük gösterir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Meksika güneyde hangi ülkelerle sınırdır?",
+  "secenekler": [
+   "Guatemala ve Belize",
+   "Honduras ve Nikaragua",
+   "Guatemala ve Honduras",
+   "Belize ve El Salvador"
+  ],
+  "dogru": 0,
+  "aciklama": "Meksika'nın güney komşuları Guatemala ve Belize'dir.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İtalya ana karası ile Sicilya arasındaki boğaz hangisidir?",
+  "secenekler": [
+   "Otranto Boğazı",
+   "Messina Boğazı",
+   "Dover Boğazı",
+   "Bonifacio Boğazı"
+  ],
+  "dogru": 1,
+  "aciklama": "Messina Boğazı en dar yerinde yalnızca yaklaşık 3 km genişliğindedir.",
+  "konu": "Boğazlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yeni Zelanda'nın Kuzey ve Güney adalarını ayıran boğaz hangisidir?",
+  "secenekler": [
+   "Torres Boğazı",
+   "Foveaux Boğazı",
+   "Cook Boğazı",
+   "Bass Boğazı"
+  ],
+  "dogru": 2,
+  "aciklama": "Cook Boğazı adını kâşif James Cook'tan alır.",
+  "konu": "Boğazlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Avustralya'nın en büyük çölü hangisidir?",
+  "secenekler": [
+   "Gibson Çölü",
+   "Simpson Çölü",
+   "Tanami Çölü",
+   "Büyük Victoria Çölü"
+  ],
+  "dogru": 3,
+  "aciklama": "Büyük Victoria Çölü Avustralya'nın en büyük çölüdür.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ortalama derinliği yalnızca birkaç metre olan, dünyanın en sığ denizlerinden biri hangisidir?",
+  "secenekler": [
+   "Ege Denizi",
+   "Azak Denizi",
+   "Marmara Denizi",
+   "Adriyatik Denizi"
+  ],
+  "dogru": 1,
+  "aciklama": "Azak Denizi ortalama 7-8 m derinliğiyle dünyanın en sığ denizlerindendir.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Farklı özellikteki sıcak ve soğuk hava kütlelerinin karşılaştığı sınıra ne ad verilir?",
+  "secenekler": [
+   "Enverziyon",
+   "Antisiklon",
+   "Cephe",
+   "İzobar"
+  ],
+  "dogru": 2,
+  "aciklama": "Cephelerde sıcak hava yükselir ve genellikle bulutlanma ile yağış görülür.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Falkland Adaları hangi okyanusta yer alır?",
+  "secenekler": [
+   "Pasifik Okyanusu",
+   "Arktik Okyanusu",
+   "Hint Okyanusu",
+   "Atlas Okyanusu"
+  ],
+  "dogru": 3,
+  "aciklama": "Falkland Adaları Güney Atlantik'te, Güney Amerika'nın güneydoğu açıklarındadır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mercanların oluşturduğu, ortasında lagün bulunan halka biçimli adaya ne ad verilir?",
+  "secenekler": [
+   "Atol",
+   "Fiyort",
+   "Haliç",
+   "Tombolo"
+  ],
+  "dogru": 0,
+  "aciklama": "Atoller, batan volkanik adaların çevresindeki mercan resiflerinin halka biçiminde kalmasıyla oluşur.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Jutland Yarımadası'nın tabanını keserek Kuzey Denizi'ni Baltık Denizi'ne bağlayan Almanya'daki yapay su yolu hangisidir?",
+  "secenekler": [
+   "Süveyş Kanalı",
+   "Korint Kanalı",
+   "Midi Kanalı",
+   "Kiel Kanalı"
+  ],
+  "dogru": 3,
+  "aciklama": "Kiel Kanalı dünyanın en işlek yapay su yollarından biridir.",
+  "konu": "Boğazlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mısır'daki Asvan Yüksek Barajı'nın Nil üzerinde oluşturduğu yapay göl hangisidir?",
+  "secenekler": [
+   "Tana Gölü",
+   "Kariba Gölü",
+   "Nasır Gölü",
+   "Volta Gölü"
+  ],
+  "dogru": 2,
+  "aciklama": "Asvan Barajı'nın ardında oluşan Nasır Gölü Mısır ile Sudan arasında uzanır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hem Atlas hem de Hint Okyanusu'na kıyısı olan Afrika ülkesi hangisidir?",
+  "secenekler": [
+   "Güney Afrika",
+   "Angola",
+   "Mozambik",
+   "Namibya"
+  ],
+  "dogru": 0,
+  "aciklama": "Güney Afrika'nın batı kıyısı Atlas, doğu kıyısı Hint Okyanusu'na bakar.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Soğuk çöller de sayıldığında dünyanın yüzölçümü en büyük çölü hangisidir?",
+  "secenekler": [
+   "Sahra",
+   "Antarktika",
+   "Gobi",
+   "Arabistan Çölü"
+  ],
+  "dogru": 1,
+  "aciklama": "Çöl tanımı yağış azlığına dayandığından, çok az yağış alan Antarktika dünyanın en büyük çölüdür.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Afrika'nın yüzölçümü en büyük gölü hangisidir?",
+  "secenekler": [
+   "Victoria Gölü",
+   "Malavi Gölü",
+   "Çad Gölü",
+   "Tanganika Gölü"
+  ],
+  "dogru": 0,
+  "aciklama": "Victoria Gölü yaklaşık 68.000 km² ile Afrika'nın en büyük gölüdür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çevresine göre yüksekte kalmış, akarsularla derince yarılmış geniş düzlüklere ne denir?",
+  "secenekler": [
+   "Lagün",
+   "Delta",
+   "Plato",
+   "Ova"
+  ],
+  "dogru": 2,
+  "aciklama": "Platolar yüksekte kalmış ve akarsular tarafından yarılmış düzlüklerdir.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pakistan'ın ana nehri olan ve \"Hindistan\" adının kaynağı sayılan nehir hangisidir?",
+  "secenekler": [
+   "Mekong",
+   "İndus",
+   "Brahmaputra",
+   "Ganj"
+  ],
+  "dogru": 1,
+  "aciklama": "İndus (Sind) Nehri Pakistan'dan geçip Arap Denizi'ne dökülür; \"Hint\" adı bu nehirden türemiştir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kıyıya paralel uzanan dağlar arasındaki vadilerin deniz altında kalmasıyla oluşan, adaların kıyıya paralel dizildiği kıyı tipine ne denir?",
+  "secenekler": [
+   "Ria tipi kıyı",
+   "Fiyort tipi kıyı",
+   "Limanlı kıyı",
+   "Dalmaçya tipi kıyı"
+  ],
+  "dogru": 3,
+  "aciklama": "Dalmaçya tipi kıyılar adını Hırvatistan'ın Adriyatik kıyısındaki Dalmaçya bölgesinden alır.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Toprağın su ve rüzgâr gibi etkenlerle taşınarak kaybedilmesine ne ad verilir?",
+  "secenekler": [
+   "Çığ",
+   "Erozyon",
+   "Heyelan",
+   "Enverziyon"
+  ],
+  "dogru": 1,
+  "aciklama": "Bitki örtüsü toprağı tuttuğu için erozyonu azaltır.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir akarsuyun ve kollarının sularını topladığı alanın tamamına ne denir?",
+  "secenekler": [
+   "Delta",
+   "Menderes",
+   "Akarsu havzası",
+   "Haliç"
+  ],
+  "dogru": 2,
+  "aciklama": "Akarsu havzası, bir akarsuyun ve tüm kollarının beslendiği alandır.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güney Amerika'nın güney ucu ile Antarktika arasındaki geniş su yolu hangisidir?",
+  "secenekler": [
+   "Drake Geçidi",
+   "Macellan Boğazı",
+   "Bass Boğazı",
+   "Davis Boğazı"
+  ],
+  "dogru": 0,
+  "aciklama": "Drake Geçidi dünyanın en fırtınalı deniz yollarından biri olarak bilinir.",
+  "konu": "Boğazlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Almanya ile Polonya arasındaki sınırın büyük bölümünü oluşturan nehir hangisidir?",
+  "secenekler": [
+   "Vistül",
+   "Elbe",
+   "Ren",
+   "Oder"
+  ],
+  "dogru": 3,
+  "aciklama": "Oder (Odra) ve kolu Neisse, Almanya-Polonya sınırını oluşturur.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir adanın kıyıya kum ve çakıl birikimiyle bağlanmasıyla oluşan şekle ne ad verilir?",
+  "secenekler": [
+   "Lagün",
+   "Haliç",
+   "Atol",
+   "Tombolo"
+  ],
+  "dogru": 3,
+  "aciklama": "Tombolo, adayı karaya bağlayan bir kıyı birikim şeklidir.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hem Karadeniz'e hem Hazar Denizi'ne kıyısı olan ülke hangisidir?",
+  "secenekler": [
+   "Gürcistan",
+   "Kazakistan",
+   "Rusya",
+   "Azerbaycan"
+  ],
+  "dogru": 2,
+  "aciklama": "Rusya'nın güneyinde hem Karadeniz hem de Hazar kıyıları vardır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mağarada sarkıt ile dikitin birleşmesiyle oluşan yapıya ne denir?",
+  "secenekler": [
+   "Sütun",
+   "Lapya",
+   "Polye",
+   "Obruk"
+  ],
+  "dogru": 0,
+  "aciklama": "Tavandan sarkan sarkıt ile tabandan yükselen dikit birleştiğinde sütun oluşur.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Karayipler'in en büyük adası hangisidir?",
+  "secenekler": [
+   "Porto Riko",
+   "Küba",
+   "Jamaika",
+   "Hispaniola"
+  ],
+  "dogru": 1,
+  "aciklama": "Küba Karayipler'in en büyük adasıdır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ortalama tuzluluğu en yüksek okyanus hangisidir?",
+  "secenekler": [
+   "Arktik Okyanusu",
+   "Güney Okyanusu",
+   "Pasifik Okyanusu",
+   "Atlas Okyanusu"
+  ],
+  "dogru": 3,
+  "aciklama": "Atlas Okyanusu buharlaşmanın fazla olması gibi nedenlerle okyanuslar arasında en tuzlu olanıdır.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Karstik bölgelerde dolin ve uvalaların birleşmesiyle oluşan, tabanı düz geniş çöküntülere ne ad verilir?",
+  "secenekler": [
+   "Lapya",
+   "Obruk",
+   "Polye",
+   "Sirk"
+  ],
+  "dogru": 2,
+  "aciklama": "Polyeler karst arazideki büyük, düz tabanlı ovalardır.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hırvatistan'ın Adriyatik kıyısını ikiye bölen kısa kıyı şeridi hangi ülkeye aittir?",
+  "secenekler": [
+   "Bosna-Hersek",
+   "Karadağ",
+   "Sırbistan",
+   "Slovenya"
+  ],
+  "dogru": 0,
+  "aciklama": "Bosna-Hersek'in Neum çevresindeki yaklaşık 20 km'lik kıyısı Hırvatistan kıyısını ikiye ayırır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Afrika'nın kuzeybatı kıyısı açığındaki Kanarya Adaları hangi ülkeye aittir?",
+  "secenekler": [
+   "Portekiz",
+   "İspanya",
+   "Fas",
+   "Fransa"
+  ],
+  "dogru": 1,
+  "aciklama": "Kanarya Adaları Atlas Okyanusu'nda İspanya'ya ait volkanik adalardır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mora Yarımadası'nı Yunanistan ana karasına bağlayan ve bir kanalla kesilen kıstak hangisidir?",
+  "secenekler": [
+   "Korint Kıstağı",
+   "Kra Kıstağı",
+   "Süveyş Kıstağı",
+   "Panama Kıstağı"
+  ],
+  "dogru": 0,
+  "aciklama": "Korint Kanalı, Mora'yı ana karaya bağlayan Korint Kıstağı'nı keser.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kıtaların kayması kuramını 1912'de ortaya atan bilim insanı kimdir?",
+  "secenekler": [
+   "Charles Lyell",
+   "Alfred Wegener",
+   "Charles Richter",
+   "James Hutton"
+  ],
+  "dogru": 1,
+  "aciklama": "Alfred Wegener kıtaların kaymasını kıyı biçimleri ve fosil kanıtlarıyla savunmuştur.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kamçatka Yarımadası ile Sahalin Adası arasında kalan deniz hangisidir?",
+  "secenekler": [
+   "Japon Denizi",
+   "Bering Denizi",
+   "Ohotsk Denizi",
+   "Sarı Deniz"
+  ],
+  "dogru": 2,
+  "aciklama": "Ohotsk Denizi Rusya'nın Uzak Doğusunda, kışın büyük ölçüde donan bir denizdir.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD'deki Yellowstone Milli Parkı'nda düzenli aralıklarla fışkırmasıyla ünlü gayzer hangisidir?",
+  "secenekler": [
+   "Strokkur",
+   "Geysir",
+   "Pohutu",
+   "Old Faithful"
+  ],
+  "dogru": 3,
+  "aciklama": "Old Faithful yaklaşık her 60-90 dakikada bir fışkırmasıyla tanınır.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kuzey Atlantik'in ortasında yer alan Azor Adaları hangi ülkeye aittir?",
+  "secenekler": [
+   "İzlanda",
+   "Portekiz",
+   "İspanya",
+   "Birleşik Krallık"
+  ],
+  "dogru": 1,
+  "aciklama": "Azor Adaları Portekiz'e bağlı özerk bir bölgedir.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Alaska ile Sibirya arasında, Pasifik'in kuzey ucundaki deniz hangisidir?",
+  "secenekler": [
+   "Bering Denizi",
+   "Sarı Deniz",
+   "Ohotsk Denizi",
+   "Barents Denizi"
+  ],
+  "dogru": 0,
+  "aciklama": "Bering Denizi kuzeyde Bering Boğazı ile Arktik'e bağlanır.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Haritalarda aynı sıcaklıktaki yerleri birleştiren çizgilere ne denir?",
+  "secenekler": [
+   "İzobar",
+   "İzohips",
+   "İzoterm",
+   "İzobat"
+  ],
+  "dogru": 2,
+  "aciklama": "İzotermler eş sıcaklık eğrileridir.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dalgaların aşındırmasıyla oluşan, denize dik inen yüksek kıyı duvarlarına ne denir?",
+  "secenekler": [
+   "Kıyı oku",
+   "Kumsal",
+   "Tombolo",
+   "Falez"
+  ],
+  "dogru": 3,
+  "aciklama": "Falezler dalga aşındırmasıyla oluşan dik yamaçlı kıyılardır.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Venezuela'nın büyük bölümünü sulayan en önemli nehri hangisidir?",
+  "secenekler": [
+   "Paraná",
+   "Magdalena",
+   "Uruguay",
+   "Orinoko"
+  ],
+  "dogru": 3,
+  "aciklama": "Orinoko Venezuela'yı geçerek geniş bir deltayla Atlas Okyanusu'na dökülür.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İsveç'in kara sınırı bulunan ülkeler hangileridir?",
+  "secenekler": [
+   "Danimarka ve Finlandiya",
+   "Norveç ve Danimarka",
+   "Norveç ve Finlandiya",
+   "Finlandiya ve Rusya"
+  ],
+  "dogru": 2,
+  "aciklama": "İsveç'in yalnızca Norveç ve Finlandiya ile kara sınırı vardır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Rusya'nın ana karadan ayrı Kaliningrad bölgesi hangi iki ülke arasında yer alır?",
+  "secenekler": [
+   "Belarus ve Polonya",
+   "Polonya ve Litvanya",
+   "Letonya ve Estonya",
+   "Litvanya ve Letonya"
+  ],
+  "dogru": 1,
+  "aciklama": "Kaliningrad Baltık kıyısında, Polonya ile Litvanya arasında kalan bir Rus toprağıdır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Portekiz'in kara sınırı olan tek ülke hangisidir?",
+  "secenekler": [
+   "İspanya",
+   "Fransa",
+   "Andorra",
+   "Fas"
+  ],
+  "dogru": 0,
+  "aciklama": "Portekiz yalnızca İspanya ile kara sınırına sahiptir.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir dağ sırasının rüzgâr almayan yamacında yağışın az olmasıyla oluşan kurak alana ne denir?",
+  "secenekler": [
+   "Muson alanı",
+   "Cephe bölgesi",
+   "Kıyı kuşağı",
+   "Yağmur gölgesi"
+  ],
+  "dogru": 3,
+  "aciklama": "Nemli hava dağı aşarken yağışını bırakır; arkadaki yamaçta kalan kurak alana yağmur gölgesi denir.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Malay Yarımadası'nın Asya ana karasına bağlandığı en dar yer olan kıstak hangisidir?",
+  "secenekler": [
+   "Panama Kıstağı",
+   "Perekop Kıstağı",
+   "Kra Kıstağı",
+   "Korint Kıstağı"
+  ],
+  "dogru": 2,
+  "aciklama": "Kra Kıstağı Tayland ve Myanmar toprakları üzerinde yer alır.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Amazon'dan sonra Güney Amerika'nın en uzun nehri hangisidir?",
+  "secenekler": [
+   "São Francisco",
+   "Paraná",
+   "Magdalena",
+   "Orinoko"
+  ],
+  "dogru": 1,
+  "aciklama": "Paraná Nehri yaklaşık 4.880 km uzunluğuyla Güney Amerika'nın ikinci uzun nehridir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aral Gölü hangi iki ülke arasında yer alır?",
+  "secenekler": [
+   "Kazakistan ve Özbekistan",
+   "Kırgızistan ve Tacikistan",
+   "Türkmenistan ve İran",
+   "Rusya ve Kazakistan"
+  ],
+  "dogru": 0,
+  "aciklama": "Aral Gölü Kazakistan ile Özbekistan arasında paylaşılır.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Rusya'nın kuzey kıyısı boyunca Avrupa'dan Pasifik'e uzanan Arktik deniz yolu hangisidir?",
+  "secenekler": [
+   "Davis Geçidi",
+   "Kuzeybatı Geçidi",
+   "Kuzeydoğu Geçidi (Kuzey Deniz Yolu)",
+   "Drake Geçidi"
+  ],
+  "dogru": 2,
+  "aciklama": "Kuzey Deniz Yolu Barents Denizi'nden Bering Boğazı'na kadar Rusya kıyılarını izler.",
+  "konu": "Boğazlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İzlanda hangi okyanus sırtının üzerinde yer alır?",
+  "secenekler": [
+   "Mariana Sırtı",
+   "Orta Hint Sırtı",
+   "Doğu Pasifik Yükseltisi",
+   "Orta Atlantik Sırtı"
+  ],
+  "dogru": 3,
+  "aciklama": "İzlanda, Orta Atlantik Sırtı'nın deniz yüzeyine çıktığı nadir yerlerdendir.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Akarsuyun düz alanlarda kıvrılarak akmasıyla oluşan yay şeklindeki büklümlere ne ad verilir?",
+  "secenekler": [
+   "Kanyon",
+   "Menderes",
+   "Delta",
+   "Şelale"
+  ],
+  "dogru": 1,
+  "aciklama": "Menderes adı, kıvrımlarıyla ünlü Büyük Menderes Nehri'nden gelir.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mevsimlerin oluşmasının temel nedeni nedir?",
+  "secenekler": [
+   "Dünya'nın dönme ekseninin eğik olması",
+   "Ay'ın çekim kuvveti",
+   "Dünya'nın Güneş'e uzaklığının değişmesi",
+   "Dünya'nın kendi ekseni etrafında dönmesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Yaklaşık 23,5°'lik eksen eğikliği ışınların geliş açısını yıl içinde değiştirerek mevsimleri oluşturur.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "\"Baltık ülkeleri\" olarak anılan üç ülke hangileridir?",
+  "secenekler": [
+   "İsveç, Estonya ve Litvanya",
+   "Polonya, Litvanya ve Letonya",
+   "Estonya, Letonya ve Litvanya",
+   "Finlandiya, Estonya ve Letonya"
+  ],
+  "dogru": 2,
+  "aciklama": "Baltık ülkeleri Baltık Denizi'nin doğu kıyısındaki Estonya, Letonya ve Litvanya'dır.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hem Akdeniz'e hem Kızıldeniz'e kıyısı olan Afrika ülkesi hangisidir?",
+  "secenekler": [
+   "Sudan",
+   "Libya",
+   "Tunus",
+   "Mısır"
+  ],
+  "dogru": 3,
+  "aciklama": "Mısır'ın kuzeyi Akdeniz'e, doğusu Kızıldeniz'e kıyıdır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Afrika'nın güneybatı kıyısı boyunca akan ve Namib Çölü'nün kuraklığına katkıda bulunan soğuk akıntı hangisidir?",
+  "secenekler": [
+   "Benguela Akıntısı",
+   "Somali Akıntısı",
+   "Agulhas Akıntısı",
+   "Golf Akıntısı"
+  ],
+  "dogru": 0,
+  "aciklama": "Benguela Akıntısı Namibya kıyısındaki havayı soğutarak yağışı azaltır.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünya'daki tatlı suyun en büyük kısmı nerede bulunur?",
+  "secenekler": [
+   "Nehirlerde",
+   "Buzullarda ve buz örtülerinde",
+   "Göllerde",
+   "Atmosferde"
+  ],
+  "dogru": 1,
+  "aciklama": "Dünya'daki tatlı suyun yaklaşık üçte ikisi buzullar ve kutup buz örtülerinde donmuş haldedir.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünya'nın hangi katmanı sıvı haldedir ve manyetik alanın oluşmasında rol oynar?",
+  "secenekler": [
+   "İç çekirdek",
+   "Dış çekirdek",
+   "Yer kabuğu",
+   "Litosfer"
+  ],
+  "dogru": 1,
+  "aciklama": "Sıvı demir-nikelden oluşan dış çekirdekteki akımlar Dünya'nın manyetik alanını üretir.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kuzey yarımkürede alçak basınç merkezleri (siklonlar) çevresinde rüzgârlar hangi yönde döner?",
+  "secenekler": [
+   "Dönmez",
+   "Saat yönünde",
+   "Merkezden dışarı doğru düz",
+   "Saat yönünün tersine"
+  ],
+  "dogru": 3,
+  "aciklama": "Coriolis etkisi nedeniyle kuzey yarımkürede siklonlar saat yönünün tersine, güney yarımkürede saat yönünde döner.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mevsimlere göre yön değiştiren ve Güney Asya'ya yazın bol yağış getiren rüzgâr hangisidir?",
+  "secenekler": [
+   "Lodos",
+   "Poyraz",
+   "Muson",
+   "Fön"
+  ],
+  "dogru": 2,
+  "aciklama": "Muson rüzgârları yazın denizden karaya eserek Güney Asya'ya yoğun yağış getirir.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Güney Amerika ana karası ile Ateş Toprakları arasındaki boğaz hangisidir?",
+  "secenekler": [
+   "Macellan Boğazı",
+   "Drake Geçidi",
+   "Bass Boğazı",
+   "Bering Boğazı"
+  ],
+  "dogru": 0,
+  "aciklama": "Macellan Boğazı 1520'de Ferdinand Macellan tarafından geçilmiştir.",
+  "konu": "Boğazlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanada'dan doğup Alaska'yı geçerek Bering Denizi'ne dökülen nehir hangisidir?",
+  "secenekler": [
+   "Mackenzie",
+   "Columbia",
+   "Fraser",
+   "Yukon"
+  ],
+  "dogru": 3,
+  "aciklama": "Yukon Nehri Kanada'dan doğar, Alaska'yı boydan boya geçip Bering Denizi'ne dökülür.",
+  "konu": "Nehirler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Afganistan ile Pakistan arasındaki tarihi dağ geçidi hangisidir?",
+  "secenekler": [
+   "Saint Gotthard Geçidi",
+   "Brenner Geçidi",
+   "Hayber Geçidi",
+   "Simplon Geçidi"
+  ],
+  "dogru": 2,
+  "aciklama": "Hayber Geçidi tarih boyunca Orta Asya ile Hint Altkıtası arasında önemli bir geçit olmuştur.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kırgızistan'da bulunan ve yüksekte olmasına rağmen kışın donmamasıyla bilinen göl hangisidir?",
+  "secenekler": [
+   "Issık Göl",
+   "Aral",
+   "Sarez",
+   "Balkaş"
+  ],
+  "dogru": 0,
+  "aciklama": "Issık Göl hafif tuzlu ve derin olduğundan kışın donmaz; adı \"sıcak göl\" anlamına gelir.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "\"Afrika Boynuzu\" olarak bilinen bölgede hangi ülke yer alır?",
+  "secenekler": [
+   "Gana",
+   "Somali",
+   "Fas",
+   "Angola"
+  ],
+  "dogru": 1,
+  "aciklama": "Afrika Boynuzu; Somali, Etiyopya, Eritre ve Cibuti'yi kapsayan kıtanın doğu ucudur.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yengeç Dönencesi yaklaşık hangi enlemdedir?",
+  "secenekler": [
+   "23,5° Güney",
+   "10° Kuzey",
+   "23,5° Kuzey",
+   "66,5° Kuzey"
+  ],
+  "dogru": 2,
+  "aciklama": "Yengeç Dönencesi yaklaşık 23°27' kuzey enlemindedir.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güney Amerika'nın batısında Güney Amerika Levhası'nın altına dalan ve And Dağları'nın yükselmesine yol açan okyanusal levha hangisidir?",
+  "secenekler": [
+   "Filipin Levhası",
+   "Nazka Levhası",
+   "Arap Levhası",
+   "Karayip Levhası"
+  ],
+  "dogru": 1,
+  "aciklama": "Nazka Levhası'nın dalması And Dağları'nın yükselmesine ve bölgedeki sık depremlere yol açar.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İzohips haritasında eğrilerin birbirine çok yaklaştığı yerler neyi gösterir?",
+  "secenekler": [
+   "Eğimin az olduğunu",
+   "Bir gölü",
+   "Bir ovayı",
+   "Eğimin fazla olduğunu"
+  ],
+  "dogru": 3,
+  "aciklama": "Eşyükselti eğrileri sıklaştıkça arazinin eğimi artar.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kanada'nın kuzeydoğusunda ana karanın içlerine giren büyük iç deniz hangisidir?",
+  "secenekler": [
+   "Hudson Körfezi",
+   "Alaska Körfezi",
+   "Meksika Körfezi",
+   "Fundy Körfezi"
+  ],
+  "dogru": 0,
+  "aciklama": "Hudson Körfezi dünyanın en büyük körfezlerinden biridir.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bangladeş'in kara sınırlarının neredeyse tamamı hangi ülkeyledir?",
+  "secenekler": [
+   "Hindistan",
+   "Nepal",
+   "Çin",
+   "Myanmar"
+  ],
+  "dogru": 0,
+  "aciklama": "Bangladeş'in kara sınırlarının çok büyük kısmı Hindistan iledir; güneydoğuda kısa bir Myanmar sınırı vardır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Afrika ana karasının en batı noktası olan Yeşil Burun (Cap-Vert) hangi ülkededir?",
+  "secenekler": [
+   "Fas",
+   "Fildişi Sahili",
+   "Moritanya",
+   "Senegal"
+  ],
+  "dogru": 3,
+  "aciklama": "Cap-Vert Yarımadası Senegal'in Atlas Okyanusu kıyısında yer alır.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Orta ve Doğu Avrupa'da, özellikle Romanya'da yay biçiminde uzanan sıradağlar hangisidir?",
+  "secenekler": [
+   "Sudetler",
+   "Karpatlar",
+   "Balkan Dağları",
+   "Alpler"
+  ],
+  "dogru": 1,
+  "aciklama": "Karpatlar Slovakya'dan Romanya'ya yay çizerek uzanır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kore Yarımadası ile Çin arasındaki deniz hangisidir?",
+  "secenekler": [
+   "Ohotsk Denizi",
+   "Güney Çin Denizi",
+   "Sarı Deniz",
+   "Japon Denizi"
+  ],
+  "dogru": 2,
+  "aciklama": "Sarı Deniz adını Huang He'nin taşıdığı sarı tortulardan alır.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dağların yüksek kesimlerinde buzulların oyduğu koltuk biçimli çukurlara ne denir?",
+  "secenekler": [
+   "Dolin",
+   "Sirk",
+   "Kaldera",
+   "Lapya"
+  ],
+  "dogru": 1,
+  "aciklama": "Sirkler buzulların yamaçlarda oyduğu amfitiyatro biçimli çanaklardır.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Denizaltı depremleri veya volkanik patlamaların oluşturduğu dev dalgalara ne denir?",
+  "secenekler": [
+   "Tsunami",
+   "Gelgit",
+   "Tayfun",
+   "Kasırga"
+  ],
+  "dogru": 0,
+  "aciklama": "Tsunami Japonca \"liman dalgası\" anlamına gelir.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hint Okyanusu'nda atollerden oluşan ve dünyanın en alçak ülkesi sayılan ada devleti hangisidir?",
+  "secenekler": [
+   "Mauritius",
+   "Madagaskar",
+   "Seyşeller",
+   "Maldivler"
+  ],
+  "dogru": 3,
+  "aciklama": "Maldivler'in ortalama yüksekliği deniz seviyesinin yalnızca 1-2 metre üzerindedir.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Volkan ağzının çökmesiyle oluşan, kraterden çok daha geniş kazan biçimli çukura ne ad verilir?",
+  "secenekler": [
+   "Dolin",
+   "Polye",
+   "Kaldera",
+   "Sirk"
+  ],
+  "dogru": 2,
+  "aciklama": "Kalderalar magma odasının boşalmasıyla volkan tepesinin çökmesi sonucu oluşur.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuzey Amerika'nın batısında Kanada'dan ABD'ye uzanan büyük sıradağ sistemi hangisidir?",
+  "secenekler": [
+   "Appalaş Dağları",
+   "Ozark Dağları",
+   "Adirondack Dağları",
+   "Kayalık Dağlar (Rocky Mountains)"
+  ],
+  "dogru": 3,
+  "aciklama": "Kayalık Dağlar Kuzey Amerika'nın batısında 4.800 km'yi aşkın bir hat boyunca uzanır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Haritalarda aynı derinlikteki noktaları birleştiren eğrilere ne ad verilir?",
+  "secenekler": [
+   "İzohips",
+   "İzoterm",
+   "İzobat",
+   "İzohiyet"
+  ],
+  "dogru": 2,
+  "aciklama": "İzobatlar deniz ve göl tabanının derinliğini gösterir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Avusturya ile İtalya arasında Alplerdeki en işlek geçitlerden biri hangisidir?",
+  "secenekler": [
+   "Brenner Geçidi",
+   "Simplon Geçidi",
+   "Hayber Geçidi",
+   "Saint Gotthard Geçidi"
+  ],
+  "dogru": 0,
+  "aciklama": "Brenner Geçidi Alplerin en alçak ve en çok kullanılan geçitlerindendir.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Birleşik Krallık'ın en yüksek dağı hangisidir?",
+  "secenekler": [
+   "Snowdon",
+   "Ben Nevis",
+   "Scafell Pike",
+   "Slieve Donard"
+  ],
+  "dogru": 1,
+  "aciklama": "İskoçya'daki Ben Nevis yaklaşık 1.345 m ile Britanya'nın en yüksek dağıdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın üçüncü en yüksek dağı olan Kangchenjunga hangi iki ülkenin sınırındadır?",
+  "secenekler": [
+   "Nepal ve Çin",
+   "Butan ve Çin",
+   "Nepal ve Hindistan",
+   "Pakistan ve Çin"
+  ],
+  "dogru": 2,
+  "aciklama": "Kangchenjunga (yaklaşık 8.586 m) Nepal ile Hindistan'ın Sikkim eyaleti sınırında yer alır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dönencelerden ekvatora doğru düzenli olarak esen rüzgârlara ne ad verilir?",
+  "secenekler": [
+   "Batı rüzgârları",
+   "Kutup rüzgârları",
+   "Musonlar",
+   "Alizeler"
+  ],
+  "dogru": 3,
+  "aciklama": "Alize rüzgârları subtropikal yüksek basınçtan ekvatoral alçak basınca doğru eser.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Uganda ile Kongo Demokratik Cumhuriyeti sınırında yer alan, \"Ay Dağları\" olarak da anılan sıradağ hangisidir?",
+  "secenekler": [
+   "Ruwenzori",
+   "Aberdare",
+   "Virunga",
+   "Simien"
+  ],
+  "dogru": 0,
+  "aciklama": "Ruwenzori Dağları, antik çağdan beri Nil'in kaynağıyla ilişkilendirilen \"Ay Dağları\" olarak anılır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İtalya'nın batı kıyısı ile Sardinya, Korsika ve Sicilya arasında kalan deniz hangisidir?",
+  "secenekler": [
+   "Ege Denizi",
+   "Tiren Denizi",
+   "Adriyatik Denizi",
+   "İyon Denizi"
+  ],
+  "dogru": 1,
+  "aciklama": "Tiren Denizi İtalya'nın batısında Akdeniz'in bir koludur.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Okyanus suyunun ortalama tuzluluğu yaklaşık binde kaçtır?",
+  "secenekler": [
+   "5",
+   "35",
+   "350",
+   "100"
+  ],
+  "dogru": 1,
+  "aciklama": "Okyanus suyu ortalama binde 35, yani litrede yaklaşık 35 gram tuz içerir.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fuji ve Vezüv gibi lav ve kül katmanlarının üst üste yığılmasıyla oluşan konik volkanlara ne denir?",
+  "secenekler": [
+   "Tabakalı volkan (stratovolkan)",
+   "Gayzer",
+   "Kaldera",
+   "Kalkan volkanı"
+  ],
+  "dogru": 0,
+  "aciklama": "Stratovolkanlar dik yamaçlı ve genellikle patlayıcı püskürmeler yapan volkanlardır.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Pangea'nın bölünmesiyle güneyde oluşan, Afrika, Güney Amerika ve Avustralya'yı içeren büyük kıta hangisidir?",
+  "secenekler": [
+   "Rodinya",
+   "Lavrasya",
+   "Avalonya",
+   "Gondvana"
+  ],
+  "dogru": 3,
+  "aciklama": "Gondvana; Afrika, Güney Amerika, Antarktika, Avustralya ve Hindistan'ı içeren güney süper kıtasıdır.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir yerin coğrafi konumunu belirten iki temel koordinat hangileridir?",
+  "secenekler": [
+   "Yükseklik ve derinlik",
+   "Sıcaklık ve basınç",
+   "Enlem ve boylam",
+   "Ölçek ve yön"
+  ],
+  "dogru": 2,
+  "aciklama": "Coğrafi koordinatlar enlem ve boylam değerleriyle ifade edilir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Afganistan'ın Çin ile sınırını sağlayan dar ve uzun kara şeridine ne ad verilir?",
+  "secenekler": [
+   "Vahan Koridoru",
+   "Hayber Geçidi",
+   "Fergana Vadisi",
+   "Siachen Buzulu"
+  ],
+  "dogru": 0,
+  "aciklama": "Vahan Koridoru Tacikistan ile Pakistan arasından uzanarak Çin'e ulaşır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir saat dilimi kaç derece boylama karşılık gelir?",
+  "secenekler": [
+   "24°",
+   "15°",
+   "30°",
+   "10°"
+  ],
+  "dogru": 1,
+  "aciklama": "Dünya 24 saatte 360° döndüğünden her saat dilimi 15° boylama karşılık gelir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Büyük Britanya'yı Fransa'dan ayıran en dar su yolu hangisidir?",
+  "secenekler": [
+   "Cebelitarık Boğazı",
+   "Kattegat",
+   "Kuzey Kanalı",
+   "Dover (Calais) Boğazı"
+  ],
+  "dogru": 3,
+  "aciklama": "Dover Boğazı Manş Denizi'nin en dar yeridir ve yaklaşık 33 km genişliğindedir.",
+  "konu": "Boğazlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ekvator aşağıdaki ülkelerden hangisinden geçer?",
+  "secenekler": [
+   "Etiyopya",
+   "Nijerya",
+   "Kenya",
+   "Mısır"
+  ],
+  "dogru": 2,
+  "aciklama": "Ekvator Kenya'nın ortasından geçer.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "\"İki nehir arası\" anlamına gelen Mezopotamya hangi iki nehir arasındaki bölgedir?",
+  "secenekler": [
+   "Amuderya ve Siriderya",
+   "Nil ve Ürdün",
+   "Dicle ve Fırat",
+   "İndus ve Ganj"
+  ],
+  "dogru": 2,
+  "aciklama": "Mezopotamya Dicle ile Fırat arasındaki verimli bölgeyi ifade eder.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir zamanlar dünyanın dördüncü büyük gölüyken sulama projeleri yüzünden büyük ölçüde kuruyan göl hangisidir?",
+  "secenekler": [
+   "Çad Gölü",
+   "Aral Gölü",
+   "Balkaş Gölü",
+   "Urmiye Gölü"
+  ],
+  "dogru": 1,
+  "aciklama": "Aral Gölü'nü besleyen Amuderya ve Siriderya'nın sulamaya yönlendirilmesiyle göl büyük ölçüde kurumuştur.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güney Amerika'da denize kıyısı olmayan iki ülke hangileridir?",
+  "secenekler": [
+   "Bolivya ve Paraguay",
+   "Paraguay ve Ekvador",
+   "Peru ve Bolivya",
+   "Bolivya ve Uruguay"
+  ],
+  "dogru": 0,
+  "aciklama": "Güney Amerika'da denize kıyısı olmayan ülkeler yalnızca Bolivya ve Paraguay'dır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "\"Okyanusya\" terimi hangi bölgeyi ifade eder?",
+  "secenekler": [
+   "Güneydoğu Asya ana karası",
+   "Hint Okyanusu adaları",
+   "Atlas Okyanusu adaları",
+   "Avustralya, Yeni Zelanda ve Pasifik adaları"
+  ],
+  "dogru": 3,
+  "aciklama": "Okyanusya; Avustralya, Yeni Zelanda ile Melanezya, Mikronezya ve Polinezya adalarını kapsar.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Başlangıç meridyeni (0°) Londra'daki hangi gözlemevinden geçer?",
+  "secenekler": [
+   "Edinburgh",
+   "Greenwich",
+   "Cambridge",
+   "Oxford"
+  ],
+  "dogru": 1,
+  "aciklama": "Başlangıç meridyeni Greenwich Kraliyet Gözlemevi'nden geçer.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyada gelgit farkının en yüksek olduğu yer olarak bilinen körfez hangisidir?",
+  "secenekler": [
+   "Hudson Körfezi",
+   "Bengal Körfezi",
+   "Biscay Körfezi",
+   "Fundy Körfezi"
+  ],
+  "dogru": 3,
+  "aciklama": "Kanada'daki Fundy Körfezi'nde gelgit farkı 15 metreyi aşabilir.",
+  "konu": "Okyanuslar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Himalayaların yükselmesine hangi iki levhanın çarpışması yol açmıştır?",
+  "secenekler": [
+   "Pasifik ve Avrasya levhaları",
+   "Afrika ve Avrasya levhaları",
+   "Hint ve Avrasya levhaları",
+   "Arap ve Afrika levhaları"
+  ],
+  "dogru": 2,
+  "aciklama": "Hint Levhası'nın Avrasya'ya çarpması Himalayaları yükseltmiştir ve süreç hâlâ sürmektedir.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İtalya'nın en büyük gölü hangisidir?",
+  "secenekler": [
+   "Garda Gölü",
+   "Maggiore Gölü",
+   "Como Gölü",
+   "Trasimeno Gölü"
+  ],
+  "dogru": 0,
+  "aciklama": "Garda Gölü İtalya'nın en büyük gölüdür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "ABD'nin doğusunda uzanan, oldukça yaşlı ve aşınmış sıradağlar hangisidir?",
+  "secenekler": [
+   "Sierra Nevada",
+   "Appalaş Dağları",
+   "Kayalık Dağlar",
+   "Cascade Dağları"
+  ],
+  "dogru": 1,
+  "aciklama": "Appalaşlar yüz milyonlarca yıllık geçmişiyle aşınıp alçalmış eski bir sıradağdır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kutup noktalarını birleştiren hayali yarım çemberlere ne ad verilir?",
+  "secenekler": [
+   "Ekvator",
+   "Dönence",
+   "Paralel",
+   "Meridyen"
+  ],
+  "dogru": 3,
+  "aciklama": "Meridyenler kutuplarda birleşen boylam çizgileridir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ardışık iki enlem dairesi (1°) arasındaki uzaklık yaklaşık kaç km'dir?",
+  "secenekler": [
+   "111 km",
+   "1.000 km",
+   "11 km",
+   "50 km"
+  ],
+  "dogru": 0,
+  "aciklama": "Dünya çevresi yaklaşık 40.000 km olduğundan 1° enlem yaklaşık 111 km'ye karşılık gelir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Doğu Afrika'daki riftleşme milyonlarca yıl sürerse ne olması beklenir?",
+  "secenekler": [
+   "Sahra'nın yağmur ormanına dönüşmesi",
+   "Himalaya benzeri dağların yükselmesi",
+   "Afrika'nın doğu kesiminin ayrılıp arada yeni bir okyanus açılması",
+   "Kızıldeniz'in kapanması"
+  ],
+  "dogru": 2,
+  "aciklama": "Rift sürerse Somali Levhası ayrılır ve arada yeni bir okyanus havzası oluşabilir.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kuzey yarımkürede Kutup Yıldızı'nın ufuktan yüksekliği (açısı) neyi verir?",
+  "secenekler": [
+   "Bulunulan yerin enlemini",
+   "Bulunulan yerin boylamını",
+   "Deniz seviyesinden yüksekliği",
+   "Yerel saati"
+  ],
+  "dogru": 0,
+  "aciklama": "Kutup Yıldızı'nın ufukla yaptığı açı gözlemcinin enlemine yaklaşık olarak eşittir.",
+  "konu": "Harita bilgisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Danimarka ile İsveç arasındaki, üzerinde köprü-tünel bağlantısı bulunan boğaz hangisidir?",
+  "secenekler": [
+   "Bothnia",
+   "Öresund",
+   "Skagerrak",
+   "Dover"
+  ],
+  "dogru": 1,
+  "aciklama": "Öresund Köprüsü ve tüneli Kopenhag ile Malmö'yü birbirine bağlar.",
+  "konu": "Boğazlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lihtenştayn hangi iki ülke arasında yer alır?",
+  "secenekler": [
+   "İsviçre ve İtalya",
+   "Almanya ve Avusturya",
+   "Almanya ve İsviçre",
+   "İsviçre ve Avusturya"
+  ],
+  "dogru": 3,
+  "aciklama": "Lihtenştayn İsviçre ile Avusturya arasında küçük bir Alp ülkesidir.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yüksekliği 8.000 metreyi aşan 14 zirvenin tamamı hangi iki sıradağda bulunur?",
+  "secenekler": [
+   "Karakurum ve Pamir",
+   "Himalayalar ve Hindukuş",
+   "Himalayalar ve Karakurum",
+   "Tanrı Dağları ve Himalayalar"
+  ],
+  "dogru": 2,
+  "aciklama": "8.000 m üzerindeki 14 zirvenin tamamı Himalaya ve Karakurum sıradağlarındadır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dev Moai heykelleriyle ünlü Paskalya Adası hangi ülkeye aittir?",
+  "secenekler": [
+   "Şili",
+   "Fransa",
+   "Peru",
+   "Yeni Zelanda"
+  ],
+  "dogru": 0,
+  "aciklama": "Paskalya Adası (Rapa Nui) Pasifik'te Şili'ye bağlıdır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir kasırganın merkezinde yer alan, havanın görece sakin olduğu bölgeye ne denir?",
+  "secenekler": [
+   "Huni",
+   "Göz",
+   "Girdap",
+   "Cephe"
+  ],
+  "dogru": 1,
+  "aciklama": "Kasırganın gözünde rüzgâr zayıftır ve gökyüzü açık olabilir.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Amuderya ile Siriderya arasındaki bölgeye tarihte verilen ad nedir?",
+  "secenekler": [
+   "Horasan",
+   "Kafkasya",
+   "Mezopotamya",
+   "Maveraünnehir"
+  ],
+  "dogru": 3,
+  "aciklama": "Maveraünnehir Arapça \"nehrin ötesi\" anlamına gelir ve bugünkü Özbekistan'ın büyük bölümünü kapsar.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çin'in Tarım Havzası'nda bulunan büyük kumul çölü hangisidir?",
+  "secenekler": [
+   "Kızılkum",
+   "Thar",
+   "Taklamakan",
+   "Gobi"
+  ],
+  "dogru": 2,
+  "aciklama": "Taklamakan Çölü Çin'in Sincan bölgesinde, Tarım Havzası'nda yer alır.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Akarsuların dağ eteklerinde, eğimin azaldığı yerde taşıdıkları malzemeyi yığmasıyla oluşan şekle ne denir?",
+  "secenekler": [
+   "Birikinti yelpazesi",
+   "Delta",
+   "Haliç",
+   "Moren"
+  ],
+  "dogru": 0,
+  "aciklama": "Birikinti yelpazeleri dağdan ovaya çıkan akarsuların ağzında yelpaze biçiminde oluşur.",
+  "konu": "Yer şekilleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Washington ve Oregon eyaletlerinde, St. Helens gibi volkanları barındıran sıradağ hangisidir?",
+  "secenekler": [
+   "Adirondack Dağları",
+   "Cascade Dağları",
+   "Ozark Dağları",
+   "Appalaş Dağları"
+  ],
+  "dogru": 1,
+  "aciklama": "Cascade Sıradağları'ndaki St. Helens 1980'de büyük bir patlama yaşamıştır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gobi Çölü hangi iki ülkede yer alır?",
+  "secenekler": [
+   "İran ve Afganistan",
+   "Hindistan ve Pakistan",
+   "Kazakistan ve Çin",
+   "Moğolistan ve Çin"
+  ],
+  "dogru": 3,
+  "aciklama": "Gobi Çölü Moğolistan'ın güneyi ile Çin'in kuzeyinde uzanır.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Troposferde yükseldikçe sıcaklık her 100 metrede ortalama yaklaşık ne kadar düşer?",
+  "secenekler": [
+   "10 °C",
+   "3 °C",
+   "0,5-0,6 °C",
+   "0,05 °C"
+  ],
+  "dogru": 2,
+  "aciklama": "Troposferde sıcaklık her 100 m'de ortalama yaklaşık 0,5-0,6 °C azalır.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gemi taşımacılığı yapılabilen en yüksek büyük göl olarak bilinen göl hangisidir?",
+  "secenekler": [
+   "Issık Göl",
+   "Titicaca",
+   "Tanganika",
+   "Baykal"
+  ],
+  "dogru": 1,
+  "aciklama": "Titicaca yaklaşık 3.800 m yükseklikte, büyük gemilerin işleyebildiği en yüksek göldür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Almanya, Avusturya ve İsviçre'nin kıyısı bulunan, Ren Nehri'nin içinden geçtiği göl hangisidir?",
+  "secenekler": [
+   "Konstanz Gölü (Bodensee)",
+   "Cenevre Gölü",
+   "Como Gölü",
+   "Garda Gölü"
+  ],
+  "dogru": 0,
+  "aciklama": "Konstanz Gölü üç ülkenin kıyısı bulunan bir Alp önü gölüdür.",
+  "konu": "Göller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuzeybatı Afrika'da Fas'tan Tunus'a uzanan sıradağlar hangisidir?",
+  "secenekler": [
+   "Ahaggar Dağları",
+   "Ruwenzori Dağları",
+   "Drakensberg Dağları",
+   "Atlas Dağları"
+  ],
+  "dogru": 3,
+  "aciklama": "Atlas Dağları Kuzeybatı Afrika'da Fas, Cezayir ve Tunus boyunca uzanır.",
+  "konu": "Dağlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yer kabuğunu oluşturan ve sürekli hareket eden dev parçalara ne ad verilir?",
+  "secenekler": [
+   "Kıta sahanlığı",
+   "Magma",
+   "Levha",
+   "Fay"
+  ],
+  "dogru": 2,
+  "aciklama": "Litosfer, manto üzerinde yavaşça hareket eden levhalara bölünmüştür.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Büyük Britanya Adası'nda yer alan üç ülke hangileridir?",
+  "secenekler": [
+   "İngiltere, İskoçya ve Kuzey İrlanda",
+   "İngiltere, İrlanda ve Galler",
+   "İngiltere, İskoçya ve Galler",
+   "İskoçya, İrlanda ve Galler"
+  ],
+  "dogru": 2,
+  "aciklama": "Büyük Britanya Adası'nda İngiltere, İskoçya ve Galler bulunur; Kuzey İrlanda ise İrlanda Adası'ndadır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın yüzölçümü en küçük ülkesi hangisidir?",
+  "secenekler": [
+   "Vatikan",
+   "Lihtenştayn",
+   "Monako",
+   "San Marino"
+  ],
+  "dogru": 0,
+  "aciklama": "Vatikan yaklaşık 0,44 km² ile dünyanın en küçük ülkesidir.",
+  "konu": "Kıtalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Okyanus ortası sırtlarında levhalar nasıl hareket eder?",
+  "secenekler": [
+   "Yan yana kayar",
+   "Birbirinden uzaklaşır",
+   "Biri diğerinin altına dalar",
+   "Birbirine çarpar"
+  ],
+  "dogru": 1,
+  "aciklama": "Okyanus ortası sırtları uzaklaşan levha sınırlarıdır; burada yeni okyanus kabuğu oluşur.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Papua Yeni Gine'nin kara sınırı olan tek ülke hangisidir?",
+  "secenekler": [
+   "Malezya",
+   "Filipinler",
+   "Avustralya",
+   "Endonezya"
+  ],
+  "dogru": 3,
+  "aciklama": "Yeni Gine Adası Endonezya ile Papua Yeni Gine arasında paylaşılır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eswatini (eski adıyla Svaziland) hangi iki ülkeyle sınırdır?",
+  "secenekler": [
+   "Mozambik ve Zimbabve",
+   "Lesotho ve Güney Afrika",
+   "Güney Afrika ve Botsvana",
+   "Güney Afrika ve Mozambik"
+  ],
+  "dogru": 3,
+  "aciklama": "Eswatini Güney Afrika ile Mozambik arasında yer alan küçük bir ülkedir.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın en kalabalık adası hangisidir?",
+  "secenekler": [
+   "Büyük Britanya",
+   "Cava",
+   "Honşu",
+   "Sumatra"
+  ],
+  "dogru": 1,
+  "aciklama": "Endonezya'daki Cava, 150 milyonu aşan nüfusuyla dünyanın en kalabalık adasıdır.",
+  "konu": "Adalar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hindistan ile Arap Yarımadası arasında kalan, Hint Okyanusu'nun kuzeybatı kolu hangisidir?",
+  "secenekler": [
+   "Kızıldeniz",
+   "Mercan Denizi",
+   "Arap Denizi",
+   "Andaman Denizi"
+  ],
+  "dogru": 2,
+  "aciklama": "Arap Denizi'ne İndus Nehri dökülür ve Umman Körfezi bu denize açılır.",
+  "konu": "Denizler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çöllerde yeraltı suyunun yüzeye çıktığı ve bitkilerin yetişebildiği yerlere ne denir?",
+  "secenekler": [
+   "Vaha",
+   "Delta",
+   "Haliç",
+   "Lagün"
+  ],
+  "dogru": 0,
+  "aciklama": "Vahalar çöl ortasında su bulunan, tarım ve yerleşime elverişli yeşil alanlardır.",
+  "konu": "Çöller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kazakistan'ın kara sınırı olmayan ülke hangisidir?",
+  "secenekler": [
+   "Özbekistan",
+   "Tacikistan",
+   "Türkmenistan",
+   "Kırgızistan"
+  ],
+  "dogru": 1,
+  "aciklama": "Kazakistan; Rusya, Çin, Kırgızistan, Özbekistan ve Türkmenistan ile sınırdır.",
+  "konu": "Sınır komşuları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yer altındaki sıcak suyu ve buharı belirli aralıklarla fışkırtan kaynaklara ne ad verilir?",
+  "secenekler": [
+   "Lapya",
+   "Fumarol",
+   "Kaldera",
+   "Gayzer"
+  ],
+  "dogru": 3,
+  "aciklama": "\"Gayzer\" sözcüğü İzlanda'daki Geysir kaynağının adından gelir.",
+  "konu": "Levhalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Köppen iklim sınıflandırmasında \"B\" harfi hangi iklim grubunu ifade eder?",
+  "secenekler": [
+   "Kurak iklimler",
+   "Tropikal iklimler",
+   "Kutup iklimleri",
+   "Ilıman iklimler"
+  ],
+  "dogru": 0,
+  "aciklama": "Köppen'de A tropikal, B kurak, C ılıman, D soğuk-karasal, E kutup iklimlerini gösterir.",
+  "konu": "İklim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangi kıtanın Hint Okyanusu'na kıyısı yoktur?",
+  "secenekler": [
+   "Avustralya",
+   "Afrika",
+   "Güney Amerika",
+   "Asya"
+  ],
+  "dogru": 2,
+  "aciklama": "Hint Okyanusu Afrika, Asya, Avustralya ve Antarktika ile çevrilidir.",
+  "konu": "Okyanuslar"
+ }
+]

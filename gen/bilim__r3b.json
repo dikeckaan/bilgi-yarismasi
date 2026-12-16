@@ -1,0 +1,2732 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Basıncın SI birimi aşağıdakilerden hangisidir?",
+  "secenekler": [
+   "Newton",
+   "Joule",
+   "Pascal",
+   "Hertz"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir pascal, bir metrekarelik yüzeye etki eden bir newtonluk kuvvetin oluşturduğu basınçtır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ses şiddetini (gürültü düzeyini) ifade etmek için yaygın olarak kullanılan birim hangisidir?",
+  "secenekler": [
+   "Hertz",
+   "Lüks",
+   "Kandela",
+   "Desibel"
+  ],
+  "dogru": 3,
+  "aciklama": "Desibel logaritmik bir ölçektir; her 10 dB artış ses şiddetinin 10 kat artması demektir.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sıcaklığın SI sistemindeki temel birimi hangisidir?",
+  "secenekler": [
+   "Santigrat derece",
+   "Fahrenheit derece",
+   "Kalori",
+   "Kelvin"
+  ],
+  "dogru": 3,
+  "aciklama": "SI'da termodinamik sıcaklığın temel birimi kelvindir; 0 K mutlak sıfırdır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Beyaz ışığın prizmadan geçerken renklerine ayrılmasına ne ad verilir?",
+  "secenekler": [
+   "Polarizasyon",
+   "Renk ayrışması (dispersiyon)",
+   "Girişim",
+   "Soğurma"
+  ],
+  "dogru": 1,
+  "aciklama": "Her renk camda farklı oranda kırıldığı için beyaz ışık bir renk tayfına ayrışır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Her etkiye karşılık eşit büyüklükte ve zıt yönde bir tepki vardır' ilkesi Newton'un kaçıncı hareket yasasıdır?",
+  "secenekler": [
+   "Birinci",
+   "İkinci",
+   "Üçüncü",
+   "Dördüncü"
+  ],
+  "dogru": 2,
+  "aciklama": "Etki-tepki ilkesi Newton'un üçüncü yasasıdır; roketlerin itkisi de bu ilkeye dayanır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ohm yasasına göre gerilim (V), akım (I) ve direnç (R) arasındaki ilişki hangisidir?",
+  "secenekler": [
+   "V = I · R",
+   "V = I / R",
+   "V = R / I",
+   "V = I + R"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir iletkenin uçları arasındaki gerilim, içinden geçen akım ile direncinin çarpımına eşittir.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güneş'in ısısı boşluktan geçerek Dünya'ya hangi yolla ulaşır?",
+  "secenekler": [
+   "İletim",
+   "Konveksiyon",
+   "Işıma",
+   "Buharlaşma"
+  ],
+  "dogru": 2,
+  "aciklama": "Işıma, maddesel bir ortam gerektirmeyen tek ısı aktarım yoludur.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elektrik yükünün SI birimi hangisidir?",
+  "secenekler": [
+   "Coulomb",
+   "Volt",
+   "Farad",
+   "Henry"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir coulomb, bir amperlik akımın bir saniyede taşıdığı yük miktarıdır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Manyetik alan şiddetinin (manyetik akı yoğunluğunun) SI birimi hangisidir?",
+  "secenekler": [
+   "Tesla",
+   "Henry",
+   "Siemens",
+   "Farad"
+  ],
+  "dogru": 0,
+  "aciklama": "Birim, adını Sırp asıllı mucit Nikola Tesla'dan almıştır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ses dalgaları havada hangi tür dalga olarak yayılır?",
+  "secenekler": [
+   "Enine dalga",
+   "Elektromanyetik dalga",
+   "Durgun dalga",
+   "Boyuna dalga"
+  ],
+  "dogru": 3,
+  "aciklama": "Havada ses, taneciklerin dalganın ilerleme yönünde sıkışıp seyrelmesiyle yayılan boyuna bir dalgadır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sesin bir engele çarpıp geri dönerek yeniden duyulmasına ne denir?",
+  "secenekler": [
+   "Rezonans",
+   "Kırınım",
+   "Yankı",
+   "Doppler etkisi"
+  ],
+  "dogru": 2,
+  "aciklama": "Yankının ayrı duyulabilmesi için engelin yaklaşık 17 metreden uzakta olması gerekir.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Büyüteç olarak kullanılan mercek türü hangisidir?",
+  "secenekler": [
+   "Iraksak (kalın kenarlı) mercek",
+   "Düz cam",
+   "Tümsek ayna",
+   "Yakınsak (ince kenarlı) mercek"
+  ],
+  "dogru": 3,
+  "aciklama": "Yakınsak mercek, odak uzaklığından yakın cisimlerin büyütülmüş görüntüsünü oluşturur.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atomda çekirdeğin çevresinde bulunan, negatif yüklü parçacık hangisidir?",
+  "secenekler": [
+   "Proton",
+   "Nötron",
+   "Elektron",
+   "Foton"
+  ],
+  "dogru": 2,
+  "aciklama": "Elektronlar çekirdek çevresindeki enerji düzeylerinde bulunur ve kimyasal bağları oluşturur.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Nötronu 1932'de keşfeden bilim insanı kimdir?",
+  "secenekler": [
+   "Ernest Rutherford",
+   "James Chadwick",
+   "Niels Bohr",
+   "Enrico Fermi"
+  ],
+  "dogru": 1,
+  "aciklama": "Chadwick bu keşifle 1935 Nobel Fizik Ödülü'nü aldı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir atomdaki iki elektronun dört kuantum sayısının da aynı olamayacağını söyleyen ilke kimin adıyla anılır?",
+  "secenekler": [
+   "Friedrich Hund",
+   "Wolfgang Pauli",
+   "Werner Heisenberg",
+   "Max Born"
+  ],
+  "dogru": 1,
+  "aciklama": "Pauli dışarlama ilkesi, elektronların katmanlara nasıl yerleştiğini ve periyodik tablonun yapısını açıklar.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güneş'in enerjisinin kaynağı nedir?",
+  "secenekler": [
+   "Hidrojen çekirdeklerinin helyuma kaynaşması (füzyon)",
+   "Uranyum çekirdeklerinin bölünmesi (fisyon)",
+   "Kömür benzeri maddelerin yanması",
+   "Yüzeydeki volkanik patlamalar"
+  ],
+  "dogru": 0,
+  "aciklama": "Güneş'in çekirdeğinde her saniye milyonlarca ton hidrojen helyuma dönüşerek enerji açığa çıkar.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bana bir dayanak noktası verin, Dünya'yı yerinden oynatayım' sözüyle kaldıraç ilkesini anlatan antik bilgin kimdir?",
+  "secenekler": [
+   "Öklid",
+   "Pisagor",
+   "Arşimet",
+   "Aristoteles"
+  ],
+  "dogru": 2,
+  "aciklama": "Sirakuzalı Arşimet kaldıraçların matematiksel ilkelerini açıklamıştır.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sabit sıcaklıkta bir gazın basıncı ile hacminin çarpımının sabit kaldığını söyleyen yasa hangisidir?",
+  "secenekler": [
+   "Charles yasası",
+   "Avogadro yasası",
+   "Hooke yasası",
+   "Boyle yasası"
+  ],
+  "dogru": 3,
+  "aciklama": "Robert Boyle'a göre sıcaklık sabitken gazın hacmi azaldıkça basıncı ters orantılı olarak artar.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Buzun suyun üzerinde yüzmesinin nedeni nedir?",
+  "secenekler": [
+   "Buzun içinde hava kabarcıkları bulunması zorunluluğu",
+   "Suyun yüzey gerilimi",
+   "Buzun sudan daha soğuk olması",
+   "Buzun yoğunluğunun sudan düşük olması"
+  ],
+  "dogru": 3,
+  "aciklama": "Su donarken molekülleri açık bir kristal yapı kurar, böylece buz sudan yaklaşık %9 daha az yoğun olur.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hava direncinin olmadığı bir ortamda bir tüy ile bir çekiç aynı yükseklikten bırakılırsa ne olur?",
+  "secenekler": [
+   "Çekiç önce düşer",
+   "Tüy önce düşer",
+   "Tüy havada asılı kalır",
+   "İkisi aynı anda yere düşer"
+  ],
+  "dogru": 3,
+  "aciklama": "Apollo 15 astronotu David Scott bunu Ay'da göstermiştir; boşlukta tüm cisimler aynı ivmeyle düşer.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdaki metallerden hangisi mıknatıs tarafından belirgin biçimde çekilmez?",
+  "secenekler": [
+   "Alüminyum",
+   "Demir",
+   "Nikel",
+   "Kobalt"
+  ],
+  "dogru": 0,
+  "aciklama": "Demir, nikel ve kobalt ferromanyetiktir; alüminyum ise mıknatısa belirgin biçimde yapışmaz.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fizikte birim zamanda yapılan işe ne ad verilir?",
+  "secenekler": [
+   "Enerji",
+   "Momentum",
+   "Güç",
+   "İvme"
+  ],
+  "dogru": 2,
+  "aciklama": "Güç, işin zamana oranıdır ve watt birimiyle ölçülür.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elektrik faturalarında görülen 'kilovatsaat' (kWh) neyin birimidir?",
+  "secenekler": [
+   "Güç",
+   "Akım",
+   "Gerilim",
+   "Enerji"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir kilovatsaat, 1.000 watt gücündeki bir cihazın bir saatte harcadığı enerjidir.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Düdüklü tencerede yemeklerin daha çabuk pişmesinin nedeni nedir?",
+  "secenekler": [
+   "Tencerenin metalinin daha iyi iletken olması",
+   "Buharın yemeğe daha hızlı girmesi",
+   "Artan basıncın suyun kaynama sıcaklığını yükseltmesi",
+   "Suyun daha düşük sıcaklıkta kaynaması"
+  ],
+  "dogru": 2,
+  "aciklama": "Kapalı kaptaki yüksek basınç suyun yaklaşık 120 °C'de kaynamasını sağlar.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Suyun donma noktası Fahrenheit ölçeğinde kaç derecedir?",
+  "secenekler": [
+   "0 °F",
+   "32 °F",
+   "100 °F",
+   "212 °F"
+  ],
+  "dogru": 1,
+  "aciklama": "Fahrenheit ölçeğinde su 32 derecede donar, 212 derecede kaynar.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Newton'un evrensel çekim yasasına göre iki cisim arasındaki uzaklık iki katına çıkarsa aralarındaki çekim kuvveti nasıl değişir?",
+  "secenekler": [
+   "Yarıya düşer",
+   "Dörtte birine düşer",
+   "İki katına çıkar",
+   "Değişmez"
+  ],
+  "dogru": 1,
+  "aciklama": "Çekim kuvveti uzaklığın karesiyle ters orantılıdır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aynı işaretli elektrik yükleri birbirine nasıl davranır?",
+  "secenekler": [
+   "Birbirini çeker",
+   "Birbirini yok eder",
+   "Birbirini iter",
+   "Hiç etkileşmez"
+  ],
+  "dogru": 2,
+  "aciklama": "Benzer yükler iter, zıt yükler birbirini çeker.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gece görüş ve termal kameraların algıladığı, ısıyla ilişkili ışıma türü hangisidir?",
+  "secenekler": [
+   "Morötesi",
+   "Kızılötesi",
+   "X-ışını",
+   "Gama ışını"
+  ],
+  "dogru": 1,
+  "aciklama": "Sıcak cisimler kızılötesi ışıma yayar ve termal kameralar bu ışımayı görüntüye çevirir.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güçlü bir şarkıcının sesiyle bir kristal bardağın kırılabilmesi hangi olayla açıklanır?",
+  "secenekler": [
+   "Kırılma",
+   "Rezonans",
+   "Kırınım",
+   "Yankı"
+  ],
+  "dogru": 1,
+  "aciklama": "Ses frekansı bardağın doğal titreşim frekansıyla eşleşince titreşim genliği büyüyerek camı kırabilir.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elektronun karşıt parçacığı (antiparçacığı) hangisidir?",
+  "secenekler": [
+   "Proton",
+   "Nötrino",
+   "Müon",
+   "Pozitron"
+  ],
+  "dogru": 3,
+  "aciklama": "Pozitron, elektronla aynı kütleli ama pozitif yüklü antimadde parçacığıdır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güneş'ten bol miktarda gelen, maddeyle neredeyse hiç etkileşmeden her saniye vücudumuzdan milyarlarcası geçen parçacık hangisidir?",
+  "secenekler": [
+   "Foton",
+   "Nötrino",
+   "Proton",
+   "Nötron"
+  ],
+  "dogru": 1,
+  "aciklama": "Nötrinolar çok küçük kütleli ve yüksüz olduğundan maddeyle son derece seyrek etkileşir.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sn' sembolüyle gösterilen element hangisidir?",
+  "secenekler": [
+   "Kükürt",
+   "Stronsiyum",
+   "Kalay",
+   "Selenyum"
+  ],
+  "dogru": 2,
+  "aciklama": "Sn, kalayın Latince adı 'stannum'dan gelir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Oda sıcaklığında sıvı hâlde bulunan metal hangisidir?",
+  "secenekler": [
+   "Cıva",
+   "Kurşun",
+   "Sodyum",
+   "Alüminyum"
+  ],
+  "dogru": 0,
+  "aciklama": "Cıva -39 °C'de donar, bu yüzden oda sıcaklığında sıvıdır.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sütte doğal olarak bulunan şeker hangisidir?",
+  "secenekler": [
+   "Sakkaroz",
+   "Fruktoz",
+   "Maltoz",
+   "Laktoz"
+  ],
+  "dogru": 3,
+  "aciklama": "Laktoz, bazı yetişkinlerin sindirmekte zorlandığı süt şekeridir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Limon ve portakala ekşi tadını veren asit hangisidir?",
+  "secenekler": [
+   "Asetik asit",
+   "Sitrik asit",
+   "Hidroklorik asit",
+   "Formik asit"
+  ],
+  "dogru": 1,
+  "aciklama": "Adını Latince 'citrus' kelimesinden alan sitrik asit turunçgillerde bolca bulunur.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Midede sindirime yardımcı olan güçlü asit hangisidir?",
+  "secenekler": [
+   "Hidroklorik asit",
+   "Sülfürik asit",
+   "Nitrik asit",
+   "Asetik asit"
+  ],
+  "dogru": 0,
+  "aciklama": "Mide özsuyundaki hidroklorik asit mikropları öldürür ve pepsin enzimini etkinleştirir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Karıncaların ısırdığında salgıladığı ve yanma hissi veren asit hangisidir?",
+  "secenekler": [
+   "Sitrik asit",
+   "Formik asit",
+   "Laktik asit",
+   "Borik asit"
+  ],
+  "dogru": 1,
+  "aciklama": "Formik asidin adı Latincede karınca anlamına gelen 'formica'dan gelir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Flor, klor, brom ve iyot periyodik tabloda hangi grubu oluşturur?",
+  "secenekler": [
+   "Soygazlar",
+   "Alkali metaller",
+   "Halojenler",
+   "Geçiş metalleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Halojen 'tuz yapan' demektir; bu elementler metallerle kolayca tuz oluşturur.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lityum, sodyum ve potasyumun bulunduğu, suyla şiddetli tepkimeye giren yumuşak metallerin grubu hangisidir?",
+  "secenekler": [
+   "Toprak alkali metaller",
+   "Alkali metaller",
+   "Halojenler",
+   "Soygazlar"
+  ],
+  "dogru": 1,
+  "aciklama": "1. grup alkali metaller suyla tepkimeye girerek hidrojen gazı ve bazik çözelti oluşturur.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yer kabuğunda en bol bulunan metal hangisidir?",
+  "secenekler": [
+   "Demir",
+   "Bakır",
+   "Alüminyum",
+   "Kalsiyum"
+  ],
+  "dogru": 2,
+  "aciklama": "Alüminyum yer kabuğunun kütlece yaklaşık %8'ini oluşturur ve en bol metaldir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ham petrolün benzin, mazot gibi bileşenlerine ayrılmasında kullanılan yöntem hangisidir?",
+  "secenekler": [
+   "Süzme",
+   "Kristallendirme",
+   "Elektroliz",
+   "Ayrımsal (fraksiyonlu) damıtma"
+  ],
+  "dogru": 3,
+  "aciklama": "Rafinerilerde bileşenler kaynama noktalarındaki farka göre damıtma kulelerinde ayrılır.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pirinç (sarı metal) alaşımı hangi metallerden oluşur?",
+  "secenekler": [
+   "Bakır ve kalay",
+   "Demir ve krom",
+   "Kurşun ve kalay",
+   "Bakır ve çinko"
+  ],
+  "dogru": 3,
+  "aciklama": "Pirinç bakır ve çinko alaşımıdır; altına benzeyen rengi nedeniyle süs eşyalarında kullanılır.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çelik esas olarak demire hangi elementin katılmasıyla elde edilir?",
+  "secenekler": [
+   "Altın",
+   "Kükürt",
+   "Azot",
+   "Karbon"
+  ],
+  "dogru": 3,
+  "aciklama": "Az miktarda karbon katkısı demiri çok daha sert ve dayanıklı çeliğe dönüştürür.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Canlılarda kimyasal tepkimeleri hızlandıran, çoğunlukla protein yapılı biyolojik katalizörlere ne ad verilir?",
+  "secenekler": [
+   "Hormon",
+   "Vitamin",
+   "Enzim",
+   "Antikor"
+  ],
+  "dogru": 2,
+  "aciklama": "Enzimler vücut sıcaklığında tepkimelerin milyonlarca kat hızlı gerçekleşmesini sağlar.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kireç suyunu bulandırmasıyla varlığı test edilen gaz hangisidir?",
+  "secenekler": [
+   "Oksijen",
+   "Karbondioksit",
+   "Hidrojen",
+   "Azot"
+  ],
+  "dogru": 1,
+  "aciklama": "CO₂ kireç suyuyla tepkimeye girerek suda çözünmeyen kalsiyum karbonat oluşturur.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Doğada bilinen en sert mineral hangisidir?",
+  "secenekler": [
+   "Kuvars",
+   "Topaz",
+   "Korindon",
+   "Elmas"
+  ],
+  "dogru": 3,
+  "aciklama": "Elmas, Mohs sertlik ölçeğinde en yüksek değer olan 10'a sahiptir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mohs sertlik ölçeğindeki en yumuşak mineral hangisidir?",
+  "secenekler": [
+   "Talk",
+   "Alçıtaşı",
+   "Kalsit",
+   "Kuvars"
+  ],
+  "dogru": 0,
+  "aciklama": "Talk, Mohs ölçeğinde 1 sertlik değeriyle tırnakla bile çizilebilir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Her elementin kendine özgü atomlardan oluştuğunu öne süren modern atom kuramını 19. yüzyıl başında geliştiren bilim insanı kimdir?",
+  "secenekler": [
+   "John Dalton",
+   "Demokritos",
+   "Antoine Lavoisier",
+   "Michael Faraday"
+  ],
+  "dogru": 0,
+  "aciklama": "Dalton'un atom kuramı kimyasal tepkimeleri atomların yeniden düzenlenmesi olarak açıkladı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yemek tuzunda (NaCl) sodyum ile klor arasındaki bağ hangi türdendir?",
+  "secenekler": [
+   "Kovalent bağ",
+   "İyonik bağ",
+   "Metalik bağ",
+   "Hidrojen bağı"
+  ],
+  "dogru": 1,
+  "aciklama": "Sodyum elektron verip pozitif, klor elektron alıp negatif iyon olur ve bu zıt yükler birbirini çeker.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'S' sembolüyle gösterilen element hangisidir?",
+  "secenekler": [
+   "Kükürt",
+   "Silisyum",
+   "Sodyum",
+   "Kalay"
+  ],
+  "dogru": 0,
+  "aciklama": "S kükürdün sembolüdür; silisyumunki Si, sodyumunki Na, kalayınki Sn'dir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Cl' sembolüyle gösterilen element hangisidir?",
+  "secenekler": [
+   "Kalsiyum",
+   "Krom",
+   "Kobalt",
+   "Klor"
+  ],
+  "dogru": 3,
+  "aciklama": "Cl klorun sembolüdür; kalsiyum Ca, krom Cr, kobalt Co ile gösterilir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Diş çürümelerini önlemek için diş macunlarına bileşikleri katılan element hangisidir?",
+  "secenekler": [
+   "Flor",
+   "Klor",
+   "Brom",
+   "Kükürt"
+  ],
+  "dogru": 0,
+  "aciklama": "Florür bileşikleri diş minesini güçlendirerek asitlere karşı daha dayanıklı hale getirir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sönmemiş kirecin kimyasal formülü hangisidir?",
+  "secenekler": [
+   "CaCO₃",
+   "Ca(OH)₂",
+   "CaSO₄",
+   "CaO"
+  ],
+  "dogru": 3,
+  "aciklama": "Kireçtaşı ısıtılınca CO₂ kaybederek sönmemiş kireç (kalsiyum oksit) oluşur.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kek ve kurabiyelerde kabartma amacıyla kullanılan karbonatın kimyasal adı nedir?",
+  "secenekler": [
+   "Sodyum klorür",
+   "Sodyum bikarbonat",
+   "Kalsiyum karbonat",
+   "Potasyum nitrat"
+  ],
+  "dogru": 1,
+  "aciklama": "Sodyum bikarbonat ısınınca ya da asitle karşılaşınca CO₂ açığa çıkararak hamuru kabartır.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yangın üçgenini oluşturan üç öğe hangileridir?",
+  "secenekler": [
+   "Su, hava ve toprak",
+   "Yakıt, oksijen ve ısı",
+   "Karbon, azot ve ısı",
+   "Yakıt, su ve rüzgâr"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu üç öğeden biri ortadan kaldırıldığında yangın söner.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Parfüm kokusunun bir odaya kendiliğinden yayılmasını sağlayan olaya ne ad verilir?",
+  "secenekler": [
+   "Osmoz",
+   "Difüzyon",
+   "Damıtma",
+   "Yoğuşma"
+  ],
+  "dogru": 1,
+  "aciklama": "Difüzyonda tanecikler yoğun oldukları yerden seyrek oldukları yere doğru kendiliğinden yayılır.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kauçuğu sertleştirip dayanıklı hale getiren vulkanizasyon işleminde kauçuğa hangi element katılır?",
+  "secenekler": [
+   "Kurşun",
+   "Cıva",
+   "Sodyum",
+   "Kükürt"
+  ],
+  "dogru": 3,
+  "aciklama": "Charles Goodyear'ın 1839'da bulduğu yöntemde kükürt, kauçuk zincirleri arasında çapraz bağlar kurar.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Glikozun kimyasal formülü hangisidir?",
+  "secenekler": [
+   "C₁₂H₂₂O₁₁",
+   "C₂H₅OH",
+   "CH₄",
+   "C₆H₁₂O₆"
+  ],
+  "dogru": 3,
+  "aciklama": "Glikoz altı karbonlu bir şekerdir ve hücrelerin başlıca enerji kaynağıdır.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Suyun yarı geçirgen bir zardan az yoğun çözeltiden çok yoğun çözeltiye geçmesine ne ad verilir?",
+  "secenekler": [
+   "Osmoz",
+   "Difüzyon",
+   "Terleme",
+   "Damıtma"
+  ],
+  "dogru": 0,
+  "aciklama": "Tuzlanan salatalığın su kaybetmesi osmoz olayına bir örnektir.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kanın vücutta kalp tarafından pompalanarak dolaştığını 1628'de ayrıntılı biçimde açıklayan hekim kimdir?",
+  "secenekler": [
+   "Andreas Vesalius",
+   "Galenos",
+   "Hipokrat",
+   "William Harvey"
+  ],
+  "dogru": 3,
+  "aciklama": "Harvey'in çalışması, kanın karaciğerde sürekli üretildiği yönündeki eski görüşü yıktı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tüm ABO ve Rh gruplarına kan verebildiği için 'genel verici' olarak bilinen kan grubu hangisidir?",
+  "secenekler": [
+   "AB Rh+",
+   "0 Rh-",
+   "A Rh-",
+   "B Rh+"
+  ],
+  "dogru": 1,
+  "aciklama": "0 Rh- alyuvarlarında A, B ve Rh antijenleri bulunmadığından alıcıda tepkimeye yol açmaz.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnsan vücudunun en büyük iç organı hangisidir?",
+  "secenekler": [
+   "Akciğer",
+   "Mide",
+   "Karaciğer",
+   "Beyin"
+  ],
+  "dogru": 2,
+  "aciklama": "Yetişkinde yaklaşık 1,5 kg gelen karaciğer en büyük iç organdır; deri ise genel olarak en büyük organdır.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Böbreklerin süzme işlemini yapan temel işlevsel birimine ne ad verilir?",
+  "secenekler": [
+   "Nefron",
+   "Alveol",
+   "Nöron",
+   "Villus"
+  ],
+  "dogru": 0,
+  "aciklama": "Her böbrekte yaklaşık bir milyon nefron bulunur.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İnce bağırsağın iç yüzeyini kaplayan ve emilim yüzeyini büyük ölçüde artıran parmak biçimli çıkıntılara ne ad verilir?",
+  "secenekler": [
+   "Alveol",
+   "Sil",
+   "Nefron",
+   "Villus"
+  ],
+  "dogru": 3,
+  "aciklama": "Villuslar ince bağırsağın emilim yüzeyini yüzlerce kat artırır.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kalp atışı, solunum ve yutma gibi hayati istemsiz işlevleri kontrol eden beyin bölümü hangisidir?",
+  "secenekler": [
+   "Beyincik",
+   "Ön beyin kabuğu",
+   "Talamus",
+   "Omurilik soğanı"
+  ],
+  "dogru": 3,
+  "aciklama": "Omurilik soğanı (medulla oblongata) beyin sapının en alt kısmıdır ve yaşamsal merkezleri içerir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Vücut sıcaklığını, açlık ve susuzluğu düzenleyen beyin bölgesi hangisidir?",
+  "secenekler": [
+   "Beyincik",
+   "Omurilik soğanı",
+   "Hipotalamus",
+   "Hipokampüs"
+  ],
+  "dogru": 2,
+  "aciklama": "Hipotalamus vücudun termostatı gibi çalışır ve hipofiz bezini de yönetir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "D vitamini eksikliğine bağlı olarak çocuklarda kemiklerin yumuşayıp eğilmesiyle görülen hastalık hangisidir?",
+  "secenekler": [
+   "İskorbüt",
+   "Guatr",
+   "Raşitizm",
+   "Beriberi"
+  ],
+  "dogru": 2,
+  "aciklama": "D vitamini kalsiyum emilimi için gereklidir; eksikliğinde kemikler yeterince sertleşemez.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "B1 vitamini (tiamin) eksikliğiyle ortaya çıkan hastalık hangisidir?",
+  "secenekler": [
+   "Pellagra",
+   "Raşitizm",
+   "İskorbüt",
+   "Beriberi"
+  ],
+  "dogru": 3,
+  "aciklama": "Beriberi, kabuğu soyulmuş pirinçle beslenen toplumlarda yaygın görülmüştür.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Demir eksikliği en sık olarak hangi sağlık sorununa yol açar?",
+  "secenekler": [
+   "Kansızlık (anemi)",
+   "Diyabet",
+   "Gece körlüğü",
+   "Guatr"
+  ],
+  "dogru": 0,
+  "aciklama": "Demir hemoglobinin yapısında bulunduğundan eksikliği kanın oksijen taşıma kapasitesini düşürür.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Karanlıkta salgılanarak uyku-uyanıklık döngüsünü düzenleyen hormon hangisidir?",
+  "secenekler": [
+   "Adrenalin",
+   "İnsülin",
+   "Melatonin",
+   "Tiroksin"
+  ],
+  "dogru": 2,
+  "aciklama": "Beyindeki epifiz bezi, ışık azaldığında melatonin salgılayarak uykuyu kolaylaştırır.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İnsanda yumurta ve sperm hücrelerinde kaç kromozom bulunur?",
+  "secenekler": [
+   "46",
+   "23",
+   "22",
+   "48"
+  ],
+  "dogru": 1,
+  "aciklama": "Üreme hücreleri vücut hücrelerindeki kromozom sayısının yarısını taşır; döllenmede yeniden 46 olur.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bitki hücresini hayvan hücresinden ayıran, selülozdan yapılmış sağlam dış yapı hangisidir?",
+  "secenekler": [
+   "Hücre duvarı",
+   "Hücre zarı",
+   "Çekirdek zarı",
+   "Sentriyol"
+  ],
+  "dogru": 0,
+  "aciklama": "Hücre duvarı bitki hücresine şekil ve destek sağlar.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Vücutta antikor üreten bağışıklık hücreleri hangileridir?",
+  "secenekler": [
+   "B lenfositleri",
+   "T lenfositleri",
+   "Alyuvarlar",
+   "Trombositler"
+  ],
+  "dogru": 0,
+  "aciklama": "B lenfositleri plazma hücrelerine dönüşerek belirli mikroplara özgü antikorlar salgılar.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mantar dokusunu mikroskopla inceleyerek 'hücre' terimini ilk kez kullanan bilim insanı kimdir?",
+  "secenekler": [
+   "Antonie van Leeuwenhoek",
+   "Matthias Schleiden",
+   "Rudolf Virchow",
+   "Robert Hooke"
+  ],
+  "dogru": 3,
+  "aciklama": "Hooke 1665'te yayımladığı 'Micrographia' adlı eserinde gördüğü küçük odacıklara hücre adını verdi.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vücudun en büyük atardamarı hangisidir?",
+  "secenekler": [
+   "Aort",
+   "Şah damarı",
+   "Akciğer atardamarı",
+   "Kapı toplardamarı"
+  ],
+  "dogru": 0,
+  "aciklama": "Aort, kalbin sol karıncığından çıkarak oksijenli kanı tüm vücuda dağıtır.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kan hücrelerinin içinde yüzdüğü, kanın sıvı kısmına ne ad verilir?",
+  "secenekler": [
+   "Lenf",
+   "Serum fizyolojik",
+   "Plazma",
+   "Hemoglobin"
+  ],
+  "dogru": 2,
+  "aciklama": "Plazma kanın yaklaşık %55'ini oluşturur ve büyük kısmı sudur.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çocuklarda bulunan süt dişlerinin sayısı kaçtır?",
+  "secenekler": [
+   "24",
+   "28",
+   "32",
+   "20"
+  ],
+  "dogru": 3,
+  "aciklama": "Çocuklarda 20 süt dişi bulunur; bunlar zamanla kalıcı dişlerle yer değiştirir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnsan vücut ağırlığının yaklaşık yüzde kaçı sudan oluşur?",
+  "secenekler": [
+   "%60",
+   "%20",
+   "%90",
+   "%35"
+  ],
+  "dogru": 0,
+  "aciklama": "Yetişkin bir insanın vücudunun yaklaşık %60'ı sudur; bu oran bebeklerde daha yüksektir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Görme ile ilgili sinyalleri işleyen beyin lobu hangisidir?",
+  "secenekler": [
+   "Alın (frontal) lobu",
+   "Şakak (temporal) lobu",
+   "Yan kafa (parietal) lobu",
+   "Art kafa (oksipital) lobu"
+  ],
+  "dogru": 3,
+  "aciklama": "Gözlerden gelen bilgiler beynin arka kısmındaki oksipital lobdaki görme merkezinde işlenir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Midede proteinlerin sindirimini başlatan enzim hangisidir?",
+  "secenekler": [
+   "Pepsin",
+   "Amilaz",
+   "Lipaz",
+   "Laktaz"
+  ],
+  "dogru": 0,
+  "aciklama": "Pepsin, mide asidinin oluşturduğu düşük pH ortamında proteinleri parçalar.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fotosentez sırasında bitkilerden atmosfere verilen gaz hangisidir?",
+  "secenekler": [
+   "Karbondioksit",
+   "Oksijen",
+   "Azot",
+   "Metan"
+  ],
+  "dogru": 1,
+  "aciklama": "Fotosentezde su molekülleri ayrışır ve açığa çıkan oksijen atmosfere salınır.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İnsan derisine, saça ve göze rengini veren pigment hangisidir?",
+  "secenekler": [
+   "Klorofil",
+   "Karoten",
+   "Hemoglobin",
+   "Melanin"
+  ],
+  "dogru": 3,
+  "aciklama": "Melanositlerde üretilen melanin aynı zamanda deriyi morötesi ışınlardan korur.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bitkilerde suyu ve mineralleri kökten yapraklara taşıyan iletim dokusu hangisidir?",
+  "secenekler": [
+   "Floem (soymuk borusu)",
+   "Epidermis",
+   "Kambiyum",
+   "Ksilem (odun borusu)"
+  ],
+  "dogru": 3,
+  "aciklama": "Ksilem suyu yukarı taşır; floem ise yapraklarda üretilen besinleri bitkiye dağıtır.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mantarlar canlıların sınıflandırılmasında hangi âleme aittir?",
+  "secenekler": [
+   "Bitkiler âlemi",
+   "Hayvanlar âlemi",
+   "Mantarlar (Fungi) âlemi",
+   "Bakteriler âlemi"
+  ],
+  "dogru": 2,
+  "aciklama": "Mantarlar fotosentez yapmadıkları ve hücre duvarları kitin içerdiği için ayrı bir âlem olarak sınıflandırılır.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ölü bitki ve hayvanları parçalayarak maddeleri doğaya geri kazandıran canlılara ne ad verilir?",
+  "secenekler": [
+   "Ayrıştırıcılar",
+   "Üreticiler",
+   "Otçullar",
+   "Etçiller"
+  ],
+  "dogru": 0,
+  "aciklama": "Bakteri ve mantarlar gibi ayrıştırıcılar besin döngüsünü tamamlar.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çekim yaptığı X-ışını kırınım fotoğrafı (Fotoğraf 51) DNA'nın sarmal yapısının anlaşılmasında kilit rol oynayan bilim insanı kimdir?",
+  "secenekler": [
+   "Barbara McClintock",
+   "Rosalind Franklin",
+   "Dorothy Hodgkin",
+   "Lise Meitner"
+  ],
+  "dogru": 1,
+  "aciklama": "Franklin'in verileri Watson ve Crick'in 1953'teki çift sarmal modeline temel oluşturdu.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Charles Darwin'in beş yıl süren dünya gezisine katıldığı geminin adı nedir?",
+  "secenekler": [
+   "HMS Beagle",
+   "HMS Endeavour",
+   "Mayflower",
+   "HMS Victory"
+  ],
+  "dogru": 0,
+  "aciklama": "Darwin 1831-1836 yılları arasında Beagle ile yaptığı yolculukta evrim kuramının temelini oluşturan gözlemler yaptı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hücre içine gen düzenleme yapmayı sağlayan CRISPR-Cas9 yöntemi için 2020 Nobel Kimya Ödülü'nü kazanan ikili kimlerdir?",
+  "secenekler": [
+   "Jennifer Doudna ve Emmanuelle Charpentier",
+   "James Watson ve Francis Crick",
+   "Pierre ve Marie Curie",
+   "Frederick Banting ve Charles Best"
+  ],
+  "dogru": 0,
+  "aciklama": "Doudna ve Charpentier, DNA'yı belirli noktalardan kesen 'genetik makası' geliştirdi.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kalp ile akciğerler arasındaki kan dolaşımına ne ad verilir?",
+  "secenekler": [
+   "Büyük dolaşım",
+   "Lenf dolaşımı",
+   "Kapı dolaşımı",
+   "Küçük dolaşım"
+  ],
+  "dogru": 3,
+  "aciklama": "Küçük dolaşımda kirli kan akciğerlere gider, oksijenlenip kalbe geri döner.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Doktorların kalp ve akciğer seslerini dinlemek için kullandığı alet hangisidir?",
+  "secenekler": [
+   "Otoskop",
+   "Stetoskop",
+   "Endoskop",
+   "Termometre"
+  ],
+  "dogru": 1,
+  "aciklama": "Stetoskop 1816'da Fransız hekim René Laennec tarafından icat edildi.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "HIV virüsü bağışıklık sisteminde öncelikle hangi hücreleri hedef alır?",
+  "secenekler": [
+   "Alyuvarlar",
+   "Trombositler",
+   "Yardımcı T hücreleri",
+   "Sinir hücreleri"
+  ],
+  "dogru": 2,
+  "aciklama": "HIV, CD4 reseptörü taşıyan yardımcı T hücrelerini yok ederek bağışıklığı zayıflatır.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İnce bağırsağın mideden sonra gelen ilk bölümüne ne ad verilir?",
+  "secenekler": [
+   "Kör bağırsak",
+   "Kalın bağırsak",
+   "Yemek borusu",
+   "Onikiparmak bağırsağı"
+  ],
+  "dogru": 3,
+  "aciklama": "Pankreas özsuyu ve safra, onikiparmak bağırsağına (duodenum) dökülür.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yutkunma sırasında soluk borusunun girişini kapatarak besinin akciğerlere kaçmasını önleyen yapı hangisidir?",
+  "secenekler": [
+   "Gırtlak kapağı (epiglot)",
+   "Küçük dil",
+   "Ses telleri",
+   "Bademcik"
+  ],
+  "dogru": 0,
+  "aciklama": "Epiglot yutma anında soluk borusunun üstüne kapanarak besini yemek borusuna yönlendirir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kasları kemiklere bağlayan sağlam bağ dokusu yapısına ne ad verilir?",
+  "secenekler": [
+   "Tendon (kiriş)",
+   "Ligament (eklem bağı)",
+   "Kıkırdak",
+   "Menisküs"
+  ],
+  "dogru": 0,
+  "aciklama": "Tendonlar kasları kemiklere, ligamentler ise kemikleri birbirine bağlar.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bebeklerin kafatası kemikleri arasındaki, henüz kemikleşmemiş yumuşak bölgelere ne ad verilir?",
+  "secenekler": [
+   "Bıngıldak",
+   "Omur",
+   "Menisküs",
+   "Gözyaşı kanalı"
+  ],
+  "dogru": 0,
+  "aciklama": "Bıngıldaklar doğumda kafanın şekil değiştirmesine ve beynin büyümesine olanak tanır.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Alerjik tepkimelerde kaşıntı, kızarıklık ve şişliğe yol açan, vücutta salgılanan madde hangisidir?",
+  "secenekler": [
+   "İnsülin",
+   "Melatonin",
+   "Endorfin",
+   "Histamin"
+  ],
+  "dogru": 3,
+  "aciklama": "Alerji ilaçlarının önemli bir bölümü histaminin etkisini engelleyen antihistaminiklerdir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Diz kapağının altına hafifçe vurulunca bacağın sıçraması gibi refleksleri yöneten merkez hangisidir?",
+  "secenekler": [
+   "Beyin kabuğu",
+   "Beyincik",
+   "Hipofiz",
+   "Omurilik"
+  ],
+  "dogru": 3,
+  "aciklama": "Diz refleksi omurilik düzeyinde işlenir ve beyne ulaşmadan yanıt oluşur.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pıhtılaşma bozukluğu nedeniyle kanamanın kolayca durmadığı kalıtsal hastalık hangisidir?",
+  "secenekler": [
+   "Lösemi",
+   "Hemofili",
+   "Anemi",
+   "Diyabet"
+  ],
+  "dogru": 1,
+  "aciklama": "Hemofilide pıhtılaşma faktörlerinden biri eksik ya da yetersizdir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hücrede proteinleri paketleyip salgılanmaya hazırlayan organel hangisidir?",
+  "secenekler": [
+   "Lizozom",
+   "Mitokondri",
+   "Sentrozom",
+   "Golgi cisimciği"
+  ],
+  "dogru": 3,
+  "aciklama": "Golgi aygıtı, proteinleri değiştirip keseciklere paketleyerek hücre içinde ya da dışında gidecekleri yere yollar.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bakteriler gibi zarla çevrili belirgin bir çekirdeği olmayan canlılara ne ad verilir?",
+  "secenekler": [
+   "Prokaryot",
+   "Ökaryot",
+   "Protist",
+   "Omurgasız"
+  ],
+  "dogru": 0,
+  "aciklama": "Prokaryotlarda DNA sitoplazmada serbest halde bulunur.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bitkiler fotosentez için havadan hangi gazı alır?",
+  "secenekler": [
+   "Oksijen",
+   "Karbondioksit",
+   "Azot",
+   "Helyum"
+  ],
+  "dogru": 1,
+  "aciklama": "Bitkiler CO₂ ve suyu ışık enerjisiyle glikoza dönüştürür.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Teleskobunu gökyüzüne çevirerek Jüpiter'in dört büyük uydusunu 1610'da keşfeden bilim insanı kimdir?",
+  "secenekler": [
+   "Nikolaus Kopernik",
+   "Galileo Galilei",
+   "Johannes Kepler",
+   "Isaac Newton"
+  ],
+  "dogru": 1,
+  "aciklama": "Io, Europa, Ganymede ve Callisto bugün 'Galileo uyduları' olarak anılır.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Gölge açılarını kullanarak Dünya'nın çevresini şaşırtıcı bir doğrulukla hesaplayan antik Yunan bilgini kimdir?",
+  "secenekler": [
+   "Ptolemaios",
+   "Thales",
+   "Hipparkos",
+   "Eratosthenes"
+  ],
+  "dogru": 3,
+  "aciklama": "Eratosthenes, Siene ve İskenderiye'deki gölge farkından yola çıkarak Dünya'nın çevresini hesapladı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uzak gökadaların bizden uzaklaştığını göstererek evrenin genişlediğini ortaya koyan astronom kimdir?",
+  "secenekler": [
+   "Carl Sagan",
+   "Arthur Eddington",
+   "Edwin Hubble",
+   "Fred Hoyle"
+  ],
+  "dogru": 2,
+  "aciklama": "Hubble 1929'da gökadaların uzaklaşma hızlarının uzaklıklarıyla orantılı olduğunu gösterdi.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1969'da Ay'a ilk insanlı inişi gerçekleştiren görev hangisidir?",
+  "secenekler": [
+   "Apollo 13",
+   "Gemini 4",
+   "Apollo 11",
+   "Vostok 1"
+  ],
+  "dogru": 2,
+  "aciklama": "Apollo 11'in Kartal adlı iniş modülü 20 Temmuz 1969'da Sükûnet Denizi'ne indi.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Uzaya giden ilk kadın kimdir?",
+  "secenekler": [
+   "Valentina Tereşkova",
+   "Sally Ride",
+   "Svetlana Savitskaya",
+   "Mae Jemison"
+  ],
+  "dogru": 0,
+  "aciklama": "Tereşkova 1963'te Vostok 6 ile yaklaşık üç gün yörüngede kaldı.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hubble Uzay Teleskobu hangi yıl fırlatıldı?",
+  "secenekler": [
+   "1977",
+   "2001",
+   "1990",
+   "1969"
+  ],
+  "dogru": 2,
+  "aciklama": "Hubble 24 Nisan 1990'da Discovery mekiğiyle fırlatıldı.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gece gökyüzünde görülen en parlak yıldız hangisidir?",
+  "secenekler": [
+   "Kutup Yıldızı",
+   "Sirius (Akyıldız)",
+   "Betelgeuse",
+   "Vega"
+  ],
+  "dogru": 1,
+  "aciklama": "Büyük Köpek takımyıldızındaki Sirius, Güneş dışında gökyüzünün en parlak yıldızıdır.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güneş Sistemi'ndeki en büyük uydu hangisidir?",
+  "secenekler": [
+   "Titan",
+   "Ganymede",
+   "Ay",
+   "Europa"
+  ],
+  "dogru": 1,
+  "aciklama": "Jüpiter'in uydusu Ganymede, Merkür gezegeninden bile büyüktür.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güneş Sistemi'nin volkanik açıdan en etkin cismi olarak bilinen Io hangi gezegenin uydusudur?",
+  "secenekler": [
+   "Jüpiter",
+   "Satürn",
+   "Uranüs",
+   "Neptün"
+  ],
+  "dogru": 0,
+  "aciklama": "Jüpiter'in güçlü gelgit kuvvetleri Io'nun içini ısıtarak sürekli volkanik patlamalara yol açar.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dönme ekseni neredeyse yörünge düzlemine yatık olduğu için 'yan yatmış' dönen gezegen hangisidir?",
+  "secenekler": [
+   "Neptün",
+   "Mars",
+   "Uranüs",
+   "Satürn"
+  ],
+  "dogru": 2,
+  "aciklama": "Uranüs'ün eksen eğikliği yaklaşık 98 derecedir.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kendi ekseni çevresindeki dönüşü, Güneş çevresindeki dolanımından daha uzun süren gezegen hangisidir?",
+  "secenekler": [
+   "Merkür",
+   "Mars",
+   "Venüs",
+   "Jüpiter"
+  ],
+  "dogru": 2,
+  "aciklama": "Venüs kendi ekseni çevresinde yaklaşık 243 Dünya gününde dönerken Güneş'i yaklaşık 225 günde dolanır.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Asteroit kuşağı Güneş Sistemi'nde hangi iki gezegenin yörüngeleri arasında yer alır?",
+  "secenekler": [
+   "Mars ve Jüpiter",
+   "Dünya ve Mars",
+   "Jüpiter ve Satürn",
+   "Venüs ve Dünya"
+  ],
+  "dogru": 0,
+  "aciklama": "Asteroit kuşağı Mars ile Jüpiter arasında, milyonlarca kayalık cisimden oluşur.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Astronomik birim (AB) neye eşit kabul edilir?",
+  "secenekler": [
+   "Işığın bir yılda aldığı yola",
+   "Dünya ile Güneş arasındaki ortalama uzaklığa",
+   "Dünya ile Ay arasındaki uzaklığa",
+   "Güneş'in çapına"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir astronomik birim yaklaşık 149,6 milyon km olup Güneş Sistemi içi uzaklıklarda kullanılır.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ay tutulması Ay'ın hangi evresinde gerçekleşebilir?",
+  "secenekler": [
+   "Yeni ay",
+   "İlk dördün",
+   "Son dördün",
+   "Dolunay"
+  ],
+  "dogru": 3,
+  "aciklama": "Ay tutulmasında Dünya, Güneş ile Ay'ın arasına girer; bu ancak dolunayda olabilir.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Denizlerde gelgitlerin (med-cezir) oluşmasının başlıca nedeni nedir?",
+  "secenekler": [
+   "Rüzgârlar",
+   "Depremler",
+   "Ay'ın kütle çekimi",
+   "Okyanus akıntıları"
+  ],
+  "dogru": 2,
+  "aciklama": "Ay'ın çekimi okyanus sularını kabartır; Güneş'in çekimi de daha küçük bir katkı yapar.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünya'nın dönme ekseni yörünge düzlemine göre yaklaşık kaç derece eğiktir?",
+  "secenekler": [
+   "10°",
+   "23,5°",
+   "45°",
+   "90°"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu eğiklik dönencelerin ve kutup dairelerinin konumunu belirler.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Evrenin yaşı bugünkü bilimsel hesaplara göre yaklaşık ne kadardır?",
+  "secenekler": [
+   "13,8 milyar yıl",
+   "4,5 milyar yıl",
+   "100 milyar yıl",
+   "1 milyar yıl"
+  ],
+  "dogru": 0,
+  "aciklama": "Kozmik mikrodalga arka plan ışımasının ölçümleri evrenin yaklaşık 13,8 milyar yaşında olduğunu gösterir.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güneş, ömrünün sonunda nasıl bir gök cismine dönüşecektir?",
+  "secenekler": [
+   "Beyaz cüce",
+   "Kara delik",
+   "Nötron yıldızı",
+   "Pulsar"
+  ],
+  "dogru": 0,
+  "aciklama": "Güneş kırmızı dev evresinden sonra dış katmanlarını atıp beyaz cüceye dönüşecektir; kara delik için kütlesi yetersizdir.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Büyük kütleli bir yıldızın ömrünün sonunda geçirdiği dev patlamaya ne ad verilir?",
+  "secenekler": [
+   "Kuasar",
+   "Bulutsu",
+   "Süpernova",
+   "Güneş patlaması"
+  ],
+  "dogru": 2,
+  "aciklama": "Süpernovalar kısa süre için tüm bir gökada kadar parlayabilir ve ağır elementleri uzaya saçar.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir kuyruklu yıldızın kuyruğu genellikle hangi yöne doğru uzanır?",
+  "secenekler": [
+   "Hareket ettiği yönün tersine",
+   "Her zaman Dünya'ya doğru",
+   "Güneş'in tersi yönüne",
+   "Güneş'e doğru"
+  ],
+  "dogru": 2,
+  "aciklama": "Güneş rüzgârı ve ışınım basıncı kuyruğu Güneş'ten uzağa doğru iter.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güneş'in görünen yüzeyinin (fotosfer) sıcaklığı yaklaşık kaç °C'dir?",
+  "secenekler": [
+   "500 °C",
+   "55.000 °C",
+   "5.500 °C",
+   "15 milyon °C"
+  ],
+  "dogru": 2,
+  "aciklama": "15 milyon °C Güneş çekirdeğinin sıcaklığıdır; yüzey yaklaşık 5.500 °C'dir.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Uranüs'ün yörüngesindeki sapmalardan yola çıkılarak matematiksel hesaplamayla yeri öngörülüp keşfedilen gezegen hangisidir?",
+  "secenekler": [
+   "Neptün",
+   "Satürn",
+   "Plüton",
+   "Jüpiter"
+  ],
+  "dogru": 0,
+  "aciklama": "Le Verrier'nin hesapladığı konumda Neptün 1846'da Johann Galle tarafından gözlendi.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Uzaya giden ilk Türk astronot kimdir?",
+  "secenekler": [
+   "Tuva Cihangir Atasever",
+   "Alper Gezeravcı",
+   "Aziz Sancar",
+   "Cahit Arf"
+  ],
+  "dogru": 1,
+  "aciklama": "Alper Gezeravcı Ocak 2024'te Uluslararası Uzay İstasyonu'na giderek ilk Türk astronot oldu.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ay'ın Dünya'dan bakıldığında hep aynı yüzünü göstermesinin nedeni nedir?",
+  "secenekler": [
+   "Ay'ın kendi ekseni çevresinde hiç dönmemesi",
+   "Dünya'nın gölgesinin diğer yüzü gizlemesi",
+   "Kendi çevresinde dönme süresinin Dünya çevresindeki dolanma süresine eşit olması",
+   "Ay'ın arka yüzünün ışığı yansıtmaması"
+  ],
+  "dogru": 2,
+  "aciklama": "Gelgit kilitlenmesi nedeniyle Ay bir turda kendi ekseni çevresinde de tam bir kez döner.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir kara deliğin çevresinde, içinden ışığın bile geri dönemediği sınıra ne ad verilir?",
+  "secenekler": [
+   "Fotosfer",
+   "Heliopoz",
+   "Olay ufku",
+   "Roche sınırı"
+  ],
+  "dogru": 2,
+  "aciklama": "Olay ufkunu geçen hiçbir madde veya ışık dışarıya kaçamaz.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Büyük Patlama (Big Bang) kuramının en güçlü kanıtlarından biri olan, evrenin her yönünden gelen sönük ışıma hangisidir?",
+  "secenekler": [
+   "Güneş rüzgârı",
+   "Gama ışını patlamaları",
+   "Kozmik mikrodalga arka plan ışıması",
+   "Kuzey ışıkları"
+  ],
+  "dogru": 2,
+  "aciklama": "1965'te Penzias ve Wilson'ın keşfettiği bu ışıma, evrenin erken sıcak döneminden kalmıştır.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ay'ın Dünya'ya ortalama uzaklığı yaklaşık ne kadardır?",
+  "secenekler": [
+   "38 bin km",
+   "3,8 milyon km",
+   "150 milyon km",
+   "384 bin km"
+  ],
+  "dogru": 3,
+  "aciklama": "Ay Dünya'dan ortalama yaklaşık 384.400 km uzaklıktadır.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ay'ın oluşumunu açıklayan en yaygın kabul gören kuram hangisidir?",
+  "secenekler": [
+   "Ay'ın Güneş'ten kopması",
+   "Ay'ın başka bir yıldız sisteminden yakalanması",
+   "Ay'ın Pasifik Okyanusu'ndan kopması",
+   "Genç Dünya'ya Mars büyüklüğünde bir cismin çarpması (dev çarpışma)"
+  ],
+  "dogru": 3,
+  "aciklama": "Theia adı verilen cismin çarpışmasıyla saçılan malzemenin birleşerek Ay'ı oluşturduğu düşünülür.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güneş hangi yıldız türündendir?",
+  "secenekler": [
+   "Kırmızı dev",
+   "Beyaz cüce",
+   "Sarı cüce (G tipi anakol yıldızı)",
+   "Mavi süperdev"
+  ],
+  "dogru": 2,
+  "aciklama": "Güneş, çekirdeğinde hidrojen yakan orta büyüklükte, G tipi bir anakol yıldızıdır.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdaki gezegenlerden hangisinin hiç doğal uydusu yoktur?",
+  "secenekler": [
+   "Mars",
+   "Neptün",
+   "Merkür",
+   "Uranüs"
+  ],
+  "dogru": 2,
+  "aciklama": "Güneş Sistemi'nde uydusu olmayan gezegenler yalnızca Merkür ve Venüs'tür.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Güneş yüzeyinde koyu lekeler olarak görülen güneş lekeleri neden koyu görünür?",
+  "secenekler": [
+   "Güneş'in yüzeyindeki delikler oldukları için",
+   "Önlerinden gezegenler geçtiği için",
+   "Çevrelerine göre daha soğuk oldukları için",
+   "Katı kayalardan oluştukları için"
+  ],
+  "dogru": 2,
+  "aciklama": "Güneş lekelerinde güçlü manyetik alanlar ısı akışını engeller ve bu bölgeler çevresinden yaklaşık 1.500 °C daha soğuk olur.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gece ile gündüzün dünyanın her yerinde yaklaşık eşit sürdüğü tarihlere ne ad verilir?",
+  "secenekler": [
+   "Ekinoks (gece-gündüz eşitliği)",
+   "Gündönümü",
+   "Perihelyon",
+   "Tutulma"
+  ],
+  "dogru": 0,
+  "aciklama": "Ekinokslar her yıl 21 Mart ve 23 Eylül civarında yaşanır.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Astronotların Ay'daki ayak izlerinin milyonlarca yıl bozulmadan kalabilecek olmasının başlıca nedeni nedir?",
+  "secenekler": [
+   "Ay toprağının çok sert olması",
+   "Ay'da rüzgâr ve yağış gibi hava olaylarının olmaması",
+   "Ay'ın çok soğuk olması",
+   "Ay'da yerçekiminin hiç olmaması"
+  ],
+  "dogru": 1,
+  "aciklama": "Ay'da kayda değer bir atmosfer olmadığı için izleri silecek rüzgâr veya su yoktur.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ozon tabakası atmosferin hangi katmanında yer alır?",
+  "secenekler": [
+   "Troposfer",
+   "Stratosfer",
+   "Mezosfer",
+   "Ekzosfer"
+  ],
+  "dogru": 1,
+  "aciklama": "Ozon tabakası yaklaşık 15-35 km yükseklikte, stratosferde bulunur.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünya'nın en iç katmanı hangisidir?",
+  "secenekler": [
+   "Dış çekirdek",
+   "İç çekirdek",
+   "Manto",
+   "Yer kabuğu"
+  ],
+  "dogru": 1,
+  "aciklama": "Katı demir ve nikelden oluşan iç çekirdeğin sıcaklığı Güneş yüzeyine yakındır.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kıtaların bir zamanlar birleşik olup zamanla birbirinden uzaklaştığını (kıta kayması) öne süren bilim insanı kimdir?",
+  "secenekler": [
+   "Alfred Wegener",
+   "Charles Lyell",
+   "James Hutton",
+   "Alexander von Humboldt"
+  ],
+  "dogru": 0,
+  "aciklama": "Wegener 1912'de kıtaların kıyı şekilleri ve fosil benzerliklerine dayanarak kıta kayması kuramını önerdi.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deprem dalgalarını algılayıp kaydeden alete ne ad verilir?",
+  "secenekler": [
+   "Sismograf",
+   "Barometre",
+   "Altimetre",
+   "Higrometre"
+  ],
+  "dogru": 0,
+  "aciklama": "Sismograflar yer sarsıntılarını kaydederek depremin büyüklüğünün ve yerinin belirlenmesini sağlar.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kuzey Anadolu Fayı hangi fay türüne örnektir?",
+  "secenekler": [
+   "Normal fay",
+   "Sağ yanal doğrultu atımlı fay",
+   "Ters fay",
+   "Sol yanal doğrultu atımlı fay"
+  ],
+  "dogru": 1,
+  "aciklama": "Kuzey Anadolu Fayı'nda Anadolu levhası Avrasya levhasına göre yatay olarak batıya kayar.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdakilerden hangisi magmanın yer altında yavaş soğumasıyla oluşan bir magmatik kayaçtır?",
+  "secenekler": [
+   "Mermer",
+   "Granit",
+   "Kireçtaşı",
+   "Kumtaşı"
+  ],
+  "dogru": 1,
+  "aciklama": "Granit derinde yavaş soğuduğu için gözle görülebilen iri kristaller içerir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fosillere en çok hangi tür kayaçlarda rastlanır?",
+  "secenekler": [
+   "Magmatik kayaçlar",
+   "Başkalaşım kayaçları",
+   "Volkanik camlar",
+   "Tortul kayaçlar"
+  ],
+  "dogru": 3,
+  "aciklama": "Canlı kalıntıları katman katman biriken tortularda gömülerek korunur.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pamukkale'nin beyaz basamaklarını oluşturan, sıcak su kaynaklarından çökelen kayaç hangisidir?",
+  "secenekler": [
+   "Bazalt",
+   "Granit",
+   "Traverten",
+   "Obsidiyen"
+  ],
+  "dogru": 2,
+  "aciklama": "Kalsiyum bikarbonatlı sıcak sulardan çöken kalsiyum karbonat traverten terasları oluşturur.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hava basıncını ölçmek için kullanılan alet hangisidir?",
+  "secenekler": [
+   "Termometre",
+   "Barometre",
+   "Anemometre",
+   "Higrometre"
+  ],
+  "dogru": 1,
+  "aciklama": "Barometre, 1643'te Evangelista Torricelli tarafından cıvalı tüple icat edildi.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Rüzgârın şiddetini 0'dan 12'ye kadar derecelendiren ölçek hangisidir?",
+  "secenekler": [
+   "Beaufort ölçeği",
+   "Richter ölçeği",
+   "Mohs ölçeği",
+   "Kelvin ölçeği"
+  ],
+  "dogru": 0,
+  "aciklama": "İngiliz amiral Francis Beaufort'un geliştirdiği ölçekte 12, kasırga şiddetindeki rüzgârı gösterir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünya'nın dönüşünden kaynaklanan ve Kuzey Yarımküre'de hareket eden hava ve suyu sağa saptıran etki hangisidir?",
+  "secenekler": [
+   "Doppler etkisi",
+   "Sera etkisi",
+   "Bernoulli etkisi",
+   "Coriolis etkisi"
+  ],
+  "dogru": 3,
+  "aciklama": "Coriolis etkisi kasırgaların Kuzey Yarımküre'de saat yönünün tersine dönmesine yol açar.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Su döngüsünde su buharının soğuyarak sıvı damlacıklara dönüşmesine ne ad verilir?",
+  "secenekler": [
+   "Buharlaşma",
+   "Erime",
+   "Yoğuşma",
+   "Süblimleşme"
+  ],
+  "dogru": 2,
+  "aciklama": "Bulutlar, havadaki su buharının yoğuşarak küçük damlacıklar oluşturmasıyla meydana gelir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünya'daki tatlı suyun en büyük bölümü nerede bulunur?",
+  "secenekler": [
+   "Göllerde",
+   "Nehirlerde",
+   "Buzullarda ve buz örtülerinde",
+   "Atmosferde"
+  ],
+  "dogru": 2,
+  "aciklama": "Tatlı suyun yaklaşık üçte ikisi Antarktika ve Grönland gibi yerlerdeki buzullarda donmuş halde bulunur.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Asit yağmurlarının başlıca nedeni olan gazlar hangileridir?",
+  "secenekler": [
+   "Oksijen ve azot",
+   "Helyum ve neon",
+   "Su buharı ve metan",
+   "Kükürt dioksit ve azot oksitler"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu gazlar atmosferde suyla tepkimeye girerek sülfürik ve nitrik asit oluşturur.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Deniz tabanındaki depremler veya volkanik patlamaların oluşturduğu dev dalgalara ne ad verilir?",
+  "secenekler": [
+   "Tayfun",
+   "Tsunami",
+   "Tornado",
+   "Muson"
+  ],
+  "dogru": 1,
+  "aciklama": "Tsunami Japonca 'liman dalgası' anlamına gelir ve açık denizde saatte yüzlerce km hızla ilerleyebilir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Himalaya Dağları hangi iki levhanın çarpışmasıyla oluşmuştur?",
+  "secenekler": [
+   "Afrika ve Avrasya levhaları",
+   "Hint ve Avrasya levhaları",
+   "Pasifik ve Kuzey Amerika levhaları",
+   "Arap ve Afrika levhaları"
+  ],
+  "dogru": 1,
+  "aciklama": "Hint levhasının kuzeye ilerleyip Avrasya'ya çarpması Himalayaları hâlâ yükseltmektedir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kuşlar dışındaki dinozorların yeryüzünden silinmesi yaklaşık ne zaman gerçekleşti?",
+  "secenekler": [
+   "6,6 milyon yıl önce",
+   "660 milyon yıl önce",
+   "66 milyon yıl önce",
+   "6.600 yıl önce"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu toplu yok oluşun başlıca nedeninin Meksika'daki Chicxulub kraterini oluşturan göktaşı çarpması olduğu düşünülür.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arkeolojik organik kalıntıların yaşını belirlemekte kullanılan radyoaktif izotop hangisidir?",
+  "secenekler": [
+   "Karbon-14",
+   "Kobalt-60",
+   "İyot-131",
+   "Sodyum-24"
+  ],
+  "dogru": 0,
+  "aciklama": "Yaklaşık 5.730 yıllık yarı ömrü sayesinde karbon-14 yaklaşık 50.000 yıla kadar olan kalıntıların tarihlemesinde kullanılır.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yer altından belirli aralıklarla sıcak su ve buhar püskürten doğal kaynaklara ne ad verilir?",
+  "secenekler": [
+   "Gayzer",
+   "Krater",
+   "Delta",
+   "Lagün"
+  ],
+  "dogru": 0,
+  "aciklama": "Gayzerler İzlanda, Yellowstone ve Yeni Zelanda gibi volkanik bölgelerde görülür.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "MS 79 yılında patlayarak Pompeii kentini kül altında bırakan yanardağ hangisidir?",
+  "secenekler": [
+   "Etna",
+   "Krakatoa",
+   "Stromboli",
+   "Vezüv"
+  ],
+  "dogru": 3,
+  "aciklama": "Vezüv'ün külleri Pompeii'yi o kadar iyi korudu ki kent bugün açık hava müzesi gibidir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Okyanuslardaki bilinen en derin nokta hangisidir?",
+  "secenekler": [
+   "Mariana Çukuru",
+   "Porto Riko Çukuru",
+   "Java Çukuru",
+   "Tonga Çukuru"
+  ],
+  "dogru": 0,
+  "aciklama": "Pasifik'teki Mariana Çukuru'nun en derin noktası olan Challenger Derinliği yaklaşık 11 km'dir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Doğu Pasifik'te deniz yüzeyi sularının olağandışı ısınmasıyla dünya genelinde hava olaylarını etkileyen iklim olayına ne ad verilir?",
+  "secenekler": [
+   "Muson",
+   "Golf Stream",
+   "Föhn",
+   "El Niño"
+  ],
+  "dogru": 3,
+  "aciklama": "El Niño İspanyolca 'çocuk' anlamına gelir ve genellikle Noel civarında Peru kıyılarında fark edildiği için bu adı almıştır.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kuru havada azot ve oksijenden sonra en bol bulunan gaz hangisidir?",
+  "secenekler": [
+   "Argon",
+   "Karbondioksit",
+   "Neon",
+   "Helyum"
+  ],
+  "dogru": 0,
+  "aciklama": "Argon kuru havanın yaklaşık %0,93'ünü oluşturur; bu oran karbondioksitten çok daha fazladır.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Gök gürültülü sağanak yağış ve dolu getiren, dikey olarak çok yükselen bulut türü hangisidir?",
+  "secenekler": [
+   "Kümülonimbüs",
+   "Sirüs",
+   "Stratüs",
+   "Altokümülüs"
+  ],
+  "dogru": 0,
+  "aciklama": "Kümülonimbüs bulutları 10 km'nin üzerine kadar yükselerek örs biçimli tepeler oluşturabilir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünya'nın ekvator boyunca çevresi yaklaşık ne kadardır?",
+  "secenekler": [
+   "4.000 km",
+   "400.000 km",
+   "40.000 km",
+   "12.700 km"
+  ],
+  "dogru": 2,
+  "aciklama": "Metre ilk tanımlandığında kutuptan ekvatora uzaklığın on milyonda biri olarak belirlenmişti; bu yüzden çevre yaklaşık 40.000 km'dir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "15. yüzyılda Semerkant'ta büyük bir gözlemevi kurarak kapsamlı bir yıldız kataloğu hazırlatan Türk hükümdar ve astronom kimdir?",
+  "secenekler": [
+   "Timur",
+   "Babür Şah",
+   "Uluğ Bey",
+   "Sultan Hüseyin Baykara"
+  ],
+  "dogru": 2,
+  "aciklama": "Uluğ Bey'in Zic-i Uluğ Bey adlı eseri yaklaşık bin yıldızın konumunu içerir.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1577'de İstanbul'da bir rasathane kuran Osmanlı astronomu kimdir?",
+  "secenekler": [
+   "Takiyüddin",
+   "Ali Kuşçu",
+   "Hezarfen Ahmet Çelebi",
+   "Uluğ Bey"
+  ],
+  "dogru": 0,
+  "aciklama": "Takiyüddin'in Tophane'deki rasathanesi kısa süre sonra yıktırıldı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kitabü'l-Menazır' adlı eseriyle görmenin, ışığın cisimlerden göze gelmesiyle gerçekleştiğini savunan optik bilgini kimdir?",
+  "secenekler": [
+   "İbn Heysem",
+   "El-Biruni",
+   "Cabir bin Hayyan",
+   "Razi"
+  ],
+  "dogru": 0,
+  "aciklama": "Batı'da Alhazen olarak bilinen İbn Heysem deneysel yöntemin öncülerinden sayılır.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Adını taşıyan, ağız ve göz yaralarıyla seyreden hastalığı 1937'de tanımlayan Türk hekim kimdir?",
+  "secenekler": [
+   "Hulusi Behçet",
+   "Gazi Yaşargil",
+   "Cemil Topuzlu",
+   "Besim Ömer Akalın"
+  ],
+  "dogru": 0,
+  "aciklama": "Behçet hastalığı, bir Türk hekiminin adıyla anılan ilk hastalıklardandır.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1895'te X-ışınlarını keşfederek ilk Nobel Fizik Ödülü'nü alan bilim insanı kimdir?",
+  "secenekler": [
+   "Henri Becquerel",
+   "Wilhelm Röntgen",
+   "Max Planck",
+   "Heinrich Hertz"
+  ],
+  "dogru": 1,
+  "aciklama": "Röntgen'in eşinin elini çektiği ilk röntgen filmi büyük ilgi uyandırdı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Elektrik ve manyetizmayı tek bir kuramda birleştiren dört temel denklemin sahibi kimdir?",
+  "secenekler": [
+   "Michael Faraday",
+   "James Clerk Maxwell",
+   "André-Marie Ampère",
+   "Hans Christian Ørsted"
+  ],
+  "dogru": 1,
+  "aciklama": "Maxwell denklemleri ışığın bir elektromanyetik dalga olduğunu da ortaya koydu.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Enerjinin kesikli paketler (kuantumlar) halinde yayıldığını öne sürerek kuantum kuramının temelini atan bilim insanı kimdir?",
+  "secenekler": [
+   "Max Planck",
+   "Albert Einstein",
+   "Niels Bohr",
+   "Louis de Broglie"
+  ],
+  "dogru": 0,
+  "aciklama": "Planck 1900'de kara cisim ışımasını açıklarken bugün kendi adıyla anılan sabiti tanımladı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kara deliklerin kuantum etkiler nedeniyle ışıma yapabileceğini öne süren ve 'Zamanın Kısa Tarihi' kitabıyla tanınan fizikçi kimdir?",
+  "secenekler": [
+   "Richard Feynman",
+   "Stephen Hawking",
+   "Carl Sagan",
+   "Roger Penrose"
+  ],
+  "dogru": 1,
+  "aciklama": "Hawking ışıması adı verilen bu kuramsal öngörü 1974'te yayımlandı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elektronların çekirdek çevresinde belirli enerji düzeylerinde bulunduğunu öne süren 1913 tarihli atom modeli kime aittir?",
+  "secenekler": [
+   "J. J. Thomson",
+   "Niels Bohr",
+   "John Dalton",
+   "Ernest Rutherford"
+  ],
+  "dogru": 1,
+  "aciklama": "Bohr modeli hidrojen atomunun yaydığı ışığın belirli renklerde olmasını açıkladı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Antik Yunan'da 'tıbbın babası' olarak anılan ve adıyla hekimlik andı bilinen kişi kimdir?",
+  "secenekler": [
+   "Galenos",
+   "Aristoteles",
+   "Hipokrat",
+   "Asklepios"
+  ],
+  "dogru": 2,
+  "aciklama": "Hipokrat hastalıkların tanrısal değil doğal nedenleri olduğunu savundu.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1967'de dünyanın ilk başarılı insandan insana kalp naklini gerçekleştiren cerrah kimdir?",
+  "secenekler": [
+   "Michael DeBakey",
+   "Joseph Murray",
+   "Norman Shumway",
+   "Christiaan Barnard"
+  ],
+  "dogru": 3,
+  "aciklama": "Barnard bu ameliyatı Güney Afrika'nın Cape Town kentindeki Groote Schuur Hastanesi'nde yaptı.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İlk elektrik pilini (Volta pili) 1800'de geliştiren bilim insanı kimdir?",
+  "secenekler": [
+   "Luigi Galvani",
+   "Benjamin Franklin",
+   "Alessandro Volta",
+   "André-Marie Ampère"
+  ],
+  "dogru": 2,
+  "aciklama": "Volta, çinko ve bakır diskleri tuzlu suya batırılmış kartonlarla üst üste dizerek sürekli akım elde etti.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünya'nın Güneş çevresindeki bir tam dolanımı yaklaşık ne kadar sürer?",
+  "secenekler": [
+   "30 gün",
+   "24 saat",
+   "100 gün",
+   "365 gün"
+  ],
+  "dogru": 3,
+  "aciklama": "Dünya Güneş'in çevresindeki turunu yaklaşık 365,25 günde tamamlar; bu süre bir yılı oluşturur.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Halk arasında 'Çoban Yıldızı' ya da 'Zühre' diye bilinen parlak gök cismi aslında hangi gezegendir?",
+  "secenekler": [
+   "Mars",
+   "Venüs",
+   "Jüpiter",
+   "Merkür"
+  ],
+  "dogru": 1,
+  "aciklama": "Venüs, Ay'dan sonra gece gökyüzünün en parlak doğal cismidir ve sabah ya da akşam görülür.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gökyüzünde yıldızların oluşturduğu ve adlandırılmış tanınabilir desenlere ne ad verilir?",
+  "secenekler": [
+   "Gökada",
+   "Takımyıldız",
+   "Bulutsu",
+   "Yörünge"
+  ],
+  "dogru": 1,
+  "aciklama": "Büyük Ayı ve Orion, en tanınmış takımyıldızlardandır.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gözle görülemeyecek kadar küçük canlı ve yapıları büyüterek incelemeye yarayan alet hangisidir?",
+  "secenekler": [
+   "Teleskop",
+   "Periskop",
+   "Stetoskop",
+   "Mikroskop"
+  ],
+  "dogru": 3,
+  "aciklama": "Mikroskop mercekler yardımıyla hücreler ve mikroplar gibi küçük yapıları görünür kılar.",
+  "konu": "Bilim Tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Termometre ne ölçmek için kullanılır?",
+  "secenekler": [
+   "Basınç",
+   "Nem",
+   "Ağırlık",
+   "Sıcaklık"
+  ],
+  "dogru": 3,
+  "aciklama": "Termometre maddelerin ısınınca genleşmesi gibi özelliklerden yararlanarak sıcaklığı ölçer.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fizikte bir cismi itme ya da çekme etkisine ne ad verilir?",
+  "secenekler": [
+   "Kuvvet",
+   "Enerji",
+   "Hız",
+   "Kütle"
+  ],
+  "dogru": 0,
+  "aciklama": "Kuvvet cisimlerin hareket durumunu veya şeklini değiştirebilen etkidir.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birbirine sürtünen yüzeyler arasında harekete karşı koyan kuvvete ne ad verilir?",
+  "secenekler": [
+   "Kaldırma kuvveti",
+   "Sürtünme kuvveti",
+   "Manyetik kuvvet",
+   "Merkezkaç kuvveti"
+  ],
+  "dogru": 1,
+  "aciklama": "Sürtünme yürümemizi sağlar ama makinelerde enerji kaybına ve ısınmaya yol açar.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi elektriği en iyi iletir?",
+  "secenekler": [
+   "Plastik",
+   "Bakır",
+   "Tahta",
+   "Cam"
+  ],
+  "dogru": 1,
+  "aciklama": "Bakır iyi iletken ve ucuz olduğu için elektrik kablolarında yaygın kullanılır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Düz bir aynanın karşısında sağ elimizi kaldırdığımızda, aynadaki görüntümüz hangi elini kaldırmış gibi görünür?",
+  "secenekler": [
+   "Sağ elini",
+   "İki elini birden",
+   "Hiçbir elini",
+   "Sol elini"
+  ],
+  "dogru": 3,
+  "aciklama": "Düz aynada görüntü sağ-sol yönünde ters döner.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir maddenin sıvı hâlden gaz hâline geçmesine ne ad verilir?",
+  "secenekler": [
+   "Yoğuşma",
+   "Buharlaşma",
+   "Donma",
+   "Erime"
+  ],
+  "dogru": 1,
+  "aciklama": "Islak çamaşırların kuruması buharlaşmaya günlük bir örnektir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir maddenin sıvı hâlden katı hâle geçmesine ne ad verilir?",
+  "secenekler": [
+   "Erime",
+   "Donma",
+   "Süblimleşme",
+   "Buharlaşma"
+  ],
+  "dogru": 1,
+  "aciklama": "Saf su deniz seviyesinde 0 °C'de donarak buza dönüşür.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Şekerin suya atılıp karıştırıldığında gözden kaybolmasına ne ad verilir?",
+  "secenekler": [
+   "Çözünme",
+   "Erime",
+   "Buharlaşma",
+   "Yanma"
+  ],
+  "dogru": 0,
+  "aciklama": "Çözünmede şeker molekülleri su molekülleri arasına dağılır; bu fiziksel bir değişimdir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'He' sembolüyle gösterilen element hangisidir?",
+  "secenekler": [
+   "Hidrojen",
+   "Hafniyum",
+   "Helyum",
+   "Holmiyum"
+  ],
+  "dogru": 2,
+  "aciklama": "Adını Yunanca Güneş anlamına gelen 'helios'tan alan helyum, ilk olarak Güneş'in tayfında fark edildi.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Al' sembolüyle gösterilen element hangisidir?",
+  "secenekler": [
+   "Altın",
+   "Alüminyum",
+   "Argon",
+   "Arsenik"
+  ],
+  "dogru": 1,
+  "aciklama": "Alüminyum hafif ve paslanmaya dayanıklı olduğundan kutu, folyo ve uçak yapımında kullanılır.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gazlı içeceklere kabarcık ve hafif ekşilik veren gaz hangisidir?",
+  "secenekler": [
+   "Oksijen",
+   "Karbondioksit",
+   "Azot",
+   "Helyum"
+  ],
+  "dogru": 1,
+  "aciklama": "Basınç altında içeceğe çözdürülen CO₂, kapak açılınca kabarcıklar halinde ayrılır.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kaygan dokulu, tadı acı olan ve kırmızı turnusol kâğıdını maviye çeviren sabun gibi maddeler hangi gruptandır?",
+  "secenekler": [
+   "Baz",
+   "Asit",
+   "Tuz",
+   "Soygaz"
+  ],
+  "dogru": 0,
+  "aciklama": "Bazların pH değeri 7'nin üzerindedir; sabun ve çamaşır suyu bazik maddelerdir.",
+  "konu": "Kimya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İnsan vücudundaki en büyük eklem hangisidir?",
+  "secenekler": [
+   "Dirsek eklemi",
+   "Bilek eklemi",
+   "Diz eklemi",
+   "Çene eklemi"
+  ],
+  "dogru": 2,
+  "aciklama": "Diz eklemi uyluk kemiği, kaval kemiği ve diz kapağı arasında yer alır.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kulağa gelen ses dalgalarıyla titreşen ince zara ne ad verilir?",
+  "secenekler": [
+   "Retina",
+   "Diyafram",
+   "Kornea",
+   "Kulak zarı"
+  ],
+  "dogru": 3,
+  "aciklama": "Kulak zarındaki titreşimler orta kulak kemikçikleriyle iç kulağa iletilir.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atardamar ile toplardamarları birbirine bağlayan, vücuttaki en ince damarlara ne ad verilir?",
+  "secenekler": [
+   "Aort",
+   "Kılcal damarlar",
+   "Şah damarı",
+   "Lenf damarları"
+  ],
+  "dogru": 1,
+  "aciklama": "Kılcal damarların ince duvarlarından oksijen ve besinler dokulara geçer.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Omurilik vücutta hangi yapının içinde korunur?",
+  "secenekler": [
+   "Kafatası",
+   "Göğüs kafesi",
+   "Leğen kemiği",
+   "Omurga"
+  ],
+  "dogru": 3,
+  "aciklama": "Omurilik, omurların ortasındaki kanaldan geçerek darbelere karşı korunur.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Soluk borusunun ikiye ayrılarak akciğerlere giren dallarına ne ad verilir?",
+  "secenekler": [
+   "Alveol",
+   "Gırtlak",
+   "Yutak",
+   "Bronş"
+  ],
+  "dogru": 3,
+  "aciklama": "Bronşlar akciğer içinde giderek incelen bronşçuklara ayrılır.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Besinlerin sindirimi vücudun hangi bölümünde başlar?",
+  "secenekler": [
+   "Ağızda",
+   "Midede",
+   "İnce bağırsakta",
+   "Kalın bağırsakta"
+  ],
+  "dogru": 0,
+  "aciklama": "Sindirim, dişlerle çiğneme ve tükürükteki enzimlerle ağızda başlar.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vücudu mikroplara ve hastalıklara karşı koruyan sisteme ne ad verilir?",
+  "secenekler": [
+   "Sindirim sistemi",
+   "Boşaltım sistemi",
+   "Bağışıklık sistemi",
+   "İskelet sistemi"
+  ],
+  "dogru": 2,
+  "aciklama": "Akyuvarlar, antikorlar ve lenf düğümleri bağışıklık sisteminin parçalarıdır.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşıların temel amacı nedir?",
+  "secenekler": [
+   "Hastalığa yakalanmış birini hemen iyileştirmek",
+   "Vücuda vitamin sağlamak",
+   "Vücudu belirli bir hastalığa karşı bağışıklık kazanmaya hazırlamak",
+   "Kan şekerini düşürmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Aşılar zayıflatılmış ya da etkisiz hale getirilmiş mikrop parçalarıyla bağışıklık sistemini önceden eğitir.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kasların ve dokuların büyümesi ve onarımı için en gerekli besin öğesi hangisidir?",
+  "secenekler": [
+   "Protein",
+   "Karbonhidrat",
+   "Su",
+   "Lif"
+  ],
+  "dogru": 0,
+  "aciklama": "Proteinler amino asitlerden oluşur ve vücudun yapı taşı olarak görev yapar.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ekmek, pirinç ve makarnada bol bulunan, vücudun başlıca hızlı enerji kaynağı olan besin öğesi hangisidir?",
+  "secenekler": [
+   "Protein",
+   "Vitamin",
+   "Mineral",
+   "Karbonhidrat"
+  ],
+  "dogru": 3,
+  "aciklama": "Karbonhidratlar sindirilerek glikoza dönüşür ve hücrelere hızlı enerji sağlar.",
+  "konu": "İnsan Vücudu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir tohumun uygun koşullarda filizlenip yeni bir bitki oluşturmaya başlamasına ne ad verilir?",
+  "secenekler": [
+   "Tozlaşma",
+   "Fotosentez",
+   "Çimlenme",
+   "Terleme"
+  ],
+  "dogru": 2,
+  "aciklama": "Çimlenme için su, uygun sıcaklık ve oksijen gereklidir.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kesilmiş bir ağaç gövdesindeki halkalar en çok neyi tahmin etmeye yarar?",
+  "secenekler": [
+   "Ağacın boyunu",
+   "Ağacın yaşını",
+   "Ağacın türünü",
+   "Yapraklarının sayısını"
+  ],
+  "dogru": 1,
+  "aciklama": "Ağaçlar her yıl gövdelerine bir büyüme halkası ekler; halkaları saymak yaşı verir.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir canlının yaşadığı ve ihtiyaçlarını karşıladığı doğal ortama ne ad verilir?",
+  "secenekler": [
+   "Habitat (yaşam alanı)",
+   "Popülasyon",
+   "Besin zinciri",
+   "Tür"
+  ],
+  "dogru": 0,
+  "aciklama": "Örneğin mercan resifleri birçok deniz canlısının habitatıdır.",
+  "konu": "Biyoloji"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünya'nın üzerinde yaşadığımız en dış katı katmanına ne ad verilir?",
+  "secenekler": [
+   "Manto",
+   "Dış çekirdek",
+   "Yer kabuğu",
+   "Atmosfer"
+  ],
+  "dogru": 2,
+  "aciklama": "Yer kabuğu, Dünya'nın çok ince bir dış kabuğudur; okyanus altında daha incedir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Toprağın su ve rüzgâr etkisiyle aşınıp taşınmasına ne ad verilir?",
+  "secenekler": [
+   "Deprem",
+   "Heyelan",
+   "Volkanizma",
+   "Erozyon"
+  ],
+  "dogru": 3,
+  "aciklama": "Bitki örtüsü toprağı tutarak erozyonu önler.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hava olaylarını inceleyen ve hava durumunu tahmin eden bilim dalı hangisidir?",
+  "secenekler": [
+   "Jeoloji",
+   "Meteoroloji",
+   "Ekoloji",
+   "Astroloji"
+  ],
+  "dogru": 1,
+  "aciklama": "Meteoroloji adını 'gökte olan şeyler' anlamındaki Yunanca kelimeden alır.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fosiller yoluyla geçmişte yaşamış canlıları inceleyen bilim dalı hangisidir?",
+  "secenekler": [
+   "Arkeoloji",
+   "Antropoloji",
+   "Sismoloji",
+   "Paleontoloji"
+  ],
+  "dogru": 3,
+  "aciklama": "Paleontologlar dinozor kemikleri gibi fosillerden canlılık tarihini çıkarır; arkeoloji ise insan kültürlerini inceler.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gök cisimlerini ve evreni inceleyen bilim dalı hangisidir?",
+  "secenekler": [
+   "Astroloji",
+   "Jeoloji",
+   "Astronomi",
+   "Botanik"
+  ],
+  "dogru": 2,
+  "aciklama": "Astronomi gözleme dayalı bir bilimdir; astroloji ise bilimsel bir dayanağı olmayan bir inanıştır.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Güneş'in her sabah doğudan doğuyormuş gibi görünmesinin nedeni nedir?",
+  "secenekler": [
+   "Dünya'nın batıdan doğuya doğru kendi ekseni çevresinde dönmesi",
+   "Güneş'in Dünya çevresinde dolanması",
+   "Ay'ın Güneş'i itmesi",
+   "Dünya'nın Güneş'e yaklaşması"
+  ],
+  "dogru": 0,
+  "aciklama": "Dünya batıdan doğuya döndüğü için Güneş doğuda doğup batıda batıyor gibi görünür.",
+  "konu": "Uzay ve Astronomi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünya'yı çevreleyen ve kütle çekimiyle tutulan gaz katmanına ne ad verilir?",
+  "secenekler": [
+   "Hidrosfer",
+   "Atmosfer",
+   "Litosfer",
+   "Biyosfer"
+  ],
+  "dogru": 1,
+  "aciklama": "Atmosfer bizi zararlı ışınlardan korur ve solunum için gereken oksijeni içerir.",
+  "konu": "Yer Bilimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gökkuşağı nasıl oluşur?",
+  "secenekler": [
+   "Bulutların renkli olmasıyla",
+   "Ay ışığının denize yansımasıyla",
+   "Güneş ışığının yağmur damlalarında kırılıp yansımasıyla",
+   "Havadaki tozların yanmasıyla"
+  ],
+  "dogru": 2,
+  "aciklama": "Her renk damlada farklı açıyla kırıldığı için beyaz ışık renklere ayrışır ve yay biçiminde görünür.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ses neyin sonucunda oluşur?",
+  "secenekler": [
+   "Cisimlerin titreşmesinin",
+   "Işığın kırılmasının",
+   "Elektrik akımının",
+   "Havanın ısınmasının"
+  ],
+  "dogru": 0,
+  "aciklama": "Titreşen bir cisim çevresindeki havayı titreştirir ve bu titreşimler kulağımıza ulaşır.",
+  "konu": "Fizik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Işık kaynağının önüne konan cisimlerin arkasında gölge oluşmasının nedeni nedir?",
+  "secenekler": [
+   "Işığın cisimleri ısıtması",
+   "Işığın sesten hızlı olması",
+   "Işığın doğrusal yolla yayılması",
+   "Cisimlerin ışık üretmesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Işık düz çizgiler halinde ilerlediği için opak bir cismin arkasına ulaşamaz ve gölge oluşur.",
+  "konu": "Fizik"
+ }
+]

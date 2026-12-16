@@ -1,0 +1,842 @@
+[
+ {
+  "soru": "Argoda 'sikko' bir şey nasıl bir şeydir?",
+  "cevap": "Değersiz, kalitesiz",
+  "sahte": [
+   "Çok pahalı",
+   "Yepyeni",
+   "Çalıntı",
+   "Çok küçük",
+   "Yasa dışı"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "'Siktiri ___' (kovulmak) deyiminin eksik kelimesi nedir?",
+  "cevap": "boylamak",
+  "sahte": [
+   "yemek",
+   "tatmak",
+   "basmak",
+   "görmek",
+   "bulmak"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "Argoda 'taşaklı' adam nasıl adamdır?",
+  "cevap": "Cesur, yürekli",
+  "sahte": [
+   "Cimri",
+   "Kibirli",
+   "Sarhoş",
+   "Çapkın",
+   "Konuşkan"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "İnternet argosunda 'amk' neyin kısaltmasıdır?",
+  "cevap": "Amına koyayım",
+  "sahte": [
+   "Ama mecburum kanka",
+   "Aynen, mantıklı kanka",
+   "Anladım, müsaitim kanka",
+   "Allah'ım, mahvoldum kardeşim",
+   "Ağır mesai kardeşim"
+  ],
+  "konu": "argo kısaltma"
+ },
+ {
+  "soru": "'Amına ___ haklısın' kalıbında boşluğa ne gelir?",
+  "cevap": "kadar",
+  "sahte": [
+   "göre",
+   "rağmen",
+   "karşı",
+   "doğru",
+   "dair"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "'Kodumun' sözü hangi küfrün kısaltmasıdır?",
+  "cevap": "Amına koduğumun",
+  "sahte": [
+   "Kod adımın",
+   "Kodamanımın",
+   "Kodese girdiğimin",
+   "Koyunumun",
+   "Kodlarımın"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "'Siktir ___' (boş ver, aldırma) kalıbının eksik kelimesi nedir?",
+  "cevap": "et",
+  "sahte": [
+   "ver",
+   "al",
+   "bak",
+   "kal",
+   "dur"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "'Sikindirik' bir iş nasıl bir iştir?",
+  "cevap": "Önemsiz, değersiz",
+  "sahte": [
+   "Gizli",
+   "Tehlikeli",
+   "Kazançlı",
+   "Yorucu",
+   "Acil"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "'Göte ___' (kandırılmak) deyiminin eksik kelimesi nedir?",
+  "cevap": "gelmek",
+  "sahte": [
+   "girmek",
+   "düşmek",
+   "kaçmak",
+   "binmek",
+   "almak"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "'Göt ___' (yaltaklanmak) deyiminin eksik kelimesi nedir?",
+  "cevap": "yalamak",
+  "sahte": [
+   "sallamak",
+   "sürmek",
+   "tutmak",
+   "sıkmak",
+   "atmak"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "Halk ağzında 'boynuzlu' kime denir?",
+  "cevap": "Aldatılan erkeğe",
+  "sahte": [
+   "Kavgacı erkeğe",
+   "Hayvan tüccarına",
+   "İnatçı adama",
+   "Yaşlı bekâra",
+   "Kabadayıya"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "'Zampara' kime denir?",
+  "cevap": "Çapkın erkeğe",
+  "sahte": [
+   "Kumarbaza",
+   "Ayyaşa",
+   "Kabadayıya",
+   "Yankesiciye",
+   "Dilenciye"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "Öğrenci argosunda dersten kalmak için 'dersten ___' denir. Boşluk?",
+  "cevap": "çakmak",
+  "sahte": [
+   "uçmak",
+   "atlamak",
+   "sekmek",
+   "kaymak",
+   "dökülmek"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "'Hassiktir!' ünlemi ne zaman söylenir?",
+  "cevap": "Ani şaşkınlık anında",
+  "sahte": [
+   "Selamlaşırken",
+   "Teşekkür ederken",
+   "Özür dilerken",
+   "Yemek bitince",
+   "Uykudan kalkınca"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "'Domuzuna' yapılan iş nasıl yapılır?",
+  "cevap": "Bile bile, inadına",
+  "sahte": [
+   "Gizlice",
+   "Aceleyle",
+   "Özensizce",
+   "Bedavaya",
+   "Kazara"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Eşek ölür kalır semeri, insan ölür kalır ___'?",
+  "cevap": "eseri",
+  "sahte": [
+   "malı",
+   "borcu",
+   "evi",
+   "kabri",
+   "sözü"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'İtin duası kabul olsa gökten ___ yağardı'?",
+  "cevap": "kemik",
+  "sahte": [
+   "et",
+   "ekmek",
+   "sucuk",
+   "köfte",
+   "yemek"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'İtle yatan ___ kalkar'?",
+  "cevap": "bitle",
+  "sahte": [
+   "kanla",
+   "dertle",
+   "itle",
+   "korkuyla",
+   "kirle"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Ayının kırk türküsü varmış, kırkı da ___ üstüne'?",
+  "cevap": "armut",
+  "sahte": [
+   "bal",
+   "elma",
+   "dağ",
+   "ağaç",
+   "ceviz"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Kılavuzu karga olanın burnu ___ kurtulmaz'?",
+  "cevap": "boktan",
+  "sahte": [
+   "dertten",
+   "çamurdan",
+   "çöpten",
+   "kandan",
+   "beladan"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Sıçan deliğe sığmamış, bir de kuyruğuna ___ bağlamış'?",
+  "cevap": "kabak",
+  "sahte": [
+   "çan",
+   "taş",
+   "ip",
+   "teneke",
+   "kova"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Kurt kocayınca ___ maskarası olur'?",
+  "cevap": "köpeğin",
+  "sahte": [
+   "kuzunun",
+   "tilkinin",
+   "çakalın",
+   "koyunun",
+   "kargaların"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Köpeksiz köy bulmuş, ___ geziyor'?",
+  "cevap": "değneksiz",
+  "sahte": [
+   "korkusuz",
+   "yalınayak",
+   "çıplak",
+   "ceketsiz",
+   "başıboş"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Havlayan köpek ___'?",
+  "cevap": "ısırmaz",
+  "sahte": [
+   "doymaz",
+   "uyumaz",
+   "susmaz",
+   "koşmaz",
+   "korkmaz"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Kedi uzanamadığı ciğere ___ der'?",
+  "cevap": "mundar",
+  "sahte": [
+   "acı",
+   "bayat",
+   "zehir",
+   "kokmuş",
+   "çiğ"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Tilkinin dönüp dolaşıp geleceği yer ___ dükkânıdır'?",
+  "cevap": "kürkçü",
+  "sahte": [
+   "kasap",
+   "tavukçu",
+   "terzi",
+   "kunduracı",
+   "bakkal"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Horoz ölür, gözü ___ kalır'?",
+  "cevap": "çöplükte",
+  "sahte": [
+   "kümeste",
+   "tavukta",
+   "yemde",
+   "şafakta",
+   "tepede"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Öküz öldü, ___ bozuldu'?",
+  "cevap": "ortaklık",
+  "sahte": [
+   "düğün",
+   "saban",
+   "dostluk",
+   "tarla",
+   "nişan"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Öküzün altında ___ aramak'?",
+  "cevap": "buzağı",
+  "sahte": [
+   "süt",
+   "yumurta",
+   "kuzu",
+   "altın",
+   "peynir"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Ayıya ___ demek' (mecburen yaltaklanmak)?",
+  "cevap": "dayı",
+  "sahte": [
+   "amca",
+   "ağa",
+   "efendi",
+   "baba",
+   "enişte"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Eşeğin aklına ___ kabuğu düşürmek'?",
+  "cevap": "karpuz",
+  "sahte": [
+   "kavun",
+   "fındık",
+   "ceviz",
+   "muz",
+   "portakal"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Eşeğini sağlam ___ bağlamak'?",
+  "cevap": "kazığa",
+  "sahte": [
+   "ağaca",
+   "direğe",
+   "ahıra",
+   "kapıya",
+   "kayaya"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Eşekten düşmüş ___ dönmek' (perişan olmak)?",
+  "cevap": "karpuza",
+  "sahte": [
+   "kavuna",
+   "domatese",
+   "yumurtaya",
+   "testiye",
+   "kabağa"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'İt ile dalaşmaktansa ___ dolaşmak yeğdir'?",
+  "cevap": "çalıyı",
+  "sahte": [
+   "dağı",
+   "köyü",
+   "yolu",
+   "bayırı",
+   "dereyi"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'İt dişi ___ derisi' (birbirine denk iki kötü)?",
+  "cevap": "domuz",
+  "sahte": [
+   "eşek",
+   "ayı",
+   "kurt",
+   "öküz",
+   "manda"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'İti an, ___ hazırla'?",
+  "cevap": "çomağı",
+  "sahte": [
+   "taşı",
+   "kapıyı",
+   "ekmeği",
+   "tasmayı",
+   "ipi"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'İte atsan ___' (çok kötü yemek için)?",
+  "cevap": "yemez",
+  "sahte": [
+   "kaçar",
+   "havlar",
+   "doymaz",
+   "ısırmaz",
+   "dönmez"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "Öğrenci argosunda 'ineklemek' ne demektir?",
+  "cevap": "Ezberleyerek yoğun çalışmak",
+  "sahte": [
+   "Kopya çekmek",
+   "Derste uyumak",
+   "Okulu asmak",
+   "Hocaya yağ çekmek",
+   "Sınavı boş vermek"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Dağ ___' (görgüsüz, kaba kişi)?",
+  "cevap": "ayısı",
+  "sahte": [
+   "keçisi",
+   "kurdu",
+   "eşeği",
+   "faresi",
+   "kartalı"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Keçileri ___' (aklını oynatmak)?",
+  "cevap": "kaçırmak",
+  "sahte": [
+   "kaybetmek",
+   "otlatmak",
+   "sağmak",
+   "salmak",
+   "kovalamak"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Maymun ___' (çabuk heveslenip bırakan)?",
+  "cevap": "iştahlı",
+  "sahte": [
+   "suratlı",
+   "huylu",
+   "akıllı",
+   "kafalı",
+   "ruhlu"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Eşek ___' (can yakan kaba şaka)?",
+  "cevap": "şakası",
+  "sahte": [
+   "oyunu",
+   "tekmesi",
+   "numarası",
+   "esprisi",
+   "muzırlığı"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Ben burada eşek ___ mıyım?' (söz hakkım yok mu?)",
+  "cevap": "başı",
+  "sahte": [
+   "sıpası",
+   "yükü",
+   "sırtı",
+   "semeri",
+   "kulağı"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Eşek kuyruğu gibi ne ___ ne kısalır'?",
+  "cevap": "uzar",
+  "sahte": [
+   "büyür",
+   "kalınlaşır",
+   "sallanır",
+   "kesilir",
+   "incelir"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Eşekliğe ___' (anlamazlıktan gelmek)?",
+  "cevap": "vurmak",
+  "sahte": [
+   "dönmek",
+   "yatmak",
+   "kaçmak",
+   "bürünmek",
+   "girmek"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Ölmüş eşek ___ korkmaz'?",
+  "cevap": "kurttan",
+  "sahte": [
+   "sopadan",
+   "yükten",
+   "kasaptan",
+   "soğuktan",
+   "çobandan"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Öküzün ___ baktığı gibi bakmak'?",
+  "cevap": "trene",
+  "sahte": [
+   "suya",
+   "aya",
+   "sabana",
+   "tarlaya",
+   "bayrağa"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Kene gibi ___' (peşini hiç bırakmamak)?",
+  "cevap": "yapışmak",
+  "sahte": [
+   "dolanmak",
+   "kaşınmak",
+   "beslenmek",
+   "sürünmek",
+   "kızarmak"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "Argoda 'çakal' kime denir?",
+  "cevap": "Kurnaz, fırsatçı kişiye",
+  "sahte": [
+   "Çok gülen kişiye",
+   "Kavgacı kişiye",
+   "Uykucu kişiye",
+   "Ayyaşa",
+   "Korkak kişiye"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "Argoda 'dalyarak' ne demektir?",
+  "cevap": "Aptal, salak",
+  "sahte": [
+   "Cesur",
+   "Uzun boylu",
+   "Cimri",
+   "Sarhoş",
+   "Çapkın"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "'Kıçı ___' (değersiz, beş paralık)?",
+  "cevap": "kırık",
+  "sahte": [
+   "boş",
+   "açık",
+   "eğri",
+   "kuru",
+   "delik"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "'Götüne ___ yakmak' (çok sevinmek)?",
+  "cevap": "kına",
+  "sahte": [
+   "mum",
+   "ateş",
+   "tütsü",
+   "kibrit",
+   "kömür"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "'İşi piç ___' (berbat etmek)?",
+  "cevap": "etmek",
+  "sahte": [
+   "vermek",
+   "çekmek",
+   "atmak",
+   "yemek",
+   "sürmek"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "'Döl ___' (işe yaramaz kişiye hakaret)?",
+  "cevap": "israfı",
+  "sahte": [
+   "kaybı",
+   "kazası",
+   "zayiatı",
+   "fazlası",
+   "artığı"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "Argoda 'malafat' neyi ifade eder?",
+  "cevap": "Erkeklik organını",
+  "sahte": [
+   "Ziyafet sofrasını",
+   "Eski püskü eşyayı",
+   "Kocaman göbeği",
+   "Çakı bıçağını",
+   "Kalabalık aileyi"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "'Anasını ___!' (yumuşatılmış şaşkınlık/bıkkınlık ünlemi)?",
+  "cevap": "satayım",
+  "sahte": [
+   "yakayım",
+   "bulayım",
+   "göreyim",
+   "alayım",
+   "dövdüğüm"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "'Sik gibi ___' (çaresiz ortada kalmak)?",
+  "cevap": "kalmak",
+  "sahte": [
+   "gitmek",
+   "düşmek",
+   "koşmak",
+   "dönmek",
+   "uçmak"
+  ],
+  "konu": "cinsel argo"
+ },
+ {
+  "soru": "'Kıçı başı ayrı ___' (hoppa, kıpır kıpır)?",
+  "cevap": "oynamak",
+  "sahte": [
+   "yürümek",
+   "çalışmak",
+   "durmak",
+   "yatmak",
+   "gülmek"
+  ],
+  "konu": "argo kalıp"
+ },
+ {
+  "soru": "'Lağım ___' (pis işler çeviren aşağılık kişi)?",
+  "cevap": "faresi",
+  "sahte": [
+   "böceği",
+   "kedisi",
+   "yılanı",
+   "solucanı",
+   "kurbağası"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Tavuk ___' (aklı kıt)?",
+  "cevap": "beyinli",
+  "sahte": [
+   "gözlü",
+   "bacaklı",
+   "ruhlu",
+   "boyunlu",
+   "dilli"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Kaz ___' (aptal, kalın kafalı)?",
+  "cevap": "kafalı",
+  "sahte": [
+   "ayaklı",
+   "boyunlu",
+   "gözlü",
+   "huylu",
+   "dilli"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Domuzdan bir ___ kopar, kârdır'?",
+  "cevap": "kıl",
+  "sahte": [
+   "tüy",
+   "diş",
+   "parça",
+   "kuyruk",
+   "kulak"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Yediği kaba ___' (nankörlük etmek)?",
+  "cevap": "sıçmak",
+  "sahte": [
+   "vurmak",
+   "basmak",
+   "bakmak",
+   "atmak",
+   "sürmek"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Hindi gibi ___' (böbürlenmek)?",
+  "cevap": "kabarmak",
+  "sahte": [
+   "kızarmak",
+   "ötmek",
+   "gezinmek",
+   "bakmak",
+   "eğilmek"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Kurtlarını ___' (hevesini doyasıya gidermek)?",
+  "cevap": "dökmek",
+  "sahte": [
+   "atmak",
+   "salmak",
+   "dağıtmak",
+   "silkmek",
+   "toplamak"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'Deveye boynun eğri demişler, ___ demiş'?",
+  "cevap": "Nerem doğru ki",
+  "sahte": [
+   "Sizinki düz mü",
+   "Doğuştan böyle",
+   "Yükten oldu",
+   "Size ne be",
+   "Eğri de güzel"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Kedi olalı bir ___ tuttu'?",
+  "cevap": "fare",
+  "sahte": [
+   "kuş",
+   "balık",
+   "serçe",
+   "civciv",
+   "kertenkele"
+  ],
+  "konu": "kaba atasözü"
+ },
+ {
+  "soru": "'Eşeği saldım ___, otlaya karnın doyura'?",
+  "cevap": "çayıra",
+  "sahte": [
+   "bayıra",
+   "dağa",
+   "tarlaya",
+   "bağa",
+   "ovaya"
+  ],
+  "konu": "tekerleme"
+ },
+ {
+  "soru": "'Tavşana kaç, ___ tut demek' (ikiyüzlülük)?",
+  "cevap": "tazıya",
+  "sahte": [
+   "kurda",
+   "ava",
+   "çobana",
+   "tilkiye",
+   "avcıya"
+  ],
+  "konu": "hayvan deyimi"
+ },
+ {
+  "soru": "'İt ___' (serseri, ayaktakımı)?",
+  "cevap": "kopuk",
+  "sahte": [
+   "yatağı",
+   "izi",
+   "bağı",
+   "başı",
+   "tası"
+  ],
+  "konu": "hayvan deyimi"
+ }
+]

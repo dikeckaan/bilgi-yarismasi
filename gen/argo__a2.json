@@ -1,0 +1,1952 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "'Götü tutuşmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Büyük telaşa, paniğe kapılmak",
+   "Uzun süre oturmaktan bunalmak",
+   "Çok sinirlenip kavga çıkarmak",
+   "Birine âşık olmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir tehlike ya da sıkışıklık karşısında telaşlanıp ne yapacağını bilememeyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Götü ___' deyimi büyük telaşı ve paniği anlatır. Eksik kelime hangisidir?",
+  "secenekler": [
+   "dönmek",
+   "tutuşmak",
+   "yemek",
+   "kalkmak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Götü tutuşmak' panik hâlini, 'götü kalkmak' ise şımarmayı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Götünü kurtarmak' ne demektir?",
+  "secenekler": [
+   "Bir yere geç kalmak",
+   "Kavgada araya girip ayırmak",
+   "Başı sıkışınca kendini zarardan, sorumluluktan sıyırmak",
+   "Birine borç para vermek"
+  ],
+  "dogru": 2,
+  "aciklama": "Çoğu zaman başkalarını ortada bırakıp yalnızca kendi paçasını kurtarmayı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Başkalarını ortada bırakıp yalnızca kendi paçasını kurtarmak anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Götü kalkmak",
+   "Götüne kına yakmak",
+   "Götünü yırtmak",
+   "Götünü kurtarmak"
+  ],
+  "dogru": 3,
+  "aciklama": "'Götünü kurtarmak' kendini sorumluluktan sıyırmayı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Şımarıp kendini bir şey sanmak, burnu büyümek anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Göte gelmek",
+   "Götü tutuşmak",
+   "Götü kalkmak",
+   "Götü sıkışmak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Götü kalkmak' haddini aşacak kadar şımarmayı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Göt yalamak' ne anlama gelir?",
+  "secenekler": [
+   "Çıkar için birine aşırı dalkavukluk etmek",
+   "Yediği yemeği beğenmemek",
+   "Birini arkasından çekiştirmek",
+   "Yaptığı hatayı kabul etmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Üstüne yaranmak için yaltaklanmayı anlatan kaba deyimdir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Patronun her dediğine 'Haklısınız efendim' diyen, sürekli yaranmaya çalışan kişiye sokak ağzında ne denir?",
+  "secenekler": [
+   "Kıçı kırık",
+   "Osuruktan nem kapan",
+   "Götten bacaklı",
+   "Göt yalayıcı"
+  ],
+  "dogru": 3,
+  "aciklama": "'Göt yalayıcı' dalkavuk kişi için kullanılan kaba nitelemedir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Senin buna götün yer mi?' sorusundaki 'götü yemek' ne anlama gelir?",
+  "secenekler": [
+   "Utanmadan bedavaya konmak",
+   "Bir şeyi yapmaya cesaret edebilmek",
+   "Birine boyun eğmek",
+   "Çok yiyip şişmanlamak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Götü yemek' cesaret etmek, 'götü yememek' ise korkup yapamamak demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Senin bu adama kafa tutmaya ___ yemez.' Cesaret edememeyi anlatan kaba kalıbı hangi kelime tamamlar?",
+  "secenekler": [
+   "götün",
+   "dilin",
+   "elin",
+   "karnın"
+  ],
+  "dogru": 0,
+  "aciklama": "'Götü yememek' bir şeye cesaret edememek anlamındadır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Götü sıkışmak' ne anlama gelir?",
+  "secenekler": [
+   "Birine karşı kin beslemek",
+   "Zor durumda kalıp korkuya, telaşa düşmek",
+   "Çok cimri davranmak",
+   "Gülmekten kendini tutamamak"
+  ],
+  "dogru": 1,
+  "aciklama": "Birinin başı darda kalıp korkmasını anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Göt korkusundan sesini çıkaramadı' cümlesindeki 'göt korkusu' neyi anlatır?",
+  "secenekler": [
+   "Utanma duygusunu",
+   "Para kaybetme hırsını",
+   "Başına bir iş gelir diye duyulan korkuyu",
+   "Karanlıktan korkmayı"
+  ],
+  "dogru": 2,
+  "aciklama": "Başını belaya sokmaktan çekinen kişinin korkusunu anlatan kaba tabirdir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sırf başına iş gelmesin diye duyulan korkuya kaba dilde ne denir?",
+  "secenekler": [
+   "Göt yalayıcı",
+   "Göt kadar",
+   "Göt cebi",
+   "Göt korkusu"
+  ],
+  "dogru": 3,
+  "aciklama": "'Göt korkusu' çoğu zaman korkaklığı küçümsemek için söylenir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kıçına kına yakmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Düğün için hazırlık yapmak",
+   "Birine yalvarıp yakarmak",
+   "Bir olaya, çoğunlukla başkasının başına gelene çok sevinmek",
+   "Kendini süsleyip püslemek"
+  ],
+  "dogru": 2,
+  "aciklama": "Özellikle hoşlanmadığı birinin başına bir iş gelince çok sevinmeyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Rakibi elenince sevincinden götüne ___ yaktı.' Eksik kelime hangisidir?",
+  "secenekler": [
+   "kına",
+   "mum",
+   "tütsü",
+   "ateş"
+  ],
+  "dogru": 0,
+  "aciklama": "'Götüne/kıçına kına yakmak' çok sevinmek anlamındadır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Göt kadar ev' sözündeki 'göt kadar' ne anlatır?",
+  "secenekler": [
+   "Çok büyük, kocaman",
+   "Çok pahalı",
+   "Çok eski",
+   "Çok küçük, ufacık"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir şeyin küçüklüğünü küçümseyerek anlatan kaba benzetmedir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir şeyin çok küçük olduğunu küçümseyerek anlatan kaba benzetme hangisidir?",
+  "secenekler": [
+   "Bok gibi",
+   "Göt kadar",
+   "Dağ gibi",
+   "Eşek kadar"
+  ],
+  "dogru": 1,
+  "aciklama": "'Göt kadar' ufaklığı, 'eşek kadar' ise iriliği anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kıçı açıkta kalmak' ne demektir?",
+  "secenekler": [
+   "Korunmasız, savunmasız ortada kalmak",
+   "Bir işi yarım bırakmak",
+   "Herkese açık sözlü davranmak",
+   "Üşüyüp hastalanmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Kimsenin arka çıkmadığı, savunmasız kalınan durumu anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Göte gelmek' argoda ne anlama gelir?",
+  "secenekler": [
+   "Bir işe sonradan katılmak",
+   "Kandırılmak, enayi yerine konmak",
+   "Tam vaktinde yetişmek",
+   "Kavgada dayak yemek"
+  ],
+  "dogru": 1,
+  "aciklama": "Aldatılıp zarara uğramayı anlatan kaba deyimdir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pahalıya bozuk telefon satın alan biri kaba ama yaygın bir dille ne der?",
+  "secenekler": [
+   "Götümü kurtardım",
+   "Götüm kalktı",
+   "Göte geldim",
+   "Götüm yedi"
+  ],
+  "dogru": 2,
+  "aciklama": "'Göte gelmek' kandırılıp kazıklanmak demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Herkesin önünde göt olduk' cümlesindeki 'göt olmak' ne demektir?",
+  "secenekler": [
+   "Zengin olmak",
+   "Çok yorulmak",
+   "Şımarmak",
+   "Rezil olmak, gülünç duruma düşmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Küçük düşüp maskaraya dönmeyi anlatan kaba deyimdir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Enayi yerine konup ortada gülünç durumda kalakalmak anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Götü yemek",
+   "Götüne kına yakmak",
+   "Göt gibi kalmak",
+   "Göt yalamak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Göt gibi kalmak' kandırılıp ortada kalmayı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Götlük etmek' ne anlama gelir?",
+  "secenekler": [
+   "Adice, aşağılık ya da ahmakça davranmak",
+   "Birine iyilik yapmak",
+   "Çok yemek yemek",
+   "Tembellik edip yatmak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Götlük' kaba dilde adilik, alçaklık anlamındadır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Adice, alçakça bir davranışa kaba dilde ne denir?",
+  "secenekler": [
+   "Göt korkusu",
+   "Göt cebi",
+   "Götten bacaklı",
+   "Götlük"
+  ],
+  "dogru": 3,
+  "aciklama": "'Götlük etmek' alçakça ya da aptalca davranmak demektir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Götten bacaklı' kime denir?",
+  "secenekler": [
+   "Uzun boylu, sırık gibi kişiye",
+   "Bacakları kısa, bodur kişiye",
+   "Çok hızlı koşan kişiye",
+   "Sürekli oturan tembel kişiye"
+  ],
+  "dogru": 1,
+  "aciklama": "Bacakları kısa olan kişiyi alaycı ve kaba biçimde niteler.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Götten ___' tabiri kısa bacaklı, bodur kişiyi anlatır. Eksik kelime hangisidir?",
+  "secenekler": [
+   "bacaklı",
+   "ayaklı",
+   "kollu",
+   "başlı"
+  ],
+  "dogru": 0,
+  "aciklama": "Doğru tabir 'götten bacaklı'dır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kıçına tekmeyi basmak' ne demektir?",
+  "secenekler": [
+   "Birine şaka yapmak",
+   "Birini kovmak, işinden ya da bir yerden atmak",
+   "Maçta faul yapmak",
+   "Birine borcunu ödemek"
+  ],
+  "dogru": 1,
+  "aciklama": "Birini aşağılayarak kapı dışarı etmeyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Patron, işe sürekli geç gelen çalışanı işten atınca sokak ağzında ne denir?",
+  "secenekler": [
+   "Kıçını kurtardı",
+   "Kıçına kına yaktı",
+   "Kıçına tekmeyi bastı",
+   "Kıçını kolladı"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kıçına tekmeyi basmak' kovmak demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kıçını dönmek' ne anlama gelir?",
+  "secenekler": [
+   "Pişman olup geri gelmek",
+   "Geri vitese takmak",
+   "Dans etmek",
+   "Birine ya da bir şeye sırt çevirip umursamamak"
+  ],
+  "dogru": 3,
+  "aciklama": "Sırt çevirip ilgisizlik göstermeyi kaba biçimde anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Başımız sıkışınca herkes bize ___ döndü.' Umursamamayı anlatan kaba kalıbı hangi kelime tamamlar?",
+  "secenekler": [
+   "dilini",
+   "elini",
+   "kıçını",
+   "gözünü"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kıçını dönmek' sırt çevirmek, yüz vermemek demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kıçı kırık bir memur' sözündeki 'kıçı kırık' neyi anlatır?",
+  "secenekler": [
+   "Değersiz, önemsiz, sıradan",
+   "Çok zengin",
+   "Kaza geçirmiş",
+   "Kibirli"
+  ],
+  "dogru": 0,
+  "aciklama": "Birini ya da bir şeyi küçümseyerek önemsiz göstermek için kullanılır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Birini ya da bir şeyi 'önemsiz, beş paralık' diye küçümseyen kaba sıfat hangisidir?",
+  "secenekler": [
+   "Götü boklu",
+   "Götü tutuşmuş",
+   "Kıçı ağır",
+   "Kıçı kırık"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kıçı kırık' değersiz, önemsiz anlamındadır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kıçı kıçına sığmamak' ne demektir?",
+  "secenekler": [
+   "Çok şişmanlamak",
+   "Sevinç ya da heyecandan yerinde duramamak",
+   "Çok sinirlenmek",
+   "Yer bulamayıp ayakta kalmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Büyük bir sevinçle kıpır kıpır olmayı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Haberi duyunca sevinçten kıçı ___ sığmadı.' Eksik kelime hangisidir?",
+  "secenekler": [
+   "kıçına",
+   "evine",
+   "pantolonuna",
+   "koltuğuna"
+  ],
+  "dogru": 0,
+  "aciklama": "Doğru kalıp 'kıçı kıçına sığmamak'tır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kıçında donu yok' sözü kimin için söylenir?",
+  "secenekler": [
+   "Tatile çıkmış kişi için",
+   "Çok fakir, beş parasız kişi için",
+   "Çok sıcakkanlı kişi için",
+   "Çabuk sinirlenen kişi için"
+  ],
+  "dogru": 1,
+  "aciklama": "Yoksulluğu, çoğu zaman da yoksulun gösterişini alaya almak için söylenir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok fakir, beş parasız kişi için söylenen kaba söz hangisidir?",
+  "secenekler": [
+   "Götten bacaklı",
+   "Kıçı ağır",
+   "Kıçında donu yok",
+   "Götü kalkmış"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kıçında donu yok' aşırı yoksulluğu anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Biri 'Kaldır kıçını da gel!' diyorsa ne istiyordur?",
+  "secenekler": [
+   "Ayağa kalkıp dans etmesini",
+   "Sandalyeyi taşımasını",
+   "Saygı için ayağa kalkmasını",
+   "Üşenmeyip harekete geçmesini"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kıçını kaldırmak' tembelliği bırakıp harekete geçmek demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kıçına biber sürülmüş gibi' benzetmesi kimi anlatır?",
+  "secenekler": [
+   "Sürekli şikâyet eden kişiyi",
+   "Acı yemek seven kişiyi",
+   "Yerinde duramayan, sürekli telaşla koşturan kişiyi",
+   "Konuşurken bağıran kişiyi"
+  ],
+  "dogru": 2,
+  "aciklama": "Huzursuz, kıpır kıpır ve aceleci kişiyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kıçına ___ sürülmüş gibi yerinde duramıyor.' Eksik kelime hangisidir?",
+  "secenekler": [
+   "biber",
+   "bal",
+   "yağ",
+   "tuz"
+  ],
+  "dogru": 0,
+  "aciklama": "Doğru benzetme 'kıçına biber sürülmüş gibi'dir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pantolonun 'göt cebi' denen cebi hangisidir?",
+  "secenekler": [
+   "Saat cebi",
+   "Ön sağ cep",
+   "Diz cebi",
+   "Arka cep"
+  ],
+  "dogru": 3,
+  "aciklama": "Kalçanın üstüne gelen arka cebe halk arasında 'göt cebi' denir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kıçını kollamak' ne demektir?",
+  "secenekler": [
+   "Arkadaşına sahip çıkmak",
+   "Başkasını düşünmeden yalnızca kendi çıkarını, güvenliğini gözetmek",
+   "Birini gizlice izlemek",
+   "Sağlığına dikkat etmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Kendini riske atmamaya çalışan bencil tavrı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kıç üstü oturmak' mecazen ne anlatır?",
+  "secenekler": [
+   "Umduğunu bulamayıp şaşkınlıkla kalakalmak",
+   "Bir yere kalıcı olarak yerleşmek",
+   "Birine saygısızlık etmek",
+   "Rahatına düşkün olmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Beklenmedik bir sonuç karşısında bozguna uğrayıp kalakalmayı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Umduğunu bulamayınca ___ üstü oturup kaldı.' Eksik kelime hangisidir?",
+  "secenekler": [
+   "bel",
+   "kıç",
+   "diz",
+   "omuz"
+  ],
+  "dogru": 1,
+  "aciklama": "Doğru kalıp 'kıç üstü oturmak'tır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kıçı ağır' kime denir?",
+  "secenekler": [
+   "Sır tutabilen ketum kişiye",
+   "Parasını harcamayan cimri kişiye",
+   "Yerinden kalkmak bilmeyen, hantal ve tembel kişiye",
+   "Sözünü dinletebilen otoriter kişiye"
+  ],
+  "dogru": 2,
+  "aciklama": "Kalkıp bir iş yapmaya ya da gitmeye üşenen kişiyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir türlü kalkıp gitmek bilmeyen misafire kaba dilde ne denir?",
+  "secenekler": [
+   "Götten bacaklı misafir",
+   "Kıçı açık misafir",
+   "Kıçı kırık misafir",
+   "Kıçı ağır misafir"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kıçı ağır' yerinden kalkmak bilmeyen kişiyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İşi bok etmek' ne demektir?",
+  "secenekler": [
+   "İşi erken bitirmek",
+   "İşi başkasına yıkmak",
+   "Bir işi tamamen berbat etmek",
+   "Pis bir işte çalışmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir işi içinden çıkılmaz hâle getirmeyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Usta, tamir ettiği kombiyi büsbütün bozunca ev sahibi kaba bir dille ne der?",
+  "secenekler": [
+   "İşi bok etti",
+   "Kıçına kına yaktı",
+   "Osuruktan nem kaptı",
+   "Göt yaladı"
+  ],
+  "dogru": 0,
+  "aciklama": "'İşi bok etmek' bir işi berbat etmek demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ne bok yedin yine?' sorusundaki 'bok yemek' ne anlama gelir?",
+  "secenekler": [
+   "Boş boş oturmak",
+   "Birine hakaret etmek",
+   "Çok kötü yemek yemek",
+   "Hata ya da uygunsuz bir iş yapmak"
+  ],
+  "dogru": 3,
+  "aciklama": "'Bok yemek' haddini aşmak, yanlış iş yapmak anlamındadır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hatasını kabul eden biri pişmanlıkla kaba bir dille ne der?",
+  "secenekler": [
+   "Göte geldim",
+   "Bok yedim",
+   "Kıçıma kına yaktım",
+   "Götümü kurtardım"
+  ],
+  "dogru": 1,
+  "aciklama": "'Bok yemek' hata yapmak demektir; 'bok yedim' hatayı itiraf etmektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bu işin boku çıktı' sözü ne demektir?",
+  "secenekler": [
+   "İş aşırıya kaçıp tadı, değeri kalmadı",
+   "İşi yapan ortadan kayboldu",
+   "Tuvalet tıkandı",
+   "İş sonunda kârlı çıktı"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir şey abartıla abartıla bıktırıcı hâle gelince söylenir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sürekli aynı şakayı yapıp tadını kaçıran birine kaba dille ne denir?",
+  "secenekler": [
+   "Şakanın götünü kurtardın",
+   "Şakanın bokunu çıkardın",
+   "Şakayı göte getirdin",
+   "Şakaya kına yaktın"
+  ],
+  "dogru": 1,
+  "aciklama": "'Bir şeyin bokunu çıkarmak' onu aşırıya vardırıp tadını kaçırmaktır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Adamın bok gibi parası var' sözü ne anlatır?",
+  "secenekler": [
+   "Bütün parası borca gidiyor",
+   "Parası kara para",
+   "Çok, hem de pek çok parası var",
+   "Hiç parası yok"
+  ],
+  "dogru": 2,
+  "aciklama": "Buradaki 'bok gibi' çokluğu vurgulayan kaba bir abartmadır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'___ gibi parası var.' Çok zengin birini anlatan kaba kalıbı hangi kelime tamamlar?",
+  "secenekler": [
+   "Kıç",
+   "Sidik",
+   "Göt",
+   "Bok"
+  ],
+  "dogru": 3,
+  "aciklama": "'Bok gibi parası olmak' çok zengin olmak demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bok püsür' ne demektir?",
+  "secenekler": [
+   "Kötü kokulu yemek",
+   "Dedikodu, laf",
+   "İşe yaramaz ıvır zıvır, döküntü şeyler",
+   "Kirli çamaşır"
+  ],
+  "dogru": 2,
+  "aciklama": "Değersiz eşya yığınını anlatan kaba ikilemedir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Evdeki bütün bok ___ toplayıp çöpe attı.' Eksik kelime hangisidir?",
+  "secenekler": [
+   "püsürü",
+   "pösteki",
+   "pürüzü",
+   "pısırığı"
+  ],
+  "dogru": 0,
+  "aciklama": "'Bok püsür' ıvır zıvır, döküntü eşya demektir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Boktan bir gün geçirdim' cümlesinde 'boktan' ne demektir?",
+  "secenekler": [
+   "Çok yoğun",
+   "Sıradan ama güzel",
+   "Çok uzun",
+   "Kötü, berbat, can sıkıcı"
+  ],
+  "dogru": 3,
+  "aciklama": "'Boktan' kaba dilde kötü, değersiz anlamındadır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Boktan bir bahane' nasıl bir bahanedir?",
+  "secenekler": [
+   "Gerçeğe dayanan bir bahane",
+   "Saçma, inandırıcılığı olmayan bir bahane",
+   "Çok akıllıca bir bahane",
+   "Önceden hazırlanmış bir bahane"
+  ],
+  "dogru": 1,
+  "aciklama": "'Boktan' burada değersiz, uyduruk anlamındadır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bokunda boncuk var sanmak' ne anlama gelir?",
+  "secenekler": [
+   "Birini ya da kendini olduğundan çok daha değerli sanmak",
+   "Çok cimri olmak",
+   "Birini haksız yere suçlamak",
+   "Çöpten değerli eşya çıkarmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Değeri abartılan biri için küçümseyerek söylenir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kendini ne sanıyor, bokunda ___ mı var?' Eksik kelime hangisidir?",
+  "secenekler": [
+   "inci",
+   "boncuk",
+   "elmas",
+   "altın"
+  ],
+  "dogru": 1,
+  "aciklama": "Doğru kalıp 'bokunda boncuk var sanmak'tır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Boku bokuna o kadar yol geldik' cümlesinde 'boku bokuna' ne demektir?",
+  "secenekler": [
+   "Çok hızlı",
+   "Gizlice",
+   "Boş yere, boşuna",
+   "Bile bile"
+  ],
+  "dogru": 2,
+  "aciklama": "'Boku bokuna' hiçbir işe yaramadan, boşuna anlamındadır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Boş yere, hiçbir işe yaramadan' anlamına gelen kaba söz hangisidir?",
+  "secenekler": [
+   "Boktan",
+   "Bok püsür",
+   "Bok gibi",
+   "Boku bokuna"
+  ],
+  "dogru": 3,
+  "aciklama": "'Boku bokuna' boşuna demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İş boka sardı' ne demektir?",
+  "secenekler": [
+   "İş beklenenden kolay bitti",
+   "İş başkasına devredildi",
+   "İş kötü bir yöne gidip karıştı",
+   "İş ertelendi"
+  ],
+  "dogru": 2,
+  "aciklama": "İşlerin kötüye gidip çığırından çıkmasını anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Maç son dakikalarda ___ sardı.' İşlerin kötüye gittiğini anlatan kaba kalıbı hangi kelime tamamlar?",
+  "secenekler": [
+   "boka",
+   "osuruğa",
+   "sidiğe",
+   "kıça"
+  ],
+  "dogru": 0,
+  "aciklama": "'Boka sarmak' işin kötüye gitmesi demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ne bok yerseniz yiyin!' diyen biri ne demek ister?",
+  "secenekler": [
+   "Yemeği beğenmediğini",
+   "Herkesi yemeğe davet ettiğini",
+   "Çok aç olduğunu",
+   "Ne yaparsanız yapın, umurumda değil"
+  ],
+  "dogru": 3,
+  "aciklama": "Öfkeyle elini eteğini çekmeyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ne bok yiyeceğini bilmemek' ne demektir?",
+  "secenekler": [
+   "Yemek seçmek",
+   "Ne yapacağını şaşırmak, çaresiz kalmak",
+   "İştahsız olmak",
+   "Çok cimri olmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Çaresizlik içinde ne yapacağını bilememeyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Bok karıştırdıkça kokar' sözü ne anlatır?",
+  "secenekler": [
+   "Kötü bir olay kurcalandıkça daha çok rezillik ortaya çıkar",
+   "Temizlik sık yapılmalıdır",
+   "Çok konuşan çok yanılır",
+   "Kötü insanla arkadaşlık edilmez"
+  ],
+  "dogru": 0,
+  "aciklama": "Çirkin bir meseleyi deşmenin kimseye yarar getirmeyeceğini anlatır.",
+  "konu": "küfürlü atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bok ___ kokar' sözünün eksik kelimesi hangisidir?",
+  "secenekler": [
+   "kurudukça",
+   "karıştırdıkça",
+   "bekledikçe",
+   "ısındıkça"
+  ],
+  "dogru": 1,
+  "aciklama": "Söz, kötü bir olayın kurcalandıkça daha çok rezalet çıkaracağını anlatır.",
+  "konu": "küfürlü atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Adam filmi resmen bokladı' cümlesinde 'boklamak' ne demektir?",
+  "secenekler": [
+   "Gizlice izlemek",
+   "Çok övmek",
+   "Kötüleyip yerin dibine sokmak",
+   "Ezberlemek"
+  ],
+  "dogru": 2,
+  "aciklama": "'Boklamak' bir şeyi eleştirip değersiz göstermek anlamında da kullanılır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Maçı son dakikada bokladık' diyen biri ne demek ister?",
+  "secenekler": [
+   "Maçı kolayca kazandık",
+   "Maça hiç çıkmadık",
+   "Maçı seyirciden izledik",
+   "Maçı berbat ettik"
+  ],
+  "dogru": 3,
+  "aciklama": "'Boklamak' bir işi berbat etmek anlamına da gelir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'O ne bok bilir!' sözüyle ne kastedilir?",
+  "secenekler": [
+   "O her şeyi bilir",
+   "O çok dedikoducudur",
+   "O hiçbir şey bilmez, anlamaz",
+   "O pis işler çevirir"
+  ],
+  "dogru": 2,
+  "aciklama": "Birinin bilgisizliğini küçümseyen kaba bir sözdür.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Argoda 'kakalamak' ne demektir? (ör. 'Bozuk arabayı bana kakaladı')",
+  "secenekler": [
+   "İşe yaramaz bir şeyi kandırarak birine yutturmak",
+   "Bir şeyi saklamak",
+   "Birini övüp göklere çıkarmak",
+   "Bir şeyi çocuk diliyle kirletmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Kötü malı birine yutturup başından savmayı anlatır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elindeki defolu malı kandırarak bir başkasına satmak anlamındaki argo fiil hangisidir?",
+  "secenekler": [
+   "Kıçını dönmek",
+   "Boklamak",
+   "Yellenmek",
+   "Kakalamak"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kakalamak' kötü malı birine yutturmak demektir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sıçtı Cafer, bez getir!' sözü ne zaman söylenir?",
+  "secenekler": [
+   "Bir iş başarıyla bittiğinde",
+   "İş büsbütün berbat olup çaresiz kalındığında",
+   "Bir işe çok erken başlandığında",
+   "Bir misafir beklenmedik anda geldiğinde"
+  ],
+  "dogru": 1,
+  "aciklama": "İş işten geçip yapacak bir şey kalmadığında söylenen esprili kaba sözdür.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sıçtı ___, bez getir!' sözündeki eksik isim hangisidir?",
+  "secenekler": [
+   "Cafer",
+   "Cemal",
+   "Hasan",
+   "Mehmet"
+  ],
+  "dogru": 0,
+  "aciklama": "Söz 'Sıçtı Cafer, bez getir' biçiminde yaygınlaşmıştır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sıçıp sıvamak' ne demektir?",
+  "secenekler": [
+   "Duvarı kendi eliyle sıvamak",
+   "Bir işi berbat edip içinden çıkılmaz hâle getirmek",
+   "Bir işi titizlikle bitirmek",
+   "Birine kötülük edip özür dilemek"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir işi tamamen bozup rezil etmeyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sıçıp ___' deyimi bir işi berbat etmeyi anlatır. Eksik kelime hangisidir?",
+  "secenekler": [
+   "silmek",
+   "kurulamak",
+   "sıvamak",
+   "süpürmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Doğru deyim 'sıçıp sıvamak'tır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birisi 'Eyvah, sıçtık!' diyorsa ne anlatmak istiyordur?",
+  "secenekler": [
+   "İşi başarıyla bitirdik",
+   "Çok acıktık",
+   "Çok yorulduk",
+   "Başımız büyük belaya girdi, mahvolduk"
+  ],
+  "dogru": 3,
+  "aciklama": "'Sıçtık' kaba dilde mahvolduk, battık demektir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Matematik sınavına sıçtım' diyen öğrenci ne demek ister?",
+  "secenekler": [
+   "Sınavı erken bitirdim",
+   "Sınavda çok heyecanlandım",
+   "Sınavı çok kötü geçirdim",
+   "Sınava geç kaldım"
+  ],
+  "dogru": 2,
+  "aciklama": "'Bir şeye sıçmak' kaba dilde onu berbat etmek demektir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir işi berbat etmek anlamında kullanılan tek kelimelik kaba fiil hangisidir?",
+  "secenekler": [
+   "Sıçmak",
+   "Kollamak",
+   "Kakalamak",
+   "Yellenmek"
+  ],
+  "dogru": 0,
+  "aciklama": "'Sınava sıçmak', 'işe sıçmak' gibi kullanımlarda berbat etmek demektir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Köpeği görünce altına sıçtı' cümlesindeki 'altına sıçmak' mecazen ne anlatır?",
+  "secenekler": [
+   "Çok utanmak",
+   "Çok acıkmak",
+   "Çok sinirlenmek",
+   "Çok korkmak"
+  ],
+  "dogru": 3,
+  "aciklama": "Aşırı korkuyu abartarak anlatan kaba deyimdir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşırı korkuyu anlatan kaba deyim hangisidir?",
+  "secenekler": [
+   "Kıçına kına yakmak",
+   "Altına sıçmak",
+   "Götü kalkmak",
+   "Bokunda boncuk var sanmak"
+  ],
+  "dogru": 1,
+  "aciklama": "'Altına sıçmak' çok korkmak demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ağzına sıçarım!' sözü genellikle ne amaçla söylenir?",
+  "secenekler": [
+   "Karşısındakine perişan edeceğini söyleyip gözdağı vermek için",
+   "Şakayla selam vermek için",
+   "Birini övmek için",
+   "Özür dilemek için"
+  ],
+  "dogru": 0,
+  "aciklama": "Kaba bir tehdit ve gözdağı sözüdür.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Rakip takım dün bizim ağzımıza ___' (bizi perişan etti). Eksik kelime hangisidir?",
+  "secenekler": [
+   "kustu",
+   "sıçtı",
+   "işedi",
+   "osurdu"
+  ],
+  "dogru": 1,
+  "aciklama": "'Ağzına sıçmak' birini perişan etmek, ezmek anlamında kullanılır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kalıbına sıçayım' küfrü en çok kime söylenir?",
+  "secenekler": [
+   "Saçını kötü kestiren kişiye",
+   "Yemeği beceremeyen aşçıya",
+   "Koca adam görünüp adama yakışmayacak iş yapan kişiye",
+   "Bir şeyi kalıptan çıkaran ustaya"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kalıp' burada kişinin cüssesi, görünüşüdür; görünüşüne yakışmayan davranışa öfkeyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sıçtığımın trafiği!' gibi sözlerde 'sıçtığımın' ne işlev görür?",
+  "secenekler": [
+   "Övgü bildirir",
+   "Saygı ifadesi katar",
+   "Bir yeri tarif eder",
+   "Öfke ve bezginliği vurgulayıp 'lanet olası' anlamı katar"
+  ],
+  "dogru": 3,
+  "aciklama": "Sinir bozan şeylere duyulan öfkeyi pekiştiren kaba bir sözdür.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güzel giden bir şeyi büsbütün berbat etmek anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Kıçına kına yakmak",
+   "Göt yalamak",
+   "İçine sıçmak",
+   "Boku bokuna"
+  ],
+  "dogru": 2,
+  "aciklama": "'Bir şeyin içine sıçmak' onu mahvetmek demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ayranı yok içmeye, atla gider ___' atasözünün eksik kelimesi hangisidir?",
+  "secenekler": [
+   "sıçmaya",
+   "avlanmaya",
+   "düğüne",
+   "çarşıya"
+  ],
+  "dogru": 0,
+  "aciklama": "Atasözü kaba hâliyle 'atla gider sıçmaya' diye biter.",
+  "konu": "küfürlü atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ayranı yok içmeye, atla gider sıçmaya' atasözü kimi anlatır?",
+  "secenekler": [
+   "Tembel kişiyi",
+   "Atlara düşkün kişiyi",
+   "Cimri kişiyi",
+   "Hiçbir şeyi yokken gösteriş yapıp büyüklük taslayan kişiyi"
+  ],
+  "dogru": 3,
+  "aciklama": "Yoksul olduğu hâlde kurumundan geçilmeyen kişiyi alaya alır.",
+  "konu": "küfürlü atasözü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Osuruktan nem kapmak' ne anlama gelir?",
+  "secenekler": [
+   "Bahane bulup işten kaçmak",
+   "En küçük şeyden alınıp gücenmek, aşırı alıngan olmak",
+   "Küçük şeylerden büyük kâr çıkarmak",
+   "Çabuk hastalanmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Her söze alınan aşırı alıngan kişiler için söylenir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşırı alıngan, her söze alınan kişi için söylenen kaba deyim hangisidir?",
+  "secenekler": [
+   "Osuruktan nem kapan",
+   "Kıçı ağır",
+   "Götü tutuşmuş",
+   "Bokunda boncuk var sanan"
+  ],
+  "dogru": 0,
+  "aciklama": "'Osuruktan nem kapmak' en ufak şeye alınmak demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Osuruk kadar maaş' ne demektir?",
+  "secenekler": [
+   "Düzensiz ödenen maaş",
+   "Çok az, yok denecek kadar maaş",
+   "Primli maaş",
+   "Kayıt dışı maaş"
+  ],
+  "dogru": 1,
+  "aciklama": "'Osuruk kadar' çok az, değersiz anlamında kaba bir benzetmedir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok az, değersiz bir miktar için kullanılan kaba benzetme hangisidir?",
+  "secenekler": [
+   "Götüne kadar",
+   "Göt korkusu",
+   "Osuruk kadar",
+   "Bok gibi"
+  ],
+  "dogru": 2,
+  "aciklama": "'Osuruk kadar' çok az anlamındadır; 'bok gibi' ise tam tersine çokluğu da anlatabilir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Osurmak' fiilinin kibar karşılığı hangisidir?",
+  "secenekler": [
+   "Geğirmek",
+   "Hapşırmak",
+   "Hıçkırmak",
+   "Yellenmek"
+  ],
+  "dogru": 3,
+  "aciklama": "'Yellenmek' bağırsaktan gaz çıkarmanın kibar söylenişidir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Rüzgâra karşı işemek' ne demektir?",
+  "secenekler": [
+   "Zorluklara meydan okuyup kazanmak",
+   "Gizlice bir iş yapmak",
+   "Sonunda kendine zarar verecek akılsızca bir iş yapmak",
+   "Herkesten farklı davranıp beğenilmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Yaptığı işin zararı yine kendisine dönen kişiyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güçlüye boş yere kafa tutup sonunda zararı kendisi gören kişi için hangi kaba deyim söylenir?",
+  "secenekler": [
+   "Rüzgâra karşı işemek",
+   "Üstüne işemek",
+   "Göt yalamak",
+   "Kıçına kına yakmak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Rüzgâra karşı işeyen' kendi üstünü ıslatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Senin paranın üstüne işerim!' sözündeki 'üstüne işemek' ne demektir?",
+  "secenekler": [
+   "Bir şeyi kirletip saklamak",
+   "Bir şeye çok değer vermek",
+   "Bir şeyi sahiplenmek",
+   "Hiç önemsememek, hiçe saymak"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir şeyi umursamadığını kaba biçimde ilan etmektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Gülmekten altıma işedim' sözü neyi anlatır?",
+  "secenekler": [
+   "Utançtan kızarmayı",
+   "Kahkahalarla, katıla katıla gülmeyi",
+   "Hastalanmayı",
+   "Korkudan titremeyi"
+  ],
+  "dogru": 1,
+  "aciklama": "Gülmenin aşırılığını abartarak anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Altını ıslatmak' mecazen ne demektir?",
+  "secenekler": [
+   "Çok korkmak",
+   "Yüzmeye gitmek",
+   "Ağlamak",
+   "Yağmura yakalanmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Korkudan kendini tutamamayı abartarak anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Zemzem kuyusuna işemek' kimin için söylenir?",
+  "secenekler": [
+   "Hacca giden kişi için",
+   "Adını duyurmak için rezil bir iş yapmaktan çekinmeyen kişi için",
+   "Kutsal değerlere çok saygılı kişi için",
+   "Susuzluk çeken kişi için"
+  ],
+  "dogru": 1,
+  "aciklama": "Ne pahasına olursa olsun ün peşinde koşan kişiyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Adını duyurmak için ___ kuyusuna işemek' deyiminin eksik kelimesi hangisidir?",
+  "secenekler": [
+   "Dilek",
+   "Yusuf",
+   "Zemzem",
+   "Köy"
+  ],
+  "dogru": 2,
+  "aciklama": "Doğru deyim 'Zemzem kuyusuna işemek'tir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sidik yarıştırmak' ne demektir?",
+  "secenekler": [
+   "Birini işten atmak",
+   "Yarışmada hile yapmak",
+   "Çok su içmek",
+   "Kimin üstün olduğunu göstermek için boş, çocukça bir rekabete girmek"
+  ],
+  "dogru": 3,
+  "aciklama": "Anlamsız bir üstünlük yarışını küçümseyerek anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İki yöneticinin kimin sözünün geçtiğini kanıtlamak için anlamsızca kapışmasına sokak ağzında ne denir?",
+  "secenekler": [
+   "Göt yalamak",
+   "Rüzgâra karşı işemek",
+   "Sidik yarıştırmak",
+   "Kıçını dönmek"
+  ],
+  "dogru": 2,
+  "aciklama": "'Sidik yarıştırmak' boş üstünlük yarışıdır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tükürdüğünü yalamak' ne demektir?",
+  "secenekler": [
+   "Söylediğinden, verdiği karardan utanılacak biçimde geri dönmek",
+   "Birine hakaret etmek",
+   "Kendi hatasını başkasına yüklemek",
+   "Yediği yemeği bitirmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Kesin konuşup sonra sözünden dönen kişiyi aşağılar.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Asla geri dönmem!' deyip birkaç gün sonra dönen kişi için hangi deyim kullanılır?",
+  "secenekler": [
+   "Osuruktan nem kaptı",
+   "Kıçını döndü",
+   "Göte geldi",
+   "Tükürdüğünü yaladı"
+  ],
+  "dogru": 3,
+  "aciklama": "'Tükürdüğünü yalamak' sözünden dönmek demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aşağı tükürsem sakal, yukarı tükürsem ___' sözünün eksik kelimesi hangisidir?",
+  "secenekler": [
+   "burun",
+   "bıyık",
+   "tavan",
+   "kaş"
+  ],
+  "dogru": 1,
+  "aciklama": "İki yanı da kendine yakın olan çıkmazı anlatır.",
+  "konu": "küfürlü atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aşağı tükürsem sakal, yukarı tükürsem bıyık' sözü hangi durumda söylenir?",
+  "secenekler": [
+   "İki taraf da yakını olduğu için hangisine zarar verse kendine dokunacağında",
+   "Tıraş olmaya üşenildiğinde",
+   "Birine yalan söylemek zorunda kalındığında",
+   "Bir işi bitirmeye vakit kalmadığında"
+  ],
+  "dogru": 0,
+  "aciklama": "Her iki tarafın da kendine yakın olduğu çaresizliği anlatır.",
+  "konu": "küfürlü atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yüzüne tükürsen yağmur yağıyor sanır' sözü kimi anlatır?",
+  "secenekler": [
+   "Hava durumunu takip eden kişiyi",
+   "Hiç utanma duygusu olmayan, arsız kişiyi",
+   "Çok dalgın kişiyi",
+   "Saf ve iyimser kişiyi"
+  ],
+  "dogru": 1,
+  "aciklama": "Aşağılansa bile umursamayan yüzsüz kişiyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yüzüne tükürsen ___ yağıyor sanır.' Eksik kelime hangisidir?",
+  "secenekler": [
+   "kar",
+   "dolu",
+   "yağmur",
+   "çiy"
+  ],
+  "dogru": 2,
+  "aciklama": "Arsız, utanmaz kişi için söylenir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Salya sümük ağlamak' ne demektir?",
+  "secenekler": [
+   "Gülmekten gözü yaşarmak",
+   "Gizlice ağlamak",
+   "Sahte gözyaşı dökmek",
+   "Hıçkıra hıçkıra, perişan bir hâlde ağlamak"
+  ],
+  "dogru": 3,
+  "aciklama": "Kendini bırakıp perişan bir hâlde ağlamayı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Salya ___ ağlamak' deyiminin eksik kelimesi hangisidir?",
+  "secenekler": [
+   "ter",
+   "gözyaşı",
+   "sümük",
+   "tükürük"
+  ],
+  "dogru": 2,
+  "aciklama": "Doğru deyim 'salya sümük ağlamak'tır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda 'kıl olmak' ne demektir?",
+  "secenekler": [
+   "Birinden ya da bir şeyden hiç hoşlanmamak, gıcık olmak",
+   "Yaşlanmak",
+   "Çok zayıflamak",
+   "Çok tüylenmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Birine karşı duyulan sinir ve antipatiyi anlatır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda bir kişiye 'kıl' denmesi ne anlatır?",
+  "secenekler": [
+   "Çok zayıf biri olduğunu",
+   "Çok cömert biri olduğunu",
+   "Çok tüylü biri olduğunu",
+   "Sinir bozucu, itici biri olduğunu"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kıl herif' gibi kullanımlarda insanın sinirini bozan kişiyi anlatır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ödü kopmak' ne anlatır?",
+  "secenekler": [
+   "Çok sinirlenmek",
+   "Çok korkmak",
+   "Çok yorulmak",
+   "Çok sevinmek"
+  ],
+  "dogru": 1,
+  "aciklama": "Safra kesesinin koptuğu abartısıyla büyük korkuyu anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İçini kusmak' ne demektir?",
+  "secenekler": [
+   "İçindeki dertleri, sıkıntıları dökmek",
+   "Midesi bozulmak",
+   "Sır saklamak",
+   "Kıskançlık göstermek"
+  ],
+  "dogru": 0,
+  "aciklama": "İçinde biriken her şeyi birine anlatmayı ifade eder.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zehir kusmak' kimin için söylenir?",
+  "secenekler": [
+   "Kötü yemek yapan kişi için",
+   "Öfke ve kinle ağzına geleni söyleyen kişi için",
+   "Zehirlenen kişi için",
+   "Çok içki içen kişi için"
+  ],
+  "dogru": 1,
+  "aciklama": "Kin dolu, iğneleyici sözler söylemeyi anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bu işten midem bulandı' sözü ne anlatır?",
+  "secenekler": [
+   "İşi çok sevdim",
+   "Çok acıktım",
+   "İşten şüphelendim, işin içinde bir pislik sezdim",
+   "İşten çok yoruldum"
+  ],
+  "dogru": 2,
+  "aciklama": "'Midesi bulanmak' bir şeyden kuşkulanmak anlamında kullanılır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Paranı götüne sok!' diyen biri ne demek istiyordur?",
+  "secenekler": [
+   "Parayı borç verdiğini",
+   "Daha fazla para istediğini",
+   "Parasını iyi saklamasını",
+   "Parasını hiç istemediğini, kabul etmediğini"
+  ],
+  "dogru": 3,
+  "aciklama": "Bir teklifi öfkeyle ve aşağılayarak geri çevirmektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Götüne kadar haklısın' sözündeki 'götüne kadar' ne anlam katar?",
+  "secenekler": [
+   "Biraz, kısmen",
+   "Haksız yere",
+   "Sonuna kadar, tamamen",
+   "Gizlice"
+  ],
+  "dogru": 2,
+  "aciklama": "'Sonuna kadar' anlamındaki kaba bir pekiştirmedir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sonuna kadar, tamamen' anlamında kullanılan kaba pekiştirme hangisidir?",
+  "secenekler": [
+   "Götüne kadar",
+   "Boku bokuna",
+   "Kıçı kırık",
+   "Göt kadar"
+  ],
+  "dogru": 0,
+  "aciklama": "'Götüne kadar' tamamen, 'göt kadar' ise çok küçük demektir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bu şehir resmen bok çukuru' sözü neyi anlatır?",
+  "secenekler": [
+   "Çok pahalı olduğunu",
+   "Çukurda kurulduğunu",
+   "Çok kalabalık olduğunu",
+   "Çok pis, berbat, yaşanmaz bir yer olduğunu"
+  ],
+  "dogru": 3,
+  "aciklama": "'Bok çukuru' pis ve berbat bir yer için kaba benzetmedir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çok pis, berbat, yaşanmaz bir yer için kullanılan kaba benzetme hangisidir?",
+  "secenekler": [
+   "Göt cebi",
+   "Bok çukuru",
+   "Bok püsür",
+   "Kıçı kırık"
+  ],
+  "dogru": 1,
+  "aciklama": "'Bok çukuru' pis ve berbat yer demektir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bundan bir bok çıkmaz' sözü ne anlatır?",
+  "secenekler": [
+   "Bu işten hiçbir yarar, sonuç çıkmaz",
+   "Bu işin sırrı açığa çıkmaz",
+   "Bu işten çok para çıkar",
+   "Bu iş çok temiz yapılmıştır"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir şeyin hiçbir işe yaramayacağını kaba biçimde söyler.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bu çocuktan bir ___ çıkmaz' (hiçbir işe yaramaz). Eksik kelime hangisidir?",
+  "secenekler": [
+   "kıç",
+   "bok",
+   "osuruk",
+   "göt"
+  ],
+  "dogru": 1,
+  "aciklama": "'Bir bok çıkmamak' hiçbir sonuç vermemek demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bir bok anlamadım' ne demektir?",
+  "secenekler": [
+   "Sonradan anladım",
+   "Her şeyi anladım",
+   "Hiçbir şey anlamadım",
+   "Yanlış anladım"
+  ],
+  "dogru": 2,
+  "aciklama": "'Bir bok' kaba dilde 'hiçbir şey' anlamında kullanılır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Halk inancına göre başına kuş sıçması neyin işareti sayılır?",
+  "secenekler": [
+   "Hastalık",
+   "Yağmur",
+   "Uğursuzluk",
+   "Uğur, şans"
+  ],
+  "dogru": 3,
+  "aciklama": "Halk arasında üstüne kuş pisliği düşmesi uğur sayılır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Boka taş atarsan üstüne sıçrar' sözü ne öğütler?",
+  "secenekler": [
+   "Taş atan taş yer",
+   "Çevreyi temiz tutmak gerekir",
+   "Aşağılık biriyle uğraşırsan zararını sen görürsün",
+   "Kötü işin sonu iyi olmaz"
+  ],
+  "dogru": 2,
+  "aciklama": "Pis işlere ve kötü kişilere bulaşmamayı öğütler.",
+  "konu": "küfürlü atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Boka taş atarsan üstüne ___' sözünün eksik kelimesi hangisidir?",
+  "secenekler": [
+   "sıçrar",
+   "yapışır",
+   "döner",
+   "düşer"
+  ],
+  "dogru": 0,
+  "aciklama": "Söz, aşağılık biriyle uğraşanın kendisinin de kirleneceğini anlatır.",
+  "konu": "küfürlü atasözü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yine onun bokunu ben temizledim' sözü ne anlatır?",
+  "secenekler": [
+   "Birine iftira atmayı",
+   "Birinin dedikodusunu yapmayı",
+   "Birinin evini temizlemeyi",
+   "Başkasının yaptığı berbat işin sonuçlarını toparlamayı"
+  ],
+  "dogru": 3,
+  "aciklama": "Başkasının yol açtığı rezaletin ardını toplamayı anlatır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Arkadaşının yaptığı rezaletin sonuçlarını toparlamak zorunda kalan biri kaba dille ne der?",
+  "secenekler": [
+   "Yine onunla sidik yarıştırdım",
+   "Yine onun bokunu ben temizledim",
+   "Yine ona kına yaktım",
+   "Yine onun götünü yaladım"
+  ],
+  "dogru": 1,
+  "aciklama": "'Birinin bokunu temizlemek' onun pisliğini toparlamak demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bok herif' sözüyle bir kişi nasıl nitelenir?",
+  "secenekler": [
+   "Aşağılık, değersiz biri olarak",
+   "Kirli giyinen biri olarak",
+   "Çok cimri biri olarak",
+   "Çok çalışkan biri olarak"
+  ],
+  "dogru": 0,
+  "aciklama": "'Bok' burada kişiyi aşağılamak için kullanılır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bok ___ gitmek' (boşu boşuna harcanmak) deyiminin eksik kelimesi hangisidir?",
+  "secenekler": [
+   "üstüne",
+   "yoluna",
+   "çukuruna",
+   "yerine"
+  ],
+  "dogru": 1,
+  "aciklama": "Doğru deyim 'bok yoluna gitmek'tir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Birine iftira atıp adını kirletmek anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Boku bokuna",
+   "Boka sarmak",
+   "Bok atmak",
+   "Bok yemek"
+  ],
+  "dogru": 2,
+  "aciklama": "'Birine bok atmak' onu karalamaktır.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sınav için ___ yırttı' (çok uğraştı). Eksik kelime hangisidir?",
+  "secenekler": [
+   "kolunu",
+   "gözünü",
+   "dilini",
+   "götünü"
+  ],
+  "dogru": 3,
+  "aciklama": "'Götünü yırtmak' bir iş için çok uğraşmak demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hiçbir dayanağı olmadan kafadan atıp uydurmak anlamındaki kaba deyim hangisidir?",
+  "secenekler": [
+   "Göt yalamak",
+   "Göte gelmek",
+   "Götünden uydurmak",
+   "Götünü kurtarmak"
+  ],
+  "dogru": 2,
+  "aciklama": "'Götünden uydurmak' dayanaksız şeyler söylemek demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Herkesin içinde ___ olduk' (rezil olduk). Eksik kelime hangisidir?",
+  "secenekler": [
+   "göt",
+   "osuruk",
+   "kaka",
+   "sidik"
+  ],
+  "dogru": 0,
+  "aciklama": "'Göt olmak' rezil olmak demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tembellik eden birine 'Hadi, harekete geç!' demenin kaba yolu hangisidir?",
+  "secenekler": [
+   "Yak kıçına kınayı!",
+   "Kolla kıçını!",
+   "Dön kıçını!",
+   "Kaldır kıçını!"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kıçını kaldırmak' harekete geçmek demektir.",
+  "konu": "argo deyim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sıçmak' fiilinin halk arasındaki kibar karşılığı hangisidir?",
+  "secenekler": [
+   "Abdest almak",
+   "Büyük abdest yapmak",
+   "Boy abdesti almak",
+   "Küçük abdest yapmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Dışkılamaya halk arasında 'büyük abdest' denir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İşemek' anlamındaki örtmeceli deyim hangisidir?",
+  "secenekler": [
+   "Su dökmek",
+   "Suyunu çekmek",
+   "Su serpmek",
+   "Su koyuvermek"
+  ],
+  "dogru": 0,
+  "aciklama": "'Su dökmek' işemenin kibar söylenişidir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Küçük abdest bozmak' ne demektir?",
+  "secenekler": [
+   "Namaz kılmak",
+   "İşemek",
+   "Sıçmak",
+   "Abdesti yarım almak"
+  ],
+  "dogru": 1,
+  "aciklama": "Halk arasında işemeye 'küçük abdest' denir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Argoda tuvalete ne denir?",
+  "secenekler": [
+   "Kepenk",
+   "Kerhane",
+   "Kenef",
+   "Kahvehane"
+  ],
+  "dogru": 2,
+  "aciklama": "'Kenef' tuvaletin kaba, argo adıdır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yüz numara' halk arasında neresi demektir?",
+  "secenekler": [
+   "Hapishane",
+   "Hastane",
+   "Karakol",
+   "Tuvalet, helâ"
+  ],
+  "dogru": 3,
+  "aciklama": "Eskiden otellerde tuvalet kapılarına '100' yazıldığı için bu ad yerleşmiştir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski dilde 'ayakyolu' neye denirdi?",
+  "secenekler": [
+   "Patikaya",
+   "Avlu kapısına",
+   "Tuvalete, helâya",
+   "Kervansaraya"
+  ],
+  "dogru": 2,
+  "aciklama": "'Ayakyolu' helânın eski halk dilindeki adıdır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Göt' sözcüğünün tıbbi, resmî karşılığı hangisidir?",
+  "secenekler": [
+   "Makat",
+   "Mide",
+   "Kasık",
+   "Kürek kemiği"
+  ],
+  "dogru": 0,
+  "aciklama": "'Makat' kıç, anüs bölgesi için kullanılan resmî sözcüktür.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Bok' yani dışkının tıp dilindeki adı hangisidir?",
+  "secenekler": [
+   "Safra",
+   "Balgam",
+   "İdrar",
+   "Gaita"
+  ],
+  "dogru": 3,
+  "aciklama": "Dışkıya tıpta 'gaita' denir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sidik' kelimesinin resmî karşılığı hangisidir?",
+  "secenekler": [
+   "Tükürük",
+   "İdrar",
+   "Gaita",
+   "Ter"
+  ],
+  "dogru": 1,
+  "aciklama": "'Sidik' idrarın kaba halk dilindeki adıdır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eski dilde 'def-i hacet' ne demektir?",
+  "secenekler": [
+   "Tuvalet ihtiyacını gidermek",
+   "Dua etmek",
+   "Borç ödemek",
+   "Misafir ağırlamak"
+  ],
+  "dogru": 0,
+  "aciklama": "Osmanlıcada bedensel ihtiyacı (dışkı/idrar) gidermeyi anlatır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çocuk dilinde 'kaka yapmak' neyi anlatır?",
+  "secenekler": [
+   "Yemek yemeyi",
+   "Büyük abdesti",
+   "Uyumayı",
+   "Oyun oynamayı"
+  ],
+  "dogru": 1,
+  "aciklama": "'Kaka' çocuk dilinde dışkı ve pislik demektir.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çocuk dilinde 'göt/kıç' yerine hangi kelime kullanılır?",
+  "secenekler": [
+   "Cici",
+   "Pepe",
+   "Popo",
+   "Mama"
+  ],
+  "dogru": 2,
+  "aciklama": "'Popo' kıçın çocuk dilindeki tatlı karşılığıdır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çocuk dilinde 'işemek' için hangi söz kullanılır?",
+  "secenekler": [
+   "Mama yapmak",
+   "Kaka yapmak",
+   "Dıt dıt yapmak",
+   "Çiş yapmak"
+  ],
+  "dogru": 3,
+  "aciklama": "'Çiş' çocuk dilinde idrar demektir; 'kaka' ise dışkıdır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Küçük çocukların tuvalet ihtiyacını gidermesi için kullanılan kaba ne denir?",
+  "secenekler": [
+   "Güğüm",
+   "Leğen",
+   "Lazımlık",
+   "İbrik"
+  ],
+  "dogru": 2,
+  "aciklama": "'Lazımlık' çocukların kullandığı tuvalet kabıdır.",
+  "konu": "argo kelime"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Pastayı görünce salyası aktı' cümlesindeki 'salyası akmak' ne demektir?",
+  "secenekler": [
+   "Bir şeyi çok istemek, ona imrenmek",
+   "Uykusu gelmek",
+   "Midesi bulanmak",
+   "Çok sinirlenmek"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir şeye karşı duyulan güçlü isteği abartarak anlatır.",
+  "konu": "argo deyim"
+ }
+]

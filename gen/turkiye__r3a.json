@@ -1,0 +1,2667 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdaki harflerden hangisi Türk alfabesinde yer almaz?",
+  "secenekler": [
+   "Ş",
+   "Ç",
+   "Ğ",
+   "W"
+  ],
+  "dogru": 3,
+  "aciklama": "W, Q ve X harfleri Türk alfabesinde bulunmaz.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İlk yerli otomobil 'Devrim' hangi yıl üretilmiştir?",
+  "secenekler": [
+   "1950",
+   "1971",
+   "1980",
+   "1961"
+  ],
+  "dogru": 3,
+  "aciklama": "Devrim otomobilleri 1961'de dört buçuk ayda üretilmiştir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Galata Kulesi'nden Üsküdar'a uçtuğu anlatılan Osmanlı bilgini kimdir?",
+  "secenekler": [
+   "Takiyüddin",
+   "Hezarfen Ahmed Çelebi",
+   "Ali Kuşçu",
+   "Lagari Hasan Çelebi"
+  ],
+  "dogru": 1,
+  "aciklama": "Evliya Çelebi, Hezarfen Ahmed Çelebi'nin yapma kanatlarla Üsküdar'a uçtuğunu anlatır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kızılırmak'ın kırmızı kiliyle yapılan çömlekleriyle ünlü Avanos hangi ildedir?",
+  "secenekler": [
+   "Nevşehir",
+   "Kütahya",
+   "Konya",
+   "Kırşehir"
+  ],
+  "dogru": 0,
+  "aciklama": "Avanos, binlerce yıllık çömlekçilik geleneğiyle bilinen bir Nevşehir ilçesidir.",
+  "konu": "İlçeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İstanbul'u Dinliyorum' şiirinin şairi kimdir?",
+  "secenekler": [
+   "Cahit Sıtkı Tarancı",
+   "Nazım Hikmet",
+   "Yahya Kemal Beyatlı",
+   "Orhan Veli Kanık"
+  ],
+  "dogru": 3,
+  "aciklama": "İstanbul'u Dinliyorum, Garip akımının öncüsü Orhan Veli'nin ünlü şiiridir.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Orta Asya Türklerinde atlıların bir oğlağı kapmak için yarıştığı oyun hangisidir?",
+  "secenekler": [
+   "Çevgen",
+   "Kökbörü",
+   "Cirit",
+   "Tepük"
+  ],
+  "dogru": 1,
+  "aciklama": "Kökbörü, atlıların oğlak kapıp hedefe ulaştırmaya çalıştığı bir bozkır oyunudur.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Baharın gelişi olarak 21 Mart'ta kutlanan bayram hangisidir?",
+  "secenekler": [
+   "Nevruz",
+   "Hıdrellez",
+   "Kandil",
+   "Aşure"
+  ],
+  "dogru": 0,
+  "aciklama": "Nevruz, 21 Mart'ta baharın ve doğanın uyanışını kutlayan eski bir Türk bayramıdır.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Toros Dağları ağırlıklı olarak hangi bölgemizde uzanır?",
+  "secenekler": [
+   "Karadeniz",
+   "Marmara",
+   "Akdeniz",
+   "Ege"
+  ],
+  "dogru": 2,
+  "aciklama": "Toros Dağları, Akdeniz kıyılarına paralel olarak uzanan büyük bir sıradağdır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İlk filozoflardan Thales hangi antik kentte doğmuştur?",
+  "secenekler": [
+   "Milet",
+   "Troya",
+   "Bergama",
+   "Efes"
+  ],
+  "dogru": 0,
+  "aciklama": "Thales, bugün Aydın sınırlarındaki antik Milet kentinde doğmuştur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin ilk kadın tıp doktoru kimdir?",
+  "secenekler": [
+   "Afet İnan",
+   "Süreyya Ağaoğlu",
+   "Müfide İlhan",
+   "Safiye Ali"
+  ],
+  "dogru": 3,
+  "aciklama": "Safiye Ali, Almanya'da tıp eğitimi alan ilk Türk kadın hekimdir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Onlar ermiş muradına, biz çıkalım ...' masal sonu nasıl tamamlanır?",
+  "secenekler": [
+   "dağına",
+   "yoluna",
+   "kapısına",
+   "kerevetine"
+  ],
+  "dogru": 3,
+  "aciklama": "Masallar genellikle 'Onlar ermiş muradına, biz çıkalım kerevetine' diye biter.",
+  "konu": "Halk kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Aras Nehri'nin suları sonunda hangi denize ulaşır?",
+  "secenekler": [
+   "Akdeniz",
+   "Karadeniz",
+   "Basra Körfezi",
+   "Hazar Denizi"
+  ],
+  "dogru": 3,
+  "aciklama": "Aras, Kura Nehri ile birleşerek Hazar Denizi'ne ulaşır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "TBMM'nin ilk başkanı kimdir?",
+  "secenekler": [
+   "İsmet İnönü",
+   "Kazım Karabekir",
+   "Mustafa Kemal",
+   "Fevzi Çakmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Mustafa Kemal, 24 Nisan 1920'de TBMM Başkanı seçilmiştir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fıçıda yaşadığı anlatılan filozof Diyojen hangi şehrimizde doğmuştur?",
+  "secenekler": [
+   "Samsun",
+   "Trabzon",
+   "Sinop",
+   "İzmir"
+  ],
+  "dogru": 2,
+  "aciklama": "Diyojen, Karadeniz kıyısındaki Sinop'ta doğmuştur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İstanbul Boğazı üzerindeki ilk köprü hangi yıl hizmete açılmıştır?",
+  "secenekler": [
+   "1963",
+   "1983",
+   "1988",
+   "1973"
+  ],
+  "dogru": 3,
+  "aciklama": "Boğaziçi (15 Temmuz Şehitler) Köprüsü, Cumhuriyet'in 50. yılında, 1973'te açılmıştır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Halifeliğin kaldırıldığı ve Tevhid-i Tedrisat Kanunu'nun kabul edildiği tarih hangisidir?",
+  "secenekler": [
+   "1 Kasım 1922",
+   "17 Şubat 1926",
+   "29 Ekim 1923",
+   "3 Mart 1924"
+  ],
+  "dogru": 3,
+  "aciklama": "3 Mart 1924'te halifelik kaldırılmış ve eğitim Tevhid-i Tedrisat ile birleştirilmiştir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bebek doğduktan sonraki 40. günde yapılan geleneğe ne denir?",
+  "secenekler": [
+   "Diş hediği",
+   "Kırklama (kırk çıkarma)",
+   "Beşik kertme",
+   "Ad koyma"
+  ],
+  "dogru": 1,
+  "aciklama": "Kırklama, anne ve bebeğin kırkıncı günde yıkanıp misafir kabul etmeye başlamasıdır.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Plaka kodu 03 olan il hangisidir?",
+  "secenekler": [
+   "Adıyaman",
+   "Amasya",
+   "Ağrı",
+   "Afyonkarahisar"
+  ],
+  "dogru": 3,
+  "aciklama": "03 Afyonkarahisar'ındır; 02 Adıyaman, 04 Ağrı, 05 Amasya'dır.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de kaç il vardır?",
+  "secenekler": [
+   "79",
+   "83",
+   "76",
+   "81"
+  ],
+  "dogru": 3,
+  "aciklama": "1999'da Düzce'nin il olmasıyla Türkiye'deki il sayısı 81'e ulaşmıştır.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ünlü Zile pekmezi hangi ilimizin ürünüdür?",
+  "secenekler": [
+   "Amasya",
+   "Tokat",
+   "Çorum",
+   "Sivas"
+  ],
+  "dogru": 1,
+  "aciklama": "Zile, Tokat'a bağlı bir ilçedir ve beyaz kıvamlı pekmeziyle ünlüdür.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı Devleti'nin ilk resmî gazetesi hangisidir?",
+  "secenekler": [
+   "Tercüman-ı Ahval",
+   "Takvim-i Vekayi",
+   "Ceride-i Havadis",
+   "Tasvir-i Efkâr"
+  ],
+  "dogru": 1,
+  "aciklama": "Takvim-i Vekayi, 1831'de II. Mahmud döneminde yayımlanan ilk resmî Türkçe gazetedir.",
+  "konu": "İlkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Şemsettin Sami'nin yazdığı ve ilk Türk romanı kabul edilen eser hangisidir?",
+  "secenekler": [
+   "İntibah",
+   "Araba Sevdası",
+   "Taaşşuk-ı Talat ve Fitnat",
+   "Çalıkuşu"
+  ],
+  "dogru": 2,
+  "aciklama": "Taaşşuk-ı Talat ve Fitnat (1872), ilk yerli Türk romanı kabul edilir.",
+  "konu": "İlkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türklerin bir bozkurt rehberliğinde kuşatıldıkları vadiden çıkışını anlatan destan hangisidir?",
+  "secenekler": [
+   "Ergenekon",
+   "Manas",
+   "Alp Er Tunga",
+   "Oğuz Kağan"
+  ],
+  "dogru": 0,
+  "aciklama": "Ergenekon Destanı, demir dağın eritilip bozkurt önderliğinde dışarı çıkılmasını anlatır.",
+  "konu": "Halk kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bebeğin ilk dişi çıktığında yapılan geleneksel kutlamaya ne denir?",
+  "secenekler": [
+   "Beşik kertme",
+   "Kırklama",
+   "Diş hediği",
+   "Kına gecesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Diş hediğinde haşlanmış buğday dağıtılır, bebeğin önüne meslek simgeleyen eşyalar konur.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaş yapayım derken göz çıkarmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Kavga etmek",
+   "Çok güzel bir iş yapmak",
+   "Düzelteyim derken daha çok bozmak",
+   "Göz doktoruna gitmek"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu deyim, iyileştirmeye çalışırken durumu daha da kötüleştirmeyi anlatır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de ilk yerli uçağı tasarlayıp yapan havacı kimdir?",
+  "secenekler": [
+   "Vecihi Hürkuş",
+   "Sabiha Gökçen",
+   "Nuri Demirağ",
+   "Hezarfen Ahmed Çelebi"
+  ],
+  "dogru": 0,
+  "aciklama": "Vecihi Hürkuş, 1925'te Vecihi K-VI adlı ilk Türk uçağını yapmıştır.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "2013'te UNESCO Somut Olmayan Kültürel Miras listesine giren içecek kültürü hangisidir?",
+  "secenekler": [
+   "Boza",
+   "Şalgam",
+   "Ayran",
+   "Türk kahvesi"
+  ],
+  "dogru": 3,
+  "aciklama": "Türk kahvesi kültürü ve geleneği 2013'te UNESCO listesine alınmıştır.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İstiklal Marşı TBMM tarafından hangi tarihte kabul edilmiştir?",
+  "secenekler": [
+   "1 Kasım 1928",
+   "29 Ekim 1923",
+   "12 Mart 1921",
+   "23 Nisan 1920"
+  ],
+  "dogru": 2,
+  "aciklama": "İstiklal Marşı, 12 Mart 1921'de TBMM'de kabul edilmiştir.",
+  "konu": "İlkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Plaka kodu 46 olan il hangisidir?",
+  "secenekler": [
+   "Kars",
+   "Kahramanmaraş",
+   "Malatya",
+   "Kastamonu"
+  ],
+  "dogru": 1,
+  "aciklama": "Kahramanmaraş, eski adı Maraş'ın alfabetik sırası nedeniyle Manisa (45) ile Mardin (47) arasında 46 kodunu almıştır.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sanat Güneşi' lakabıyla anılan sanatçı kimdir?",
+  "secenekler": [
+   "Müzeyyen Senar",
+   "Zeki Müren",
+   "Emel Sayın",
+   "Barış Manço"
+  ],
+  "dogru": 1,
+  "aciklama": "Zeki Müren, Türk sanat müziğinin 'Sanat Güneşi' olarak anılır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin ilk kadın savaş pilotu kimdir?",
+  "secenekler": [
+   "Sabiha Gökçen",
+   "Halide Edib Adıvar",
+   "Süreyya Ağaoğlu",
+   "Afet İnan"
+  ],
+  "dogru": 0,
+  "aciklama": "Atatürk'ün manevi kızı Sabiha Gökçen, Türkiye'nin ilk kadın savaş pilotudur.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdaki illerden hangisi İç Anadolu Bölgesi'ndedir?",
+  "secenekler": [
+   "Amasya",
+   "Adıyaman",
+   "Afyonkarahisar",
+   "Aksaray"
+  ],
+  "dogru": 3,
+  "aciklama": "Aksaray İç Anadolu'dadır; Amasya Karadeniz, Afyonkarahisar Ege, Adıyaman Güneydoğu Anadolu ilidir.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yerli otomobil markası TOGG'un üretim tesisi hangi ilimizdedir?",
+  "secenekler": [
+   "Ankara",
+   "Sakarya",
+   "Bursa",
+   "Kocaeli"
+  ],
+  "dogru": 2,
+  "aciklama": "TOGG'un fabrikası Bursa'nın Gemlik ilçesindedir.",
+  "konu": "İlkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Cihannüma' adlı coğrafya eserinin yazarı kimdir?",
+  "secenekler": [
+   "Piri Reis",
+   "Evliya Çelebi",
+   "Seydi Ali Reis",
+   "Kâtip Çelebi"
+  ],
+  "dogru": 3,
+  "aciklama": "Cihannüma, Kâtip Çelebi'nin 17. yüzyılda yazdığı coğrafya eseridir.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Şapka Kanunu hangi yıl kabul edilmiştir?",
+  "secenekler": [
+   "1925",
+   "1928",
+   "1934",
+   "1923"
+  ],
+  "dogru": 0,
+  "aciklama": "Şapka Kanunu 25 Kasım 1925'te kabul edilmiştir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Seyhan ve Ceyhan nehirlerinin oluşturduğu verimli ova hangisidir?",
+  "secenekler": [
+   "Bafra Ovası",
+   "Amik Ovası",
+   "Konya Ovası",
+   "Çukurova"
+  ],
+  "dogru": 3,
+  "aciklama": "Çukurova, Seyhan ve Ceyhan'ın taşıdığı alüvyonlarla oluşmuş verimli bir deltadır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Plaka kodu 77 olan il hangisidir?",
+  "secenekler": [
+   "Iğdır",
+   "Karabük",
+   "Kilis",
+   "Yalova"
+  ],
+  "dogru": 3,
+  "aciklama": "77 Yalova'nın plaka kodudur; Iğdır 76, Karabük 78, Kilis 79'dur.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Lidya Krallığı'nın başkenti Sardes hangi ilimizdedir?",
+  "secenekler": [
+   "Uşak",
+   "Aydın",
+   "İzmir",
+   "Manisa"
+  ],
+  "dogru": 3,
+  "aciklama": "Sardes, Manisa'nın Salihli ilçesinde yer alır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Trabzon'un plaka kodu kaçtır?",
+  "secenekler": [
+   "53",
+   "55",
+   "61",
+   "28"
+  ],
+  "dogru": 2,
+  "aciklama": "Trabzon'un plaka kodu 61'dir; 53 Rize, 55 Samsun, 28 Giresun'a aittir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kurban Bayramı kaç gün sürer?",
+  "secenekler": [
+   "2",
+   "5",
+   "4",
+   "3"
+  ],
+  "dogru": 2,
+  "aciklama": "Kurban Bayramı dört gün sürer, Ramazan Bayramı ise üç gündür.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tereyağından kıl çeker gibi' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Yavaş yavaş",
+   "Çok kolay ve sorunsuz biçimde",
+   "Gizlice",
+   "Çok zor ve uğraştırıcı biçimde"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu deyim, bir işin hiç zorluk çekmeden kolayca yapılmasını anlatır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Uşak, Milas ve Bünyan adları hangi el sanatıyla birlikte anılır?",
+  "secenekler": [
+   "Çinicilik",
+   "Halıcılık",
+   "Camcılık",
+   "Bakırcılık"
+  ],
+  "dogru": 1,
+  "aciklama": "Uşak, Milas ve Bünyan halıları Anadolu'nun ünlü halı türleridir.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Orhun Yazıtları bugün hangi ülkenin topraklarındadır?",
+  "secenekler": [
+   "Moğolistan",
+   "Çin",
+   "Kazakistan",
+   "Türkmenistan"
+  ],
+  "dogru": 0,
+  "aciklama": "Orhun Yazıtları, Moğolistan'daki Orhun Vadisi'nde bulunur.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rüzgârı ve sokaklarıyla bilinen Alaçatı, İzmir'in hangi ilçesine bağlıdır?",
+  "secenekler": [
+   "Seferihisar",
+   "Urla",
+   "Foça",
+   "Çeşme"
+  ],
+  "dogru": 3,
+  "aciklama": "Alaçatı, İzmir'in Çeşme ilçesine bağlı bir mahalledir (eski belde).",
+  "konu": "İlçeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Benim Adım Kırmızı' ve 'Kar' romanlarının yazarı kimdir?",
+  "secenekler": [
+   "Elif Şafak",
+   "Yaşar Kemal",
+   "Orhan Pamuk",
+   "Ahmet Ümit"
+  ],
+  "dogru": 2,
+  "aciklama": "Benim Adım Kırmızı ve Kar, Orhan Pamuk'un dünyaca tanınan romanlarındandır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Latin harflerine dayanan yeni Türk alfabesi hangi tarihte yürürlüğe girmiştir?",
+  "secenekler": [
+   "21 Haziran 1934",
+   "29 Ekim 1923",
+   "1 Kasım 1928",
+   "3 Mart 1924"
+  ],
+  "dogru": 2,
+  "aciklama": "Harf Devrimi'ni gerçekleştiren kanun 1 Kasım 1928'de kabul edilmiştir.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Sultanü'ş-şuara' (şairlerin sultanı) olarak anılan Kanuni dönemi şairi kimdir?",
+  "secenekler": [
+   "Şeyh Galip",
+   "Nedim",
+   "Baki",
+   "Fuzuli"
+  ],
+  "dogru": 2,
+  "aciklama": "Baki, Kanuni döneminde 'şairlerin sultanı' unvanıyla anılmıştır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bafra ve Çarşamba ovaları hangi ilimizdedir?",
+  "secenekler": [
+   "Sinop",
+   "Samsun",
+   "Tokat",
+   "Ordu"
+  ],
+  "dogru": 1,
+  "aciklama": "Kızılırmak'ın oluşturduğu Bafra ve Yeşilırmak'ın oluşturduğu Çarşamba ovaları Samsun'dadır.",
+  "konu": "İlçeler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'de en uzun kıyı şeridine sahip il hangisidir?",
+  "secenekler": [
+   "İzmir",
+   "Muğla",
+   "Mersin",
+   "Antalya"
+  ],
+  "dogru": 1,
+  "aciklama": "Girintili çıkıntılı kıyıları sayesinde Muğla, Türkiye'nin en uzun kıyı şeridine sahip ilidir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Noel Baba olarak bilinen Aziz Nikolaos'un kilisesi hangi ilçemizdedir?",
+  "secenekler": [
+   "Kemer",
+   "Kaş",
+   "Demre",
+   "Bodrum"
+  ],
+  "dogru": 2,
+  "aciklama": "Aziz Nikolaos Kilisesi, Antalya'nın Demre ilçesinde (antik Myra) bulunur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bağlama ailesinin en küçük çalgısı hangisidir?",
+  "secenekler": [
+   "Cura",
+   "Meydan sazı",
+   "Bas bağlama",
+   "Divan sazı"
+  ],
+  "dogru": 0,
+  "aciklama": "Cura, bağlama ailesinin en küçük ve en tiz sesli üyesidir.",
+  "konu": "Müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk adının geçtiği ilk Türkçe yazılı belgeler olarak bilinen yazıtlar hangileridir?",
+  "secenekler": [
+   "Orhun Yazıtları",
+   "Rosetta Taşı",
+   "Kül Tepe Tabletleri",
+   "Behistun Yazıtları"
+  ],
+  "dogru": 0,
+  "aciklama": "Göktürk dönemine ait Orhun Yazıtları, Türk adının geçtiği ilk Türkçe belgeler kabul edilir.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İpek halılarıyla ünlü, saray halılarının dokunduğu Hereke hangi ildedir?",
+  "secenekler": [
+   "Sakarya",
+   "Bursa",
+   "İstanbul",
+   "Kocaeli"
+  ],
+  "dogru": 3,
+  "aciklama": "Hereke, Kocaeli'nin Körfez ilçesine bağlıdır ve saray için halı dokunan fabrikasıyla bilinir.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Doğu ve Güneydoğu Anadolu'da el ele, omuz omuza oynanan halk oyunu hangisidir?",
+  "secenekler": [
+   "Hora",
+   "Halay",
+   "Horon",
+   "Zeybek"
+  ],
+  "dogru": 1,
+  "aciklama": "Halay, davul zurna eşliğinde topluca oynanan bir halk oyunudur.",
+  "konu": "Halk oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın yedi harikasından Artemis Tapınağı'nın kalıntıları hangi ilçededir?",
+  "secenekler": [
+   "Bodrum",
+   "Selçuk",
+   "Didim",
+   "Bergama"
+  ],
+  "dogru": 1,
+  "aciklama": "Artemis Tapınağı, İzmir'in Selçuk ilçesinde, antik Efes yakınındadır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkçenin harf sıklığına göre tasarlanmış klavye düzeni hangisidir?",
+  "secenekler": [
+   "Dvorak",
+   "F klavye",
+   "AZERTY",
+   "Q klavye"
+  ],
+  "dogru": 1,
+  "aciklama": "F klavye, Türkçede en çok kullanılan harflerin kolay erişilebilir yerlere konmasıyla tasarlanmıştır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İnce gümüş tellerle örülen ve Trabzon'la özdeşleşen bilezik hangisidir?",
+  "secenekler": [
+   "Burma bilezik",
+   "Halhal",
+   "Kelepçe",
+   "Hasır bilezik"
+  ],
+  "dogru": 3,
+  "aciklama": "Trabzon hasır bileziği, ince tellerin hasır gibi örülmesiyle yapılır.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye Türkçesi, Türk dillerinin hangi koluna (grubuna) aittir?",
+  "secenekler": [
+   "Oğuz",
+   "Kıpçak",
+   "Karluk",
+   "Sibirya"
+  ],
+  "dogru": 0,
+  "aciklama": "Türkiye Türkçesi; Azerbaycan Türkçesi ve Türkmence ile birlikte Oğuz grubundadır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yazma ve yemeni kenarlarına iğne ya da tığla işlenen ince süslemelere ne ad verilir?",
+  "secenekler": [
+   "Cicim",
+   "Oya",
+   "Hasır",
+   "Kilim"
+  ],
+  "dogru": 1,
+  "aciklama": "Oya, Anadolu kadınlarının kenar süsü olarak işlediği ince bir el sanatıdır.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın en uzun destanlarından sayılan Kırgız destanı hangisidir?",
+  "secenekler": [
+   "Ergenekon",
+   "Köroğlu",
+   "Göç",
+   "Manas"
+  ],
+  "dogru": 3,
+  "aciklama": "Manas Destanı, Kırgızların yüz binlerce dizeden oluşan ulusal destanıdır.",
+  "konu": "Halk kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Cunda (Alibey) Adası hangi ilçemizin hemen karşısındadır?",
+  "secenekler": [
+   "Ayvalık",
+   "Bodrum",
+   "Çeşme",
+   "Foça"
+  ],
+  "dogru": 0,
+  "aciklama": "Cunda Adası, Balıkesir'in Ayvalık ilçesine köprüyle bağlıdır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Plaka kodu 58 olan il hangisidir?",
+  "secenekler": [
+   "Sivas",
+   "Sinop",
+   "Samsun",
+   "Siirt"
+  ],
+  "dogru": 0,
+  "aciklama": "58 Sivas'ın plaka kodudur; Siirt 56, Sinop 57'dir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Marmara Denizi'ndeki en büyük ada hangisidir?",
+  "secenekler": [
+   "Marmara Adası",
+   "Büyükada",
+   "İmralı Adası",
+   "Avşa Adası"
+  ],
+  "dogru": 0,
+  "aciklama": "Marmara Adası, Marmara Denizi'nin en büyük adasıdır ve denize de adını verir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çalıkuşu' romanının yazarı kimdir?",
+  "secenekler": [
+   "Yakup Kadri Karaosmanoğlu",
+   "Halide Edib Adıvar",
+   "Ömer Seyfettin",
+   "Reşat Nuri Güntekin"
+  ],
+  "dogru": 3,
+  "aciklama": "Çalıkuşu, Reşat Nuri Güntekin'in Feride'yi anlatan ünlü romanıdır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk Hava Yolları'nın temeli hangi yıl atılmıştır?",
+  "secenekler": [
+   "1950",
+   "1923",
+   "1960",
+   "1933"
+  ],
+  "dogru": 3,
+  "aciklama": "THY, 1933'te Devlet Hava Yolları İşletmesi adıyla kurulmuştur.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünyanın yedi harikasından Halikarnas Mozolesi hangi ilçemizdedir?",
+  "secenekler": [
+   "Selçuk",
+   "Kuşadası",
+   "Bodrum",
+   "Marmaris"
+  ],
+  "dogru": 2,
+  "aciklama": "Halikarnas Mozolesi, bugünkü Bodrum'da Kral Mausolos için yapılmıştır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gaziantep'in plaka kodu kaçtır?",
+  "secenekler": [
+   "46",
+   "63",
+   "27",
+   "47"
+  ],
+  "dogru": 2,
+  "aciklama": "Gaziantep'in plaka kodu 27'dir; alfabetik sırada Eskişehir (26) ile Giresun (28) arasında yer alır.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk müziğinde ezgilerin dayandığı ses dizilerine ne ad verilir?",
+  "secenekler": [
+   "Makam",
+   "Taksim",
+   "Usul",
+   "Fasıl"
+  ],
+  "dogru": 0,
+  "aciklama": "Makam, Türk müziğinde ezginin hangi seslerle ve nasıl gezineceğini belirleyen sistemdir.",
+  "konu": "Müzik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bütün insanlar' anlamındaki sözcüğün doğru yazımı hangisidir?",
+  "secenekler": [
+   "herkesz",
+   "herkez",
+   "herkes",
+   "herkest"
+  ],
+  "dogru": 2,
+  "aciklama": "Doğru yazım 'herkes'tir; 'herkez' yaygın bir yazım yanlışıdır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mimar Sinan'ın 'ustalık eserim' dediği cami hangisidir?",
+  "secenekler": [
+   "Süleymaniye Camii",
+   "Şehzade Camii",
+   "Mihrimah Sultan Camii",
+   "Selimiye Camii"
+  ],
+  "dogru": 3,
+  "aciklama": "Edirne'deki Selimiye Camii, Mimar Sinan'ın ustalık eseri kabul edilir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi Türkçeden dünya dillerine geçmiş bir sözcüktür?",
+  "secenekler": [
+   "Piyano",
+   "Otobüs",
+   "Tiyatro",
+   "Yoğurt"
+  ],
+  "dogru": 3,
+  "aciklama": "Yoğurt, İngilizce 'yogurt' olarak pek çok dile Türkçeden geçmiştir.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Medeniyet' kelimesinin Türkçe karşılığı nedir?",
+  "secenekler": [
+   "Gelenek",
+   "Devlet",
+   "Toplum",
+   "Uygarlık"
+  ],
+  "dogru": 3,
+  "aciklama": "Medeniyet sözcüğünün Türkçe karşılığı uygarlıktır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osman Gazi ve Orhan Gazi'nin türbeleri hangi şehrimizdedir?",
+  "secenekler": [
+   "İstanbul",
+   "Edirne",
+   "Bilecik",
+   "Bursa"
+  ],
+  "dogru": 3,
+  "aciklama": "Osman ve Orhan Gazi türbeleri Bursa'daki Tophane semtinde yer alır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de muz yetiştiriciliğiyle bilinen Mersin ilçesi hangisidir?",
+  "secenekler": [
+   "Silifke",
+   "Anamur",
+   "Erdemli",
+   "Tarsus"
+  ],
+  "dogru": 1,
+  "aciklama": "Anamur, sıcak mikroklimasıyla Türkiye'nin bilinen muz yetiştirme merkezlerindendir.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Düğüm atılmadan, atkı ve çözgü iplikleriyle düz olarak dokunan yaygıya ne denir?",
+  "secenekler": [
+   "Kilim",
+   "Keçe",
+   "Kaftan",
+   "Halı"
+  ],
+  "dogru": 0,
+  "aciklama": "Kilim, düğümsüz dokunmasıyla halıdan ayrılan bir yaygı türüdür.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bursa'daki Yeşil Türbe hangi Osmanlı padişahına aittir?",
+  "secenekler": [
+   "Osman Gazi",
+   "Çelebi Mehmed",
+   "Orhan Gazi",
+   "Yıldırım Bayezid"
+  ],
+  "dogru": 1,
+  "aciklama": "Yeşil Türbe, I. Mehmed (Çelebi Mehmed) için yaptırılmıştır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dağların arasındaki konumuyla 'Kartal Yuvası' denen antik Termessos hangi ilimizdedir?",
+  "secenekler": [
+   "Mersin",
+   "Antalya",
+   "Muğla",
+   "Burdur"
+  ],
+  "dogru": 1,
+  "aciklama": "Termessos, Antalya yakınlarındaki Güllük Dağı'nda yer alır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Medusa başlı sütun kaideleriyle ünlü İstanbul'daki yeraltı sarnıcı hangisidir?",
+  "secenekler": [
+   "Yerebatan Sarnıcı",
+   "Şerefiye Sarnıcı",
+   "Aetius Sarnıcı",
+   "Binbirdirek Sarnıcı"
+  ],
+  "dogru": 0,
+  "aciklama": "Yerebatan Sarnıcı'nda iki sütunun kaidesinde Medusa başları bulunur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Soyadı Kanunu hangi yıl kabul edilmiştir?",
+  "secenekler": [
+   "1938",
+   "1928",
+   "1926",
+   "1934"
+  ],
+  "dogru": 3,
+  "aciklama": "Soyadı Kanunu 21 Haziran 1934'te kabul edilmiştir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ayder Yaylası hangi ilimizdedir?",
+  "secenekler": [
+   "Rize",
+   "Giresun",
+   "Trabzon",
+   "Artvin"
+  ],
+  "dogru": 0,
+  "aciklama": "Ayder Yaylası, Rize'nin Çamlıhemşin ilçesindedir.",
+  "konu": "İlçeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rumeli Hisarı'nı İstanbul'un fethinden önce yaptıran padişah kimdir?",
+  "secenekler": [
+   "II. Mehmed (Fatih)",
+   "II. Murad",
+   "Kanuni Sultan Süleyman",
+   "Yıldırım Bayezid"
+  ],
+  "dogru": 0,
+  "aciklama": "Rumeli Hisarı, 1452'de Fatih Sultan Mehmed tarafından birkaç ay içinde inşa ettirilmiştir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Minik Serçe' lakabıyla anılan şarkıcı kimdir?",
+  "secenekler": [
+   "Sertab Erener",
+   "Ajda Pekkan",
+   "Sezen Aksu",
+   "Nilüfer"
+  ],
+  "dogru": 2,
+  "aciklama": "Sezen Aksu, Türk pop müziğinde 'Minik Serçe' olarak anılır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Öküzgözü üzümüyle ünlü Doğu Anadolu ilimiz hangisidir?",
+  "secenekler": [
+   "Bitlis",
+   "Kars",
+   "Hakkari",
+   "Elazığ"
+  ],
+  "dogru": 3,
+  "aciklama": "Öküzgözü, Elazığ'ın en tanınmış yerli üzüm çeşididir.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Tutunamayanlar' romanının yazarı kimdir?",
+  "secenekler": [
+   "Oğuz Atay",
+   "Orhan Pamuk",
+   "Yusuf Atılgan",
+   "Ahmet Hamdi Tanpınar"
+  ],
+  "dogru": 0,
+  "aciklama": "Tutunamayanlar, Oğuz Atay'ın Türk edebiyatında çığır açan romanıdır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Düğünlerde davulla birlikte çalınan, keskin sesli nefesli çalgı hangisidir?",
+  "secenekler": [
+   "Kanun",
+   "Kaval",
+   "Ney",
+   "Zurna"
+  ],
+  "dogru": 3,
+  "aciklama": "Zurna ve davul, Anadolu düğünlerinin geleneksel ikilisidir.",
+  "konu": "Müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çivi ve tutkal kullanılmadan ahşap parçaların birbirine geçirilmesiyle yapılan Selçuklu tekniği hangisidir?",
+  "secenekler": [
+   "Telkari",
+   "Kalemişi",
+   "Kündekari",
+   "Kakma"
+  ],
+  "dogru": 2,
+  "aciklama": "Kündekari, özellikle cami minber ve kapılarında görülen geçme ahşap işçiliğidir.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Trakya ve Rumeli yöresine özgü halk oyunu hangisidir?",
+  "secenekler": [
+   "Bar",
+   "Halay",
+   "Horon",
+   "Karşılama"
+  ],
+  "dogru": 3,
+  "aciklama": "Karşılama, Trakya'da karşılıklı oynanan hareketli bir halk oyunudur.",
+  "konu": "Halk oyunları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Akarsuların yaptığı kıvrımlara verilen 'menderes' adı hangi akarsudan gelir?",
+  "secenekler": [
+   "Büyük Menderes",
+   "Gediz",
+   "Meriç",
+   "Seyhan"
+  ],
+  "dogru": 0,
+  "aciklama": "Antik adı Maiandros olan Büyük Menderes'in kıvrımlı akışı, bu kıvrımlara adını vermiştir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kaşağı' öyküsünün yazarı kimdir?",
+  "secenekler": [
+   "Sait Faik Abasıyanık",
+   "Memduh Şevket Esendal",
+   "Refik Halit Karay",
+   "Ömer Seyfettin"
+  ],
+  "dogru": 3,
+  "aciklama": "Kaşağı, Ömer Seyfettin'in çocukluk anısına dayanan ünlü öyküsüdür.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Vatan Şairi' olarak anılan Tanzimat dönemi yazarı kimdir?",
+  "secenekler": [
+   "Ziya Paşa",
+   "Tevfik Fikret",
+   "Şinasi",
+   "Namık Kemal"
+  ],
+  "dogru": 3,
+  "aciklama": "Namık Kemal, vatan ve hürriyet temalı eserleriyle 'Vatan Şairi' olarak anılır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Trabzon'la özdeşleşen ve yurt çapında popüler olan hızlı halk oyunu hangisidir?",
+  "secenekler": [
+   "Halay",
+   "Kolbastı",
+   "Zeybek",
+   "Karşılama"
+  ],
+  "dogru": 1,
+  "aciklama": "Kolbastı, kemençe eşliğinde oynanan bir Trabzon oyunudur.",
+  "konu": "Halk oyunları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kuaför' kelimesi Türkçeye hangi dilden geçmiştir?",
+  "secenekler": [
+   "Almanca",
+   "Fransızca",
+   "İngilizce",
+   "İtalyanca"
+  ],
+  "dogru": 1,
+  "aciklama": "Kuaför, Fransızca 'coiffeur' sözcüğünden gelir.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Karagöz ve Hacivat gölge oyununun doğduğu kabul edilen şehir hangisidir?",
+  "secenekler": [
+   "Konya",
+   "Bursa",
+   "Kütahya",
+   "Edirne"
+  ],
+  "dogru": 1,
+  "aciklama": "Rivayete göre Karagöz ile Hacivat Bursa'da yaşamış ve gölge oyunu burada doğmuştur.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Meriç Nehri, Türkiye ile hangi ülke arasında doğal sınır oluşturur?",
+  "secenekler": [
+   "Bulgaristan",
+   "Suriye",
+   "Yunanistan",
+   "Gürcistan"
+  ],
+  "dogru": 2,
+  "aciklama": "Meriç Nehri, Türkiye ile Yunanistan arasındaki sınırın büyük bölümünü oluşturur.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ahşap Osmanlı evleriyle bilinen Taraklı hangi ilin ilçesidir?",
+  "secenekler": [
+   "Sakarya",
+   "Bolu",
+   "Bilecik",
+   "Kocaeli"
+  ],
+  "dogru": 0,
+  "aciklama": "Taraklı, Sakarya'ya bağlı ve sakin şehir unvanlı bir ilçedir.",
+  "konu": "İlçeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Alanya'nın simgesi olan Selçuklu yapımı sekizgen kule hangisidir?",
+  "secenekler": [
+   "Kızıl Kule",
+   "Galata Kulesi",
+   "Saat Kulesi",
+   "Kız Kulesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Kızıl Kule, Alaeddin Keykubad döneminde Alanya limanını korumak için yaptırılmıştır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hatay'ın plaka kodu kaçtır?",
+  "secenekler": [
+   "31",
+   "46",
+   "80",
+   "33"
+  ],
+  "dogru": 0,
+  "aciklama": "Hatay'ın plaka kodu 31'dir; alfabetik sırada Hakkari (30) ile Isparta (32) arasında yer alır.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çinileriyle ünlü, Ege Bölgesi'ndeki ilimiz hangisidir?",
+  "secenekler": [
+   "Denizli",
+   "Manisa",
+   "Uşak",
+   "Kütahya"
+  ],
+  "dogru": 3,
+  "aciklama": "Kütahya, yüzyıllardır süren çini ve porselen üretimiyle tanınır.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kötü bakıştan korunmak için takılan mavi boncuğa ne ad verilir?",
+  "secenekler": [
+   "Tespih",
+   "Muska",
+   "Kolye",
+   "Nazar boncuğu"
+  ],
+  "dogru": 3,
+  "aciklama": "Nazar boncuğu, Türk kültüründe göz değmesine karşı koruduğuna inanılan bir semboldür.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Keşanlı Ali Destanı' adlı oyunun yazarı kimdir?",
+  "secenekler": [
+   "Güngör Dilmen",
+   "Aziz Nesin",
+   "Necati Cumalı",
+   "Haldun Taner"
+  ],
+  "dogru": 3,
+  "aciklama": "Keşanlı Ali Destanı, Haldun Taner'in epik tiyatro tarzındaki ünlü oyunudur.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Orta oyununun iki ana karakteri kimlerdir?",
+  "secenekler": [
+   "Kavuklu ve Pişekâr",
+   "Keloğlan ve Dev",
+   "Nasreddin ve Timur",
+   "Karagöz ve Hacivat"
+  ],
+  "dogru": 0,
+  "aciklama": "Orta oyunu, Kavuklu ile Pişekâr'ın atışmaları etrafında gelişen seyirlik bir halk tiyatrosudur.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Aziz Pavlus hangi antik kentte doğmuştur?",
+  "secenekler": [
+   "Antakya",
+   "Efes",
+   "İznik",
+   "Tarsus"
+  ],
+  "dogru": 3,
+  "aciklama": "Aziz Pavlus, bugün Mersin'e bağlı olan Tarsus'ta doğmuştur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Plaka kodu 79 olan il hangisidir?",
+  "secenekler": [
+   "Kilis",
+   "Karabük",
+   "Osmaniye",
+   "Yalova"
+  ],
+  "dogru": 0,
+  "aciklama": "79 Kilis'in plaka kodudur; Osmaniye 80'dir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tavlada iki zarın da altı gelmesine ne denir?",
+  "secenekler": [
+   "Hepyek",
+   "Şeşbeş",
+   "Dubara",
+   "Düşeş"
+  ],
+  "dogru": 3,
+  "aciklama": "Düşeş, tavlada iki zarın da 6 gelmesidir.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yolculuğa çıkan birinin ardından 'su gibi git, su gibi gel' dileğiyle ne yapılır?",
+  "secenekler": [
+   "Arkasından su dökülür",
+   "Pencereden tuz atılır",
+   "Kına yakılır",
+   "Kapıya nal çakılır"
+  ],
+  "dogru": 0,
+  "aciklama": "Yolcunun ardından su dökmek, yolculuğun su gibi akıp kolay geçmesi dileğini taşır.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Adana'nın plaka kodu kaçtır?",
+  "secenekler": [
+   "11",
+   "21",
+   "10",
+   "01"
+  ],
+  "dogru": 3,
+  "aciklama": "Eski il adlarının alfabetik sırasında ilk sırada yer aldığı için Adana'nın plaka kodu 01'dir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin coğrafi bölgeleri hangi yıl toplanan Birinci Coğrafya Kongresi'nde belirlenmiştir?",
+  "secenekler": [
+   "1941",
+   "1950",
+   "1933",
+   "1923"
+  ],
+  "dogru": 0,
+  "aciklama": "Yedi coğrafi bölge 1941'de Ankara'da toplanan Birinci Coğrafya Kongresi'nde belirlenmiştir.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aydın ve çevresinde kış aylarında düzenlenen geleneksel güreş türü hangisidir?",
+  "secenekler": [
+   "Boğa güreşi",
+   "Deve güreşi",
+   "Koç güreşi",
+   "Karakucak güreşi"
+  ],
+  "dogru": 1,
+  "aciklama": "Deve güreşleri, başta Aydın olmak üzere Ege'de kışın düzenlenir.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ahilik teşkilatının kurucusu sayılan ve Kırşehir'le özdeşleşen kişi kimdir?",
+  "secenekler": [
+   "Yunus Emre",
+   "Şeyh Edebali",
+   "Ahi Evran",
+   "Hacı Bektaş Veli"
+  ],
+  "dogru": 2,
+  "aciklama": "Ahi Evran, esnaf ve zanaatkârları örgütleyen Ahilik teşkilatının kurucusu kabul edilir.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kutadgu Bilig adlı eserin yazarı kimdir?",
+  "secenekler": [
+   "Ahmed Yesevi",
+   "Yusuf Has Hacib",
+   "Kaşgarlı Mahmud",
+   "Ali Şir Nevai"
+  ],
+  "dogru": 1,
+  "aciklama": "Kutadgu Bilig, 11. yüzyılda Yusuf Has Hacib tarafından yazılmış bir siyasetnamedir.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi kalın ünlüdür?",
+  "secenekler": [
+   "ü",
+   "e",
+   "i",
+   "a"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkçedeki kalın ünlüler a, ı, o ve u'dur.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Muharrem ayında yapılıp komşulara dağıtılan geleneksel tatlı hangisidir?",
+  "secenekler": [
+   "Aşure",
+   "Baklava",
+   "Revani",
+   "Lokma"
+  ],
+  "dogru": 0,
+  "aciklama": "Aşure, Muharrem ayında pişirilip paylaşılan ve bereketi simgeleyen bir tatlıdır.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yüzölçümü en büyük coğrafi bölgemiz hangisidir?",
+  "secenekler": [
+   "Akdeniz",
+   "Doğu Anadolu",
+   "Karadeniz",
+   "İç Anadolu"
+  ],
+  "dogru": 1,
+  "aciklama": "Doğu Anadolu, Türkiye'nin yüzölçümü en büyük coğrafi bölgesidir.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkçede hiçbir sözcüğün başında bulunmayan harf hangisidir?",
+  "secenekler": [
+   "ı",
+   "ğ",
+   "ş",
+   "ç"
+  ],
+  "dogru": 1,
+  "aciklama": "Yumuşak g (ğ), Türkçede hiçbir sözcüğün başında yer almaz.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Karagöz oyununda perde arkasında tasvirleri oynatan sanatçıya ne denir?",
+  "secenekler": [
+   "Hayalî",
+   "Cazgır",
+   "Meddah",
+   "Nakkaş"
+  ],
+  "dogru": 0,
+  "aciklama": "Karagöz ustasına hayalî ya da hayalbaz adı verilir.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Lavanta tarlalarıyla ünlenen Kuyucak köyü hangi ildedir?",
+  "secenekler": [
+   "Afyonkarahisar",
+   "Isparta",
+   "Denizli",
+   "Burdur"
+  ],
+  "dogru": 1,
+  "aciklama": "Kuyucak köyü, Isparta'nın Keçiborlu ilçesine bağlıdır ve lavanta bahçeleriyle ünlüdür.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hat (güzel yazı) sanatıyla uğraşan sanatçıya ne ad verilir?",
+  "secenekler": [
+   "Hattat",
+   "Müzehhip",
+   "Ebruzen",
+   "Nakkaş"
+  ],
+  "dogru": 0,
+  "aciklama": "Hattat, hat yani güzel yazı sanatının ustasıdır.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye 2002 FIFA Dünya Kupası'nı kaçıncı sırada tamamlamıştır?",
+  "secenekler": [
+   "İkinci",
+   "Dördüncü",
+   "Üçüncü",
+   "Çeyrek finalist"
+  ],
+  "dogru": 2,
+  "aciklama": "Türkiye, Güney Kore ve Japonya'da düzenlenen 2002 Dünya Kupası'nı üçüncü bitirmiştir.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Bülbül gözü' anlamına gelen, Beykoz camlarına verilen ad hangisidir?",
+  "secenekler": [
+   "Gül-i ra'na",
+   "Çeşm-i bülbül",
+   "Lale-i Rumi",
+   "Nazar-ı bülbül"
+  ],
+  "dogru": 1,
+  "aciklama": "Çeşm-i bülbül, beyaz ve renkli şeritlerle süslenen ünlü Beykoz camıdır.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Semerkant'ta rasathane kuran Timurlu hükümdar ve astronom kimdir?",
+  "secenekler": [
+   "Ali Kuşçu",
+   "Uluğ Bey",
+   "Babür Şah",
+   "Timur"
+  ],
+  "dogru": 1,
+  "aciklama": "Uluğ Bey, Semerkant'ta kurduğu rasathaneyle ünlü bir hükümdar-bilgindir.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kendi adıyla anılan fıstığıyla ünlü Güneydoğu ilimiz hangisidir?",
+  "secenekler": [
+   "Mardin",
+   "Kilis",
+   "Batman",
+   "Siirt"
+  ],
+  "dogru": 3,
+  "aciklama": "Siirt fıstığı, Antep fıstığından daha iri ve dolgun taneleriyle bilinir.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Harf Devrimi'nin ardından halka yeni alfabeyi öğretmek için açılan okullar hangileridir?",
+  "secenekler": [
+   "Köy Enstitüleri",
+   "Halkevleri",
+   "Millet Mektepleri",
+   "Darülfünun"
+  ],
+  "dogru": 2,
+  "aciklama": "Millet Mektepleri, 1929'dan itibaren yetişkinlere yeni harfleri öğretmek için açılmıştır.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sakla samanı, gelir ...' atasözü nasıl tamamlanır?",
+  "secenekler": [
+   "harmanı",
+   "kışı",
+   "zamanı",
+   "yazı"
+  ],
+  "dogru": 2,
+  "aciklama": "'Sakla samanı, gelir zamanı' atasözü, değersiz görünen şeylerin bir gün işe yarayabileceğini anlatır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Osmanlı'da 1718-1730 yılları arasına verilen, adını bir çiçekten alan dönem hangisidir?",
+  "secenekler": [
+   "Lale Devri",
+   "Menekşe Devri",
+   "Gül Devri",
+   "Sümbül Devri"
+  ],
+  "dogru": 0,
+  "aciklama": "Lale Devri, III. Ahmed döneminde zevk ve sanatın öne çıktığı dönemdir.",
+  "konu": "Kültür"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye Cumhuriyeti hangi tarihte ilan edilmiştir?",
+  "secenekler": [
+   "19 Mayıs 1919",
+   "23 Nisan 1920",
+   "30 Ağustos 1922",
+   "29 Ekim 1923"
+  ],
+  "dogru": 3,
+  "aciklama": "Cumhuriyet, 29 Ekim 1923'te TBMM'de kabul edilen kanunla ilan edilmiştir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Erzurum'un plaka kodu kaçtır?",
+  "secenekler": [
+   "25",
+   "65",
+   "24",
+   "36"
+  ],
+  "dogru": 0,
+  "aciklama": "Erzurum'un plaka kodu 25'tir; 24 Erzincan, 36 Kars, 65 Van'a aittir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yedigöller Milli Parkı hangi ilimizdedir?",
+  "secenekler": [
+   "Sakarya",
+   "Kastamonu",
+   "Bolu",
+   "Düzce"
+  ],
+  "dogru": 2,
+  "aciklama": "Yedigöller Milli Parkı, sonbahar renkleriyle ünlü bir Bolu güzelliğidir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sait Faik Abasıyanık'ın evi bugün hangi adada müze olarak hizmet verir?",
+  "secenekler": [
+   "Burgazada",
+   "Büyükada",
+   "Heybeliada",
+   "Kınalıada"
+  ],
+  "dogru": 0,
+  "aciklama": "Sait Faik'in Burgazada'daki evi müzeye dönüştürülmüştür.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Çile' adlı şiir kitabı hangi şairimize aittir?",
+  "secenekler": [
+   "Mehmet Akif Ersoy",
+   "Necip Fazıl Kısakürek",
+   "Sezai Karakoç",
+   "Arif Nihat Asya"
+  ],
+  "dogru": 1,
+  "aciklama": "Çile, Necip Fazıl Kısakürek'in en bilinen şiir kitabıdır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bozkırın Tezenesi' olarak anılan halk ozanı kimdir?",
+  "secenekler": [
+   "Âşık Mahzuni Şerif",
+   "Neşet Ertaş",
+   "Âşık Veysel",
+   "Muharrem Ertaş"
+  ],
+  "dogru": 1,
+  "aciklama": "Kırşehirli Neşet Ertaş, 'Bozkırın Tezenesi' lakabıyla anılır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yer fıstığı üretimiyle ünlü Akdeniz ilimiz hangisidir?",
+  "secenekler": [
+   "Burdur",
+   "Antalya",
+   "Osmaniye",
+   "Isparta"
+  ],
+  "dogru": 2,
+  "aciklama": "Osmaniye, Türkiye'nin en önemli yer fıstığı üretim merkezidir.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik Knidos kenti hangi yarımadanın ucundadır?",
+  "secenekler": [
+   "Datça",
+   "Kapıdağ",
+   "Bodrum",
+   "Gelibolu"
+  ],
+  "dogru": 0,
+  "aciklama": "Knidos, Datça Yarımadası'nın batı ucunda yer alır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "23 Nisan'ı çocuklara bayram olarak armağan eden kimdir?",
+  "secenekler": [
+   "İsmet İnönü",
+   "Mehmet Akif Ersoy",
+   "Ziya Gökalp",
+   "Mustafa Kemal Atatürk"
+  ],
+  "dogru": 3,
+  "aciklama": "Atatürk, 23 Nisan'ı Türk çocuklarına bayram olarak armağan etmiştir.",
+  "konu": "İlkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkçe, yapısı bakımından nasıl bir dildir?",
+  "secenekler": [
+   "Önden eklemeli",
+   "Sondan eklemeli",
+   "Bükümlü",
+   "Tek heceli"
+  ],
+  "dogru": 1,
+  "aciklama": "Türkçede kök sabit kalır ve ekler sözcüğün sonuna eklenir.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Cep Herkülü' lakaplı efsanevi halterci kimdir?",
+  "secenekler": [
+   "Naim Süleymanoğlu",
+   "Hamit Kaplan",
+   "Taner Sağır",
+   "Halil Mutlu"
+  ],
+  "dogru": 0,
+  "aciklama": "Naim Süleymanoğlu, üç olimpiyat altını kazanan efsanevi bir haltercidir.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Manyas Gölü'ndeki Kuş Cenneti Milli Parkı hangi ilimizdedir?",
+  "secenekler": [
+   "Bursa",
+   "Çanakkale",
+   "Sakarya",
+   "Balıkesir"
+  ],
+  "dogru": 3,
+  "aciklama": "Kuşcenneti Milli Parkı, Balıkesir'in Bandırma ilçesindeki Manyas (Kuş) Gölü kıyısındadır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Diyarbakır'daki On Gözlü Köprü hangi nehir üzerindedir?",
+  "secenekler": [
+   "Murat",
+   "Dicle",
+   "Fırat",
+   "Aras"
+  ],
+  "dogru": 1,
+  "aciklama": "On Gözlü Köprü, 11. yüzyılda Dicle Nehri üzerine yapılmıştır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fatih döneminde İstanbul'a gelerek Ayasofya Medresesi'nde ders veren ünlü astronom kimdir?",
+  "secenekler": [
+   "Takiyüddin",
+   "Uluğ Bey",
+   "Ali Kuşçu",
+   "Cezeri"
+  ],
+  "dogru": 2,
+  "aciklama": "Ali Kuşçu, Semerkant'tan İstanbul'a gelerek astronomi ve matematik okutmuştur.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Parlak ipek ve pamuklu dokuma kutnu kumaşı hangi ilimizle özdeşleşmiştir?",
+  "secenekler": [
+   "Tokat",
+   "Gaziantep",
+   "Bursa",
+   "Denizli"
+  ],
+  "dogru": 1,
+  "aciklama": "Kutnu, Gaziantep'te el tezgâhlarında dokunan geleneksel bir kumaştır.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Olimpos yakınında kayalardan çıkan doğal gazla sürekli yanan alevlere ne ad verilir?",
+  "secenekler": [
+   "Yanartaş",
+   "Kandiltaşı",
+   "Ateşkaya",
+   "Kızıltaş"
+  ],
+  "dogru": 0,
+  "aciklama": "Yanartaş (Khimaira), Antalya'da binlerce yıldır yanan doğal alevleriyle ünlüdür.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yüzyılın beyin cerrahı' olarak anılan Türk hekim kimdir?",
+  "secenekler": [
+   "Gazi Yaşargil",
+   "Aziz Sancar",
+   "Hulusi Behçet",
+   "Mehmet Öz"
+  ],
+  "dogru": 0,
+  "aciklama": "Gazi Yaşargil, mikronörocerrahinin kurucularından biri olarak bu unvanı almıştır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Atatürk' soyadı Mustafa Kemal'e hangi kurum tarafından verilmiştir?",
+  "secenekler": [
+   "Bakanlar Kurulu",
+   "Türk Tarih Kurumu",
+   "TBMM",
+   "Türk Dil Kurumu"
+  ],
+  "dogru": 2,
+  "aciklama": "Atatürk soyadı, 24 Kasım 1934'te TBMM'nin kabul ettiği özel bir kanunla verilmiştir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Nemrut Dağı'ndaki dev heykelleri yaptıran Kommagene kralı kimdir?",
+  "secenekler": [
+   "Mausolos",
+   "Krezüs",
+   "I. Antiokhos",
+   "Midas"
+  ],
+  "dogru": 2,
+  "aciklama": "Nemrut Dağı'ndaki tümülüs ve heykeller Kommagene Kralı I. Antiokhos tarafından yaptırılmıştır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bursa'nın meşhur şekerlemesi hangisidir?",
+  "secenekler": [
+   "Badem ezmesi",
+   "Kestane şekeri",
+   "Pişmaniye",
+   "Cevizli sucuk"
+  ],
+  "dogru": 1,
+  "aciklama": "Kestane şekeri, Bursa'nın simgeleşmiş yöresel şekerlemesidir.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ünlü çoban köpeğine adını veren Kangal ilçesi hangi ildedir?",
+  "secenekler": [
+   "Malatya",
+   "Erzincan",
+   "Kayseri",
+   "Sivas"
+  ],
+  "dogru": 3,
+  "aciklama": "Kangal, Sivas'ın bir ilçesidir ve Kangal köpeği adını buradan alır.",
+  "konu": "İlçeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hasankeyf hangi ilimizdedir?",
+  "secenekler": [
+   "Diyarbakır",
+   "Siirt",
+   "Batman",
+   "Mardin"
+  ],
+  "dogru": 2,
+  "aciklama": "Hasankeyf, Dicle kıyısında yer alan tarihi bir Batman ilçesidir.",
+  "konu": "İlçeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kızılırmak hangi denize dökülür?",
+  "secenekler": [
+   "Karadeniz",
+   "Akdeniz",
+   "Marmara Denizi",
+   "Ege Denizi"
+  ],
+  "dogru": 0,
+  "aciklama": "Kızılırmak, Bafra yakınlarında delta oluşturarak Karadeniz'e dökülür.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Isparta hangi coğrafi bölgemizdedir?",
+  "secenekler": [
+   "Marmara",
+   "Ege",
+   "Akdeniz",
+   "İç Anadolu"
+  ],
+  "dogru": 2,
+  "aciklama": "Isparta, Akdeniz Bölgesi'nin Göller Yöresi'nde yer alır.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Etekleri zil çalmak' deyimi ne anlama gelir?",
+  "secenekler": [
+   "Çok kızmak",
+   "Çok korkmak",
+   "Çok sevinmek",
+   "Çok yorulmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Etekleri zil çalmak, aşırı sevinçli olmak anlamına gelir.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Muallim' kelimesinin Türkçe karşılığı nedir?",
+  "secenekler": [
+   "Doktor",
+   "Öğretmen",
+   "Yazar",
+   "Öğrenci"
+  ],
+  "dogru": 1,
+  "aciklama": "Muallim, öğretmen anlamına gelen Arapça kökenli bir sözcüktür.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdaki ülkelerden hangisinin Türkiye ile kara sınırı yoktur?",
+  "secenekler": [
+   "Romanya",
+   "Bulgaristan",
+   "İran",
+   "Gürcistan"
+  ],
+  "dogru": 0,
+  "aciklama": "Romanya ile Türkiye arasında kara sınırı yoktur; iki ülke Karadeniz ile ayrılır.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin kaç ülkeyle kara sınırı vardır?",
+  "secenekler": [
+   "6",
+   "8",
+   "7",
+   "10"
+  ],
+  "dogru": 1,
+  "aciklama": "Türkiye; Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak ve Suriye ile komşudur.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Osmanlı'nın baş mimarı olarak 400'den fazla eser veren mimar kimdir?",
+  "secenekler": [
+   "Sedefkâr Mehmed Ağa",
+   "Davut Ağa",
+   "Mimar Sinan",
+   "Mimar Kemaleddin"
+  ],
+  "dogru": 2,
+  "aciklama": "Mimar Sinan, yaklaşık 50 yıl baş mimarlık yapmış ve yüzlerce eser vermiştir.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Otlu peyniri ve zengin kahvaltısıyla ünlü ilimiz hangisidir?",
+  "secenekler": [
+   "Erzurum",
+   "Kars",
+   "Van",
+   "Muş"
+  ],
+  "dogru": 2,
+  "aciklama": "Van otlu peyniri ve Van kahvaltısı, şehrin en bilinen lezzetleridir.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir dönem 10 TL banknotunda yer alan ünlü Türk matematikçi kimdir?",
+  "secenekler": [
+   "Feza Gürsey",
+   "Cahit Arf",
+   "Ali Kuşçu",
+   "Kerim Erim"
+  ],
+  "dogru": 1,
+  "aciklama": "Cahit Arf, 'Arf değişmezi' gibi kavramlarla tanınan ve 10 TL banknotunda yer almış bir matematikçidir.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Osmanlı padişahlarının yaklaşık 400 yıl yaşadığı, Sarayburnu'ndaki saray hangisidir?",
+  "secenekler": [
+   "Çırağan Sarayı",
+   "Dolmabahçe Sarayı",
+   "Beylerbeyi Sarayı",
+   "Topkapı Sarayı"
+  ],
+  "dogru": 3,
+  "aciklama": "Topkapı Sarayı, Fatih döneminden 19. yüzyıla kadar Osmanlı yönetim merkezi olmuştur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bolu'nun Mengen ilçesi hangi meslekle ünlüdür?",
+  "secenekler": [
+   "Balıkçılık",
+   "Aşçılık",
+   "Bakırcılık",
+   "Madencilik"
+  ],
+  "dogru": 1,
+  "aciklama": "Mengen, yetiştirdiği aşçılarla ünlüdür ve her yıl aşçılık festivali düzenler.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Muradiye Şelalesi hangi ilimizdedir?",
+  "secenekler": [
+   "Van",
+   "Ağrı",
+   "Hakkari",
+   "Bitlis"
+  ],
+  "dogru": 0,
+  "aciklama": "Muradiye Şelalesi, Van'ın Muradiye ilçesinde yer alır.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Parşömen' kâğıdına adını veren antik kent hangisidir?",
+  "secenekler": [
+   "Milet",
+   "Troya",
+   "Bergama (Pergamon)",
+   "Efes"
+  ],
+  "dogru": 2,
+  "aciklama": "Parşömen adını, yazı malzemesi olarak geliştirildiği Pergamon kentinden alır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İsot' denilen koyu renkli kurutulmuş biberiyle ünlü ilimiz hangisidir?",
+  "secenekler": [
+   "Şanlıurfa",
+   "Hatay",
+   "Kilis",
+   "Mersin"
+  ],
+  "dogru": 0,
+  "aciklama": "İsot, Şanlıurfa'ya özgü güneşte kurutulup terletilen bir biber türüdür.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Tarihin babası' sayılan Heredot hangi antik kentte doğmuştur?",
+  "secenekler": [
+   "Milet",
+   "Efes",
+   "Halikarnas",
+   "Knidos"
+  ],
+  "dogru": 2,
+  "aciklama": "Heredot, bugünkü Bodrum olan Halikarnas'ta doğmuştur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sinekli Bakkal' romanının yazarı kimdir?",
+  "secenekler": [
+   "Peyami Safa",
+   "Reşat Nuri Güntekin",
+   "Halide Edib Adıvar",
+   "Refik Halit Karay"
+  ],
+  "dogru": 2,
+  "aciklama": "Sinekli Bakkal, Halide Edib Adıvar'ın İstanbul'da geçen romanıdır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türk masallarında kafası kel, zeki ve kurnaz kahraman kimdir?",
+  "secenekler": [
+   "Nasreddin Hoca",
+   "Karagöz",
+   "Köroğlu",
+   "Keloğlan"
+  ],
+  "dogru": 3,
+  "aciklama": "Keloğlan, zekâsıyla zorlukları aşan masal kahramanıdır.",
+  "konu": "Halk kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Cami, medrese, imaret ve hamam gibi yapıların bir arada bulunduğu yapı topluluğuna ne denir?",
+  "secenekler": [
+   "Bedesten",
+   "Arasta",
+   "Kervansaray",
+   "Külliye"
+  ],
+  "dogru": 3,
+  "aciklama": "Külliye, merkezinde genellikle bir cami bulunan yapılar topluluğudur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kocaeli'nin plaka kodu kaçtır?",
+  "secenekler": [
+   "77",
+   "81",
+   "54",
+   "41"
+  ],
+  "dogru": 3,
+  "aciklama": "Kocaeli'nin plaka kodu 41'dir; 54 Sakarya, 77 Yalova, 81 Düzce'nindir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ebru sanatçısına ne ad verilir?",
+  "secenekler": [
+   "Hattat",
+   "Nakkaş",
+   "Ebruzen",
+   "Müzehhip"
+  ],
+  "dogru": 2,
+  "aciklama": "Ebru sanatıyla uğraşan kişiye ebruzen denir.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ezine peyniri hangi ilimizin ürünüdür?",
+  "secenekler": [
+   "Çanakkale",
+   "Kars",
+   "Balıkesir",
+   "Edirne"
+  ],
+  "dogru": 0,
+  "aciklama": "Ezine, Çanakkale'nin bir ilçesidir ve beyaz peyniriyle ünlüdür.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Frig Kralı Midas'la anılan antik Gordion kenti hangi ilimizdedir?",
+  "secenekler": [
+   "Eskişehir",
+   "Ankara",
+   "Afyonkarahisar",
+   "Kütahya"
+  ],
+  "dogru": 1,
+  "aciklama": "Gordion, Ankara'nın Polatlı ilçesindedir ve UNESCO listesine girmiştir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Munzur Vadisi Milli Parkı hangi ilimizdedir?",
+  "secenekler": [
+   "Erzincan",
+   "Tunceli",
+   "Bingöl",
+   "Elazığ"
+  ],
+  "dogru": 1,
+  "aciklama": "Munzur Vadisi Milli Parkı, Tunceli il sınırları içindedir.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Plaka kodu 72 olan il hangisidir?",
+  "secenekler": [
+   "Bartın",
+   "Bingöl",
+   "Bayburt",
+   "Batman"
+  ],
+  "dogru": 3,
+  "aciklama": "72 Batman'ın plaka kodudur; Bayburt 69, Bartın 74, Bingöl 12'dir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İstanbul'daki Adalar'ın en büyüğü hangisidir?",
+  "secenekler": [
+   "Büyükada",
+   "Kınalıada",
+   "Heybeliada",
+   "Burgazada"
+  ],
+  "dogru": 0,
+  "aciklama": "Adı da üzerinde, Büyükada Adalar'ın en büyüğüdür.",
+  "konu": "Coğrafya"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Apollon Tapınağı'yla ünlü antik Didyma hangi ilimizdedir?",
+  "secenekler": [
+   "Muğla",
+   "Aydın",
+   "Antalya",
+   "İzmir"
+  ],
+  "dogru": 1,
+  "aciklama": "Didyma, Aydın'ın Didim ilçesinde yer alır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Edirne'nin plaka kodu kaçtır?",
+  "secenekler": [
+   "59",
+   "10",
+   "39",
+   "22"
+  ],
+  "dogru": 3,
+  "aciklama": "Edirne'nin plaka kodu 22'dir ve alfabetik sırada Diyarbakır'dan (21) sonra gelir.",
+  "konu": "Plaka kodları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1935 seçimleriyle TBMM'ye kaç kadın milletvekili girmiştir?",
+  "secenekler": [
+   "30",
+   "4",
+   "18",
+   "10"
+  ],
+  "dogru": 2,
+  "aciklama": "1935 seçimleri sonucunda Meclis'e 18 kadın milletvekili girmiştir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Divanu Lügati't-Türk adlı eserin yazarı kimdir?",
+  "secenekler": [
+   "Yusuf Has Hacib",
+   "Edip Ahmet Yükneki",
+   "Kaşgarlı Mahmud",
+   "Ali Şir Nevai"
+  ],
+  "dogru": 2,
+  "aciklama": "Kaşgarlı Mahmud, Türkçe-Arapça sözlüğü Divanu Lügati't-Türk'ü 11. yüzyılda yazmıştır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türk sinemasında 'Sultan' lakabıyla anılan oyuncu kimdir?",
+  "secenekler": [
+   "Hülya Koçyiğit",
+   "Fatma Girik",
+   "Filiz Akın",
+   "Türkan Şoray"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkan Şoray, Yeşilçam'ın 'Sultan'ı olarak anılır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Surlarıyla birlikte UNESCO listesinde yer alan Hevsel Bahçeleri hangi ilimizdedir?",
+  "secenekler": [
+   "Diyarbakır",
+   "Batman",
+   "Şanlıurfa",
+   "Mardin"
+  ],
+  "dogru": 0,
+  "aciklama": "Hevsel Bahçeleri, Diyarbakır surları ile Dicle Nehri arasında yer alır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Orta Anadolu'da yaygın, yüksek perdeden söylenen uzun hava türü hangisidir?",
+  "secenekler": [
+   "Bozlak",
+   "Semah",
+   "Zeybek",
+   "Horon"
+  ],
+  "dogru": 0,
+  "aciklama": "Bozlak, Kırşehir ve çevresinde yaygın, yanık ve yüksek perdeden okunan bir uzun havadır.",
+  "konu": "Müzik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atatürk hangi şehirde doğmuştur?",
+  "secenekler": [
+   "Üsküp",
+   "Edirne",
+   "Selanik",
+   "Manastır"
+  ],
+  "dogru": 2,
+  "aciklama": "Mustafa Kemal Atatürk 1881'de Selanik'te doğmuştur.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Trabzon hurması' olarak bilinen meyvenin diğer adı nedir?",
+  "secenekler": [
+   "Muşmula",
+   "Ayva",
+   "Cennet elması",
+   "Alıç"
+  ],
+  "dogru": 2,
+  "aciklama": "Trabzon hurması, Japon hurması ya da cennet elması olarak da bilinen bir meyvedir.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin ilk astronotu kimdir?",
+  "secenekler": [
+   "Tuva Cihangir Atasever",
+   "Cahit Arf",
+   "Alper Gezeravcı",
+   "Vecihi Hürkuş"
+  ],
+  "dogru": 2,
+  "aciklama": "Alper Gezeravcı, Ocak 2024'te Uluslararası Uzay İstasyonu'na giderek ilk Türk astronotu olmuştur.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kandil gecelerinde fırınlarda satılan susamlı küçük simite ne ad verilir?",
+  "secenekler": [
+   "Poğaça",
+   "Kandil simidi",
+   "Açma",
+   "Gevrek"
+  ],
+  "dogru": 1,
+  "aciklama": "Kandil simidi, mübarek gecelerde alınıp ikram edilen küçük simitlerdir.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çocuklar daha beşikteyken aileler arasında yapılan evlilik sözleşmesine ne denir?",
+  "secenekler": [
+   "Başlık",
+   "Beşik kertme",
+   "Diş hediği",
+   "Söz kesme"
+  ],
+  "dogru": 1,
+  "aciklama": "Beşik kertme, ailelerin çocuklarını küçükken birbirine nişanlaması geleneğidir.",
+  "konu": "Gelenekler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin Avrupa kıtasında kalan topraklarına ne ad verilir?",
+  "secenekler": [
+   "Trakya",
+   "Anadolu",
+   "Lidya",
+   "Kapadokya"
+  ],
+  "dogru": 0,
+  "aciklama": "Türkiye'nin Avrupa'daki toprakları Doğu Trakya olarak adlandırılır.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İshak Paşa Sarayı hangi ilimizdedir?",
+  "secenekler": [
+   "Ağrı",
+   "Kars",
+   "Erzurum",
+   "Van"
+  ],
+  "dogru": 0,
+  "aciklama": "İshak Paşa Sarayı, Ağrı'nın Doğubayazıt ilçesinde yer alır.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Selimiye Camii hangi ilimizdedir?",
+  "secenekler": [
+   "Edirne",
+   "Bursa",
+   "Manisa",
+   "İstanbul"
+  ],
+  "dogru": 0,
+  "aciklama": "Selimiye Camii ve külliyesi Edirne'dedir ve UNESCO Dünya Mirası listesindedir.",
+  "konu": "Tarihi yerler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atatürk'ün 1927'de altı gün süren büyük söylevi hangisidir?",
+  "secenekler": [
+   "Bursa Nutku",
+   "Gençliğe Hitabe",
+   "Onuncu Yıl Nutku",
+   "Nutuk"
+  ],
+  "dogru": 3,
+  "aciklama": "Nutuk, Atatürk'ün 1919-1927 dönemini anlattığı büyük söylevidir.",
+  "konu": "İlkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Aşağıdakilerden hangisinin yazımı TDK'ye göre doğrudur?",
+  "secenekler": [
+   "mütevazi",
+   "mütevazı",
+   "mütevazzı",
+   "mütavazı"
+  ],
+  "dogru": 1,
+  "aciklama": "TDK'ye göre doğru yazım 'mütevazı'dır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin en kısa kara sınırı hangi ülkeyledir?",
+  "secenekler": [
+   "Gürcistan",
+   "Ermenistan",
+   "Azerbaycan (Nahçıvan)",
+   "Yunanistan"
+  ],
+  "dogru": 2,
+  "aciklama": "Türkiye'nin Nahçıvan üzerinden Azerbaycan'la olan sınırı yaklaşık 18 kilometreyle en kısa sınırıdır.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'nin ilk yerli otomobili 'Devrim' hangi şehirde üretilmiştir?",
+  "secenekler": [
+   "Bursa",
+   "Ankara",
+   "İstanbul",
+   "Eskişehir"
+  ],
+  "dogru": 3,
+  "aciklama": "Devrim otomobilleri, Eskişehir'deki demiryolu fabrikasında üretilmiştir.",
+  "konu": "Cumhuriyet dönemi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Aşağıdaki illerden hangisi Marmara Bölgesi'ndedir?",
+  "secenekler": [
+   "Düzce",
+   "Yalova",
+   "Uşak",
+   "Bolu"
+  ],
+  "dogru": 1,
+  "aciklama": "Yalova Marmara'dadır; Düzce ve Bolu Karadeniz, Uşak Ege Bölgesi ilidir.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Divan-ı Hikmet' adlı eserin yazarı kimdir?",
+  "secenekler": [
+   "Mevlana",
+   "Ahmed Yesevi",
+   "Yunus Emre",
+   "Hacı Bektaş Veli"
+  ],
+  "dogru": 1,
+  "aciklama": "Divan-ı Hikmet, Ahmed Yesevi'nin hikmet adı verilen şiirlerinden oluşur.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "19 Mayıs hangi bayram olarak kutlanır?",
+  "secenekler": [
+   "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+   "Cumhuriyet Bayramı",
+   "Zafer Bayramı",
+   "Ulusal Egemenlik ve Çocuk Bayramı"
+  ],
+  "dogru": 0,
+  "aciklama": "19 Mayıs, Atatürk'ü Anma, Gençlik ve Spor Bayramı olarak kutlanır.",
+  "konu": "İlkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Adam Olacak Çocuk' adlı televizyon programını sunan sanatçı kimdir?",
+  "secenekler": [
+   "Cem Karaca",
+   "Barış Manço",
+   "Zeki Müren",
+   "Erkin Koray"
+  ],
+  "dogru": 1,
+  "aciklama": "Barış Manço, 'Adam Olacak Çocuk' programıyla çocukların sevgilisi olmuştur.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İngilizcedeki 'kiosk' sözcüğü Türkçedeki hangi kelimeden gelir?",
+  "secenekler": [
+   "Kese",
+   "Kışla",
+   "Kayık",
+   "Köşk"
+  ],
+  "dogru": 3,
+  "aciklama": "Kiosk sözcüğü, Türkçe 'köşk' kelimesinden Avrupa dillerine geçmiştir.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "UNESCO listesindeki Osmanlı köyü Cumalıkızık hangi ildedir?",
+  "secenekler": [
+   "Yalova",
+   "Balıkesir",
+   "Bilecik",
+   "Bursa"
+  ],
+  "dogru": 3,
+  "aciklama": "Cumalıkızık, Bursa'nın Yıldırım ilçesine bağlı tarihi bir köydür.",
+  "konu": "İlçeler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dev karpuzlarıyla ünlü, karpuz festivali düzenleyen ilimiz hangisidir?",
+  "secenekler": [
+   "Bolu",
+   "Kars",
+   "Diyarbakır",
+   "Rize"
+  ],
+  "dogru": 2,
+  "aciklama": "Diyarbakır karpuzu, Dicle kıyısında yetişen iri boyutuyla ünlüdür.",
+  "konu": "Yöresel ürünler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Memleketimden İnsan Manzaraları' kimin eseridir?",
+  "secenekler": [
+   "Attila İlhan",
+   "Nazım Hikmet",
+   "Cemal Süreya",
+   "Orhan Veli Kanık"
+  ],
+  "dogru": 1,
+  "aciklama": "Memleketimden İnsan Manzaraları, Nazım Hikmet'in destansı şiir eseridir.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İstikbal' kelimesinin Türkçe karşılığı nedir?",
+  "secenekler": [
+   "Gelecek",
+   "Geçmiş",
+   "Anı",
+   "Şimdi"
+  ],
+  "dogru": 0,
+  "aciklama": "İstikbal, gelecek anlamına gelir; 'istikbal göklerdedir' sözünde de bu anlamdadır.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Otomatik makineler tasarlayan ve sibernetiğin öncüsü sayılan Cizreli bilgin kimdir?",
+  "secenekler": [
+   "Akşemseddin",
+   "El-Cezeri",
+   "Ali Kuşçu",
+   "Kâtip Çelebi"
+  ],
+  "dogru": 1,
+  "aciklama": "El-Cezeri, 12-13. yüzyılda su saatleri ve otomatlar tasarlamıştır.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İmtihan' kelimesinin Türkçe karşılığı nedir?",
+  "secenekler": [
+   "Ders",
+   "Tatil",
+   "Ödev",
+   "Sınav"
+  ],
+  "dogru": 3,
+  "aciklama": "İmtihan, sınav anlamına gelir.",
+  "konu": "Türkçe"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yünün ıslatılıp dövülerek sıkıştırılmasıyla elde edilen, dokuma olmayan malzeme hangisidir?",
+  "secenekler": [
+   "Kilim",
+   "Cicim",
+   "Keçe",
+   "Zili"
+  ],
+  "dogru": 2,
+  "aciklama": "Keçe, dokuma yapılmadan yün liflerinin sıkıştırılmasıyla elde edilir.",
+  "konu": "El sanatları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bayram namazlarında okunan Tekbir'in bestecisi olarak bilinen Osmanlı bestecisi kimdir?",
+  "secenekler": [
+   "Tanburi Cemil Bey",
+   "Dede Efendi",
+   "Hacı Arif Bey",
+   "Itrî"
+  ],
+  "dogru": 3,
+  "aciklama": "Buhurizade Mustafa Itrî, bugün de okunan bayram tekbirinin bestecisi olarak bilinir.",
+  "konu": "Ünlü Türkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Trabzon hangi coğrafi bölgemizdedir?",
+  "secenekler": [
+   "Karadeniz",
+   "İç Anadolu",
+   "Marmara",
+   "Doğu Anadolu"
+  ],
+  "dogru": 0,
+  "aciklama": "Trabzon, Doğu Karadeniz kıyısında yer alan bir Karadeniz Bölgesi ilidir.",
+  "konu": "Bölgeler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'nin ilk kadın valisi Lale Aytaman hangi ilde görev yapmıştır?",
+  "secenekler": [
+   "Muğla",
+   "İzmir",
+   "Antalya",
+   "Ankara"
+  ],
+  "dogru": 0,
+  "aciklama": "Lale Aytaman, 1991'de Muğla valisi olarak atanmıştır.",
+  "konu": "Cumhuriyet dönemi"
+ }
+]

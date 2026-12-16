@@ -1,0 +1,1432 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "'Cruella' (2021) filminde Cruella de Vil'i canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Anne Hathaway",
+   "Scarlett Johansson",
+   "Margot Robbie",
+   "Emma Stone"
+  ],
+  "dogru": 3,
+  "aciklama": "Emma Stone, kötü karakterin gençliğini anlatan filmde başroldedir.",
+  "konu": "Canlı aksiyon"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Toy Story 4'te çöpten yapılan ve kendini çöp sanan oyuncak kimdir?",
+  "secenekler": [
+   "Ducky",
+   "Wheezy",
+   "Forky",
+   "Bunny"
+  ],
+  "dogru": 2,
+  "aciklama": "Bonnie'nin plastik çataldan yaptığı Forky, sürekli çöp kutusuna kaçmaya çalışır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Fantasia'da Mickey'nin çıraklık yaptığı büyücünün adı Yen Sid'dir. Bu isim neyin tersten yazılışıdır?",
+  "secenekler": [
+   "Mickey",
+   "Edison",
+   "Disney",
+   "Sydney"
+  ],
+  "dogru": 2,
+  "aciklama": "Yen Sid, 'Disney' kelimesinin tersten okunuşudur.",
+  "konu": "Fantasia"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Heigh-Ho' şarkısını madene giderken söyleyen karakterler kimlerdir?",
+  "secenekler": [
+   "Üç iyi peri",
+   "Yedi cüceler",
+   "Kayıp çocuklar",
+   "Sindirella'nın fareleri"
+  ],
+  "dogru": 1,
+  "aciklama": "'Heigh-Ho', 'Pamuk Prenses'te yedi cücenin işe gidip gelirken söylediği şarkıdır.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Alice Harikalar Diyarında' (2010) canlı aksiyon filmini yöneten isim kimdir?",
+  "secenekler": [
+   "Jon Favreau",
+   "Rob Marshall",
+   "Tim Burton",
+   "Guy Ritchie"
+  ],
+  "dogru": 2,
+  "aciklama": "Tim Burton'ın filminde Johnny Depp Çılgın Şapkacı'yı oynamıştır.",
+  "konu": "Canlı aksiyon"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yukarı Bak'ta Carl'ın vefat eden eşinin adı nedir?",
+  "secenekler": [
+   "Edna",
+   "Elena",
+   "Emma",
+   "Ellie"
+  ],
+  "dogru": 3,
+  "aciklama": "Carl, Ellie'ye verdiği Cennet Şelalesi sözünü tutmak için evini balonlarla uçurur.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Arabalar'da Lightning McQueen'in yarış numarası kaçtır?",
+  "secenekler": [
+   "7",
+   "95",
+   "86",
+   "43"
+  ],
+  "dogru": 1,
+  "aciklama": "95 numara, Pixar'ın ilk filmi Toy Story'nin çıktığı 1995 yılına göndermedir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Peter Pan'da Neverland'e uçan Wendy ve kardeşlerinin soyadı nedir?",
+  "secenekler": [
+   "Pevensie",
+   "Liddell",
+   "Banks",
+   "Darling"
+  ],
+  "dogru": 3,
+  "aciklama": "Wendy, John ve Michael Darling, Peter Pan'la birlikte Neverland'e uçar.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Mary Poppins'teki uzun ve telaffuzu zor ünlü şarkı hangisidir?",
+  "secenekler": [
+   "Supercalifragilisticexpialidocious",
+   "Bibbidi-Bobbidi-Boo",
+   "Zip-a-Dee-Doo-Dah",
+   "Hakuna Matata"
+  ],
+  "dogru": 0,
+  "aciklama": "Bu uydurma kelime, söyleyecek bir şey bulamayınca kullanılan bir 'sihirli söz' olarak şarkıya konmuştur.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Disney'in 1973 yapımı 'Robin Hood' filminde Robin Hood hangi hayvan olarak çizilmiştir?",
+  "secenekler": [
+   "Rakun",
+   "Geyik",
+   "Tilki",
+   "Kurt"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu yorumda Robin Hood kurnaz bir tilki, Prens John ise yelesiz bir aslandır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Moana'da yarı tanrı Maui'nin sihirli gücünü veren nesne nedir?",
+  "secenekler": [
+   "Çekiç",
+   "Yay",
+   "Mızrak",
+   "Dev balık kancası"
+  ],
+  "dogru": 3,
+  "aciklama": "Maui, sihirli balık kancasıyla hayvanlara dönüşebilir.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'6 Süper Kahraman' (Big Hero 6) hangi kurgusal şehirde geçer?",
+  "secenekler": [
+   "Neo Tokyo",
+   "San Fransokyo",
+   "Zootropolis",
+   "Metroville"
+  ],
+  "dogru": 1,
+  "aciklama": "San Fransokyo, San Francisco ile Tokyo'nun karışımı olan kurgusal bir şehirdir.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Leydi ve Serseri'nin ünlü romantik sahnesinde iki köpek aynı tabaktan ne yer?",
+  "secenekler": [
+   "Sosis",
+   "Spagetti",
+   "Pizza",
+   "Hamburger"
+  ],
+  "dogru": 1,
+  "aciklama": "Lady ve Tramp, aynı spagetti telini yerken burun buruna gelir.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ters Yüz'de Riley ve ailesi hangi şehre taşınır?",
+  "secenekler": [
+   "San Francisco",
+   "Chicago",
+   "Seattle",
+   "New York"
+  ],
+  "dogru": 0,
+  "aciklama": "Riley, Minnesota'dan San Francisco'ya taşınınca duyguları altüst olur.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mickey Mouse'un resmi doğum günü olarak kabul edilen tarih hangisidir?",
+  "secenekler": [
+   "18 Kasım",
+   "5 Aralık",
+   "1 Ocak",
+   "17 Temmuz"
+  ],
+  "dogru": 0,
+  "aciklama": "Mickey'nin doğum günü, 'Steamboat Willie'nin gösterime girdiği 18 Kasım 1928 tarihine dayanır.",
+  "konu": "Klasik karakterler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Lilo & Stitch' filmi Hawaii'nin hangi adasında geçer?",
+  "secenekler": [
+   "Büyük Ada (Hawaii)",
+   "Maui",
+   "Oahu",
+   "Kauai"
+  ],
+  "dogru": 3,
+  "aciklama": "Lilo ve ablası Nani, Kauai adasındaki küçük bir kasabada yaşar.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Pinokyo'da Geppetto'yu yutan dev balinanın adı nedir?",
+  "secenekler": [
+   "Leviathan",
+   "Willie",
+   "Moby",
+   "Monstro"
+  ],
+  "dogru": 3,
+  "aciklama": "Monstro, Geppetto'yu ve ardından Pinokyo'yu yutan korkunç balinadır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Para dolu deposunda yüzmeyi seven, Donald Duck'ın zengin amcası kimdir?",
+  "secenekler": [
+   "Gyro Gearloose",
+   "Gladstone Gander",
+   "Scrooge McDuck (Varyemez Amca)",
+   "Ludwig Von Drake"
+  ],
+  "dogru": 2,
+  "aciklama": "Scrooge McDuck, servetini dev bir para deposunda saklayan ve DuckTales'in başrolü olan zengin amcadır.",
+  "konu": "Klasik karakterler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Stitch'i yaratan çılgın uzaylı bilim insanı kimdir?",
+  "secenekler": [
+   "Gantu",
+   "Cobra Bubbles",
+   "Jumba Jookiba",
+   "Pleakley"
+  ],
+  "dogru": 2,
+  "aciklama": "Jumba, yasa dışı genetik deneyleri sonucu Stitch'i yaratmıştır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'WALL-E'de WALL-E'nin âşık olduğu beyaz robotun adı nedir?",
+  "secenekler": [
+   "MO",
+   "AUTO",
+   "EVE",
+   "Baymax"
+  ],
+  "dogru": 2,
+  "aciklama": "EVE, Dünya'da bitki aramak için gönderilen keşif robotudur.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Karlar Ülkesi'nde kardan adam Olaf'ın en büyük hayali nedir?",
+  "secenekler": [
+   "Kral olmak",
+   "Yazı yaşamak",
+   "Denize açılmak",
+   "Uçmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Olaf, erimekten habersizce 'In Summer' şarkısında yazı hayal eder.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aladdin' (2019) canlı aksiyon filminde Cin'i canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Kevin Hart",
+   "Jamie Foxx",
+   "Eddie Murphy",
+   "Will Smith"
+  ],
+  "dogru": 3,
+  "aciklama": "Will Smith, Robin Williams'ın ünlü rolünü kendi tarzıyla yorumlamıştır.",
+  "konu": "Canlı aksiyon"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Disneyland Paris (ilk adıyla Euro Disney) hangi yıl açılmıştır?",
+  "secenekler": [
+   "1992",
+   "1985",
+   "2001",
+   "1998"
+  ],
+  "dogru": 0,
+  "aciklama": "Euro Disney Resort, Nisan 1992'de açılmıştır.",
+  "konu": "Parklar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Prenses ve Kurbağa' filmi hangi şehirde geçer?",
+  "secenekler": [
+   "Paris",
+   "New Orleans",
+   "New York",
+   "Chicago"
+  ],
+  "dogru": 1,
+  "aciklama": "Film, caz çağında New Orleans'ta geçer.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Winnie the Pooh'nun arkadaşı Eeyore hangi hayvandır?",
+  "secenekler": [
+   "At",
+   "Koyun",
+   "Eşek",
+   "Keçi"
+  ],
+  "dogru": 2,
+  "aciklama": "Eeyore, kuyruğunu sık sık kaybeden karamsar gri eşektir.",
+  "konu": "Winnie the Pooh"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Arabalar'da Lightning McQueen'in yolunun düştüğü küçük kasabanın adı nedir?",
+  "secenekler": [
+   "Radiator Springs",
+   "Motor City",
+   "Rust Valley",
+   "Piston Springs"
+  ],
+  "dogru": 0,
+  "aciklama": "Radiator Springs, unutulmuş bir otoyol kasabasıdır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Herkül'de Herkül'ün kanatlı atının adı nedir?",
+  "secenekler": [
+   "Pegasus",
+   "Maximus",
+   "Samson",
+   "Khan"
+  ],
+  "dogru": 0,
+  "aciklama": "Pegasus, Zeus'un bulutlardan yarattığı ve Herkül'e hediye ettiği kanatlı attır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kaptan Hook'un elini yiyen ve içinde saat tıkırdayan hayvan hangisidir?",
+  "secenekler": [
+   "Köpekbalığı",
+   "Timsah",
+   "Ahtapot",
+   "Balina"
+  ],
+  "dogru": 1,
+  "aciklama": "Tik-Tak Timsah bir saati yuttuğu için yaklaşırken tıkırtısı duyulur ve Hook bundan çok korkar.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ters Yüz'de Riley'nin pamuk şekerden yapılmış hayali arkadaşı kimdir?",
+  "secenekler": [
+   "Boo",
+   "Dug",
+   "Bing Bong",
+   "Forky"
+  ],
+  "dogru": 2,
+  "aciklama": "Bing Bong, Neşe'nin Riley'nin zihninden çıkışını sağlamak için fedakârlık eder.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Alice Harikalar Diyarında'da sırıtarak görünüp kaybolan kedi hangisidir?",
+  "secenekler": [
+   "Dinah",
+   "Figaro",
+   "Lucifer",
+   "Cheshire Kedisi"
+  ],
+  "dogru": 3,
+  "aciklama": "Cheshire Kedisi, kocaman sırıtışıyla bir görünüp bir kaybolan muzip karakterdir.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sindirella'da (1950) kötü üvey annenin şımarık kedisinin adı nedir?",
+  "secenekler": [
+   "Lucifer",
+   "Figaro",
+   "Si",
+   "Sergeant Tibbs"
+  ],
+  "dogru": 0,
+  "aciklama": "Lucifer, Sindirella'nın fare arkadaşlarının başına sürekli dert açan kedidir.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Orman Çocuğu'nun hikâyesini yazan yazar kimdir?",
+  "secenekler": [
+   "Jack London",
+   "Charles Dickens",
+   "Rudyard Kipling",
+   "Mark Twain"
+  ],
+  "dogru": 2,
+  "aciklama": "Film, Rudyard Kipling'in 1894 tarihli 'Orman Kitabı'na dayanır.",
+  "konu": "Kaynak eserler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Almost There' şarkısı hangi Disney filminde yer alır?",
+  "secenekler": [
+   "Prenses ve Kurbağa",
+   "Saçörgüsü",
+   "Encanto",
+   "Büyülü Aşk"
+  ],
+  "dogru": 0,
+  "aciklama": "Tiana, restoran hayaline ne kadar yaklaştığını bu şarkıyla anlatır.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Karlar Ülkesi'nde Elsa'yı seslendiren ve 'Let It Go'yu film içinde söyleyen oyuncu kimdir?",
+  "secenekler": [
+   "Mandy Moore",
+   "Kristen Bell",
+   "Idina Menzel",
+   "Auli'i Cravalho"
+  ],
+  "dogru": 2,
+  "aciklama": "Broadway yıldızı Idina Menzel, Elsa'nın hem konuşma hem şarkı sesidir.",
+  "konu": "Seslendirme"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Walt Disney'e 'Pamuk Prenses' için verilen onur Oscar'ının ilginç özelliği nedir?",
+  "secenekler": [
+   "Pamuk Prenses şeklinde olması",
+   "Tamamen gümüşten yapılması",
+   "Walt'un elinden geri alınması",
+   "Bir normal ve yedi minyatür heykelcikten oluşması"
+  ],
+  "dogru": 3,
+  "aciklama": "Shirley Temple'ın verdiği ödül, bir normal boy ve yedi küçük Oscar heykelciğinden oluşuyordu.",
+  "konu": "Ödüller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Canavarlar Şirketi'nde canavarlar dünyasına gelen küçük kıza Sulley'in verdiği ad nedir?",
+  "secenekler": [
+   "Bonnie",
+   "Riley",
+   "Lilo",
+   "Boo"
+  ],
+  "dogru": 3,
+  "aciklama": "Sulley, küçük kızın gerçek adını bilmediği için ona 'Boo' der.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aslan Kral'da (1994) Mufasa'yı seslendiren oyuncu kimdir?",
+  "secenekler": [
+   "Denzel Washington",
+   "James Earl Jones",
+   "Morgan Freeman",
+   "Samuel L. Jackson"
+  ],
+  "dogru": 1,
+  "aciklama": "James Earl Jones, Mufasa'yı hem 1994 hem de 2019 versiyonunda seslendirmiştir.",
+  "konu": "Seslendirme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aslan Kral'da yeni doğan Simba'yı herkese gösteren bilge babun kimdir?",
+  "secenekler": [
+   "Kovu",
+   "Rafiki",
+   "Zazu",
+   "Timon"
+  ],
+  "dogru": 1,
+  "aciklama": "Rafiki, Simba'yı Gurur Kayası'ndan hayvanlara gösterir ve ona yol gösterir.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Pamuk Prenses'teki yedi cüceden hangisi film boyunca hiç konuşmaz?",
+  "secenekler": [
+   "Grumpy",
+   "Doc",
+   "Dopey",
+   "Sneezy"
+  ],
+  "dogru": 2,
+  "aciklama": "Dopey (Şapşal), cücelerin en küçüğüdür ve film boyunca tek kelime etmez.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Moana'da Moana'nın Te Fiti'ye geri götürmesi gereken şey nedir?",
+  "secenekler": [
+   "Te Fiti'nin kalbi olan yeşil taş",
+   "Maui'nin kancası",
+   "Altın bir deniz kabuğu",
+   "Büyükannesinin kolyesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Maui'nin çaldığı kalp, yerine konmadıkça adalara karanlık yayılmaktadır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Moana'da Moana'nın yolculuğa kaçak katılan aptal horozunun adı nedir?",
+  "secenekler": [
+   "HeiHei",
+   "Pua",
+   "Kevin",
+   "Tamatoa"
+  ],
+  "dogru": 0,
+  "aciklama": "HeiHei, sürekli tehlikeye koşan ama bir şekilde hayatta kalan horozdur.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Peter Pan'ın yanından ayrılmayan peri kimdir?",
+  "secenekler": [
+   "Merryweather",
+   "Peri Anne",
+   "Tinker Bell",
+   "Silvermist"
+  ],
+  "dogru": 2,
+  "aciklama": "Tinker Bell, Peter Pan'ın kıskanç ama sadık peri arkadaşıdır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Avrupa'daki Disney tema parkı hangi ülkededir?",
+  "secenekler": [
+   "Almanya",
+   "İspanya",
+   "İngiltere",
+   "Fransa"
+  ],
+  "dogru": 3,
+  "aciklama": "Disneyland Paris, Paris'in doğusundaki Marne-la-Vallée'dedir.",
+  "konu": "Parklar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bambi'de Bambi'nin ayağını yere vuran tavşan arkadaşının adı nedir?",
+  "secenekler": [
+   "Faline",
+   "Friend Owl",
+   "Flower",
+   "Thumper"
+  ],
+  "dogru": 3,
+  "aciklama": "Thumper, ayağını yere vurma alışkanlığıyla adını almış sevimli tavşandır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İnanılmaz Aile'de pelerinlere kesinlikle karşı olan süper kahraman kostüm tasarımcısı kimdir?",
+  "secenekler": [
+   "Edna Mode",
+   "Evelyn Deavor",
+   "Helen Parr",
+   "Mirage"
+  ],
+  "dogru": 0,
+  "aciklama": "Edna Mode, 'Pelerin yok!' kuralıyla tanınan minik ve dahi tasarımcıdır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Disneyland hangi yıl açılmıştır?",
+  "secenekler": [
+   "1950",
+   "1961",
+   "1971",
+   "1955"
+  ],
+  "dogru": 3,
+  "aciklama": "Disneyland, 17 Temmuz 1955'te Kaliforniya'da açılmıştır.",
+  "konu": "Parklar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Saçörgüsü'nde Rapunzel'in kulesine tırmanan yakışıklı hırsızın adı nedir?",
+  "secenekler": [
+   "Kristoff",
+   "Hans",
+   "Flynn Rider",
+   "Naveen"
+  ],
+  "dogru": 2,
+  "aciklama": "Asıl adı Eugene Fitzherbert olan Flynn Rider, taç çalıp kuleye saklanır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Lilo & Stitch' filmi hangi bölgede geçer?",
+  "secenekler": [
+   "Fiji",
+   "Kaliforniya",
+   "Hawaii",
+   "Florida"
+  ],
+  "dogru": 2,
+  "aciklama": "Film, Hawaii'de ablasıyla yaşayan küçük Lilo'nun hikâyesini anlatır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Arabalar'da Lightning McQueen'in en iyi dostu olan paslı çekici kimdir?",
+  "secenekler": [
+   "Mater",
+   "Guido",
+   "Luigi",
+   "Doc Hudson"
+  ],
+  "dogru": 0,
+  "aciklama": "Mater, Radiator Springs'te yaşayan saf ve sevimli çekicidir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Notre Dame'ın Kamburu'nun (1996) kahramanı olan çan kulesi bekçisi kimdir?",
+  "secenekler": [
+   "Clopin",
+   "Quasimodo",
+   "Frollo",
+   "Phoebus"
+  ],
+  "dogru": 1,
+  "aciklama": "Quasimodo, Notre Dame'ın çan kulesinde saklı yaşayan iyi kalpli zangoçtur.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Walt Disney'in efsanevi çekirdek animatör ekibine verilen ad nedir?",
+  "secenekler": [
+   "Disney Legends",
+   "Fab Five",
+   "Seven Dwarfs Team",
+   "Nine Old Men (Dokuz Yaşlı Adam)"
+  ],
+  "dogru": 3,
+  "aciklama": "Walt, en güvendiği dokuz animatöre şakayla 'Nine Old Men' adını vermiştir.",
+  "konu": "Şirket tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Herkül'de Hades'in beceriksiz iki yardakçısının adı nedir?",
+  "secenekler": [
+   "Shenzi ve Banzai",
+   "Flotsam ve Jetsam",
+   "Jasper ve Horace",
+   "Pain ve Panic"
+  ],
+  "dogru": 3,
+  "aciklama": "Pain ve Panic, Hades'in şekil değiştirebilen beceriksiz şeytancıklarıdır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bibbidi-Bobbidi-Boo' şarkısı hangi Disney filminde yer alır?",
+  "secenekler": [
+   "Uyuyan Güzel",
+   "Peter Pan",
+   "Pamuk Prenses",
+   "Sindirella"
+  ],
+  "dogru": 3,
+  "aciklama": "Peri Anne, Sindirella'yı baloya hazırlarken bu büyü şarkısını söyler.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Oyunbozan Ralph'te (Wreck-It Ralph) Ralph hangi atari oyununun kötü karakteridir?",
+  "secenekler": [
+   "Fix-It Felix Jr.",
+   "Pac-Man",
+   "Hero's Duty",
+   "Sugar Rush"
+  ],
+  "dogru": 0,
+  "aciklama": "Ralph, 30 yıldır 'Fix-It Felix Jr.' oyununda binaları yıkan kötü adamdır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İlk 'Toy Story' filmi hangi yıl gösterime girdi?",
+  "secenekler": [
+   "1995",
+   "2001",
+   "1998",
+   "1991"
+  ],
+  "dogru": 0,
+  "aciklama": "Toy Story, Kasım 1995'te gösterime giren ilk tamamen bilgisayar animasyonlu uzun metraj filmdir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Jack Sparrow'un siyah yelkenli efsanevi gemisinin adı nedir?",
+  "secenekler": [
+   "Uçan Hollandalı",
+   "Kara İnci",
+   "Interceptor",
+   "Kraliçe Anne'nin İntikamı"
+  ],
+  "dogru": 1,
+  "aciklama": "Black Pearl (Kara İnci), siyah yelkenleriyle ünlü korsan gemisidir.",
+  "konu": "Canlı aksiyon"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'İnanılmaz Aile'de Dash'in süper gücü nedir?",
+  "secenekler": [
+   "Süper hız",
+   "Esneme",
+   "Görünmezlik",
+   "Buz yapma"
+  ],
+  "dogru": 0,
+  "aciklama": "Dash, adından da anlaşılacağı gibi inanılmaz bir hızla koşabilir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Karlar Ülkesi'nde Anna'yı kandırıp tahtı ele geçirmeye çalışan prens kimdir?",
+  "secenekler": [
+   "Hans",
+   "Kristoff",
+   "Naveen",
+   "Eric"
+  ],
+  "dogru": 0,
+  "aciklama": "Güney Adaları'ndan Prens Hans, başta sevimli görünse de kötü niyetlidir.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Pamuk ve Yedi Cüceler' ilk kez hangi yıl gösterime girdi?",
+  "secenekler": [
+   "1937",
+   "1928",
+   "1950",
+   "1945"
+  ],
+  "dogru": 0,
+  "aciklama": "Pamuk Prenses, Aralık 1937'de gösterime giren ilk Disney uzun metraj animasyonudur.",
+  "konu": "Şirket tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Neredeyse her Pixar filminde bir karaktere ses veren ve 'Pixar'ın uğuru' sayılan oyuncu kimdir?",
+  "secenekler": [
+   "John Goodman",
+   "John Ratzenberger",
+   "Bonnie Hunt",
+   "Wallace Shawn"
+  ],
+  "dogru": 1,
+  "aciklama": "'Toy Story'deki Hamm'ın sesi John Ratzenberger, Pixar'ın ilk dönem filmlerinin hepsinde yer almıştır.",
+  "konu": "Seslendirme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Coco'da Miguel'in ailesinin yasağına rağmen en büyük hayali nedir?",
+  "secenekler": [
+   "Ressam olmak",
+   "Müzisyen olmak",
+   "Ayakkabıcı olmak",
+   "Futbolcu olmak"
+  ],
+  "dogru": 1,
+  "aciklama": "Ailesi müziği yasaklamış olsa da Miguel gitar çalıp şarkı söylemek ister.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Nemo'yu Ararken'de Doğu Avustralya Akıntısı'nda sörf yapan kaplumbağanın adı nedir?",
+  "secenekler": [
+   "Crush",
+   "Bloat",
+   "Gill",
+   "Bruce"
+  ],
+  "dogru": 0,
+  "aciklama": "150 yaşındaki rahat kaplumbağa Crush, Marlin ve Dory'ye akıntıda yol gösterir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Karlar Ülkesi' hangi Hans Christian Andersen masalından esinlenmiştir?",
+  "secenekler": [
+   "Kibritçi Kız",
+   "Karlar Kraliçesi",
+   "Çirkin Ördek Yavrusu",
+   "Küçük Deniz Kızı"
+  ],
+  "dogru": 1,
+  "aciklama": "Film, Andersen'in 'Karlar Kraliçesi' masalından serbestçe uyarlanmıştır.",
+  "konu": "Kaynak eserler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aladdin'de lambanın Cini, lambayı ovan kişiye kaç dilek hakkı verir?",
+  "secenekler": [
+   "Bir",
+   "Üç",
+   "Yedi",
+   "Beş"
+  ],
+  "dogru": 1,
+  "aciklama": "Cin'in kuralına göre sahibine üç dilek hakkı tanınır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Donald Duck'ın üç yaramaz yeğeni hangi isimleri taşır?",
+  "secenekler": [
+   "Chip, Dale ve Pete",
+   "Timon, Pumbaa ve Zazu",
+   "Huey, Dewey ve Louie",
+   "Max, Goofy ve Pluto"
+  ],
+  "dogru": 2,
+  "aciklama": "Huey, Dewey ve Louie, Donald'ın yanında yaşayan ve DuckTales'te de rol alan üçüzlerdir.",
+  "konu": "Klasik karakterler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Tarzan' filminin Oscar kazanan şarkısı hangisidir?",
+  "secenekler": [
+   "Strangers Like Me",
+   "Two Worlds",
+   "You'll Be in My Heart",
+   "Son of Man"
+  ],
+  "dogru": 2,
+  "aciklama": "Phil Collins'in 'You'll Be in My Heart' şarkısı En İyi Özgün Şarkı Oscar'ını almıştır.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mickey Mouse'u ilk yıllarında seslendiren kişi kimdir?",
+  "secenekler": [
+   "Roy O. Disney",
+   "Walt Disney",
+   "Clarence Nash",
+   "Ub Iwerks"
+  ],
+  "dogru": 1,
+  "aciklama": "Walt Disney, 1928'den 1940'ların sonuna kadar Mickey'nin sesini bizzat kendisi yapmıştır.",
+  "konu": "Seslendirme"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Uyuyan Güzel' (1959) filminin müziği hangi bestecinin balesinden uyarlanmıştır?",
+  "secenekler": [
+   "Prokofiev",
+   "Çaykovski",
+   "Ravel",
+   "Stravinsky"
+  ],
+  "dogru": 1,
+  "aciklama": "Filmin müziği ve 'Once Upon a Dream' şarkısı, Çaykovski'nin 'Uyuyan Güzel' balesine dayanır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ters Yüz 2'de Riley'nin zihnine gelen yeni duyguların başını çeken duygu hangisidir?",
+  "secenekler": [
+   "Gurur",
+   "Merak",
+   "Umut",
+   "Kaygı"
+  ],
+  "dogru": 3,
+  "aciklama": "Ergenlikle birlikte gelen Kaygı, Neşe ve arkadaşlarını kontrol masasından uzaklaştırır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Alice Harikalar Diyarında'da Çılgın Şapkacı ve Mart Tavşanı çay partisinde neyi kutlar?",
+  "secenekler": [
+   "Yeni yılı",
+   "Kraliçenin doğum gününü",
+   "Doğum günü olmayan günü",
+   "Alice'in gelişini"
+  ],
+  "dogru": 2,
+  "aciklama": "İkili, yılın 364 gününü kapsayan 'unbirthday' (doğum günü olmayan gün) kutlaması yapar.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Fantasia'da (1940) orkestrayı yöneten ünlü şef kimdir?",
+  "secenekler": [
+   "Herbert von Karajan",
+   "Leopold Stokowski",
+   "Leonard Bernstein",
+   "Arturo Toscanini"
+  ],
+  "dogru": 1,
+  "aciklama": "Leopold Stokowski, Philadelphia Orkestrası'nı yönetmiş ve filmde Mickey ile el sıkışmıştır.",
+  "konu": "Fantasia"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Steamboat Willie'deki ilk Mickey Mouse versiyonu ABD'de hangi yıl kamu malı (public domain) oldu?",
+  "secenekler": [
+   "2019",
+   "2028",
+   "2024",
+   "2014"
+  ],
+  "dogru": 2,
+  "aciklama": "Telif süresi dolan 'Steamboat Willie', 1 Ocak 2024'te ABD'de kamu malına geçmiştir.",
+  "konu": "Şirket tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Orijinal Disneyland parkı hangi şehirdedir?",
+  "secenekler": [
+   "Anaheim",
+   "Orlando",
+   "Burbank",
+   "San Diego"
+  ],
+  "dogru": 0,
+  "aciklama": "Disneyland, Kaliforniya'nın Anaheim şehrindedir.",
+  "konu": "Parklar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Walt Disney'in yarattığı fare karakterine başlangıçta vermeyi düşündüğü isim neydi?",
+  "secenekler": [
+   "Mortimer",
+   "Marvin",
+   "Morris",
+   "Milton"
+  ],
+  "dogru": 0,
+  "aciklama": "Walt, fareye önce Mortimer adını düşünmüş, eşi Lillian'ın önerisiyle Mickey adını seçmiştir.",
+  "konu": "Şirket tarihi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Uyuyan Güzel'de (1959) Aurora'yı büyüten üç iyi peri kimlerdir?",
+  "secenekler": [
+   "Iris, Lily ve Rose",
+   "Flora, Fauna ve Merryweather",
+   "Clio, Calliope ve Thalia",
+   "Tinker Bell, Silvermist ve Rosetta"
+  ],
+  "dogru": 1,
+  "aciklama": "Üç iyi peri, Aurora'yı korumak için onu ormandaki bir kulübede büyütür.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Cesur'da (Brave) Merida'nın annesi Kraliçe Elinor bir büyü sonucu neye dönüşür?",
+  "secenekler": [
+   "Ayıya",
+   "Geyiğe",
+   "Kuzguna",
+   "Kurda"
+  ],
+  "dogru": 0,
+  "aciklama": "Merida'nın cadıdan aldığı büyülü pasta annesini bir ayıya dönüştürür.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bilgisayar animasyonuyla Oscar kazanan ilk kısa film olan Pixar yapımı hangisidir?",
+  "secenekler": [
+   "Tin Toy",
+   "For the Birds",
+   "Geri's Game",
+   "Luxo Jr."
+  ],
+  "dogru": 0,
+  "aciklama": "1988 yapımı 'Tin Toy', En İyi Kısa Animasyon Oscar'ını kazanmıştır.",
+  "konu": "Ödüller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Winnie the Pooh'nun kuyruğu üstünde zıplamayı seven arkadaşı Tigger hangi hayvandır?",
+  "secenekler": [
+   "Kanguru",
+   "Kaplan",
+   "Tavşan",
+   "Domuz"
+  ],
+  "dogru": 1,
+  "aciklama": "Tigger, kuyruğuyla zıplamayı seven neşeli bir kaplandır.",
+  "konu": "Winnie the Pooh"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'İnanılmaz Aile'de Bay İnanılmaz'ın sivil hayattaki adı nedir?",
+  "secenekler": [
+   "Bob Parr",
+   "Buddy Pine",
+   "Rick Dicker",
+   "Lucius Best"
+  ],
+  "dogru": 0,
+  "aciklama": "Bob Parr, süper kahramanlar yasaklanınca sigorta şirketinde çalışmak zorunda kalır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Disney'in 'Bambi' filmi hangi yazarın romanından uyarlanmıştır?",
+  "secenekler": [
+   "Felix Salten",
+   "Rudyard Kipling",
+   "Jack London",
+   "Hans Christian Andersen"
+  ],
+  "dogru": 0,
+  "aciklama": "Film, Avusturyalı yazar Felix Salten'in 1923 tarihli 'Bambi, Ormanda Bir Yaşam' romanına dayanır.",
+  "konu": "Kaynak eserler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Winnie the Pooh ve arkadaşlarının sahibi olan çocuğun adı nedir?",
+  "secenekler": [
+   "Michael Darling",
+   "Andy",
+   "Mowgli",
+   "Christopher Robin"
+  ],
+  "dogru": 3,
+  "aciklama": "Christopher Robin, A. A. Milne'nin oğlundan adını alan çocuk karakterdir.",
+  "konu": "Winnie the Pooh"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zootropolis'te trafik müdürlüğünde çalışan çok yavaş tembel hayvanın adı nedir?",
+  "secenekler": [
+   "Flash",
+   "Sid",
+   "Finnick",
+   "Bellwether"
+  ],
+  "dogru": 0,
+  "aciklama": "Flash'ın ağır çekim konuşması filmin en ünlü komik sahnelerinden biridir.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Encanto'da süper güçlü Luisa'nın üzerindeki baskıyı anlattığı şarkı hangisidir?",
+  "secenekler": [
+   "Dos Oruguitas",
+   "Waiting on a Miracle",
+   "Surface Pressure",
+   "What Else Can I Do?"
+  ],
+  "dogru": 2,
+  "aciklama": "Luisa, herkesin yükünü taşımanın ağırlığını 'Surface Pressure' ile dile getirir.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Nemo'yu Ararken'de Nemo, hangi şehirdeki bir dişçinin akvaryumuna götürülür?",
+  "secenekler": [
+   "Perth",
+   "Sidney",
+   "Melbourne",
+   "Brisbane"
+  ],
+  "dogru": 1,
+  "aciklama": "Adres 'P. Sherman, 42 Wallaby Way, Sidney' film sayesinde ünlenmiştir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Toy Story'de Woody'yi orijinal dilde seslendiren oyuncu kimdir?",
+  "secenekler": [
+   "Tom Hanks",
+   "Robin Williams",
+   "Tim Allen",
+   "Billy Crystal"
+  ],
+  "dogru": 0,
+  "aciklama": "Tom Hanks, serinin tüm filmlerinde Woody'yi seslendirmiştir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Nemo'yu Ararken'deki Dory'nin en belirgin özelliği nedir?",
+  "secenekler": [
+   "Renk değiştirebilmesi",
+   "Kısa süreli unutkanlığı",
+   "Karada yürüyebilmesi",
+   "Çok hızlı yüzmesi"
+  ],
+  "dogru": 1,
+  "aciklama": "Dory, kısa süreli hafıza kaybıyla bildiklerini sık sık unutur.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Orman Çocuğu'nun insanlardan nefret eden kötü kaplanı kimdir?",
+  "secenekler": [
+   "Scar",
+   "Shere Khan",
+   "Kral Louie",
+   "Kaa"
+  ],
+  "dogru": 1,
+  "aciklama": "Shere Khan, Mowgli'nin peşine düşen korkutucu kaplandır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Pixar, 1986'da Disney'den önce hangi girişimci tarafından satın alınarak bağımsız şirket oldu?",
+  "secenekler": [
+   "Bill Gates",
+   "Larry Ellison",
+   "Steve Jobs",
+   "Paul Allen"
+  ],
+  "dogru": 2,
+  "aciklama": "Steve Jobs, Lucasfilm'in bilgisayar grafik bölümünü satın alıp Pixar'ı kurmuştur.",
+  "konu": "Şirket tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Walt Disney World'deki Hollywood Studios parkının açılıştaki adı neydi?",
+  "secenekler": [
+   "Disney Movie World",
+   "Disney-MGM Studios",
+   "Disney-Universal Studios",
+   "Disney-Warner Studios"
+  ],
+  "dogru": 1,
+  "aciklama": "Park 1989'da Disney-MGM Studios adıyla açılmış, 2008'de adı değiştirilmiştir.",
+  "konu": "Parklar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pixar'ın 'Luca' filminde Luca ve Alberto aslında ne tür canlılardır?",
+  "secenekler": [
+   "Deniz kızı",
+   "Kurbağa",
+   "Yunus",
+   "Deniz canavarı"
+  ],
+  "dogru": 3,
+  "aciklama": "Luca ve Alberto, kuruyunca insana dönüşebilen deniz canavarlarıdır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Saçörgüsü'nde Flynn Rider'ın peşine düşen inatçı saray atının adı nedir?",
+  "secenekler": [
+   "Achilles",
+   "Samson",
+   "Maximus",
+   "Philippe"
+  ],
+  "dogru": 2,
+  "aciklama": "Maximus, köpek gibi iz süren kararlı muhafız atıdır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Alice Harikalar Diyarında'da Alice'in peşinden gidip deliğe düştüğü hayvan hangisidir?",
+  "secenekler": [
+   "Cheshire Kedisi",
+   "Mart Tavşanı",
+   "Tırtıl",
+   "Beyaz Tavşan"
+  ],
+  "dogru": 3,
+  "aciklama": "Alice, 'Geç kaldım!' diye koşan Beyaz Tavşan'ı takip ederek tavşan deliğine düşer.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Disney'in yayın platformu Disney+ hangi yıl hizmete başladı?",
+  "secenekler": [
+   "2017",
+   "2015",
+   "2021",
+   "2019"
+  ],
+  "dogru": 3,
+  "aciklama": "Disney+, Kasım 2019'da ABD'de yayına başlamıştır.",
+  "konu": "Şirket tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Walt Disney World'deki EPCOT parkının adı neyin kısaltmasıdır?",
+  "secenekler": [
+   "Experimental Prototype Community of Tomorrow",
+   "Every Possible Country On Tour",
+   "Entertainment Park Center Of Technology",
+   "European Pavilion of Culture and Tourism"
+  ],
+  "dogru": 0,
+  "aciklama": "Walt, EPCOT'u başlangıçta geleceğin deneysel bir şehri olarak tasarlamıştı.",
+  "konu": "Parklar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Birçok Pixar filminde gizlice görünen sarı-kırmızı araç hangisidir?",
+  "secenekler": [
+   "Monstropolis otobüsü",
+   "Mater'in çekicisi",
+   "Lightning McQueen'in tırı",
+   "Pizza Planet kamyoneti"
+  ],
+  "dogru": 3,
+  "aciklama": "İlk 'Toy Story'deki Pizza Planet kamyoneti, Pixar filmlerinde geleneksel bir sürpriz olarak yer alır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Toy Story'de Buzz Lightyear'ı orijinal dilde seslendiren oyuncu kimdir?",
+  "secenekler": [
+   "Chris Evans",
+   "Tom Hanks",
+   "Tim Allen",
+   "John Goodman"
+  ],
+  "dogru": 2,
+  "aciklama": "Tim Allen, ana serideki dört filmde Buzz'ı seslendirmiştir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Mary Poppins'te (1964) Mary Poppins'i canlandıran oyuncu kimdir?",
+  "secenekler": [
+   "Judy Garland",
+   "Emma Thompson",
+   "Julie Andrews",
+   "Audrey Hepburn"
+  ],
+  "dogru": 2,
+  "aciklama": "Julie Andrews, bu rolle En İyi Kadın Oyuncu Oscar'ını kazanmıştır.",
+  "konu": "Canlı aksiyon"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Büyülü Aşk' (Enchanted, 2007) filminde masal prensesi Giselle'i oynayan oyuncu kimdir?",
+  "secenekler": [
+   "Anne Hathaway",
+   "Emma Stone",
+   "Amy Adams",
+   "Kristen Bell"
+  ],
+  "dogru": 2,
+  "aciklama": "Amy Adams, animasyon dünyasından New York'a düşen Giselle rolüyle tanınmıştır.",
+  "konu": "Canlı aksiyon"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Donald Duck'ın tanınmış sesini 50 yılı aşkın süre veren seslendirme sanatçısı kimdir?",
+  "secenekler": [
+   "Mel Blanc",
+   "Clarence Nash",
+   "Pinto Colvig",
+   "Jim Cummings"
+  ],
+  "dogru": 1,
+  "aciklama": "Clarence Nash, 1934'ten 1985'e kadar Donald Duck'ı seslendirmiştir.",
+  "konu": "Seslendirme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Under the Sea' şarkısı hangi Disney filminde yer alır?",
+  "secenekler": [
+   "Pocahontas",
+   "Nemo'yu Ararken",
+   "Moana",
+   "Küçük Deniz Kızı"
+  ],
+  "dogru": 3,
+  "aciklama": "Yengeç Sebastian, Ariel'e denizaltının güzelliklerini bu şarkıyla anlatır.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pixar'ın 'Kırmızı' (Turning Red) filminde Mei heyecanlanınca neye dönüşür?",
+  "secenekler": [
+   "Kırmızı bir ejderhaya",
+   "Kırmızı bir kediye",
+   "Dev bir kırmızı pandaya",
+   "Kırmızı bir tilkiye"
+  ],
+  "dogru": 2,
+  "aciklama": "13 yaşındaki Mei, duyguları kabarınca dev bir kırmızı pandaya dönüşür.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Toy Story'nin 'You've Got a Friend in Me' şarkısını yazan müzisyen kimdir?",
+  "secenekler": [
+   "Alan Menken",
+   "Elton John",
+   "Phil Collins",
+   "Randy Newman"
+  ],
+  "dogru": 3,
+  "aciklama": "Randy Newman, 'Toy Story' serisinin şarkı ve müziklerini yazmıştır.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aladdin' hikâyesi hangi ünlü masal derlemesiyle ilişkilendirilir?",
+  "secenekler": [
+   "Grimm Masalları",
+   "Binbir Gece Masalları",
+   "Ezop Masalları",
+   "Kelile ve Dimne"
+  ],
+  "dogru": 1,
+  "aciklama": "Alaaddin'in Sihirli Lambası, Binbir Gece Masalları'na eklenen öykülerden biridir.",
+  "konu": "Kaynak eserler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yukarı Bak'ta özel tasması sayesinde konuşabilen sevimli köpeğin adı nedir?",
+  "secenekler": [
+   "Slinky",
+   "Kevin",
+   "Bolt",
+   "Dug"
+  ],
+  "dogru": 3,
+  "aciklama": "Dug, 'Seni yeni tanıdım ama seni seviyorum!' diyen saf golden retriever'dır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Disney'in '20.000 Fersah Denizler Altında' (1954) filminde Kaptan Nemo'nun denizaltısının adı nedir?",
+  "secenekler": [
+   "Argonaut",
+   "Nautilus",
+   "Leviathan",
+   "Seaview"
+  ],
+  "dogru": 1,
+  "aciklama": "Nautilus, Jules Verne'in romanındaki efsanevi denizaltıdır.",
+  "konu": "Canlı aksiyon"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ratatouille'de fare Remy'nin hayranı olduğu ünlü şef kimdir?",
+  "secenekler": [
+   "Skinner",
+   "Anton Ego",
+   "Colette Tatou",
+   "Auguste Gusteau"
+  ],
+  "dogru": 3,
+  "aciklama": "Gusteau, 'Herkes yemek yapabilir' kitabıyla Remy'ye ilham verir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aladdin'de kötü vezir Jafar'ın konuşan papağanının adı nedir?",
+  "secenekler": [
+   "Zazu",
+   "Abu",
+   "Scuttle",
+   "Iago"
+  ],
+  "dogru": 3,
+  "aciklama": "Iago, Jafar'ın alaycı ve geveze kırmızı papağanıdır.",
+  "konu": "Animasyon klasikleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Winnie the Pooh karakterini yaratan yazar kimdir?",
+  "secenekler": [
+   "Lewis Carroll",
+   "J. M. Barrie",
+   "A. A. Milne",
+   "Kenneth Grahame"
+  ],
+  "dogru": 2,
+  "aciklama": "Pooh, A. A. Milne'nin 1926'da yayımlanan kitabıyla doğmuştur.",
+  "konu": "Kaynak eserler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "EPCOT'un simgesi olan dev küre yapının adı nedir?",
+  "secenekler": [
+   "Big Thunder",
+   "Spaceship Earth",
+   "Tree of Life",
+   "Space Mountain"
+  ],
+  "dogru": 1,
+  "aciklama": "Spaceship Earth, içinde iletişim tarihini anlatan bir tur bulunan jeodezik küredir.",
+  "konu": "Parklar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İmparatorun Yeni Groove'u' filminde İmparator Kuzco hangi hayvana dönüşür?",
+  "secenekler": [
+   "Lama",
+   "Deve",
+   "Keçi",
+   "Alpaka"
+  ],
+  "dogru": 0,
+  "aciklama": "Yzma'nın yanlış iksiri yüzünden Kuzco bir lamaya dönüşür.",
+  "konu": "Animasyon klasikleri"
+ }
+]

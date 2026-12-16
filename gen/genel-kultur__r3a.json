@@ -1,0 +1,2732 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "Fermuarın (zip) modern tasarımı genellikle hangi mucitle anılır?",
+  "secenekler": [
+   "Elias Howe",
+   "Gideon Sundback",
+   "Levi Strauss",
+   "Walter Hunt"
+  ],
+  "dogru": 1,
+  "aciklama": "İsveç asıllı Gideon Sundback 1913'te bugünkü fermuarın temelini oluşturan tasarımı geliştirdi.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dünya güzellik yarışmasını kazanan ilk Türk kadını kimdir?",
+  "secenekler": [
+   "Filiz Akın",
+   "Keriman Halis Ece",
+   "Feriha Tevfik",
+   "Nazlı Tlabar"
+  ],
+  "dogru": 1,
+  "aciklama": "Keriman Halis 1932'de Belçika'da yapılan Dünya Güzellik Kraliçesi yarışmasını kazandı.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Maraton' adı hangi olaydan gelir?",
+  "secenekler": [
+   "Bir Roma imparatorunun yürüyüşü",
+   "Bir İskandinav festivali",
+   "Bir habercinin Maraton'dan Atina'ya koşması",
+   "Bir Mısır firavununun yarışı"
+  ],
+  "dogru": 2,
+  "aciklama": "Efsaneye göre bir haberci Maraton Savaşı'ndaki zaferi bildirmek için Atina'ya koşmuştur.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Roma rakamlarıyla 'XL' hangi sayıdır?",
+  "secenekler": [
+   "40",
+   "60",
+   "90",
+   "110"
+  ],
+  "dogru": 0,
+  "aciklama": "Küçük değer büyük değerin solunda olduğunda çıkarılır; XL = 50 - 10 = 40'tır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "QR kodundaki 'QR' ne anlama gelir?",
+  "secenekler": [
+   "Quick Response (hızlı yanıt)",
+   "Quality Record",
+   "Quiet Route",
+   "Quantum Reader"
+  ],
+  "dogru": 0,
+  "aciklama": "QR, hızlı okunabilmesi amacıyla 'Quick Response' kısaltmasıdır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1 mil (kara mili) yaklaşık kaç kilometredir?",
+  "secenekler": [
+   "1,2",
+   "0,9",
+   "1,6",
+   "2,5"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir kara mili yaklaşık 1,609 kilometredir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Uzaya çıkan ilk insan kimdir?",
+  "secenekler": [
+   "Neil Armstrong",
+   "John Glenn",
+   "Buzz Aldrin",
+   "Yuri Gagarin"
+  ],
+  "dogru": 3,
+  "aciklama": "Sovyet kozmonot Yuri Gagarin 12 Nisan 1961'de Vostok 1 ile uzaya çıktı.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hindistan'da 'ışık festivali' olarak bilinen bayram hangisidir?",
+  "secenekler": [
+   "Onam",
+   "Holi",
+   "Diwali",
+   "Navratri"
+  ],
+  "dogru": 2,
+  "aciklama": "Diwali, kandiller ve havai fişeklerle kutlanan ışık festivalidir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türk alfabesinde bulunup İngiliz alfabesinde bulunmayan harf hangisidir?",
+  "secenekler": [
+   "W",
+   "X",
+   "Ğ",
+   "Q"
+  ],
+  "dogru": 2,
+  "aciklama": "Ğ Türk alfabesine özgüdür; Q, W ve X ise Türk alfabesinde yoktur.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Monopoly oyununda oyuncular temel olarak ne alıp satar?",
+  "secenekler": [
+   "Mülk ve arsa",
+   "Kart ve jeton",
+   "Hisse senedi",
+   "Asker ve kale"
+  ],
+  "dogru": 0,
+  "aciklama": "Monopoly'de oyuncular arsa ve mülk alıp kira toplayarak rakiplerini iflas ettirmeye çalışır.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Madeni parayı ilk kullandığı kabul edilen Anadolu uygarlığı hangisidir?",
+  "secenekler": [
+   "Frigler",
+   "Hititler",
+   "Urartular",
+   "Lidyalılar"
+  ],
+  "dogru": 3,
+  "aciklama": "Lidyalılar MÖ 7. yüzyılda ilk madeni parayı bastı.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Elektrikli süpürge, kahve makinesi gibi aletlerdeki 'W' değeri neyi gösterir?",
+  "secenekler": [
+   "Gerilim",
+   "Hacim",
+   "Güç",
+   "Ağırlık"
+  ],
+  "dogru": 2,
+  "aciklama": "W (watt) cihazın elektrik gücünü gösterir.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sixtine Şapeli'nin tavan fresklerini yapan sanatçı kimdir?",
+  "secenekler": [
+   "Rafael",
+   "Leonardo da Vinci",
+   "Michelangelo",
+   "Botticelli"
+  ],
+  "dogru": 2,
+  "aciklama": "Michelangelo tavan fresklerini 1508-1512 arasında tamamladı.",
+  "konu": "ünlü kişiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir ampulün parlaklığını ifade eden ışık akısı birimi hangisidir?",
+  "secenekler": [
+   "Lümen",
+   "Watt",
+   "Kelvin",
+   "Lüks"
+  ],
+  "dogru": 0,
+  "aciklama": "Lümen bir ışık kaynağından yayılan toplam görünür ışık miktarını ölçer.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gece ile gündüzün eşit olduğu güne ne ad verilir?",
+  "secenekler": [
+   "Dolunay",
+   "Tutulma",
+   "Gündönümü",
+   "Ekinoks"
+  ],
+  "dogru": 3,
+  "aciklama": "İlkbahar ve sonbahar ekinokslarında gece ve gündüz yaklaşık eşittir.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mikrodalga fırın yemeği nasıl ısıtır?",
+  "secenekler": [
+   "Kızgın yağla",
+   "Elektromanyetik dalgalarla su moleküllerini titreştirerek",
+   "Ateşle",
+   "Buharla"
+  ],
+  "dogru": 1,
+  "aciklama": "Mikrodalgalar yiyecekteki su moleküllerini titreştirerek ısı üretir.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Everest'in zirvesine ilk ulaştığı kabul edilen ikili kimlerdir?",
+  "secenekler": [
+   "Roald Amundsen ve Robert Scott",
+   "George Mallory ve Andrew Irvine",
+   "Edmund Hillary ve Tenzing Norgay",
+   "Reinhold Messner ve Peter Habeler"
+  ],
+  "dogru": 2,
+  "aciklama": "Hillary ve Norgay 29 Mayıs 1953'te Everest zirvesine ulaştı.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İlk modern olimpiyat oyunları hangi şehirde yapılmıştır?",
+  "secenekler": [
+   "Atina",
+   "Roma",
+   "Paris",
+   "Londra"
+  ],
+  "dogru": 0,
+  "aciklama": "İlk modern olimpiyatlar 1896'da Atina'da düzenlendi.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kâğıt' kelimesi Türkçeye hangi dil üzerinden gelmiştir?",
+  "secenekler": [
+   "Rumca",
+   "Fransızca",
+   "Arapça",
+   "Farsça"
+  ],
+  "dogru": 3,
+  "aciklama": "'Kâğıt' sözcüğü Farsça 'kāġaḏ' kelimesinden Türkçeye geçmiştir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de evlerdeki prizlerin standart gerilimi yaklaşık kaç volttur?",
+  "secenekler": [
+   "12",
+   "220-230",
+   "110",
+   "380"
+  ],
+  "dogru": 1,
+  "aciklama": "Türkiye'de şebeke gerilimi 220-230 volttur.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir ay kaç güne yakın uzunluktadır?",
+  "secenekler": [
+   "15",
+   "30",
+   "40",
+   "20"
+  ],
+  "dogru": 1,
+  "aciklama": "Takvim ayları 28 ile 31 gün arasında değişir, ortalama yaklaşık 30 gündür.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bisküvi' kelimesi kökeninde ne anlama gelir?",
+  "secenekler": [
+   "İki kez pişirilmiş",
+   "Kuru hamur",
+   "Tatlı ekmek",
+   "Küçük kek"
+  ],
+  "dogru": 0,
+  "aciklama": "Fransızca 'biscuit', Latince 'bis coctus' yani 'iki kez pişmiş' anlamından gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Amerika kıtası adını hangi kaşiften alır?",
+  "secenekler": [
+   "Amerigo Vespucci",
+   "Kristof Kolomb",
+   "Hernán Cortés",
+   "John Cabot"
+  ],
+  "dogru": 0,
+  "aciklama": "Amerika adı, yeni kıta olduğunu öne süren İtalyan kaşif Amerigo Vespucci'den gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Plajlarda kırmızı bayrak genellikle ne anlama gelir?",
+  "secenekler": [
+   "Su sıcak",
+   "Denize girmek tehlikeli/yasak",
+   "Deniz sakin",
+   "Cankurtaran var"
+  ],
+  "dogru": 1,
+  "aciklama": "Kırmızı bayrak yüksek tehlike ve denize girilmemesi gerektiğini gösterir.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir satranç tahtası hangi iki renkteki karelerden oluşur?",
+  "secenekler": [
+   "Kırmızı ve mavi",
+   "Açık ve koyu (genellikle siyah-beyaz)",
+   "Yeşil ve sarı",
+   "Mor ve turuncu"
+  ],
+  "dogru": 1,
+  "aciklama": "Satranç tahtası açık ve koyu renkli karelerin dama düzeninde dizilmesinden oluşur.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yunan alfabesinin son harfi hangisidir?",
+  "secenekler": [
+   "Zeta",
+   "Ksi",
+   "Psi",
+   "Omega"
+  ],
+  "dogru": 3,
+  "aciklama": "Omega Yunan alfabesinin son harfidir; 'alfa ve omega' başlangıç ve son anlamında kullanılır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Uzaya çıkan ilk kadın kimdir?",
+  "secenekler": [
+   "Sally Ride",
+   "Eileen Collins",
+   "Svetlana Savitskaya",
+   "Valentina Tereşkova"
+  ],
+  "dogru": 3,
+  "aciklama": "Valentina Tereşkova 1963'te Vostok 6 ile uzaya çıkan ilk kadındır.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Almanya'da Münih'te düzenlenen ünlü halk festivalinin adı nedir?",
+  "secenekler": [
+   "Kieler Woche",
+   "Fasching",
+   "Oktoberfest",
+   "Karneval"
+  ],
+  "dogru": 2,
+  "aciklama": "Oktoberfest, Münih'te eylül sonundan ekim başına kadar süren büyük halk festivalidir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Japonya'da kiraz çiçeklerini seyretme geleneğine ne ad verilir?",
+  "secenekler": [
+   "Ikebana",
+   "Bonsai",
+   "Hanami",
+   "Origami"
+  ],
+  "dogru": 2,
+  "aciklama": "Hanami, baharda açan kiraz çiçeklerini seyretme ve piknik geleneğidir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'de fesin yerine şapka giyilmesini düzenleyen Şapka Kanunu hangi yıl çıkarılmıştır?",
+  "secenekler": [
+   "1928",
+   "1925",
+   "1934",
+   "1923"
+  ],
+  "dogru": 1,
+  "aciklama": "Şapka Kanunu 25 Kasım 1925'te kabul edildi.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mumun yanan ortasındaki ipe ne ad verilir?",
+  "secenekler": [
+   "Kandil",
+   "Fitil",
+   "Diş",
+   "Tel"
+  ],
+  "dogru": 1,
+  "aciklama": "Mumun ortasındaki yanan ip fitildir.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1 inç yaklaşık kaç santimetredir?",
+  "secenekler": [
+   "3,28",
+   "2,54",
+   "5",
+   "1,5"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir inç tam olarak 2,54 santimetre olarak tanımlanmıştır.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hangisi artık yıl değildir?",
+  "secenekler": [
+   "2024",
+   "1996",
+   "1900",
+   "2000"
+  ],
+  "dogru": 2,
+  "aciklama": "100'e bölünüp 400'e bölünmeyen 1900 artık yıl değildir; 2000 ise 400'e bölündüğü için artık yıldır.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Boykot' kelimesi nereden gelir?",
+  "secenekler": [
+   "Dışlanan bir İrlandalı arazi yöneticisinin adından",
+   "Bir İngiliz kasabasından",
+   "Fransızca bir fiilden",
+   "Latince bir sözcükten"
+  ],
+  "dogru": 0,
+  "aciklama": "Kelime, 1880'de İrlanda'da köylülerin topluca dışladığı Charles Boycott'un adından gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir iskambil destesinde (jokersiz) kaç kart bulunur?",
+  "secenekler": [
+   "48",
+   "56",
+   "52",
+   "54"
+  ],
+  "dogru": 2,
+  "aciklama": "Standart iskambil destesi dört serinin her birinden 13'er karttan toplam 52 karttır.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Lübnan bayrağının ortasında hangi ağaç bulunur?",
+  "secenekler": [
+   "Çam",
+   "Hurma",
+   "Sedir",
+   "Zeytin"
+  ],
+  "dogru": 2,
+  "aciklama": "Lübnan bayrağının ortasında yeşil bir sedir ağacı vardır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1 dekar kaç metrekaredir?",
+  "secenekler": [
+   "1000",
+   "10000",
+   "100",
+   "500"
+  ],
+  "dogru": 0,
+  "aciklama": "Dekar 1000 m², hektar ise 10.000 m²'dir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'#' işaretinin müzikte kullanılan adı nedir?",
+  "secenekler": [
+   "Bemol",
+   "Diyez",
+   "Natürel",
+   "Fermata"
+  ],
+  "dogru": 1,
+  "aciklama": "Müzikte # işareti notayı yarım ses tizleştiren diyezdir; sosyal medyada etiket (hashtag) için kullanılır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Karaoke' kelimesi hangi dilden gelir?",
+  "secenekler": [
+   "Çince",
+   "İngilizce",
+   "Korece",
+   "Japonca"
+  ],
+  "dogru": 3,
+  "aciklama": "Karaoke, Japonca 'boş orkestra' anlamındadır.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de 'Termos' kelimesi aslında nedir?",
+  "secenekler": [
+   "Sıcaklığı koruyan kap markası olarak yaygınlaşmış bir isim",
+   "Bir Yunan şehri",
+   "Bir Fransız mutfak terimi",
+   "Bir bilim insanının adı"
+  ],
+  "dogru": 0,
+  "aciklama": "'Thermos' bir marka olarak ortaya çıkmış ve tüm yalıtımlı kapların genel adı olmuştur; kökü Yunanca 'ısı' demektir.",
+  "konu": "markalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aloha' selamı hangi yerle özdeşleşmiştir?",
+  "secenekler": [
+   "Hawaii",
+   "İtalya",
+   "Meksika",
+   "Japonya"
+  ],
+  "dogru": 0,
+  "aciklama": "Aloha Hawaii dilinde merhaba, hoşça kal ve sevgi anlamlarına gelir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Salary' (maaş) kelimesinin Latince kökeni hangi maddeyle ilişkilendirilir?",
+  "secenekler": [
+   "Buğday",
+   "Altın",
+   "Tuz",
+   "Zeytinyağı"
+  ],
+  "dogru": 2,
+  "aciklama": "İngilizce 'salary' kelimesi Latince tuz anlamına gelen 'sal' kökünden gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Burçlar kuşağında kaç burç vardır?",
+  "secenekler": [
+   "7",
+   "12",
+   "9",
+   "10"
+  ],
+  "dogru": 1,
+  "aciklama": "Batı astrolojisinde zodyak 12 burçtan oluşur.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın yedi harikasından biri olan ve hâlâ ayakta duran tek antik harika hangisidir?",
+  "secenekler": [
+   "İskenderiye Feneri",
+   "Rodos Heykeli",
+   "Giza Büyük Piramidi",
+   "Babil'in Asma Bahçeleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Antik dünyanın yedi harikasından günümüze ulaşan tek yapı Giza'daki Büyük Piramit'tir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kırmızı-yeşil renk körlüğünün tıbbi adı nedir?",
+  "secenekler": [
+   "Miyopi",
+   "Astigmat",
+   "Akromatopsi",
+   "Daltonizm"
+  ],
+  "dogru": 3,
+  "aciklama": "Renk körlüğü, kendisi de renk körü olan John Dalton'un adına daltonizm olarak da bilinir.",
+  "konu": "renkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hindistan'ın para birimi nedir?",
+  "secenekler": [
+   "Baht",
+   "Dinar",
+   "Rupi",
+   "Taka"
+  ],
+  "dogru": 2,
+  "aciklama": "Hindistan'ın para birimi Hint rupisidir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tıp ve sağlıkla ilişkilendirilen 'Asklepios asası' üzerinde ne bulunur?",
+  "secenekler": [
+   "Bir baykuş",
+   "Asaya sarılı tek yılan",
+   "Bir hilal",
+   "İki kanat"
+  ],
+  "dogru": 1,
+  "aciklama": "Asklepios'un asası, üzerinde tek yılan sarılı bir değnektir ve hekimliği simgeler.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Meksika ile özdeşleşmiş geniş kenarlı şapkanın adı nedir?",
+  "secenekler": [
+   "Fes",
+   "Panama",
+   "Bere",
+   "Sombrero"
+  ],
+  "dogru": 3,
+  "aciklama": "Sombrero, güneşten korunmak için geniş kenarlı yapılan Meksika şapkasıdır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Haki' rengi adını hangi dildeki 'toz, toprak' anlamına gelen kelimeden alır?",
+  "secenekler": [
+   "Arapça",
+   "Farsça/Urduca",
+   "İspanyolca",
+   "Hollandaca"
+  ],
+  "dogru": 1,
+  "aciklama": "Haki, toz ve toprak rengini anlatan Farsça/Urduca 'khak' sözcüğünden gelir.",
+  "konu": "renkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mavi ile kırmızının karışımından hangi renk elde edilir?",
+  "secenekler": [
+   "Kahverengi",
+   "Mor",
+   "Yeşil",
+   "Turuncu"
+  ],
+  "dogru": 1,
+  "aciklama": "Kırmızı ve mavi boyalar karıştırıldığında mor elde edilir.",
+  "konu": "renkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yeni Zelanda'da Maori kökenli savaş dansına ne ad verilir?",
+  "secenekler": [
+   "Flamenko",
+   "Haka",
+   "Tango",
+   "Hula"
+  ],
+  "dogru": 1,
+  "aciklama": "Haka, Maori kültürüne ait güçlü savaş dansıdır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Braille alfabesinde bir karakter en fazla kaç noktadan oluşur?",
+  "secenekler": [
+   "4",
+   "8",
+   "9",
+   "6"
+  ],
+  "dogru": 3,
+  "aciklama": "Standart Braille hücresi 2 sütun ve 3 satırda 6 noktadan oluşur.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bisiklette oturulan kısma ne ad verilir?",
+  "secenekler": [
+   "Gidon",
+   "Jant",
+   "Pedal",
+   "Sele"
+  ],
+  "dogru": 3,
+  "aciklama": "Bisikletin oturma yeri seledir.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Leonardo da Vinci'nin defterlerinde kullandığı ünlü yazı tekniği hangisidir?",
+  "secenekler": [
+   "Görünmez mürekkep",
+   "Ayna yazısı (sağdan sola)",
+   "Yalnızca resim",
+   "Şifreli sayılar"
+  ],
+  "dogru": 1,
+  "aciklama": "Da Vinci notlarının çoğunu aynada okunabilen sağdan sola yazıyla tuttu.",
+  "konu": "ünlü kişiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yin-yang sembolü hangi kültürün felsefesinden gelir?",
+  "secenekler": [
+   "Mısır",
+   "Japon",
+   "Çin",
+   "Hint"
+  ],
+  "dogru": 2,
+  "aciklama": "Yin-yang, Çin felsefesinde birbirini tamamlayan zıt güçleri anlatır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yılbaşı gecesi süslenen ağaç genellikle hangi ağaç türüdür?",
+  "secenekler": [
+   "Söğüt",
+   "Çam",
+   "Zeytin",
+   "Meşe"
+  ],
+  "dogru": 1,
+  "aciklama": "Yılbaşı ağacı olarak genellikle çam ya da köknar süslenir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1 kilometre kaç metredir?",
+  "secenekler": [
+   "10000",
+   "1000",
+   "100",
+   "500"
+  ],
+  "dogru": 1,
+  "aciklama": "Kilo öneki bin katı ifade eder; 1 km 1000 metredir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Paratoner (yıldırımsavar) icadıyla tanınan Amerikalı devlet adamı kimdir?",
+  "secenekler": [
+   "George Washington",
+   "Thomas Jefferson",
+   "Abraham Lincoln",
+   "Benjamin Franklin"
+  ],
+  "dogru": 3,
+  "aciklama": "Benjamin Franklin uçurtma deneyleriyle bilinir ve paratoneri icat etmiştir.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1 saat kaç saniyedir?",
+  "secenekler": [
+   "1440",
+   "3600",
+   "360",
+   "6000"
+  ],
+  "dogru": 1,
+  "aciklama": "1 saat 60 dakika, her dakika 60 saniye olduğundan 3600 saniyedir.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kanatlı ve iki yılanlı asaya ne ad verilir?",
+  "secenekler": [
+   "Kadüse (Hermes'in asası)",
+   "Ankh",
+   "Trident",
+   "Asklepios asası"
+  ],
+  "dogru": 0,
+  "aciklama": "Kadüse, Hermes'in iki yılanlı kanatlı asasıdır; sıklıkla yanlışlıkla tıp sembolü olarak kullanılır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çin Yeni Yılı hangi takvime göre belirlenir?",
+  "secenekler": [
+   "Jülyen takvimi",
+   "Hicri takvim",
+   "Miladi takvim",
+   "Ay-güneş takvimi"
+  ],
+  "dogru": 3,
+  "aciklama": "Çin Yeni Yılı ay-güneş takvimine göre ocak sonu ile şubat ortası arasında bir tarihe düşer.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Gregoryen takvimden önce Avrupa'da kullanılan ve Julius Caesar'ın getirdiği takvim hangisidir?",
+  "secenekler": [
+   "Rumi takvim",
+   "Maya takvimi",
+   "Hicri takvim",
+   "Jülyen takvimi"
+  ],
+  "dogru": 3,
+  "aciklama": "Jülyen takvimi MÖ 46'da Julius Caesar tarafından düzenlendi.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de Miladi takvim ve uluslararası saat hangi yıl resmen kabul edildi?",
+  "secenekler": [
+   "1925",
+   "1934",
+   "1923",
+   "1928"
+  ],
+  "dogru": 0,
+  "aciklama": "Uluslararası saat ve takvim ile ilgili kanunlar 1925'te kabul edilip 1926 başında yürürlüğe girdi.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "ABD bayrağındaki 50 yıldız neyi simgeler?",
+  "secenekler": [
+   "50 başkanı",
+   "50 kurucuyu",
+   "50 eyaleti",
+   "Bağımsızlık yılını"
+  ],
+  "dogru": 2,
+  "aciklama": "Her yıldız ABD'nin bir eyaletini temsil eder.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Antik dünyanın yedi harikasından olan Artemis Tapınağı bugün hangi ülkenin sınırları içindedir?",
+  "secenekler": [
+   "Yunanistan",
+   "Türkiye",
+   "Mısır",
+   "İtalya"
+  ],
+  "dogru": 1,
+  "aciklama": "Artemis Tapınağı İzmir'in Selçuk ilçesindeki Efes antik kentindedir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'¥' işareti hangi para birimlerinde kullanılır?",
+  "secenekler": [
+   "Rus rublesi",
+   "Japon yeni ve Çin yuanı",
+   "Kore wonu",
+   "Hint rupisi"
+  ],
+  "dogru": 1,
+  "aciklama": "¥ işareti hem Japon yeni hem de Çin yuanı için kullanılır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk lirası simgesi (₺) hangi yıl kullanılmaya başlandı?",
+  "secenekler": [
+   "2015",
+   "2005",
+   "2009",
+   "2012"
+  ],
+  "dogru": 3,
+  "aciklama": "Türk lirası simgesi 2012'de belirlenip kullanılmaya başlandı.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "LEGO oyuncaklarının ana vatanı hangi ülkedir?",
+  "secenekler": [
+   "Almanya",
+   "İsveç",
+   "Hollanda",
+   "Danimarka"
+  ],
+  "dogru": 3,
+  "aciklama": "LEGO 1932'de Danimarka'nın Billund kasabasında kuruldu.",
+  "konu": "markalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çin ve Japonya'da '4' sayısının uğursuz sayılmasının nedeni nedir?",
+  "secenekler": [
+   "Dört mevsimin sona ermesi",
+   "Eski bir imparator kararı",
+   "Okunuşunun 'ölüm' kelimesine benzemesi",
+   "Dört yönün kaosu"
+  ],
+  "dogru": 2,
+  "aciklama": "Çince ve Japoncada 4'ün okunuşu 'ölüm' sözcüğüne çok benzediği için uğursuz sayılır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Telsiz (radyo) iletişiminin öncüsü olarak 1909 Nobel Fizik Ödülü'nü paylaşan İtalyan mucit kimdir?",
+  "secenekler": [
+   "Alessandro Volta",
+   "Enrico Fermi",
+   "Guglielmo Marconi",
+   "Galileo Galilei"
+  ],
+  "dogru": 2,
+  "aciklama": "Marconi kablosuz telgraf çalışmalarıyla 1909'da Nobel Fizik Ödülü'nü paylaştı.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Davetiyelerde görülen 'LCV' kısaltması ne anlama gelir?",
+  "secenekler": [
+   "Lüks ceket veya smokin",
+   "Lütfen cevap veriniz",
+   "Liste kontrol ve vize",
+   "Lütfen çiçek vermeyiniz"
+  ],
+  "dogru": 1,
+  "aciklama": "LCV, davetlinin katılıp katılmayacağını bildirmesini isteyen 'lütfen cevap veriniz' kısaltmasıdır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Korsan bayrağına verilen geleneksel ad nedir?",
+  "secenekler": [
+   "Jolly Roger",
+   "Union Jack",
+   "Old Glory",
+   "Black Pearl"
+  ],
+  "dogru": 0,
+  "aciklama": "Kafatası ve çapraz kemikli korsan bayrağı Jolly Roger olarak bilinir.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ünlü İsviçre çakısının ana üreticisi olarak bilinen marka hangisidir?",
+  "secenekler": [
+   "Rolex",
+   "Victorinox",
+   "Swatch",
+   "Nestlé"
+  ],
+  "dogru": 1,
+  "aciklama": "Victorinox, İsviçre ordu çakısının en bilinen üreticisidir.",
+  "konu": "markalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Big Ben hangi şehirdedir?",
+  "secenekler": [
+   "Dublin",
+   "Paris",
+   "Londra",
+   "Edinburgh"
+  ],
+  "dogru": 2,
+  "aciklama": "Big Ben, Londra'daki Westminster Sarayı'nın saat kulesindeki büyük çandır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Küçük Prens' kitabının yazarı kimdir?",
+  "secenekler": [
+   "Jean-Paul Sartre",
+   "Antoine de Saint-Exupéry",
+   "Albert Camus",
+   "Jules Verne"
+  ],
+  "dogru": 1,
+  "aciklama": "Küçük Prens, pilot ve yazar Saint-Exupéry'nin 1943'te yayımlanan eseridir.",
+  "konu": "ünlü kişiler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Hipopotam' kelimesi Yunanca ne anlama gelir?",
+  "secenekler": [
+   "Su domuzu",
+   "Nehir atı",
+   "Büyük ağız",
+   "Çamur canavarı"
+  ],
+  "dogru": 1,
+  "aciklama": "'Hippos' at, 'potamos' nehir demektir; hipopotam 'nehir atı' anlamındadır.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Elektrik pilini ilk geliştiren ve adı 'volt' birimine verilen bilim insanı kimdir?",
+  "secenekler": [
+   "James Watt",
+   "André-Marie Ampère",
+   "Georg Ohm",
+   "Alessandro Volta"
+  ],
+  "dogru": 3,
+  "aciklama": "Volta 1800 yılında ilk kimyasal pil olan Volta pilini yaptı.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Nano' öneki hangi çarpanı ifade eder?",
+  "secenekler": [
+   "Milyarda bir",
+   "Milyonda bir",
+   "Binde bir",
+   "Yüzde bir"
+  ],
+  "dogru": 0,
+  "aciklama": "Nano 10^-9 yani milyarda bir anlamına gelir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hawaii'ye özgü, kalça hareketleriyle yapılan geleneksel dansın adı nedir?",
+  "secenekler": [
+   "Hula",
+   "Haka",
+   "Salsa",
+   "Samba"
+  ],
+  "dogru": 0,
+  "aciklama": "Hula, Hawaii'nin hikâye anlatan geleneksel dansıdır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'GPS' sisteminin açılımında yer alan 'P' neyi ifade eder?",
+  "secenekler": [
+   "Positioning (konumlama)",
+   "Point (nokta)",
+   "Power (güç)",
+   "Phone (telefon)"
+  ],
+  "dogru": 0,
+  "aciklama": "GPS, Global Positioning System yani Küresel Konumlama Sistemi'dir.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Eski Mısır'da 'yaşam' anlamına gelen ve üstü halkalı haça benzeyen sembolün adı nedir?",
+  "secenekler": [
+   "Ankh",
+   "Udjat",
+   "Djed",
+   "Skarabe"
+  ],
+  "dogru": 0,
+  "aciklama": "Ankh, Eski Mısır'da yaşamı simgeleyen halka başlı haç biçimli hiyerogliftir.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hırkaya İngilizcede verilen 'cardigan' adı kimden gelir?",
+  "secenekler": [
+   "Bir İskoç çobandan",
+   "Bir Galli kasabadan",
+   "Bir moda tasarımcısından",
+   "Bir İngiliz kontundan"
+  ],
+  "dogru": 3,
+  "aciklama": "Cardigan, Kırım Savaşı'nda bu tür örgü yeleği giyen 7. Cardigan Kontu'nun adından gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Güney Kore'nin para birimi nedir?",
+  "secenekler": [
+   "Yuan",
+   "Won",
+   "Yen",
+   "Dong"
+  ],
+  "dogru": 1,
+  "aciklama": "Güney Kore wonu kullanır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Alfabe' kelimesi hangi iki harfin adından türemiştir?",
+  "secenekler": [
+   "Arap alfabesinin elif ve be harfleri",
+   "İbrani alfabesinin son iki harfi",
+   "Latin alfabesinin A ve B harfleri",
+   "Yunan alfabesinin ilk iki harfi alfa ve beta"
+  ],
+  "dogru": 3,
+  "aciklama": "Alfabe sözcüğü Yunan alfabesinin ilk iki harfi alfa ve betadan gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ekranlarda kullanılan RGB renk modelinin harfleri hangi renkleri temsil eder?",
+  "secenekler": [
+   "Kırmızı, gri, siyah",
+   "Kırmızı, sarı, mavi",
+   "Kırmızı, yeşil, mavi",
+   "Pembe, yeşil, bordo"
+  ],
+  "dogru": 2,
+  "aciklama": "RGB; Red (kırmızı), Green (yeşil) ve Blue (mavi) ışıkların karışımıyla renk oluşturur.",
+  "konu": "renkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "NATO fonetik alfabesinde 'Charlie' hangi harfi temsil eder?",
+  "secenekler": [
+   "C",
+   "K",
+   "Ç",
+   "S"
+  ],
+  "dogru": 0,
+  "aciklama": "Charlie, C harfinin fonetik karşılığıdır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Dünyanın ilk posta pulunun adı nedir?",
+  "secenekler": [
+   "Penny Black",
+   "Red Penny",
+   "Blue Mauritius",
+   "Inverted Jenny"
+  ],
+  "dogru": 0,
+  "aciklama": "Penny Black 1840'ta İngiltere'de çıkarılan ilk yapışkanlı posta puludur.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'a.m.' ve 'p.m.' kısaltmaları hangi dildendir?",
+  "secenekler": [
+   "Yunanca",
+   "İngilizce",
+   "Latince",
+   "Fransızca"
+  ],
+  "dogru": 2,
+  "aciklama": "a.m. 'ante meridiem' (öğleden önce), p.m. 'post meridiem' (öğleden sonra) anlamındaki Latince ifadelerdir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'ASAP' kısaltması ne anlama gelir?",
+  "secenekler": [
+   "Lütfen cevap verin",
+   "Mümkün olan en kısa sürede",
+   "Herkese açık",
+   "Sıkça sorulan sorular"
+  ],
+  "dogru": 1,
+  "aciklama": "ASAP, İngilizce 'as soon as possible' ifadesinin kısaltmasıdır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Daire içinde 'R' harfi olan ® işareti neyi ifade eder?",
+  "secenekler": [
+   "Geri dönüşüm",
+   "Telif hakkı",
+   "Tescilli marka",
+   "Yeniden üretilebilir"
+  ],
+  "dogru": 2,
+  "aciklama": "® işareti markanın resmi olarak tescil edildiğini gösterir.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kıbrıs Cumhuriyeti bayrağında hangi figür yer alır?",
+  "secenekler": [
+   "Bir yıldız",
+   "Bir kartal",
+   "Bir güvercin",
+   "Adanın haritası"
+  ],
+  "dogru": 3,
+  "aciklama": "Kıbrıs Cumhuriyeti bayrağında adanın bakır rengi silueti ve iki zeytin dalı bulunur.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Saatin akrebi kaç saatte bir tam tur atar?",
+  "secenekler": [
+   "12",
+   "24",
+   "6",
+   "60"
+  ],
+  "dogru": 0,
+  "aciklama": "Klasik saatte akrep 12 saatte bir tam tur atar.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1 ton kaç kilogramdır?",
+  "secenekler": [
+   "10000",
+   "100",
+   "1000",
+   "500"
+  ],
+  "dogru": 2,
+  "aciklama": "Metrik ton 1000 kilogramdır.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Fildişi rengi hangisine en yakındır?",
+  "secenekler": [
+   "Açık pembe",
+   "Gri mavi",
+   "Koyu kahverengi",
+   "Kırık beyaz"
+  ],
+  "dogru": 3,
+  "aciklama": "Fildişi rengi hafif sarımsı kırık beyazdır.",
+  "konu": "renkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Paskalya Adası'ndaki dev taş heykellere ne ad verilir?",
+  "secenekler": [
+   "Totem",
+   "Tiki",
+   "Menhir",
+   "Moai"
+  ],
+  "dogru": 3,
+  "aciklama": "Moai, Rapa Nui halkının yaptığı dev taş heykellerdir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Besinlerin enerji değeri geleneksel olarak hangi birimle ifade edilir?",
+  "secenekler": [
+   "Watt",
+   "Newton",
+   "Amper",
+   "Kalori"
+  ],
+  "dogru": 3,
+  "aciklama": "Besin enerjisi genellikle kilokalori (kcal) ile belirtilir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kuzey Amerika yerlilerinin koni biçimli geleneksel çadırına ne ad verilir?",
+  "secenekler": [
+   "İglo",
+   "Pagoda",
+   "Tipi",
+   "Yurt"
+  ],
+  "dogru": 2,
+  "aciklama": "Tipi, ovalarda yaşayan Kuzey Amerika yerlilerinin konik deri çadırıdır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Dinozor' kelimesi Yunanca ne anlama gelir?",
+  "secenekler": [
+   "Taş canavar",
+   "Korkunç kertenkele",
+   "Dev hayvan",
+   "Eski ejderha"
+  ],
+  "dogru": 1,
+  "aciklama": "'Deinos' korkunç, 'sauros' kertenkele demektir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Robinson Crusoe'nun ıssız adada tanıştığı arkadaşına verdiği ad nedir?",
+  "secenekler": [
+   "Cuma",
+   "Pazar",
+   "Pazartesi",
+   "Cumartesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Robinson, onu bir cuma günü kurtardığı için 'Cuma' (Friday) adını verir.",
+  "konu": "ünlü kişiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Şampuan' kelimesi hangi dilden İngilizceye geçmiştir?",
+  "secenekler": [
+   "Fransızca",
+   "Arapça",
+   "Portekizce",
+   "Hintçe"
+  ],
+  "dogru": 3,
+  "aciklama": "'Shampoo', Hintçede masaj yapmak anlamına gelen 'chāmpo' sözcüğünden gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Temmuz' ayının İngilizcesi 'July' kimin adından gelir?",
+  "secenekler": [
+   "Juno",
+   "Justinianus",
+   "Julius Caesar",
+   "Jüpiter"
+  ],
+  "dogru": 2,
+  "aciklama": "July (temmuz) ayı, Jülyen takvimini kuran Julius Caesar'ın adını taşır.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İtalyanca hem 'merhaba' hem 'hoşça kal' anlamında kullanılan selam hangisidir?",
+  "secenekler": [
+   "Bonjour",
+   "Ciao",
+   "Hola",
+   "Hallo"
+  ],
+  "dogru": 1,
+  "aciklama": "Ciao İtalyancada samimi bir selamlaşma ve vedalaşma sözüdür.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Roma rakamlarıyla 'MCMXXIII' hangi yılı gösterir?",
+  "secenekler": [
+   "1823",
+   "1923",
+   "1932",
+   "2023"
+  ],
+  "dogru": 1,
+  "aciklama": "M=1000, CM=900, XX=20, III=3 olduğundan toplam 1923'tür.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Esperanto nedir?",
+  "secenekler": [
+   "Bir Latin Amerika lehçesi",
+   "Bir İspanyol dansı",
+   "Bir İtalyan şehri",
+   "Yapay olarak tasarlanmış uluslararası bir dil"
+  ],
+  "dogru": 3,
+  "aciklama": "Esperanto, L. L. Zamenhof'un 1887'de yayımladığı yapay uluslararası dildir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de Öğretmenler Günü hangi tarihte kutlanır?",
+  "secenekler": [
+   "23 Nisan",
+   "1 Eylül",
+   "19 Mayıs",
+   "24 Kasım"
+  ],
+  "dogru": 3,
+  "aciklama": "24 Kasım, Atatürk'ün Başöğretmenlik unvanını kabul ettiği gün olarak Öğretmenler Günü'dür.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Evliliğin 60. yılı geleneksel olarak hangi taşla anılır?",
+  "secenekler": [
+   "Elmas",
+   "Safir",
+   "Zümrüt",
+   "Yakut"
+  ],
+  "dogru": 0,
+  "aciklama": "60. evlilik yıldönümü elmas yıldönümü olarak bilinir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1 hektar kaç dekardır?",
+  "secenekler": [
+   "5",
+   "1000",
+   "10",
+   "100"
+  ],
+  "dogru": 2,
+  "aciklama": "Bir hektar 10.000 m² yani 10 dekardır.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Rusçada teşekkür etmek için kullanılan kelime hangisidir?",
+  "secenekler": [
+   "Gracias",
+   "Spasibo",
+   "Merci",
+   "Danke"
+  ],
+  "dogru": 1,
+  "aciklama": "Spasibo Rusçada teşekkürler anlamına gelir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kuzey Yarımküre'de yılın en uzun gündüzü genellikle hangi tarihte yaşanır?",
+  "secenekler": [
+   "21 Mart",
+   "21 Aralık",
+   "23 Eylül",
+   "21 Haziran"
+  ],
+  "dogru": 3,
+  "aciklama": "Yaz gündönümü genellikle 20-21 Haziran'da gerçekleşir.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Sinematografı geliştirip 1895'te ilk halka açık film gösterimini yapan kardeşler kimlerdir?",
+  "secenekler": [
+   "Wright Kardeşler",
+   "Lumière Kardeşler",
+   "Warner Kardeşler",
+   "Marx Kardeşler"
+  ],
+  "dogru": 1,
+  "aciklama": "Auguste ve Louis Lumière 1895'te Paris'te ilk ücretli halka açık sinema gösterimini yaptı.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İskambil kâğıtlarında kaç farklı seri (renk) vardır?",
+  "secenekler": [
+   "2",
+   "5",
+   "4",
+   "3"
+  ],
+  "dogru": 2,
+  "aciklama": "Kupa, karo, maça ve sinek olmak üzere dört seri bulunur.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'~' işaretine ne ad verilir?",
+  "secenekler": [
+   "Kare",
+   "Kesme",
+   "Tilda",
+   "Şapka"
+  ],
+  "dogru": 2,
+  "aciklama": "'~' işaretine tilda denir; İspanyolcadaki ñ harfinde de görülür.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Barkodun yaygın kullanılan çok yönlü kare versiyonuna ne ad verilir?",
+  "secenekler": [
+   "Mors kod",
+   "Pin kod",
+   "Hash kod",
+   "QR kod"
+  ],
+  "dogru": 3,
+  "aciklama": "QR kod, 1994'te Japonya'da Denso Wave şirketi tarafından geliştirilen iki boyutlu barkoddur.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Çin takviminde yıllar kaç hayvanlı bir döngüye göre adlandırılır?",
+  "secenekler": [
+   "24",
+   "10",
+   "12",
+   "7"
+  ],
+  "dogru": 2,
+  "aciklama": "Çin burç takviminde 12 hayvan döngüsel olarak yıllara verilir.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Rengi tanımlayan üç temel özellik genellikle nelerdir?",
+  "secenekler": [
+   "Ton, doygunluk, parlaklık",
+   "Kalınlık, uzunluk, açı",
+   "Isı, ağırlık, hacim",
+   "Sıvı, katı, gaz"
+  ],
+  "dogru": 0,
+  "aciklama": "Renkler ton (hue), doygunluk (saturation) ve parlaklık (brightness) ile tanımlanır.",
+  "konu": "renkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ünlü Michelin yıldızları başlangıçta hangi tür şirketin rehberi olarak ortaya çıkmıştır?",
+  "secenekler": [
+   "Şarap üreticisi",
+   "Lastik üreticisi",
+   "Gazete",
+   "Otel zinciri"
+  ],
+  "dogru": 1,
+  "aciklama": "Michelin, sürücüleri yolculuğa teşvik etmek için rehber çıkaran Fransız lastik şirketidir.",
+  "konu": "markalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Latin harfli yeni Türk alfabesi hangi yıl kabul edilmiştir?",
+  "secenekler": [
+   "1923",
+   "1926",
+   "1934",
+   "1928"
+  ],
+  "dogru": 3,
+  "aciklama": "Harf Devrimi'yle yeni Türk alfabesi 1 Kasım 1928'de kabul edildi.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Sefiller' romanının yazarı kimdir?",
+  "secenekler": [
+   "Émile Zola",
+   "Alexandre Dumas",
+   "Honoré de Balzac",
+   "Victor Hugo"
+  ],
+  "dogru": 3,
+  "aciklama": "Sefiller, Victor Hugo'nun 1862'de yayımlanan romanıdır.",
+  "konu": "ünlü kişiler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Erimiş saatleriyle ünlü 'Belleğin Azmi' tablosunun ressamı kimdir?",
+  "secenekler": [
+   "Salvador Dalí",
+   "Frida Kahlo",
+   "Joan Miró",
+   "René Magritte"
+  ],
+  "dogru": 0,
+  "aciklama": "Belleğin Azmi Salvador Dalí'nin gerçeküstücü eseridir.",
+  "konu": "ünlü kişiler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Benzinli motorlu ilk pratik otomobilin patentini 1886'da alan Alman mühendis kimdir?",
+  "secenekler": [
+   "Gottlieb Daimler",
+   "Karl Benz",
+   "Rudolf Diesel",
+   "Ferdinand Porsche"
+  ],
+  "dogru": 1,
+  "aciklama": "Karl Benz 1886'da Benz Patent-Motorwagen için patent aldı.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Eyfel Kulesi hangi etkinlik için inşa edilmiştir?",
+  "secenekler": [
+   "1900 Olimpiyatları",
+   "Fransız Devrimi'nin 50. yılı",
+   "Bir telsiz yarışması",
+   "1889 Paris Dünya Fuarı"
+  ],
+  "dogru": 3,
+  "aciklama": "Eyfel Kulesi 1889 Dünya Fuarı için inşa edildi.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çin kültüründe hangi sayı genellikle uğurlu ve zenginlikle ilişkilendirilir?",
+  "secenekler": [
+   "7",
+   "13",
+   "8",
+   "4"
+  ],
+  "dogru": 2,
+  "aciklama": "Çincede 8'in okunuşu 'zenginleşmek' sözcüğüne benzediği için uğurlu sayılır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yunan alfabesinde kaç harf bulunur?",
+  "secenekler": [
+   "24",
+   "26",
+   "22",
+   "28"
+  ],
+  "dogru": 0,
+  "aciklama": "Modern Yunan alfabesi 24 harften oluşur.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Cadılar Bayramı'nın en bilinen süs nesnesi, içi oyulmuş hangi sebzedir?",
+  "secenekler": [
+   "Bal kabağı",
+   "Patlıcan",
+   "Karpuz",
+   "Lahana"
+  ],
+  "dogru": 0,
+  "aciklama": "Oyulup içine mum konan bal kabağı 'Jack-o'-lantern' olarak bilinir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdaki harflerden hangisi Türk alfabesinde bulunmaz?",
+  "secenekler": [
+   "W",
+   "J",
+   "Ç",
+   "Ö"
+  ],
+  "dogru": 0,
+  "aciklama": "Türk alfabesinde Q, W ve X harfleri yoktur.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antik dünyanın yedi harikasından Türkiye'de bulunan ikinci yapı hangisidir?",
+  "secenekler": [
+   "Halikarnas Mozolesi",
+   "Rodos Heykeli",
+   "İskenderiye Feneri",
+   "Zeus Heykeli"
+  ],
+  "dogru": 0,
+  "aciklama": "Halikarnas Mozolesi bugünkü Bodrum'dadır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Mikroskop' kelimesi hangi iki kökten oluşur?",
+  "secenekler": [
+   "Göz ve cam",
+   "Küçük ve bakmak",
+   "Işık ve büyütmek",
+   "Uzak ve görmek"
+  ],
+  "dogru": 1,
+  "aciklama": "'Mikros' küçük, 'skopein' bakmak demektir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Siyah ile beyaz karıştırılınca hangi renk oluşur?",
+  "secenekler": [
+   "Kahverengi",
+   "Gri",
+   "Lacivert",
+   "Bej"
+  ],
+  "dogru": 1,
+  "aciklama": "Siyah ve beyazın karışımı griyi verir.",
+  "konu": "renkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ekran boyutları (televizyon, telefon) genellikle hangi birimle belirtilir?",
+  "secenekler": [
+   "İnç",
+   "Milimetre",
+   "Ayak",
+   "Santimetre"
+  ],
+  "dogru": 0,
+  "aciklama": "Ekran boyutları köşegen uzunluğunun inç cinsinden değeriyle belirtilir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'WWF'nin logosunda hangi hayvan bulunur?",
+  "secenekler": [
+   "Dev panda",
+   "Kaplan",
+   "Fil",
+   "Kutup ayısı"
+  ],
+  "dogru": 0,
+  "aciklama": "Dünya Doğayı Koruma Vakfı WWF'nin logosu dev pandadır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Latince 'i.e.' kısaltması ne anlama gelir?",
+  "secenekler": [
+   "Örneğin",
+   "Ve benzerleri",
+   "Yani, başka bir deyişle",
+   "Bakınız"
+  ],
+  "dogru": 2,
+  "aciklama": "i.e. 'id est' yani 'o da şudur, yani' anlamına gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Buzdolabının dondurucu bölmesi ev tipi cihazlarda genellikle kaç dereceye ayarlanır?",
+  "secenekler": [
+   "-18 °C",
+   "0 °C",
+   "-5 °C",
+   "-40 °C"
+  ],
+  "dogru": 0,
+  "aciklama": "Dondurucular için önerilen standart sıcaklık -18 °C'dir.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İlk Türkçe gazete olarak kabul edilen yayın hangisidir?",
+  "secenekler": [
+   "Tasvir-i Efkâr",
+   "Takvim-i Vekayi",
+   "Tercüman-ı Ahval",
+   "Ceride-i Havadis"
+  ],
+  "dogru": 1,
+  "aciklama": "Takvim-i Vekayi 1831'de yayımlanan ilk Türkçe resmi gazetedir.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Daire içinde 'C' harfi olan © işareti neyi ifade eder?",
+  "secenekler": [
+   "Geri dönüşüm",
+   "Tescilli marka",
+   "Kalite onayı",
+   "Telif hakkı"
+  ],
+  "dogru": 3,
+  "aciklama": "© işareti bir eser üzerindeki telif hakkını (copyright) gösterir.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Üç dizeden oluşan kısa Japon şiir türünün adı nedir?",
+  "secenekler": [
+   "Haiku",
+   "Gazel",
+   "Sonnet",
+   "Tanka"
+  ],
+  "dogru": 0,
+  "aciklama": "Haiku, 5-7-5 heceli üç dizeden oluşan geleneksel Japon şiiridir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir motorun gücünü ifade etmede kullanılan 'beygir gücü' terimini popülerleştiren kimdir?",
+  "secenekler": [
+   "Rudolf Diesel",
+   "James Watt",
+   "Karl Benz",
+   "Henry Ford"
+  ],
+  "dogru": 1,
+  "aciklama": "James Watt buhar makinelerini satarken bunları atlarla karşılaştırmak için beygir gücünü kullandı.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1 Mayıs neyin günü olarak kutlanır?",
+  "secenekler": [
+   "Öğretmenler Günü",
+   "Anneler Günü",
+   "Çocuk Bayramı",
+   "Emek ve Dayanışma Günü"
+  ],
+  "dogru": 3,
+  "aciklama": "1 Mayıs işçi bayramı, emek ve dayanışma günü olarak kutlanır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'NATO' kısaltmasındaki 'A' neyi ifade eder?",
+  "secenekler": [
+   "Atlantik",
+   "Antlaşma",
+   "Avrupa",
+   "Asya"
+  ],
+  "dogru": 0,
+  "aciklama": "NATO, Kuzey Atlantik Antlaşması Örgütü'nün İngilizce kısaltmasıdır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Termometrelerde geleneksel olarak kullanılan sıvı metal hangisidir?",
+  "secenekler": [
+   "Bakır",
+   "Kurşun",
+   "Cıva",
+   "Alüminyum"
+  ],
+  "dogru": 2,
+  "aciklama": "Eski termometrelerde oda sıcaklığında sıvı olan cıva kullanılırdı.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Atlas Okyanusu'nu tek başına ve aktarmasız uçakla geçen ilk pilot kimdir?",
+  "secenekler": [
+   "Howard Hughes",
+   "Louis Blériot",
+   "Amelia Earhart",
+   "Charles Lindbergh"
+  ],
+  "dogru": 3,
+  "aciklama": "Charles Lindbergh 1927'de Spirit of St. Louis ile New York'tan Paris'e uçtu.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Artık yıllar genellikle kaç yılda bir gelir?",
+  "secenekler": [
+   "2",
+   "5",
+   "3",
+   "4"
+  ],
+  "dogru": 3,
+  "aciklama": "Miladi takvimde artık yıl genel olarak dört yılda bir gelir.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Adalet simgesi olan kadın figürünün gözleri genellikle nasıl tasvir edilir?",
+  "secenekler": [
+   "Kapalı ve ağlayan",
+   "Yukarı bakan",
+   "Bağlı",
+   "Tek gözü açık"
+  ],
+  "dogru": 2,
+  "aciklama": "Adalet heykelinin gözleri tarafsızlığı simgelemek için bağlıdır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'£' işareti hangi para birimini gösterir?",
+  "secenekler": [
+   "İngiliz sterlini",
+   "Japon yeni",
+   "Euro",
+   "Türk lirası"
+  ],
+  "dogru": 0,
+  "aciklama": "£ işareti sterlin (pound) için kullanılır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Mutlak sıfır noktası hangi sıcaklık ölçeğinin sıfırıdır?",
+  "secenekler": [
+   "Celsius",
+   "Réaumur",
+   "Kelvin",
+   "Fahrenheit"
+  ],
+  "dogru": 2,
+  "aciklama": "Kelvin ölçeği mutlak sıfırdan (-273,15 °C) başlar.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kıymetli taşların ağırlığı hangi birimle ölçülür?",
+  "secenekler": [
+   "Gram",
+   "Libre",
+   "Karat",
+   "Ons"
+  ],
+  "dogru": 2,
+  "aciklama": "Kıymetli taşlarda 1 karat 0,2 gramdır.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Frekans birimi hertz kimin adını taşır?",
+  "secenekler": [
+   "Gustav Hertz",
+   "Hans Hertz",
+   "Heinrich Hertz",
+   "Albert Hertz"
+  ],
+  "dogru": 2,
+  "aciklama": "Hertz birimi elektromanyetik dalgaları kanıtlayan Heinrich Hertz'in adını taşır.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hipodrom' kelimesindeki 'hippo' kökü Yunancada ne demektir?",
+  "secenekler": [
+   "Su",
+   "At",
+   "Büyük",
+   "Koşu"
+  ],
+  "dogru": 1,
+  "aciklama": "'Hippos' at, 'dromos' koşu yolu demektir; hipodrom at yarışı alanıdır.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkiye'de Soyadı Kanunu hangi yıl kabul edilmiştir?",
+  "secenekler": [
+   "1938",
+   "1934",
+   "1928",
+   "1926"
+  ],
+  "dogru": 1,
+  "aciklama": "Soyadı Kanunu 21 Haziran 1934'te kabul edildi.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkçede 'cuma' kelimesi hangi anlama gelir?",
+  "secenekler": [
+   "Beşinci gün",
+   "Son gün",
+   "Dinlenme",
+   "Toplanma"
+  ],
+  "dogru": 3,
+  "aciklama": "Arapça kökenli 'cuma' toplanmak anlamındaki kökten gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bisikletin pedal çevirilerek hareket ettirilen kısmını tekerleğe bağlayan parça hangisidir?",
+  "secenekler": [
+   "Zincir",
+   "Jant",
+   "Gidon",
+   "Sele"
+  ],
+  "dogru": 0,
+  "aciklama": "Pedal gücü zincir aracılığıyla arka tekerleğe aktarılır.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İkizler burcunun sembolü nedir?",
+  "secenekler": [
+   "İki insan figürü (ikizler)",
+   "İki boynuz",
+   "İki balık",
+   "İki dalga"
+  ],
+  "dogru": 0,
+  "aciklama": "İkizler burcu ikiz kardeşlerle simgelenir.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İnsan yapımı ilk yapay uydu hangisidir?",
+  "secenekler": [
+   "Apollo 1",
+   "Explorer 1",
+   "Sputnik 1",
+   "Vostok 1"
+  ],
+  "dogru": 2,
+  "aciklama": "Sovyetler Birliği Sputnik 1'i 4 Ekim 1957'de fırlattı.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de kadınlara milletvekili seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+  "secenekler": [
+   "1934",
+   "1930",
+   "1923",
+   "1946"
+  ],
+  "dogru": 0,
+  "aciklama": "Kadınlara milletvekili seçme ve seçilme hakkı 5 Aralık 1934'te tanındı.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sevgililer Günü hangi tarihte kutlanır?",
+  "secenekler": [
+   "14 Şubat",
+   "1 Mayıs",
+   "8 Mart",
+   "14 Mart"
+  ],
+  "dogru": 0,
+  "aciklama": "Sevgililer Günü (Aziz Valentin Günü) 14 Şubat'ta kutlanır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Polonya'nın para birimi nedir?",
+  "secenekler": [
+   "Zloti",
+   "Leu",
+   "Forint",
+   "Koruna"
+  ],
+  "dogru": 0,
+  "aciklama": "Polonya'nın para birimi zlotidir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kalem ucundaki silgi genellikle hangi malzemeden yapılır?",
+  "secenekler": [
+   "Cam",
+   "Kâğıt",
+   "Kauçuk",
+   "Mum"
+  ],
+  "dogru": 2,
+  "aciklama": "Silgiler geleneksel olarak kauçuk ya da sentetik kauçuktan yapılır.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'@' işaretine Türkçede genellikle ne denir?",
+  "secenekler": [
+   "Diyez",
+   "Yıldız",
+   "Ampersant",
+   "Et"
+  ],
+  "dogru": 3,
+  "aciklama": "@ işareti Türkçede 'et' olarak okunur ve e-posta adreslerinde kullanılır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Özgürlük Heykeli'nin iç demir iskeletini tasarlayan mühendis kimdir?",
+  "secenekler": [
+   "Le Corbusier",
+   "Georges Haussmann",
+   "Gustave Eiffel",
+   "Frédéric Bartholdi"
+  ],
+  "dogru": 2,
+  "aciklama": "Heykeli Bartholdi tasarladı, iç iskeletini ise Gustave Eiffel yaptı.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Matbaacılıkta kullanılan CMYK modelinde 'K' hangi rengi temsil eder?",
+  "secenekler": [
+   "Kırmızı",
+   "Kahverengi",
+   "Siyah",
+   "Mavi"
+  ],
+  "dogru": 2,
+  "aciklama": "CMYK; camgöbeği, macenta, sarı ve siyah (key) mürekkeplerini ifade eder.",
+  "konu": "renkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kurşun kalemlerdeki 'HB' işaretinde 'H' neyi ifade eder?",
+  "secenekler": [
+   "Ağırlık",
+   "Yükseklik (height)",
+   "Kalınlık",
+   "Sertlik (hard)"
+  ],
+  "dogru": 3,
+  "aciklama": "H sertliği (hard), B ise koyuluğu (black) belirtir.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Eskimo/İnuit halklarının buzdan yaptığı geleneksel kubbe biçimli barınağa ne denir?",
+  "secenekler": [
+   "İglo",
+   "Yurt",
+   "Kulübe",
+   "Tipi"
+  ],
+  "dogru": 0,
+  "aciklama": "İglo, sıkıştırılmış kar bloklarıyla yapılan kubbe biçimli barınaktır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Fotoğraf' kelimesindeki 'foto' kökü Yunancada ne anlama gelir?",
+  "secenekler": [
+   "Renk",
+   "Gölge",
+   "Resim",
+   "Işık"
+  ],
+  "dogru": 3,
+  "aciklama": "'Phos/photos' ışık, 'graphein' yazmak demektir; fotoğraf 'ışıkla yazmak' anlamına gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye'de kadınlara belediye seçimlerinde oy hakkı hangi yıl tanınmıştır?",
+  "secenekler": [
+   "1926",
+   "1934",
+   "1930",
+   "1950"
+  ],
+  "dogru": 2,
+  "aciklama": "Kadınlar 1930'da yerel seçimlerde seçme ve seçilme hakkı kazandı.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "14 ayar altın yaklaşık yüzde kaç altın içerir?",
+  "secenekler": [
+   "90",
+   "58",
+   "14",
+   "75"
+  ],
+  "dogru": 1,
+  "aciklama": "14 ayar, 14/24 yani yaklaşık yüzde 58,5 saf altın içerir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tavlada her oyuncunun kaç pulu vardır?",
+  "secenekler": [
+   "15",
+   "10",
+   "16",
+   "12"
+  ],
+  "dogru": 0,
+  "aciklama": "Tavlada her oyuncu 15 pulla oyuna başlar.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japon geleneksel kâğıt katlama sanatının adı nedir?",
+  "secenekler": [
+   "Origami",
+   "Ikebana",
+   "Kirigami",
+   "Bonsai"
+  ],
+  "dogru": 0,
+  "aciklama": "Origami, kâğıdı kesmeden katlayarak figürler oluşturma sanatıdır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Ağaçların saksıda minyatür halde yetiştirilmesi sanatına ne denir?",
+  "secenekler": [
+   "Origami",
+   "Sakura",
+   "Bonsai",
+   "Zen"
+  ],
+  "dogru": 2,
+  "aciklama": "Bonsai, ağaçları budama ve şekillendirmeyle minyatür halde yetiştirme sanatıdır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yılın en kısa ayı hangisidir?",
+  "secenekler": [
+   "Haziran",
+   "Nisan",
+   "Eylül",
+   "Şubat"
+  ],
+  "dogru": 3,
+  "aciklama": "Şubat 28 veya 29 gün çeken en kısa aydır.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İngilizcede 'Thursday' (perşembe) hangi İskandinav tanrısının adından gelir?",
+  "secenekler": [
+   "Odin",
+   "Thor",
+   "Freya",
+   "Loki"
+  ],
+  "dogru": 1,
+  "aciklama": "Thursday 'Thor'un günü' anlamına gelir.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hicri takvimin başlangıcı hangi olaydır?",
+  "secenekler": [
+   "Mekke'nin fethi",
+   "Hz. Muhammed'in doğumu",
+   "İlk vahyin gelişi",
+   "Hz. Muhammed'in Mekke'den Medine'ye göçü"
+  ],
+  "dogru": 3,
+  "aciklama": "Hicri takvim 622 yılındaki hicreti başlangıç kabul eder.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Orta Asya göçebe halklarının taşınabilir keçe çadırına ne ad verilir?",
+  "secenekler": [
+   "Kervansaray",
+   "Tipi",
+   "İglo",
+   "Yurt (otağ)"
+  ],
+  "dogru": 3,
+  "aciklama": "Yurt, keçe kaplı ahşap iskeletli taşınabilir göçebe çadırıdır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Karantina' kelimesi İtalyanca hangi sayıdan türemiştir?",
+  "secenekler": [
+   "Kırk",
+   "On",
+   "Yedi",
+   "Yüz"
+  ],
+  "dogru": 0,
+  "aciklama": "Venedik'te gemilerin 40 gün bekletilmesinden dolayı İtalyanca 'quaranta giorni' (kırk gün) ifadesinden gelir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Standart bir Rubik Küpü'nün her yüzünde kaç küçük kare bulunur?",
+  "secenekler": [
+   "4",
+   "16",
+   "9",
+   "6"
+  ],
+  "dogru": 2,
+  "aciklama": "Klasik 3x3x3 Rubik Küpü'nün her yüzü 9 kareden oluşur.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Denizcilikte hız birimi olan 'knot' (deniz mili/saat) Türkçede ne olarak bilinir?",
+  "secenekler": [
+   "Kulaç",
+   "Düğüm (knot)",
+   "Fersah",
+   "Kadem"
+  ],
+  "dogru": 1,
+  "aciklama": "Saatte bir deniz mili hızına düğüm (knot) denir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdaki selamlaşma biçimlerinden hangisi Japonya ile özdeşleşmiştir?",
+  "secenekler": [
+   "Burun sürtme",
+   "Dil çıkarma",
+   "Eğilerek selamlama",
+   "Yanaktan üç öpücük"
+  ],
+  "dogru": 2,
+  "aciklama": "Japonya'da selamlaşma ve saygı gösterme biçimi eğilmektir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Telefon' kelimesindeki 'tele' öneki ne anlama gelir?",
+  "secenekler": [
+   "Tel",
+   "Uzak",
+   "Hızlı",
+   "Ses"
+  ],
+  "dogru": 1,
+  "aciklama": "Yunanca kökenli 'tele' uzak anlamına gelir; telefon 'uzaktaki ses' demektir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir yarışta damalı (siyah-beyaz kareli) bayrak sallanması ne anlama gelir?",
+  "secenekler": [
+   "Pistte yağ olduğu",
+   "Yarışın başladığı",
+   "Kaza olduğu",
+   "Yarışın bittiği"
+  ],
+  "dogru": 3,
+  "aciklama": "Motor sporlarında damalı bayrak yarışın sona erdiğini gösterir.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin ilk Cumhurbaşkanı kimdir?",
+  "secenekler": [
+   "Fevzi Çakmak",
+   "Mustafa Kemal Atatürk",
+   "Celal Bayar",
+   "İsmet İnönü"
+  ],
+  "dogru": 1,
+  "aciklama": "Atatürk 29 Ekim 1923'te ilk cumhurbaşkanı seçildi.",
+  "konu": "ilkler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'LEGO' adı Danca hangi ifadeden türetilmiştir?",
+  "secenekler": [
+   "Let go (bırak)",
+   "Leg godt (iyi oyna)",
+   "Lego (topluyorum)",
+   "Le goût (tat)"
+  ],
+  "dogru": 1,
+  "aciklama": "LEGO, Danca 'iyi oyna' anlamına gelen 'leg godt' ifadesinden türetilmiştir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İngilizcede 'Sunday' adı neyle ilişkilidir?",
+  "secenekler": [
+   "Ay",
+   "Tanrı",
+   "Dinlenme",
+   "Güneş"
+  ],
+  "dogru": 3,
+  "aciklama": "Sunday 'güneşin günü' anlamına gelir.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Alternatif akım sistemlerinin ve endüksiyon motorunun öncüsü olan Sırp asıllı mucit kimdir?",
+  "secenekler": [
+   "Mihajlo Pupin",
+   "Thomas Edison",
+   "George Westinghouse",
+   "Nikola Tesla"
+  ],
+  "dogru": 3,
+  "aciklama": "Nikola Tesla alternatif akım ve çok fazlı endüksiyon motoruyla tanınır; manyetik akı yoğunluğu birimi onun adını taşır.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Stonehenge hangi ülkededir?",
+  "secenekler": [
+   "İngiltere",
+   "İskoçya",
+   "Fransa",
+   "İrlanda"
+  ],
+  "dogru": 0,
+  "aciklama": "Stonehenge, İngiltere'nin Wiltshire bölgesindeki tarih öncesi taş anıttır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdaki aylardan hangisi 30 gün çeker?",
+  "secenekler": [
+   "Aralık",
+   "Ocak",
+   "Temmuz",
+   "Kasım"
+  ],
+  "dogru": 3,
+  "aciklama": "Nisan, haziran, eylül ve kasım 30 gün çeker.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Dünyanın dikdörtgen olmayan tek ulusal bayrağı hangi ülkeye aittir?",
+  "secenekler": [
+   "Nepal",
+   "İsviçre",
+   "Bhutan",
+   "Vatikan"
+  ],
+  "dogru": 0,
+  "aciklama": "Nepal bayrağı iki üçgenin üst üste bindiği biçimiyle dikdörtgen olmayan tek ulusal bayraktır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Nevruz hangi tarihte kutlanır?",
+  "secenekler": [
+   "6 Mayıs",
+   "21 Haziran",
+   "1 Ocak",
+   "21 Mart"
+  ],
+  "dogru": 3,
+  "aciklama": "Nevruz, ilkbahar ekinoksuna denk gelen 21 Mart'ta baharın gelişi olarak kutlanır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "IKEA adındaki 'I' ve 'K' harfleri neyi temsil eder?",
+  "secenekler": [
+   "İki ortağın soyadlarını",
+   "Şirketin ilk iki ürününü",
+   "İsveç ve Kopenhag'ı",
+   "Kurucunun adı ve soyadının baş harflerini"
+  ],
+  "dogru": 3,
+  "aciklama": "IKEA; Ingvar Kamprad, Elmtaryd çiftliği ve Agunnaryd köyünün baş harflerinden oluşur.",
+  "konu": "markalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir onyıl kaç yıldır?",
+  "secenekler": [
+   "10",
+   "100",
+   "5",
+   "20"
+  ],
+  "dogru": 0,
+  "aciklama": "Onyıl (dekad) 10 yıllık dönemdir.",
+  "konu": "takvim"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Rimel' kelimesi nereden gelir?",
+  "secenekler": [
+   "Fransız Eugène Rimmel'in kurduğu markadan",
+   "Arapça 'sürme' kelimesinden",
+   "Bir İtalyan şehrinden",
+   "Latince 'kirpik' kelimesinden"
+  ],
+  "dogru": 0,
+  "aciklama": "Rimel, 19. yüzyılda kozmetik markası kuran Eugène Rimmel'in adından gelir.",
+  "konu": "markalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İngilizcedeki 'yoghurt' kelimesi hangi dilden gelir?",
+  "secenekler": [
+   "Yunanca",
+   "Bulgarca",
+   "Türkçe",
+   "Farsça"
+  ],
+  "dogru": 2,
+  "aciklama": "'Yoghurt', Türkçe 'yoğurt' kelimesinden diğer dillere geçmiştir.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Venedik Karnavalı en çok hangi unsuruyla tanınır?",
+  "secenekler": [
+   "Maskeler",
+   "Boğa koşusu",
+   "Domates atma",
+   "Fener uçurma"
+  ],
+  "dogru": 0,
+  "aciklama": "Venedik Karnavalı süslü ve gizemli maskeleriyle ünlüdür.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kanada bayrağının ortasında hangi yaprak bulunur?",
+  "secenekler": [
+   "Zeytin yaprağı",
+   "Meşe yaprağı",
+   "Akçaağaç yaprağı",
+   "Çınar yaprağı"
+  ],
+  "dogru": 2,
+  "aciklama": "Kanada bayrağında kırmızı akçaağaç yaprağı yer alır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pisa Kulesi hangi özelliğiyle ünlüdür?",
+  "secenekler": [
+   "Eğik olmasıyla",
+   "Altından yapılmasıyla",
+   "Dünyanın en yüksek kulesi olmasıyla",
+   "Döner olmasıyla"
+  ],
+  "dogru": 0,
+  "aciklama": "Pisa Kulesi yumuşak zemin nedeniyle eğilmiş bir çan kulesidir.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Montaj bandını otomobil üretiminde yaygınlaştıran ve Model T'yi üreten sanayici kimdir?",
+  "secenekler": [
+   "Karl Benz",
+   "Enzo Ferrari",
+   "Ferdinand Porsche",
+   "Henry Ford"
+  ],
+  "dogru": 3,
+  "aciklama": "Henry Ford 1913'te hareketli montaj hattını kullanarak Model T'yi seri üretti.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nike markası adını hangi mitolojik figürden alır?",
+  "secenekler": [
+   "İskandinav gök tanrısı",
+   "Yunan zafer tanrıçası",
+   "Mısır güneş tanrısı",
+   "Roma savaş tanrısı"
+  ],
+  "dogru": 1,
+  "aciklama": "Nike, Yunan mitolojisinde zaferin kanatlı tanrıçasıdır.",
+  "konu": "markalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birbirini takip eden üç ok ile oluşan üçgen sembol neyi ifade eder?",
+  "secenekler": [
+   "Kırılacak eşya",
+   "Tehlikeli madde",
+   "Geri dönüşüm",
+   "Yanıcı madde"
+  ],
+  "dogru": 2,
+  "aciklama": "Üç oklu Möbius döngüsü geri dönüşümün evrensel sembolüdür.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Osmanlı'da kullanılan uzunluk ölçüsü 'arşın' yaklaşık kaç santimetredir?",
+  "secenekler": [
+   "150",
+   "100",
+   "30",
+   "68"
+  ],
+  "dogru": 3,
+  "aciklama": "Çarşı arşını yaklaşık 68 cm'dir; mimari arşın ise yaklaşık 75 cm'dir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Barutun icadı hangi uygarlığa atfedilir?",
+  "secenekler": [
+   "Hindistan",
+   "Arap",
+   "Çin",
+   "Osmanlı"
+  ],
+  "dogru": 2,
+  "aciklama": "Barut 9. yüzyılda Çin'de keşfedilmiştir.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kol saatlerinde 'quartz' ibaresi neyi gösterir?",
+  "secenekler": [
+   "Suya dayanıklı olduğunu",
+   "Kurmalı olduğunu",
+   "Altın kaplama olduğunu",
+   "Kuvars kristaliyle zaman tuttuğunu"
+  ],
+  "dogru": 3,
+  "aciklama": "Kuvars saatler, elektrikle titreşen bir kuvars kristali sayesinde zaman tutar.",
+  "konu": "gündelik nesneler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1 litre kaç mililitredir?",
+  "secenekler": [
+   "1000",
+   "10000",
+   "10",
+   "100"
+  ],
+  "dogru": 0,
+  "aciklama": "Mili öneki binde biri ifade eder; 1 litre 1000 mililitredir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Işık şiddetinin SI temel birimi hangisidir?",
+  "secenekler": [
+   "Lüks",
+   "Lümen",
+   "Kandela",
+   "Vat"
+  ],
+  "dogru": 2,
+  "aciklama": "Işık şiddetinin SI temel birimi kandeladır.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Coca-Cola hangi ülkede ortaya çıkmıştır?",
+  "secenekler": [
+   "Kanada",
+   "Amerika Birleşik Devletleri",
+   "Meksika",
+   "İngiltere"
+  ],
+  "dogru": 1,
+  "aciklama": "Coca-Cola 1886'da ABD'nin Atlanta şehrinde eczacı John Pemberton tarafından yaratıldı.",
+  "konu": "markalar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Davetiyelerde kullanılan 'RSVP' hangi dildeki bir ifadenin kısaltmasıdır?",
+  "secenekler": [
+   "İngilizce",
+   "Fransızca",
+   "Latince",
+   "İtalyanca"
+  ],
+  "dogru": 1,
+  "aciklama": "RSVP, Fransızca 'Répondez s'il vous plaît' (lütfen cevap verin) ifadesinin kısaltmasıdır.",
+  "konu": "kelime kökenleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Japonya bayrağının ortasındaki kırmızı daire neyi simgeler?",
+  "secenekler": [
+   "Kanı",
+   "Güneşi",
+   "Ayı",
+   "Bir çiçeği"
+  ],
+  "dogru": 1,
+  "aciklama": "Japonya 'Doğan Güneşin Ülkesi' olarak bilinir ve bayrağındaki daire güneşi simgeler.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Samsung hangi ülkenin şirketidir?",
+  "secenekler": [
+   "Güney Kore",
+   "Tayvan",
+   "Çin",
+   "Japonya"
+  ],
+  "dogru": 0,
+  "aciklama": "Samsung 1938'de Güney Kore'de kuruldu.",
+  "konu": "markalar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "İlk motorlu ve kontrollü uçuşu 1903'te gerçekleştiren kardeşler kimlerdir?",
+  "secenekler": [
+   "Grimm Kardeşler",
+   "Wright Kardeşler",
+   "Montgolfier Kardeşler",
+   "Lumière Kardeşler"
+  ],
+  "dogru": 1,
+  "aciklama": "Orville ve Wilbur Wright 17 Aralık 1903'te Kitty Hawk'ta ilk motorlu uçuşu yaptı.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İbranicede hem 'merhaba' hem 'barış' anlamına gelen selam sözcüğü hangisidir?",
+  "secenekler": [
+   "Hola",
+   "Ciao",
+   "Shalom",
+   "Salam"
+  ],
+  "dogru": 2,
+  "aciklama": "Shalom İbranicede barış anlamına gelir ve selam olarak kullanılır.",
+  "konu": "dünya kültürü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kâğıdın icadı hangi uygarlığa atfedilir?",
+  "secenekler": [
+   "Mısır",
+   "Babil",
+   "Yunan",
+   "Çin"
+  ],
+  "dogru": 3,
+  "aciklama": "Kâğıt, geleneksel olarak MS 105 civarında Çinli Cai Lun'a atfedilir.",
+  "konu": "icatlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'§' işareti genellikle neyi belirtmek için kullanılır?",
+  "secenekler": [
+   "Paragraf veya bölüm (madde)",
+   "Derece",
+   "Para birimi",
+   "Telif hakkı"
+  ],
+  "dogru": 0,
+  "aciklama": "§ işareti özellikle hukuk metinlerinde bölüm veya madde (paragraf) belirtmek için kullanılır.",
+  "konu": "semboller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir sesin şiddeti hangi birimle ölçülür?",
+  "secenekler": [
+   "Paskal",
+   "Lümen",
+   "Desibel",
+   "Hertz"
+  ],
+  "dogru": 2,
+  "aciklama": "Ses şiddeti düzeyi desibel (dB) ile ifade edilir.",
+  "konu": "ölçü birimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mors alfabesi adını hangi mucitten alır?",
+  "secenekler": [
+   "Samuel Morse",
+   "Alfred Morse",
+   "Thomas Morse",
+   "John Morse"
+  ],
+  "dogru": 0,
+  "aciklama": "Samuel Morse elektrikli telgraf ve onunla kullanılan kodlama sistemini geliştirdi.",
+  "konu": "icatlar"
+ }
+]

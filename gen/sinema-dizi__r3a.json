@@ -1,0 +1,2706 @@
+[
+ {
+  "difficulty": "zor",
+  "soru": "Senaryosu Yılmaz Güney'e ait 'Sürü' (1978) filmini kim yönetmiştir?",
+  "secenekler": [
+   "Şerif Gören",
+   "Lütfi Ömer Akad",
+   "Zeki Ökten",
+   "Ertem Eğilmez"
+  ],
+  "dogru": 2,
+  "aciklama": "Zeki Ökten'in yönettiği Sürü, göçebe bir ailenin dramını anlatır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ertuğrul'un oğlunun hikâyesini anlatan ve 'Diriliş Ertuğrul'un devamı niteliğindeki dizi hangisidir?",
+  "secenekler": [
+   "Kuruluş Osman",
+   "Payitaht Abdülhamid",
+   "Mehmed: Fetihler Sultanı",
+   "Muhteşem Yüzyıl"
+  ],
+  "dogru": 0,
+  "aciklama": "Kuruluş Osman, Osman Bey'in hayatını anlatır.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'X-Files' dizisinin FBI ajanları kimlerdir?",
+  "secenekler": [
+   "Starsky ve Hutch",
+   "Mulder ve Scully",
+   "Crockett ve Tubbs",
+   "Cagney ve Lacey"
+  ],
+  "dogru": 1,
+  "aciklama": "Fox Mulder ve Dana Scully paranormal vakaları araştırır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Cesur Yürek' (Braveheart) filminde İskoç kahraman William Wallace'ı kim oynamıştır?",
+  "secenekler": [
+   "Russell Crowe",
+   "Gerard Butler",
+   "Liam Neeson",
+   "Mel Gibson"
+  ],
+  "dogru": 3,
+  "aciklama": "Mel Gibson filmi hem yönetmiş hem de başrolünü üstlenmiştir.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Çığlık' (Scream) serisinin yönetmeni kimdir?",
+  "secenekler": [
+   "Wes Craven",
+   "Sam Raimi",
+   "John Carpenter",
+   "James Wan"
+  ],
+  "dogru": 0,
+  "aciklama": "Wes Craven, slasher türünü hicveden Scream'i 1996'da çekmiştir.",
+  "konu": "Korku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dünyayı Kurtaran Adam' (1982) filminin başrol oyuncusu kimdir?",
+  "secenekler": [
+   "Kemal Sunal",
+   "Kadir İnanır",
+   "Tarık Akan",
+   "Cüneyt Arkın"
+  ],
+  "dogru": 3,
+  "aciklama": "Cüneyt Arkın'ın oynadığı film, 'Türk Star Wars'ı' olarak kült statüsüne ulaşmıştır.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Coen kardeşlerin 'The Big Lebowski' filmindeki rahat tavırlı başkahramanın lakabı nedir?",
+  "secenekler": [
+   "The Duke",
+   "The Dude",
+   "The Boss",
+   "The Kid"
+  ],
+  "dogru": 1,
+  "aciklama": "Jeff Bridges, 'The Dude' lakaplı Jeffrey Lebowski'yi oynar.",
+  "konu": "Coen kardeşler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Piyanist' (The Pianist) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Steven Spielberg",
+   "Michael Haneke",
+   "Roman Polanski",
+   "Andrzej Wajda"
+  ],
+  "dogru": 2,
+  "aciklama": "Polanski, Władysław Szpilman'ın anılarını uyarlamış ve Altın Palmiye kazanmıştır.",
+  "konu": "Biyografik filmler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'RRR' filminin Oscar kazanan şarkısı hangisidir?",
+  "secenekler": [
+   "Kal Ho Naa Ho",
+   "Naatu Naatu",
+   "Chaiyya Chaiyya",
+   "Jai Ho"
+  ],
+  "dogru": 1,
+  "aciklama": "'Naatu Naatu', 2023'te En İyi Özgün Şarkı Oscar'ını kazanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Asghar Farhadi'ye Oscar kazandıran 'Bir Ayrılık' hangi ülkenin filmidir?",
+  "secenekler": [
+   "Irak",
+   "Tacikistan",
+   "Afganistan",
+   "İran"
+  ],
+  "dogru": 3,
+  "aciklama": "Farhadi, 'Bir Ayrılık' ile İran'a ilk yabancı film Oscar'ını getirmiştir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "David Hasselhoff'un konuşan arabası KITT'le başrolünde olduğu dizi Türkiye'de hangi adla bilinir?",
+  "secenekler": [
+   "Sahil Güvenlik",
+   "A Takımı",
+   "Kara Şimşek",
+   "Kartal Göz"
+  ],
+  "dogru": 2,
+  "aciklama": "'Knight Rider', Türkiye'de 'Kara Şimşek' adıyla yayınlanmıştır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "En çok Oscar kazanan filmler arasında 11 ödülle yer alan ve 1959 yapımı olan film hangisidir?",
+  "secenekler": [
+   "Ben-Hur",
+   "West Side Story",
+   "Rüzgâr Gibi Geçti",
+   "Lawrence of Arabia"
+  ],
+  "dogru": 0,
+  "aciklama": "Ben-Hur, Titanik ve Kralın Dönüşü ile birlikte 11 Oscar rekorunu paylaşır.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "San Sebastián Film Festivali'nin büyük ödülünün adı nedir?",
+  "secenekler": [
+   "Altın Yıldız",
+   "Altın Boğa",
+   "Kristal Küre",
+   "Altın İstiridye (Golden Shell)"
+  ],
+  "dogru": 3,
+  "aciklama": "San Sebastián'ın büyük ödülü Concha de Oro, yani Altın İstiridye'dir.",
+  "konu": "Festivaller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türkan Şoray'ın yönetmen olarak çektiği ilk film hangisidir?",
+  "secenekler": [
+   "Sultan",
+   "Dönüş",
+   "Vesikalı Yarim",
+   "Selvi Boylum Al Yazmalım"
+  ],
+  "dogru": 1,
+  "aciklama": "Türkan Şoray 1972'de 'Dönüş' ile yönetmenliğe adım atmıştır.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Grease' filminde Danny'yi kim oynamıştır?",
+  "secenekler": [
+   "John Travolta",
+   "Richard Gere",
+   "Patrick Swayze",
+   "Tom Cruise"
+  ],
+  "dogru": 0,
+  "aciklama": "John Travolta, Olivia Newton-John ile 'Grease'in başrollerini paylaşmıştır.",
+  "konu": "Müzikal filmler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kojak' dizisinin dedektifi neyiyle ünlüdür?",
+  "secenekler": [
+   "Uzun saçları ve gitarı",
+   "Kırmızı arabası",
+   "Kel kafası ve lolipopu",
+   "Köpeği"
+  ],
+  "dogru": 2,
+  "aciklama": "Telly Savalas'ın canlandırdığı Kojak, kel kafası ve lolipopuyla bilinir.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Al Pacino'nun 'Say hello to my little friend!' dediği film hangisidir?",
+  "secenekler": [
+   "Baba",
+   "Serpico",
+   "Köpeklerin Günü",
+   "Yaralı Yüz (Scarface)"
+  ],
+  "dogru": 3,
+  "aciklama": "Tony Montana bu repliği Scarface'in final çatışmasında söyler.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Twin Peaks' dizisinin merkezindeki sorudaki kurban kimdir?",
+  "secenekler": [
+   "Laura Palmer",
+   "Audrey Horne",
+   "Donna Hayward",
+   "Shelly Johnson"
+  ],
+  "dogru": 0,
+  "aciklama": "'Laura Palmer'ı kim öldürdü?' sorusu diziyi bir fenomene dönüştürmüştür.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Katharine Hepburn'ün kazandığı oyunculuk Oscar'ı sayısı kaçtır?",
+  "secenekler": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "dogru": 2,
+  "aciklama": "Katharine Hepburn, dört En İyi Kadın Oyuncu Oscar'ıyla bu dalda rekor sahibidir.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Amélie' filmi hangi şehirde geçer?",
+  "secenekler": [
+   "Lyon",
+   "Paris",
+   "Marsilya",
+   "Brüksel"
+  ],
+  "dogru": 1,
+  "aciklama": "Amélie, Paris'in Montmartre semtinde geçer.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Harry Potter filmlerinde Hermione Granger'ı kim oynamıştır?",
+  "secenekler": [
+   "Bonnie Wright",
+   "Emma Watson",
+   "Emma Stone",
+   "Evanna Lynch"
+  ],
+  "dogru": 1,
+  "aciklama": "Emma Watson, Hermione rolüyle çocuk yaşta tanınmıştır.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Büyük güç büyük sorumluluk getirir' sözü hangi süper kahramanla özdeşleşmiştir?",
+  "secenekler": [
+   "Süpermen",
+   "Batman",
+   "Örümcek Adam",
+   "Hulk"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu öğüt Peter Parker'a Ben Amca'dan gelir.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pikachu hangi serinin karakteridir?",
+  "secenekler": [
+   "Pokémon",
+   "Digimon",
+   "Yu-Gi-Oh!",
+   "Dragon Ball"
+  ],
+  "dogru": 0,
+  "aciklama": "Pikachu, Pokémon serisinin simge karakteridir.",
+  "konu": "Çizgi filmler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Olivia Colman'ın 'The Favourite' filmindeki Oscar'lı rolü hangi İngiliz hükümdarıdır?",
+  "secenekler": [
+   "I. Elizabeth",
+   "Kraliçe Victoria",
+   "Kraliçe Mary",
+   "Kraliçe Anne"
+  ],
+  "dogru": 3,
+  "aciklama": "Colman, 18. yüzyıl başındaki Kraliçe Anne'i canlandırmıştır.",
+  "konu": "Biyografik filmler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Christopher Nolan'ın 'Memento' filmini benzersiz kılan anlatım özelliği nedir?",
+  "secenekler": [
+   "Tek bir planla çekilmesi",
+   "Diyalogsuz olması",
+   "Hikâyenin büyük ölçüde sondan başa anlatılması",
+   "Tamamen siyah beyaz olması"
+  ],
+  "dogru": 2,
+  "aciklama": "Memento, kısa süreli hafıza kaybı olan Leonard'ın hikâyesini tersten anlatır.",
+  "konu": "Nolan"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mozart ile Salieri arasındaki rekabeti anlatan 'Amadeus'un yönetmeni kimdir?",
+  "secenekler": [
+   "Roman Polanski",
+   "Miloš Forman",
+   "David Lean",
+   "Ingmar Bergman"
+  ],
+  "dogru": 1,
+  "aciklama": "Miloš Forman, Amadeus ile 1985'te En İyi Yönetmen Oscar'ını almıştır.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Altın Aslan ödülü hangi festivalin büyük ödülüdür?",
+  "secenekler": [
+   "Toronto",
+   "Berlin",
+   "Cannes",
+   "Venedik"
+  ],
+  "dogru": 3,
+  "aciklama": "Altın Aslan, Venedik Film Festivali'nde verilir.",
+  "konu": "Festivaller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yüzüklerin Efendisi üçlemesi ağırlıklı olarak hangi ülkede çekilmiştir?",
+  "secenekler": [
+   "Yeni Zelanda",
+   "İzlanda",
+   "İrlanda",
+   "Kanada"
+  ],
+  "dogru": 0,
+  "aciklama": "Peter Jackson üçlemeyi memleketi Yeni Zelanda'da çekmiştir.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ridley Scott'ın 'Alien' filminde uzay gemisinin adı nedir?",
+  "secenekler": [
+   "Enterprise",
+   "Endurance",
+   "Nostromo",
+   "Discovery"
+  ],
+  "dogru": 2,
+  "aciklama": "Ripley ve mürettebat, ticari uzay gemisi Nostromo'dadır.",
+  "konu": "Bilimkurgu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Çizgi roman kahramanı Tarkan'ın yaratıcısı kimdir?",
+  "secenekler": [
+   "Sezgin Burak",
+   "Ferit Öngören",
+   "Suat Yalaz",
+   "Bahadır Boysal"
+  ],
+  "dogru": 0,
+  "aciklama": "Tarkan, Sezgin Burak tarafından 1967'de yaratılmış bir çizgi roman kahramanıdır.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'The Crown' dizisi hangi kraliçenin hayatını anlatır?",
+  "secenekler": [
+   "Kraliçe Anne",
+   "II. Elizabeth",
+   "Victoria",
+   "I. Elizabeth"
+  ],
+  "dogru": 1,
+  "aciklama": "The Crown, Kraliçe II. Elizabeth'in saltanatını anlatır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Pedro Almodóvar hangi ülkenin yönetmenidir?",
+  "secenekler": [
+   "Portekiz",
+   "Arjantin",
+   "Meksika",
+   "İspanya"
+  ],
+  "dogru": 3,
+  "aciklama": "Almodóvar, 'Annem Hakkında Her Şey' gibi filmleriyle İspanyol sinemasının simgesidir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Jack Nicholson'ın 'Gerçeği kaldıramazsın!' diye bağırdığı film hangisidir?",
+  "secenekler": [
+   "Köstebek",
+   "Cinnet",
+   "Birkaç İyi Adam",
+   "Guguk Kuşu"
+  ],
+  "dogru": 2,
+  "aciklama": "Albay Jessup bu repliği 'A Few Good Men' filmindeki duruşma sahnesinde söyler.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Geleceğe Dönüş'te DeLorean'ın zamanda yolculuk yapması için ulaşması gereken hız nedir?",
+  "secenekler": [
+   "60 mil/saat",
+   "88 mil/saat",
+   "100 mil/saat",
+   "121 mil/saat"
+  ],
+  "dogru": 1,
+  "aciklama": "Zaman makinesi saatte 88 mile ulaşınca zamanda atlar.",
+  "konu": "Bilimkurgu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Krzysztof Kieślowski'nin 'Üç Renk' üçlemesi hangi renklerden oluşur?",
+  "secenekler": [
+   "Kırmızı, Sarı, Yeşil",
+   "Siyah, Beyaz, Gri",
+   "Mavi, Yeşil, Mor",
+   "Mavi, Beyaz, Kırmızı"
+  ],
+  "dogru": 3,
+  "aciklama": "Üçleme, Fransız bayrağının renklerinden adını alır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'John Wick' serisinde John'un intikam yolculuğunu başlatan olay nedir?",
+  "secenekler": [
+   "Köpeğinin öldürülmesi",
+   "Evinin yakılması",
+   "Parasının çalınması",
+   "Kardeşinin kaçırılması"
+  ],
+  "dogru": 0,
+  "aciklama": "Merhum eşinin hediyesi olan yavru köpeğin öldürülmesi John'u harekete geçirir.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tehlikeli sahnelerde oyuncunun yerine geçen kişiye ne denir?",
+  "secenekler": [
+   "Suflör",
+   "Kameraman",
+   "Figüran",
+   "Dublör"
+  ],
+  "dogru": 3,
+  "aciklama": "Dublörler, aksiyon ve tehlikeli sahnelerde oyuncuların yerine oynar.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Muhsin Bey' filminde şarkıcı olmak için İstanbul'a gelen 'Ali Nazik'i kim oynamıştır?",
+  "secenekler": [
+   "Uğur Yücel",
+   "Haluk Bilginer",
+   "Cem Yılmaz",
+   "Okan Bayülgen"
+  ],
+  "dogru": 0,
+  "aciklama": "Uğur Yücel, Urfa'dan gelen saf ve hayalperest Ali Nazik'i canlandırır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Karakterin doğrudan kameraya bakarak izleyiciyle konuşmasına ne denir?",
+  "secenekler": [
+   "Ters açı",
+   "Dördüncü duvarı yıkmak",
+   "Jump cut",
+   "Montaj"
+  ],
+  "dogru": 1,
+  "aciklama": "Sahneyle seyirci arasındaki hayali duvarın aşılması 'dördüncü duvarı yıkmak' olarak bilinir.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'The Big Bang Theory'de 'Bazinga!' diyen fizikçi karakter kimdir?",
+  "secenekler": [
+   "Leonard Hofstadter",
+   "Howard Wolowitz",
+   "Sheldon Cooper",
+   "Raj Koothrappali"
+  ],
+  "dogru": 2,
+  "aciklama": "Jim Parsons'ın canlandırdığı Sheldon, şakalarını 'Bazinga!' ile bitirir.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Açlık Oyunları'nda Katniss hangi bölgeden gelir?",
+  "secenekler": [
+   "12. Bölge",
+   "13. Bölge",
+   "1. Bölge",
+   "7. Bölge"
+  ],
+  "dogru": 0,
+  "aciklama": "Katniss, kömür madenciliği yapılan yoksul 12. Bölge'dendir.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Süpermen'in gazeteci kimliğindeki adı nedir?",
+  "secenekler": [
+   "Barry Allen",
+   "Peter Parker",
+   "Bruce Wayne",
+   "Clark Kent"
+  ],
+  "dogru": 3,
+  "aciklama": "Süpermen, Daily Planet'te çalışan muhabir Clark Kent kimliğine bürünür.",
+  "konu": "Süper kahramanlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hint sinemasının ustası Satyajit Ray'in ünlü üçlemesi hangisidir?",
+  "secenekler": [
+   "Ganj Üçlemesi",
+   "Bengal Üçlemesi",
+   "Apu Üçlemesi",
+   "Kalküta Üçlemesi"
+  ],
+  "dogru": 2,
+  "aciklama": "Pather Panchali ile başlayan Apu Üçlemesi, Ray'i dünyaya tanıtmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ezel' dizisinin konusu hangi klasik romandan esinlenmiştir?",
+  "secenekler": [
+   "Sefiller",
+   "Monte Kristo Kontu",
+   "Suç ve Ceza",
+   "Büyük Umutlar"
+  ],
+  "dogru": 1,
+  "aciklama": "Ezel, ihanete uğrayıp intikam alan kahramanıyla Monte Kristo Kontu'ndan esinlenmiştir.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Netflix'in Fransız dizisi 'Lupin'de başrolü kim oynar?",
+  "secenekler": [
+   "Jean Dujardin",
+   "Tahar Rahim",
+   "Vincent Cassel",
+   "Omar Sy"
+  ],
+  "dogru": 3,
+  "aciklama": "Omar Sy, Arsène Lupin'den esinlenen Assane Diop'u oynar.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Guillermo del Toro'ya En İyi Film Oscar'ı kazandıran, bir temizlikçi kadınla su yaratığının hikâyesi hangisidir?",
+  "secenekler": [
+   "Suyun Sesi",
+   "Kırmızı Tepe",
+   "Hellboy",
+   "Pan'ın Labirenti"
+  ],
+  "dogru": 0,
+  "aciklama": "'The Shape of Water' 2018'de En İyi Film seçilmiştir.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'West Side Story' hangi Shakespeare oyunundan esinlenmiştir?",
+  "secenekler": [
+   "Macbeth",
+   "Romeo ve Juliet",
+   "Othello",
+   "Hamlet"
+  ],
+  "dogru": 1,
+  "aciklama": "Müzikal, Romeo ve Juliet'i New York'taki çete rekabetine taşır.",
+  "konu": "Klasik Hollywood"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Witcher'ın kahramanı Geralt hangi yazarın kitaplarından gelir?",
+  "secenekler": [
+   "J.R.R. Tolkien",
+   "George R.R. Martin",
+   "Andrzej Sapkowski",
+   "Terry Pratchett"
+  ],
+  "dogru": 2,
+  "aciklama": "Geralt, Polonyalı yazar Andrzej Sapkowski'nin yarattığı bir karakterdir.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mumbai'de bir yarışma programına katılan gencin hikâyesi olan 'Slumdog Millionaire'in yönetmeni kimdir?",
+  "secenekler": [
+   "Mira Nair",
+   "Danny Boyle",
+   "Guy Ritchie",
+   "Ang Lee"
+  ],
+  "dogru": 1,
+  "aciklama": "Danny Boyle'un filmi 2009'da 8 Oscar kazanmıştır.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Dünyayı Kurtaran Adam' filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Ertem Eğilmez",
+   "Natuk Baytan",
+   "Çetin İnanç",
+   "Kartal Tibet"
+  ],
+  "dogru": 2,
+  "aciklama": "Çetin İnanç'ın yönettiği film, Star Wars görüntülerini kullanmasıyla ünlüdür.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Fetih 1453' filmi hangi tarihi olayı anlatır?",
+  "secenekler": [
+   "İstanbul'un fethini",
+   "Çanakkale Savaşı'nı",
+   "Malazgirt Savaşı'nı",
+   "Viyana Kuşatması'nı"
+  ],
+  "dogru": 0,
+  "aciklama": "Film, Fatih Sultan Mehmet'in 1453'te İstanbul'u fethini konu alır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Breaking Bad'de Walter White'ın uyuşturucu dünyasında kullandığı takma ad nedir?",
+  "secenekler": [
+   "Pinkman",
+   "Gus",
+   "Einstein",
+   "Heisenberg"
+  ],
+  "dogru": 3,
+  "aciklama": "Walter, takma adını fizikçi Werner Heisenberg'den alır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "1922 yapımı vampir filmi 'Nosferatu'nun yönetmeni kimdir?",
+  "secenekler": [
+   "F. W. Murnau",
+   "Fritz Lang",
+   "G. W. Pabst",
+   "Robert Wiene"
+  ],
+  "dogru": 0,
+  "aciklama": "F. W. Murnau'nun filmi, Drakula hikâyesinin izinsiz bir uyarlamasıdır.",
+  "konu": "Sinema tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Geleceğe Dönüş'te Marty McFly'ın mucit dostu kimdir?",
+  "secenekler": [
+   "Biff Tannen",
+   "Doc Brown",
+   "Dr. Frankenstein",
+   "George McFly"
+  ],
+  "dogru": 1,
+  "aciklama": "Dr. Emmett 'Doc' Brown, DeLorean zaman makinesinin mucididir.",
+  "konu": "Bilimkurgu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Harry Potter filmlerinde Lord Voldemort'u kim oynamıştır?",
+  "secenekler": [
+   "Alan Rickman",
+   "Jason Isaacs",
+   "Kenneth Branagh",
+   "Ralph Fiennes"
+  ],
+  "dogru": 3,
+  "aciklama": "Ralph Fiennes, burnu olmayan karanlık büyücüyü canlandırmıştır.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Star Wars serisinin yaratıcısı kimdir?",
+  "secenekler": [
+   "James Cameron",
+   "Ridley Scott",
+   "George Lucas",
+   "Steven Spielberg"
+  ],
+  "dogru": 2,
+  "aciklama": "George Lucas, 1977'de ilk Star Wars filmini yazıp yönetmiştir.",
+  "konu": "Star Wars"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yeşilçam'da çok sayıda kötü adam rolüyle tanınan oyuncu kimdir?",
+  "secenekler": [
+   "Ayhan Işık",
+   "Ediz Hun",
+   "Sadri Alışık",
+   "Erol Taş"
+  ],
+  "dogru": 3,
+  "aciklama": "Erol Taş, Yeşilçam'ın 'kötü adam' rollerinin simge ismidir.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ölü Ozanlar Derneği'nde öğrencilerine 'Carpe diem' diyen öğretmeni kim oynar?",
+  "secenekler": [
+   "Tom Hanks",
+   "Jim Carrey",
+   "Robin Williams",
+   "Kevin Spacey"
+  ],
+  "dogru": 2,
+  "aciklama": "Robin Williams, Bay Keating rolüyle öğrencilerine anı yaşamayı öğütler.",
+  "konu": "Oyuncular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hindistan'ın Mumbai merkezli film endüstrisine ne ad verilir?",
+  "secenekler": [
+   "Lollywood",
+   "Bollywood",
+   "Tollywood",
+   "Nollywood"
+  ],
+  "dogru": 1,
+  "aciklama": "Bollywood, Bombay ile Hollywood'un birleşiminden türemiştir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de çekilmiş ilk film olarak kabul edilen 'Ayastefanos'taki Rus Abidesinin Yıkılışı' kime atfedilir?",
+  "secenekler": [
+   "Fuat Uzkınay",
+   "Lütfi Akad",
+   "Cemil Filmer",
+   "Muhsin Ertuğrul"
+  ],
+  "dogru": 0,
+  "aciklama": "Fuat Uzkınay'ın 1914'te çektiği bu belgesel, Türk sinemasının başlangıcı sayılır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tom Hanks art arda iki yıl hangi filmlerle En İyi Erkek Oyuncu Oscar'ı kazanmıştır?",
+  "secenekler": [
+   "Philadelphia ve Forrest Gump",
+   "Yeşil Yol ve Cast Away",
+   "Er Ryan'ı Kurtarmak ve Big",
+   "Apollo 13 ve Terminal"
+  ],
+  "dogru": 0,
+  "aciklama": "Hanks, 1994 ve 1995'te art arda Oscar kazanmıştır.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İngilizce olmayan bir rolle En İyi Kadın Oyuncu Oscar'ını kazanan ilk oyuncu kimdir?",
+  "secenekler": [
+   "Marion Cotillard",
+   "Penélope Cruz",
+   "Ingrid Bergman",
+   "Sophia Loren"
+  ],
+  "dogru": 3,
+  "aciklama": "Sophia Loren, 'İki Kadın' (1960) filmindeki İtalyanca rolüyle bu ilki gerçekleştirmiştir.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Marvel Sinematik Evreni'nin ilk filmi hangisidir?",
+  "secenekler": [
+   "Hulk (2008)",
+   "Iron Man (2008)",
+   "Kaptan Amerika (2011)",
+   "Thor (2011)"
+  ],
+  "dogru": 1,
+  "aciklama": "Iron Man (2008), MCU'yu başlatan filmdir.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Leonardo DiCaprio'nun borsacı Jordan Belfort'u oynadığı Scorsese filmi hangisidir?",
+  "secenekler": [
+   "Aviator",
+   "Kirli Eller",
+   "Para Avcısı (The Wolf of Wall Street)",
+   "Zindan Adası"
+  ],
+  "dogru": 2,
+  "aciklama": "Film, Jordan Belfort'un anılarından uyarlanmıştır.",
+  "konu": "Scorsese"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dune' evreninde çöl gezegeni Arrakis'in değerli kaynağının adı nedir?",
+  "secenekler": [
+   "Baharat (melanj)",
+   "Vibranyum",
+   "Kriptonit",
+   "Unobtanium"
+  ],
+  "dogru": 0,
+  "aciklama": "Melanj denen baharat, Dune evreninde uzay yolculuğunu mümkün kılar.",
+  "konu": "Bilimkurgu"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gary Oldman'ın 'Karanlık Saatler' (Darkest Hour) filminde canlandırdığı tarihi kişi kimdir?",
+  "secenekler": [
+   "Bernard Montgomery",
+   "Winston Churchill",
+   "Neville Chamberlain",
+   "Kral VI. George"
+  ],
+  "dogru": 1,
+  "aciklama": "Gary Oldman, Churchill rolüyle Oscar kazanmıştır.",
+  "konu": "Biyografik filmler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Friends'te 'How you doin'?' repliğiyle tanınan karakter kimdir?",
+  "secenekler": [
+   "Gunther",
+   "Ross Geller",
+   "Joey Tribbiani",
+   "Chandler Bing"
+  ],
+  "dogru": 2,
+  "aciklama": "Joey'nin kur yapma repliği dizinin simgelerinden biridir.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Lars von Trier ve Thomas Vinterberg'in başlattığı sinema manifestosu hangisidir?",
+  "secenekler": [
+   "Free Cinema",
+   "Cinéma Vérité",
+   "Neue Sachlichkeit",
+   "Dogme 95"
+  ],
+  "dogru": 3,
+  "aciklama": "Dogme 95, doğal ışık ve el kamerası gibi kurallar içeren bir manifestodur.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Babam ve Oğlum' filmi hangi tarihsel olayın gecesiyle açılır?",
+  "secenekler": [
+   "27 Mayıs 1960 darbesi",
+   "12 Eylül 1980 darbesi",
+   "Kıbrıs Barış Harekâtı",
+   "1999 Marmara Depremi"
+  ],
+  "dogru": 1,
+  "aciklama": "Film, Sadık'ın oğlunun 12 Eylül 1980 sabahı doğmasıyla başlar.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kemal Sunal'ın rol aldığı son sinema filmi hangisidir?",
+  "secenekler": [
+   "Yüz Numaralı Adam",
+   "Şabaniye",
+   "Hababam Sınıfı Merhaba",
+   "Propaganda"
+  ],
+  "dogru": 3,
+  "aciklama": "Sinan Çetin'in 1999 yapımı 'Propaganda'sı Kemal Sunal'ın son filmidir.",
+  "konu": "Kemal Sunal"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "En İyi Erkek Oyuncu Oscar'ını kazanan ilk siyahi oyuncu kimdir?",
+  "secenekler": [
+   "Morgan Freeman",
+   "Denzel Washington",
+   "Sidney Poitier",
+   "Jamie Foxx"
+  ],
+  "dogru": 2,
+  "aciklama": "Sidney Poitier, 1964'te 'Kır Zambakları' ile kazanmıştır.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Marvel'ın Kaptan Amerika'sının gerçek adı nedir?",
+  "secenekler": [
+   "Steve Rogers",
+   "Tony Stark",
+   "Peter Parker",
+   "Bruce Banner"
+  ],
+  "dogru": 0,
+  "aciklama": "Steve Rogers, süper asker serumuyla Kaptan Amerika'ya dönüşür.",
+  "konu": "Süper kahramanlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir filmde en az iki adı olan kadın karakterin erkekler dışında bir konuda konuşup konuşmadığını ölçen test hangisidir?",
+  "secenekler": [
+   "Turing testi",
+   "Bechdel testi",
+   "Rorschach testi",
+   "Kuleşov testi"
+  ],
+  "dogru": 1,
+  "aciklama": "Bechdel testi, çizer Alison Bechdel'in bir çizgi romanından doğmuştur.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Münir Özkul'un beş kızı olan ve bir erkek evlat hayal eden babayı oynadığı 1977 filmi hangisidir?",
+  "secenekler": [
+   "Aile Şerefi",
+   "Neşeli Günler",
+   "Gülen Gözler",
+   "Bizim Aile"
+  ],
+  "dogru": 2,
+  "aciklama": "'Gülen Gözler', erkek evlat beklerken hep kızı olan bir babanın komik hikâyesidir.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dövüş Kulübü'nün birinci kuralı nedir?",
+  "secenekler": [
+   "Dövüş Kulübü hakkında konuşmamak",
+   "Herkesin bir kez dövüşmesi",
+   "Gömleksiz dövüşmek",
+   "Kimsenin yenilmemesi"
+  ],
+  "dogru": 0,
+  "aciklama": "'Dövüş Kulübü hakkında konuşmazsın' kuralı popüler kültürün parçası olmuştur.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir filmin tanıtımı için hazırlanan kısa video kesitine ne denir?",
+  "secenekler": [
+   "Jenerik",
+   "Prömiyer",
+   "Teaser poster",
+   "Fragman"
+  ],
+  "dogru": 3,
+  "aciklama": "Fragmanlar, filmin vizyonundan önce seyirciyi meraklandırmak için yayınlanır.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Leonardo DiCaprio'ya ilk Oscar'ını kazandıran film hangisidir?",
+  "secenekler": [
+   "Titanik",
+   "Diriliş (The Revenant)",
+   "Para Avcısı",
+   "Başlangıç"
+  ],
+  "dogru": 1,
+  "aciklama": "DiCaprio, 2016'da Diriliş'teki Hugh Glass rolüyle Oscar'a ulaştı.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yeşil ya da mavi bir fonun dijital olarak başka bir görüntüyle değiştirilmesi tekniğine ne denir?",
+  "secenekler": [
+   "Matte painting",
+   "Rotoskop",
+   "Stop-motion",
+   "Chroma key"
+  ],
+  "dogru": 3,
+  "aciklama": "Chroma key, renkli fonun görüntüden ayıklanmasıyla çalışır.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Jamie Foxx'a Oscar kazandıran 'Ray' filmi hangi müzisyeni anlatır?",
+  "secenekler": [
+   "Ray Charles",
+   "Ray Davies",
+   "Ray Price",
+   "Ray Manzarek"
+  ],
+  "dogru": 0,
+  "aciklama": "Foxx, soul müziğin efsanesi Ray Charles'ı canlandırmıştır.",
+  "konu": "Biyografik filmler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "1933 yapımı 'King Kong' filminin finalinde dev goril hangi binaya tırmanır?",
+  "secenekler": [
+   "Özgürlük Heykeli",
+   "Eyfel Kulesi",
+   "Empire State Binası",
+   "Chrysler Binası"
+  ],
+  "dogru": 2,
+  "aciklama": "King Kong, New York'taki Empire State Binası'nın tepesinde uçaklarla savaşır.",
+  "konu": "Korku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "En İyi Erkek Oyuncu dalında üç Oscar kazanan tek oyuncu kimdir?",
+  "secenekler": [
+   "Jack Nicholson",
+   "Tom Hanks",
+   "Marlon Brando",
+   "Daniel Day-Lewis"
+  ],
+  "dogru": 3,
+  "aciklama": "Daniel Day-Lewis, 'Sol Ayağım', 'Kan Dökülecek' ve 'Lincoln' ile üç kez kazanmıştır.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Narcos' dizisinin ilk sezonları hangi uyuşturucu baronunu anlatır?",
+  "secenekler": [
+   "El Chapo",
+   "Al Capone",
+   "Pablo Escobar",
+   "Frank Lucas"
+  ],
+  "dogru": 2,
+  "aciklama": "Narcos, Kolombiyalı Pablo Escobar'ın yükselişini ve düşüşünü anlatır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Matrix'te Neo'ya kırmızı ve mavi hap arasında seçim yaptıran karakter kimdir?",
+  "secenekler": [
+   "Trinity",
+   "Morpheus",
+   "Kâhin",
+   "Ajan Smith"
+  ],
+  "dogru": 1,
+  "aciklama": "Morpheus, kırmızı hapı seçerse gerçeği göreceğini söyler.",
+  "konu": "Bilimkurgu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hababam Sınıfı'ndaki öğrencilerin okulunun adı nedir?",
+  "secenekler": [
+   "Özel Çamlıca Lisesi",
+   "Kabataş Erkek Lisesi",
+   "Galatasaray Lisesi",
+   "Özel Kartal Lisesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Hababam Sınıfı, kurgusal Özel Çamlıca Lisesi'nde geçer.",
+  "konu": "Hababam Sınıfı"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Baba' romanının yazarı kimdir?",
+  "secenekler": [
+   "Mario Puzo",
+   "Dennis Lehane",
+   "James Ellroy",
+   "Elmore Leonard"
+  ],
+  "dogru": 0,
+  "aciklama": "Mario Puzo'nun 1969 romanı, senaryoyu Coppola ile birlikte yazdığı filme dönüşmüştür.",
+  "konu": "Baba serisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Temel Reis (Popeye) güç kazanmak için ne yer?",
+  "secenekler": [
+   "Brokoli",
+   "Havuç",
+   "Ispanak",
+   "Bal"
+  ],
+  "dogru": 2,
+  "aciklama": "Temel Reis, ıspanak konservesini yiyince süper güç kazanır.",
+  "konu": "Çizgi filmler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkan Şoray'ın oynayacağı filmlere koyduğu kişisel kurallar bütününe ne ad verilir?",
+  "secenekler": [
+   "Sultan Yasası",
+   "Türkan Maddeleri",
+   "Yeşilçam Sözleşmesi",
+   "Şoray Kanunları"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkan Şoray'ın rol seçimine dair kişisel ilkeleri 'Şoray Kanunları' olarak ünlenmiştir.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Inception' filminde Cobb'un rüyada olup olmadığını anlamak için kullandığı nesne nedir?",
+  "secenekler": [
+   "Satranç taşı",
+   "Topaç",
+   "Pusula",
+   "Zar"
+  ],
+  "dogru": 1,
+  "aciklama": "Cobb'un totemi olan topaç gerçekte bir süre sonra düşer.",
+  "konu": "Nolan"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Görevimiz Tehlike' (Mission: Impossible) serisinin ajanı Ethan Hunt'ı kim oynar?",
+  "secenekler": [
+   "Matt Damon",
+   "Tom Cruise",
+   "Brad Pitt",
+   "Keanu Reeves"
+  ],
+  "dogru": 1,
+  "aciklama": "Tom Cruise, 1996'dan beri Ethan Hunt rolünü üstlenmektedir.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dr. House' dizisinde Gregory House'u kim canlandırmıştır?",
+  "secenekler": [
+   "Hugh Grant",
+   "Hugh Jackman",
+   "Hugh Laurie",
+   "Hugh Bonneville"
+  ],
+  "dogru": 2,
+  "aciklama": "İngiliz oyuncu Hugh Laurie, huysuz teşhis uzmanı House'u oynamıştır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'24' dizisini benzersiz kılan anlatım biçimi nedir?",
+  "secenekler": [
+   "Her bölümün gerçek zamanlı bir saati anlatması",
+   "Siyah beyaz çekilmesi",
+   "Diyalogsuz olması",
+   "Tek mekânda geçmesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Her sezon, Jack Bauer'ın 24 saatini gerçek zamanlı olarak anlatır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İlk 'Hababam Sınıfı' (1975) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Kartal Tibet",
+   "Zeki Ökten",
+   "Atıf Yılmaz",
+   "Ertem Eğilmez"
+  ],
+  "dogru": 3,
+  "aciklama": "Ertem Eğilmez, Arzu Film yapımı Hababam Sınıfı serisini yönetmiştir.",
+  "konu": "Hababam Sınıfı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Recep İvedik' serisinin yönetmeni olan ve Şahan Gökbakar'ın kardeşi kimdir?",
+  "secenekler": [
+   "Selçuk Aydemir",
+   "Ömer Faruk Sorak",
+   "Togan Gökbakar",
+   "Cem Yılmaz"
+  ],
+  "dogru": 2,
+  "aciklama": "Togan Gökbakar, Recep İvedik filmlerinin çoğunu yönetmiştir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Houston, bir sorunumuz var' repliğiyle ünlenen film hangisidir?",
+  "secenekler": [
+   "Yerçekimi",
+   "Armageddon",
+   "Marslı",
+   "Apollo 13"
+  ],
+  "dogru": 3,
+  "aciklama": "Film, 1970'teki başarısız Ay görevini konu alır.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ruhların Kaçışı' (Spirited Away) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Hayao Miyazaki",
+   "Satoshi Kon",
+   "Isao Takahata",
+   "Makoto Shinkai"
+  ],
+  "dogru": 0,
+  "aciklama": "Miyazaki'nin filmi En İyi Animasyon Oscar'ı ve Berlin'de Altın Ayı kazanmıştır.",
+  "konu": "Anime"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hollywood'un unutulmuş sessiz film yıldızı Norma Desmond'u anlatan Billy Wilder filmi hangisidir?",
+  "secenekler": [
+   "Kelebekler",
+   "Sunset Bulvarı",
+   "Her Şey Havva Hakkında",
+   "Çifte Tazminat"
+  ],
+  "dogru": 1,
+  "aciklama": "'Sunset Boulevard' (1950), Hollywood'un kendine dönük en ünlü eleştirilerindendir.",
+  "konu": "Klasik Hollywood"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Nobody puts Baby in a corner' repliği hangi filme aittir?",
+  "secenekler": [
+   "Footloose",
+   "Grease",
+   "Dirty Dancing",
+   "Flashdance"
+  ],
+  "dogru": 2,
+  "aciklama": "Patrick Swayze'nin Johnny Castle olarak söylediği replik filmin simgesidir.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Turist Ömer' karakteriyle özdeşleşen oyuncu kimdir?",
+  "secenekler": [
+   "Sadri Alışık",
+   "Erol Günaydın",
+   "Münir Özkul",
+   "Zeki Alasya"
+  ],
+  "dogru": 0,
+  "aciklama": "Sadri Alışık, 'Turist Ömer' serisinin başrolünde unutulmaz olmuştur.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Filmlerde ayak sesi, kapı gıcırtısı gibi efektleri sonradan stüdyoda üreten sanatçılara ne denir?",
+  "secenekler": [
+   "Miksaj mühendisi",
+   "Foley sanatçısı",
+   "Seslendirmeci",
+   "Boom operatörü"
+  ],
+  "dogru": 1,
+  "aciklama": "Terim, bu tekniğin öncüsü Jack Foley'den gelir.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Breaking Bad'de Walter'ın ortağı Jesse Pinkman'ı kim oynamıştır?",
+  "secenekler": [
+   "Bob Odenkirk",
+   "Bryan Cranston",
+   "Giancarlo Esposito",
+   "Aaron Paul"
+  ],
+  "dogru": 3,
+  "aciklama": "Aaron Paul, Jesse rolüyle üç Emmy kazanmıştır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Bisiklet Hırsızları' hangi sinema akımının başyapıtıdır?",
+  "secenekler": [
+   "Fransız Yeni Dalgası",
+   "Dogma 95",
+   "Alman Dışavurumculuğu",
+   "İtalyan Yeni Gerçekçiliği"
+  ],
+  "dogru": 3,
+  "aciklama": "Vittorio De Sica'nın filmi, savaş sonrası İtalyan Yeni Gerçekçiliği'nin simgesidir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Harry Potter film serisi kaç filmden oluşur?",
+  "secenekler": [
+   "6",
+   "8",
+   "7",
+   "9"
+  ],
+  "dogru": 1,
+  "aciklama": "Son kitap iki filme bölündüğü için seri sekiz filmden oluşur.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'E.T.' filminde uzaylıyla arkadaş olan çocuğun adı nedir?",
+  "secenekler": [
+   "Danny",
+   "Marty",
+   "Elliott",
+   "Kevin"
+  ],
+  "dogru": 2,
+  "aciklama": "Elliott, Dünya'da kalan E.T.'yi saklayıp evine dönmesine yardım eder.",
+  "konu": "Spielberg"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Alfonso Cuarón'a En İyi Yönetmen Oscar'ı kazandıran ve uzayda geçen film hangisidir?",
+  "secenekler": [
+   "Yerçekimi (Gravity)",
+   "Yıldızlararası",
+   "Geliş",
+   "Marslı"
+  ],
+  "dogru": 0,
+  "aciklama": "Sandra Bullock'un başrolünde olduğu Gravity, 7 Oscar kazanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Kış Uykusu'nda emekli oyuncu ve otel sahibi Aydın'ı kim canlandırmıştır?",
+  "secenekler": [
+   "Şener Şen",
+   "Haluk Bilginer",
+   "Uğur Yücel",
+   "Tamer Levent"
+  ],
+  "dogru": 1,
+  "aciklama": "Haluk Bilginer, Kapadokya'da otel işleten Aydın rolünü üstlenmiştir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Açlık Oyunları' serisinin kahramanı Katniss Everdeen'i kim oynamıştır?",
+  "secenekler": [
+   "Shailene Woodley",
+   "Emma Watson",
+   "Kristen Stewart",
+   "Jennifer Lawrence"
+  ],
+  "dogru": 3,
+  "aciklama": "Jennifer Lawrence, Katniss rolüyle büyük şöhret kazanmıştır.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Rowan Atkinson'ın farklı tarihsel dönemlerde oynadığı İngiliz komedi dizisi hangisidir?",
+  "secenekler": [
+   "Mr. Bean",
+   "Fawlty Towers",
+   "Blackadder",
+   "The Thin Blue Line"
+  ],
+  "dogru": 2,
+  "aciklama": "Blackadder'ın her sezonu İngiliz tarihinin farklı bir döneminde geçer.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Game of Thrones'ta Stark ailesinin sözü nedir?",
+  "secenekler": [
+   "Kış geliyor",
+   "Duyun kükreyişimi",
+   "Ateş ve kan",
+   "Biz ekmeyiz"
+  ],
+  "dogru": 0,
+  "aciklama": "'Winter is coming', Stark Hanesi'nin aile sözüdür.",
+  "konu": "Game of Thrones"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Fransa'nın ulusal sinema ödülünün adı nedir?",
+  "secenekler": [
+   "BAFTA",
+   "Goya",
+   "David di Donatello",
+   "César"
+  ],
+  "dogru": 3,
+  "aciklama": "César ödülleri 1976'dan beri Fransız sinemasında verilmektedir.",
+  "konu": "Ödüller"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Minyonlar hangi animasyon serisinde ortaya çıkmıştır?",
+  "secenekler": [
+   "Çılgın Hırsız (Despicable Me)",
+   "Madagaskar",
+   "Buz Devri",
+   "Shrek"
+  ],
+  "dogru": 0,
+  "aciklama": "Minyonlar ilk kez 2010 yapımı 'Despicable Me'de Gru'nun yardımcıları olarak görünmüştür.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Genel kabule göre ilk uzun metrajlı sesli film hangisidir?",
+  "secenekler": [
+   "Metropolis",
+   "The Jazz Singer",
+   "The Kid",
+   "Modern Times"
+  ],
+  "dogru": 1,
+  "aciklama": "1927 yapımı 'The Jazz Singer', senkronize diyaloglu ilk uzun metraj filmdir.",
+  "konu": "Sinema tarihi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yippee-ki-yay' repliğiyle tanınan John McClane hangi serinin kahramanıdır?",
+  "secenekler": [
+   "Hızlı ve Öfkeli",
+   "Rambo",
+   "Zor Ölüm (Die Hard)",
+   "Cehennem Silahı"
+  ],
+  "dogru": 2,
+  "aciklama": "Bruce Willis'in canlandırdığı McClane, Die Hard serisinin polisidir.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Marvel filmlerinde kısa cameo görünümleriyle ünlü çizgi roman yaratıcısı kimdir?",
+  "secenekler": [
+   "Jack Kirby",
+   "Stan Lee",
+   "Alan Moore",
+   "Frank Miller"
+  ],
+  "dogru": 1,
+  "aciklama": "Stan Lee, ölümüne kadar pek çok Marvel filminde kısa rollerde görünmüştür.",
+  "konu": "Süper kahramanlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yavuz Turgul'un 'Gönül Yarası' filminde Şener Şen'in oynadığı emekli öğretmen İstanbul'da hangi işi yapar?",
+  "secenekler": [
+   "Garsonluk",
+   "Bekçilik",
+   "Gazete satıcılığı",
+   "Taksi şoförlüğü"
+  ],
+  "dogru": 3,
+  "aciklama": "Nazım Hoca, Doğu'dan döndükten sonra İstanbul'da taksi şoförlüğü yapar.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Prison Break'te Michael Scofield hapishanenin planını nereye saklamıştır?",
+  "secenekler": [
+   "Vücut dövmelerine",
+   "Ayakkabısına",
+   "Bir kitabın içine",
+   "Saatine"
+  ],
+  "dogru": 0,
+  "aciklama": "Michael, kardeşini kurtarmak için cezaevi planını dövme olarak vücuduna işletir.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dune' (2021) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Ridley Scott",
+   "Alfonso Cuarón",
+   "Denis Villeneuve",
+   "David Lynch"
+  ],
+  "dogru": 2,
+  "aciklama": "Denis Villeneuve, Frank Herbert'in romanını iki film halinde uyarlamıştır.",
+  "konu": "Bilimkurgu"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Game of Thrones'ta Yedi Krallık'ın başkenti hangisidir?",
+  "secenekler": [
+   "Kışyarı",
+   "Kral Toprakları (King's Landing)",
+   "Casterly Kayası",
+   "Kartal Yuvası"
+  ],
+  "dogru": 1,
+  "aciklama": "Demir Taht, Kral Toprakları'ndaki Kızıl Kale'dedir.",
+  "konu": "Game of Thrones"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Stranger Things'te Eleven'ın olağanüstü yeteneği nedir?",
+  "secenekler": [
+   "Görünmez olmak",
+   "Zamanı durdurmak",
+   "Zihniyle nesneleri hareket ettirmek",
+   "Uçmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Eleven telekinezi ve telepati yeteneklerine sahiptir.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Halit Refiğ'in savunduğu, Türk sinemasının kendi geleneğinden beslenmesini öngören akım hangisidir?",
+  "secenekler": [
+   "Yeni Türk Sineması",
+   "Toplumcu Gerçekçilik",
+   "Devrimci Sinema",
+   "Ulusal Sinema"
+  ],
+  "dogru": 3,
+  "aciklama": "Halit Refiğ, 'Ulusal Sinema' akımının kuramcısıdır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Oscar heykelciği neyi tasvir eder?",
+  "secenekler": [
+   "Kılıç tutan ve film makarası üzerinde duran bir şövalye",
+   "Elinde kamera tutan bir adam",
+   "Kanatlı bir kadın",
+   "Defne dalı tutan bir tanrıça"
+  ],
+  "dogru": 0,
+  "aciklama": "Heykelcik, beş kollu bir film makarası üzerinde kılıç tutan şövalyeyi gösterir.",
+  "konu": "Ödüller"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Baba' filminin müziğini besteleyen İtalyan besteci kimdir?",
+  "secenekler": [
+   "Henry Mancini",
+   "Ennio Morricone",
+   "John Williams",
+   "Nino Rota"
+  ],
+  "dogru": 3,
+  "aciklama": "Nino Rota, Fellini filmlerinin de bestecisidir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'La Casa de Papel'de soyguncular kod adlarını nereden alır?",
+  "secenekler": [
+   "Şehir isimlerinden",
+   "Renklerden",
+   "Ressam isimlerinden",
+   "Gezegen isimlerinden"
+  ],
+  "dogru": 0,
+  "aciklama": "Tokyo, Berlin, Nairobi, Rio gibi kod adları şehirlerden gelir.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Alacakaranlık' (Twilight) serisinde Edward Cullen nasıl bir varlıktır?",
+  "secenekler": [
+   "Büyücü",
+   "Vampir",
+   "Kurt adam",
+   "Hayalet"
+  ],
+  "dogru": 1,
+  "aciklama": "Edward, Bella ile aşk yaşayan bir vampirdir.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Star Trek'teki Spock hangi ırktandır?",
+  "secenekler": [
+   "Romulan",
+   "Borg",
+   "Vulkan (yarı Vulkan)",
+   "Klingon"
+  ],
+  "dogru": 2,
+  "aciklama": "Spock, insan anne ve Vulkan babanın oğludur.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Dallas' dizisinde 'J.R.'yi kim vurdu?' sorusunun hedefindeki karakterin soyadı nedir?",
+  "secenekler": [
+   "Roy",
+   "Crawley",
+   "Carrington",
+   "Ewing"
+  ],
+  "dogru": 3,
+  "aciklama": "J.R. Ewing'in vurulması televizyon tarihinin en ünlü merak anlarındandır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hababam Sınıfı, Tosun Paşa ve Süt Kardeşler gibi filmleri üreten yapım şirketi hangisidir?",
+  "secenekler": [
+   "Duygu Film",
+   "Erler Film",
+   "Arzu Film",
+   "Kemal Film"
+  ],
+  "dogru": 2,
+  "aciklama": "Ertem Eğilmez'in kurduğu Arzu Film, Yeşilçam'ın güldürü klasiklerini üretmiştir.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "1977'de vizyona giren ilk Star Wars filmi, seride kaçıncı bölüm olarak numaralandırılır?",
+  "secenekler": [
+   "4. bölüm (Yeni Bir Umut)",
+   "1. bölüm",
+   "3. bölüm",
+   "6. bölüm"
+  ],
+  "dogru": 0,
+  "aciklama": "İlk film sonradan 'Episode IV: A New Hope' adını almıştır.",
+  "konu": "Star Wars"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Michael Haneke'ye ikinci Altın Palmiye'yi kazandıran film hangisidir?",
+  "secenekler": [
+   "Beyaz Bant",
+   "Aşk (Amour)",
+   "Saklı",
+   "Funny Games"
+  ],
+  "dogru": 1,
+  "aciklama": "Amour (2012), yaşlı bir çiftin son günlerini anlatır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Star Trek'teki uzay gemisinin adı nedir?",
+  "secenekler": [
+   "Millennium Falcon",
+   "Nostromo",
+   "USS Enterprise",
+   "Galactica"
+  ],
+  "dogru": 2,
+  "aciklama": "USS Enterprise, Kaptan Kirk komutasındaki Yıldız Filosu gemisidir.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Get Out' (Kapan) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Spike Lee",
+   "Ari Aster",
+   "Robert Eggers",
+   "Jordan Peele"
+  ],
+  "dogru": 3,
+  "aciklama": "Jordan Peele, ilk filmi Get Out ile Özgün Senaryo Oscar'ını kazanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ocean's Eleven' (2001) filminde soygun hedefi hangi şehirdedir?",
+  "secenekler": [
+   "Atlantic City",
+   "Las Vegas",
+   "Monte Carlo",
+   "Macau"
+  ],
+  "dogru": 1,
+  "aciklama": "Danny Ocean'un ekibi Las Vegas'ta üç kumarhanenin kasasını soyar.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Baba 2'de genç Vito Corleone'yi canlandırıp Oscar kazanan oyuncu kimdir?",
+  "secenekler": [
+   "Robert De Niro",
+   "Joe Pesci",
+   "Marlon Brando",
+   "Al Pacino"
+  ],
+  "dogru": 0,
+  "aciklama": "Aynı karakteri canlandırdıkları için Brando ve De Niro ikisi de Oscar almıştır.",
+  "konu": "Baba serisi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'The Social Network' filmi hangi şirketin kuruluşunu anlatır?",
+  "secenekler": [
+   "Twitter",
+   "Apple",
+   "Facebook",
+   "Google"
+  ],
+  "dogru": 2,
+  "aciklama": "Film, Mark Zuckerberg ve Facebook'un kuruluşunu anlatır.",
+  "konu": "Biyografik filmler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Avrupa Yakası'nda 'Burhan Altıntop'u kim canlandırmıştır?",
+  "secenekler": [
+   "Altan Erkekli",
+   "Cengiz Bozkurt",
+   "Tuncel Kurtiz",
+   "Engin Günaydın"
+  ],
+  "dogru": 3,
+  "aciklama": "Engin Günaydın, Burhan Altıntop rolüyle unutulmaz bir karakter yaratmıştır.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İspanya'nın ulusal sinema ödülü hangisidir?",
+  "secenekler": [
+   "Goya",
+   "Lola",
+   "César",
+   "Ariel"
+  ],
+  "dogru": 0,
+  "aciklama": "Goya ödülleri, adını ressam Francisco Goya'dan alır.",
+  "konu": "Ödüller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Natalie Portman'a Oscar kazandıran 'Siyah Kuğu' filminde karakteri hangi sanatla uğraşır?",
+  "secenekler": [
+   "Opera",
+   "Bale",
+   "Buz pateni",
+   "Piyano"
+  ],
+  "dogru": 1,
+  "aciklama": "Portman, Kuğu Gölü'nde başrol için zorlanan bir balerini oynar.",
+  "konu": "Oyuncular"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Arnold Schwarzenegger'in 'I'll be back' (Geri döneceğim) repliği hangi seriyle özdeşleşmiştir?",
+  "secenekler": [
+   "Robocop",
+   "Terminatör",
+   "Predator",
+   "Rambo"
+  ],
+  "dogru": 1,
+  "aciklama": "Repliği ilk kez 1984 yapımı The Terminator'da söyler.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Beş ana Oscar'ı (film, yönetmen, erkek, kadın oyuncu, senaryo) kazanan üç filmden biri hangisidir?",
+  "secenekler": [
+   "Guguk Kuşu",
+   "Titanik",
+   "Baba",
+   "Ben-Hur"
+  ],
+  "dogru": 0,
+  "aciklama": "Guguk Kuşu, Bir Gece Olur Ki ve Kuzuların Sessizliği 'Büyük Beşli'yi kazanmıştır.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yaprak Dökümü' dizisi hangi yazarın romanından uyarlanmıştır?",
+  "secenekler": [
+   "Halit Ziya Uşaklıgil",
+   "Peyami Safa",
+   "Kemal Tahir",
+   "Reşat Nuri Güntekin"
+  ],
+  "dogru": 3,
+  "aciklama": "Ali Rıza Bey ailesinin çözülüşünü anlatan roman Reşat Nuri Güntekin'e aittir.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "James Bond martinisini nasıl ister?",
+  "secenekler": [
+   "Buzsuz ve limonlu",
+   "Sek ve zeytinsiz",
+   "Çalkalanmış, karıştırılmamış",
+   "Karıştırılmış, çalkalanmamış"
+  ],
+  "dogru": 2,
+  "aciklama": "'Shaken, not stirred' Bond'un imza repliklerindendir.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Zor Ölüm' (Die Hard) filmi hangi binada geçer?",
+  "secenekler": [
+   "Empire State Binası",
+   "Trump Tower",
+   "Nakatomi Plaza",
+   "Willis Tower"
+  ],
+  "dogru": 2,
+  "aciklama": "John McClane, terör saldırısına uğrayan Nakatomi Plaza'da mahsur kalır.",
+  "konu": "Oyuncular"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Wire' dizisi hangi şehirde geçer?",
+  "secenekler": [
+   "Chicago",
+   "Philadelphia",
+   "Detroit",
+   "Baltimore"
+  ],
+  "dogru": 3,
+  "aciklama": "David Simon'ın dizisi Baltimore'daki uyuşturucu ve kurum çürümesini anlatır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sinema tarihinde ilk halka açık ücretli film gösterimini 1895'te Paris'te yapan kardeşler kimlerdir?",
+  "secenekler": [
+   "Wright Kardeşler",
+   "Lumière Kardeşler",
+   "Grimm Kardeşler",
+   "Warner Kardeşler"
+  ],
+  "dogru": 1,
+  "aciklama": "Lumière Kardeşler 28 Aralık 1895'te Paris'te ilk ticari gösterimi yaptı.",
+  "konu": "Sinema tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kuzey Güney' dizisi hangi yabancı romandan uyarlanmıştır?",
+  "secenekler": [
+   "Zengin Adam Fakir Adam (Irwin Shaw)",
+   "Rüzgâr Gibi Geçti (Margaret Mitchell)",
+   "Büyük Umutlar (Charles Dickens)",
+   "Doğu'ya Doğru (John Steinbeck)"
+  ],
+  "dogru": 0,
+  "aciklama": "Dizi, Irwin Shaw'un 'Rich Man, Poor Man' romanının uyarlamasıdır.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Müslüm Gürses'in hayatını anlatan 'Müslüm' (2018) filminde Müslüm Gürses'i kim canlandırmıştır?",
+  "secenekler": [
+   "Engin Altan Düzyatan",
+   "Timuçin Esen",
+   "Haluk Bilginer",
+   "Kenan İmirzalıoğlu"
+  ],
+  "dogru": 1,
+  "aciklama": "Timuçin Esen, Müslüm Baba rolüyle büyük beğeni toplamıştır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ferzan Özpetek'in İtalya ile ortak yapım ilk uzun metraj filmi hangisidir?",
+  "secenekler": [
+   "Cahil Periler",
+   "İstanbul Kırmızısı",
+   "Hamam",
+   "Harem Suare"
+  ],
+  "dogru": 2,
+  "aciklama": "1997 yapımı 'Hamam', Ferzan Özpetek'in ilk filmidir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Netflix'in Türkiye'deki ilk orijinal dizisi olan yapım hangisidir?",
+  "secenekler": [
+   "Hakan: Muhafız",
+   "Kulüp",
+   "Bir Başkadır",
+   "Atiye"
+  ],
+  "dogru": 0,
+  "aciklama": "2018'de yayınlanan Hakan: Muhafız, Netflix'in ilk Türk yapımıdır.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Cüneyt Arkın oyunculuğa başlamadan önce hangi mesleği yapıyordu?",
+  "secenekler": [
+   "Avukatlık",
+   "Gazetecilik",
+   "Öğretmenlik",
+   "Doktorluk"
+  ],
+  "dogru": 3,
+  "aciklama": "Cüneyt Arkın tıp fakültesi mezunu bir hekimdi ve bir süre doktorluk yaptı.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "James Bond karakterinin yaratıcısı olan yazar kimdir?",
+  "secenekler": [
+   "Ian Fleming",
+   "Agatha Christie",
+   "Arthur Conan Doyle",
+   "John le Carré"
+  ],
+  "dogru": 0,
+  "aciklama": "Ian Fleming, Bond'u 1953'te 'Casino Royale' romanında yaratmıştır.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dune' (2021) filminde Paul Atreides'i kim canlandırmıştır?",
+  "secenekler": [
+   "Tom Holland",
+   "Austin Butler",
+   "Timothée Chalamet",
+   "Oscar Isaac"
+  ],
+  "dogru": 2,
+  "aciklama": "Timothée Chalamet, Paul Atreides rolünü üstlenmiştir.",
+  "konu": "Bilimkurgu"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Kıyamet' (Apocalypse Now) hangi esere dayanır?",
+  "secenekler": [
+   "Hemingway'in 'Silahlara Veda'",
+   "Joseph Conrad'ın 'Karanlığın Yüreği'",
+   "Melville'in 'Moby Dick'",
+   "Orwell'in '1984'"
+  ],
+  "dogru": 1,
+  "aciklama": "Coppola, Conrad'ın Kongo'da geçen novellasını Vietnam Savaşı'na taşımıştır.",
+  "konu": "Coppola"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ayla' (2017) filmi hangi savaş sırasında geçen gerçek bir hikâyeyi anlatır?",
+  "secenekler": [
+   "Kıbrıs Harekâtı",
+   "Kurtuluş Savaşı",
+   "Çanakkale Savaşı",
+   "Kore Savaşı"
+  ],
+  "dogru": 3,
+  "aciklama": "Film, Kore Savaşı'nda Astsubay Süleyman'ın sahiplendiği Koreli küçük kızı anlatır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hababam Sınıfı'nda okulun yemekhanesinin ve öğrencilerin şefkatli 'Hafize Ana'sını kim oynamıştır?",
+  "secenekler": [
+   "Adile Naşit",
+   "Perran Kutman",
+   "Ayşen Gruda",
+   "Gülşen Bubikoğlu"
+  ],
+  "dogru": 0,
+  "aciklama": "Adile Naşit, Hafize Ana rolüyle Türk sinemasının 'anası' olarak anılır.",
+  "konu": "Hababam Sınıfı"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Bond. James Bond.' repliği ilk kez hangi filmde söylenmiştir?",
+  "secenekler": [
+   "Skyfall",
+   "Casino Royale",
+   "Dr. No",
+   "Goldfinger"
+  ],
+  "dogru": 2,
+  "aciklama": "Sean Connery bu tanıtımı 1962 yapımı ilk Bond filmi Dr. No'da yapar.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Münir Özkul ile Adile Naşit'in ayrılan bir çifti canlandırdığı 'Neşeli Günler'de eşler hangi işte rakip olur?",
+  "secenekler": [
+   "Terzilik",
+   "Simit fırını",
+   "Lokanta işletmeciliği",
+   "Salça üretimi"
+  ],
+  "dogru": 3,
+  "aciklama": "Eşler ayrılınca birbirine rakip iki salça imalathanesi kurarlar.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Perihan Abla' dizisinde Perihan'ı kim canlandırmıştır?",
+  "secenekler": [
+   "Ayşen Gruda",
+   "Perran Kutman",
+   "Ayşegül Atik",
+   "Adile Naşit"
+  ],
+  "dogru": 1,
+  "aciklama": "Perran Kutman, mahallenin dertlerine koşan Perihan Abla'yı oynamıştır.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Peter Sellers'ın üç farklı rolü oynadığı Kubrick filmi hangisidir?",
+  "secenekler": [
+   "Barry Lyndon",
+   "Dr. Strangelove",
+   "Lolita",
+   "Spartaküs"
+  ],
+  "dogru": 1,
+  "aciklama": "Sellers, Dr. Strangelove'da başkan, subay ve bilim insanını canlandırır.",
+  "konu": "Kubrick"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Düşük ışık, sinik dedektifler ve ölümcül kadınlarla tanınan 1940'lar Amerikan film türü hangisidir?",
+  "secenekler": [
+   "Film noir",
+   "Screwball komedi",
+   "Spagetti western",
+   "Giallo"
+  ],
+  "dogru": 0,
+  "aciklama": "Film noir, Fransız eleştirmenlerin 'kara film' adlandırmasından gelir.",
+  "konu": "Sinema terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Çukur' dizisinde Yamaç'ın ailesinin soyadı nedir?",
+  "secenekler": [
+   "Akın",
+   "Yılmaz",
+   "Koçovalı",
+   "Karakaya"
+  ],
+  "dogru": 2,
+  "aciklama": "Çukur, mahalleyi yöneten Koçovalı ailesinin hikâyesidir.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Baba' (The Godfather) filminde Vito Corleone'yi kim oynamıştır?",
+  "secenekler": [
+   "Robert De Niro",
+   "James Caan",
+   "Al Pacino",
+   "Marlon Brando"
+  ],
+  "dogru": 3,
+  "aciklama": "Marlon Brando bu rolle Oscar kazanmış ancak ödülü reddetmiştir.",
+  "konu": "Baba serisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Oldboy' (2003) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Bong Joon-ho",
+   "Kim Ki-duk",
+   "Park Chan-wook",
+   "Lee Chang-dong"
+  ],
+  "dogru": 2,
+  "aciklama": "Park Chan-wook'un intikam üçlemesinin ikinci filmi Oldboy'dur.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Fransız Yeni Dalgası'nın öncü filmlerinden 'Serseri Âşıklar'ın (À bout de souffle) yönetmeni kimdir?",
+  "secenekler": [
+   "François Truffaut",
+   "Jean-Luc Godard",
+   "Éric Rohmer",
+   "Claude Chabrol"
+  ],
+  "dogru": 1,
+  "aciklama": "Godard'ın 1960 filmi, cesur kurgusuyla Yeni Dalga'nın simgesidir.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Hayat Güzeldir' (La vita è bella) filminin yönetmeni ve başrol oyuncusu kimdir?",
+  "secenekler": [
+   "Marcello Mastroianni",
+   "Nanni Moretti",
+   "Giuseppe Tornatore",
+   "Roberto Benigni"
+  ],
+  "dogru": 3,
+  "aciklama": "Benigni, Holokost'ta oğlunu oyunla koruyan babayı oynayıp Oscar kazanmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bağımsız sinemanın en önemli festivallerinden Sundance'i kuran oyuncu kimdir?",
+  "secenekler": [
+   "Robert Redford",
+   "Clint Eastwood",
+   "Warren Beatty",
+   "Paul Newman"
+  ],
+  "dogru": 0,
+  "aciklama": "Robert Redford'un kurduğu Sundance Enstitüsü festivalin temelidir.",
+  "konu": "Festivaller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yeşilçam'da genç ve yakışıklı başrol erkek oyuncusuna ne denir?",
+  "secenekler": [
+   "Suflör",
+   "Dublör",
+   "Jön",
+   "Figüran"
+  ],
+  "dogru": 2,
+  "aciklama": "'Jön' Fransızca 'jeune' (genç) kelimesinden gelir ve genç başrol oyuncusunu anlatır.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Abbas Kiarostami'ye Altın Palmiye kazandıran film hangisidir?",
+  "secenekler": [
+   "Yakın Plan",
+   "Rüzgâr Bizi Götürecek",
+   "Arkadaşımın Evi Nerede?",
+   "Kirazın Tadı"
+  ],
+  "dogru": 3,
+  "aciklama": "Kiarostami 1997'de 'Kirazın Tadı' ile Altın Palmiye'yi paylaşmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Nuri Bilge Ceylan'ın 2011'de Cannes Büyük Ödülü'nü (Grand Prix) kazanan filmi hangisidir?",
+  "secenekler": [
+   "İklimler",
+   "Bir Zamanlar Anadolu'da",
+   "Ahlat Ağacı",
+   "Kasaba"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir cinayet şüphelisiyle bir gece boyunca ceset arayan ekibi anlatan film, Cannes Grand Prix kazanmıştır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Eşkıya' filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Yavuz Turgul",
+   "Ömer Vargı",
+   "Ertem Eğilmez",
+   "Çağan Irmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Yavuz Turgul'un 1996 yapımı Eşkıya, Türk sinemasında yeni bir seyirci dönemini başlattı.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Yahşi Batı' filmi hangi türün parodisidir?",
+  "secenekler": [
+   "Bilimkurgu filmlerinin",
+   "Kovboy (western) filmlerinin",
+   "Korku filmlerinin",
+   "Polisiye filmlerin"
+  ],
+  "dogru": 1,
+  "aciklama": "Yahşi Batı, iki Osmanlı elçisinin Vahşi Batı'daki maceralarını anlatan bir western parodisidir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Harry Potter filmlerinde Harry'yi kim oynamıştır?",
+  "secenekler": [
+   "Rupert Grint",
+   "Elijah Wood",
+   "Tom Felton",
+   "Daniel Radcliffe"
+  ],
+  "dogru": 3,
+  "aciklama": "Daniel Radcliffe sekiz filmin tamamında Harry Potter'ı oynamıştır.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Stanley Kubrick'in 'Otomatik Portakal' filmi hangi yazarın romanından uyarlanmıştır?",
+  "secenekler": [
+   "Anthony Burgess",
+   "Ray Bradbury",
+   "George Orwell",
+   "Aldous Huxley"
+  ],
+  "dogru": 0,
+  "aciklama": "Film, Anthony Burgess'in 1962 tarihli romanına dayanır.",
+  "konu": "Kubrick"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ayşecik' filmleriyle tanınan çocuk oyuncu kimdir?",
+  "secenekler": [
+   "Ayşen Gruda",
+   "Filiz Akın",
+   "Zeynep Değirmencioğlu",
+   "Hülya Koçyiğit"
+  ],
+  "dogru": 2,
+  "aciklama": "Zeynep Değirmencioğlu, 'Ayşecik' serisiyle Yeşilçam'ın en sevilen çocuk yıldızı olmuştur.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Tosun Paşa' filminde birbirine düşman olan iki aile hangileridir?",
+  "secenekler": [
+   "Hacıoğulları ve Tekeoğulları",
+   "Tellioğulları ve Seferoğulları",
+   "Kızıloğulları ve Beyoğulları",
+   "Karaoğulları ve Akoğulları"
+  ],
+  "dogru": 1,
+  "aciklama": "Film, Tellioğulları ile Seferoğulları arasındaki komik rekabeti anlatır.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İhtiyarlara Yer Yok' filminde kiralık katil Anton Chigurh'u kim oynamıştır?",
+  "secenekler": [
+   "Javier Bardem",
+   "Tommy Lee Jones",
+   "Woody Harrelson",
+   "Josh Brolin"
+  ],
+  "dogru": 0,
+  "aciklama": "Javier Bardem bu rolle Oscar kazanmıştır.",
+  "konu": "Coen kardeşler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bohemian Rhapsody' filminde Freddie Mercury'yi canlandırıp Oscar kazanan oyuncu kimdir?",
+  "secenekler": [
+   "Taron Egerton",
+   "Austin Butler",
+   "Eddie Redmayne",
+   "Rami Malek"
+  ],
+  "dogru": 3,
+  "aciklama": "Rami Malek, Queen'in solisti rolüyle 2019'da Oscar kazanmıştır.",
+  "konu": "Biyografik filmler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Chaplin'in, fabrika çarklarının arasına sıkıştığı sahnesiyle ünlü 1936 filmi hangisidir?",
+  "secenekler": [
+   "Şehir Işıkları",
+   "Sirk",
+   "Modern Zamanlar",
+   "Altına Hücum"
+  ],
+  "dogru": 2,
+  "aciklama": "'Modern Zamanlar', sanayi toplumunu ve makineleşmeyi hicveder.",
+  "konu": "Sinema tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Yusuf Atılgan'ın romanından uyarlanan 'Anayurt Oteli' (1987) filminin yönetmeni kimdir?",
+  "secenekler": [
+   "Zeki Ökten",
+   "Şerif Gören",
+   "Erden Kıral",
+   "Ömer Kavur"
+  ],
+  "dogru": 3,
+  "aciklama": "Ömer Kavur, Anayurt Oteli ile ulusal ve uluslararası ödüller kazanmıştır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Friends'te Rachel Green'i kim canlandırmıştır?",
+  "secenekler": [
+   "Lisa Kudrow",
+   "Jennifer Aniston",
+   "Courteney Cox",
+   "Jennifer Lopez"
+  ],
+  "dogru": 1,
+  "aciklama": "Jennifer Aniston, Rachel rolüyle ünlenmiştir.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yahşi Batı' filminde Osmanlı elçileri Aziz ve Lemi Amerika'ya ne götürmektedir?",
+  "secenekler": [
+   "Bir kılıç",
+   "Bir ferman",
+   "Bir elmas",
+   "Bir halı"
+  ],
+  "dogru": 2,
+  "aciklama": "İkili, padişahın Amerikan başkanına hediyesi olan elması götürmekle görevlidir.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "X-Men filmlerinde Wolverine'i uzun yıllar kim canlandırmıştır?",
+  "secenekler": [
+   "Hugh Jackman",
+   "Chris Hemsworth",
+   "Christian Bale",
+   "Ryan Reynolds"
+  ],
+  "dogru": 0,
+  "aciklama": "Hugh Jackman, 2000-2017 arası ve sonrasında Wolverine'i oynamıştır.",
+  "konu": "Süper kahramanlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Oscar kazanan ilk Asyalı En İyi Kadın Oyuncu kimdir?",
+  "secenekler": [
+   "Michelle Yeoh",
+   "Zhang Ziyi",
+   "Lucy Liu",
+   "Gong Li"
+  ],
+  "dogru": 0,
+  "aciklama": "Michelle Yeoh, 'Her Şey Her Yerde Aynı Anda' ile 2023'te kazanmıştır.",
+  "konu": "Oscar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Eddie Redmayne'e Oscar kazandıran 'Her Şeyin Teorisi' hangi bilim insanını anlatır?",
+  "secenekler": [
+   "Albert Einstein",
+   "Alan Turing",
+   "Stephen Hawking",
+   "Isaac Newton"
+  ],
+  "dogru": 2,
+  "aciklama": "Redmayne, Stephen Hawking rolüyle 2015'te Oscar kazanmıştır.",
+  "konu": "Biyografik filmler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk sinemasında 'Sinemacılar Dönemi'nin başlangıcı sayılan 1952 yapımı film hangisidir?",
+  "secenekler": [
+   "Kuyu",
+   "Vurun Kahpeye",
+   "Susuz Yaz",
+   "Kanun Namına"
+  ],
+  "dogru": 3,
+  "aciklama": "Lütfi Akad'ın 'Kanun Namına'sı, tiyatro etkisinden kurtulan sinema dilinin ilk örneği sayılır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Daniel Craig'in Bond olarak ilk filmi hangisidir?",
+  "secenekler": [
+   "Spectre",
+   "Casino Royale",
+   "Quantum of Solace",
+   "Skyfall"
+  ],
+  "dogru": 1,
+  "aciklama": "Daniel Craig 2006'da Casino Royale ile Bond'u oynamaya başlamıştır.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'İyi, Kötü ve Çirkin'in müziklerini besteleyen İtalyan besteci kimdir?",
+  "secenekler": [
+   "Riz Ortolani",
+   "Nino Rota",
+   "Hans Zimmer",
+   "Ennio Morricone"
+  ],
+  "dogru": 3,
+  "aciklama": "Ennio Morricone, Sergio Leone'nin westernlerine efsanevi müzikler yazmıştır.",
+  "konu": "Dünya sineması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Cinnet' (The Shining) filmi hangi kurgusal otelde geçer?",
+  "secenekler": [
+   "Continental Oteli",
+   "Overlook Oteli",
+   "Grand Budapest Oteli",
+   "Bates Motel"
+  ],
+  "dogru": 1,
+  "aciklama": "Torrance ailesi kışın kapalı olan Overlook Oteli'ne bekçi olarak yerleşir.",
+  "konu": "Kubrick"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Sound of Music' filmi hangi şehirde geçer?",
+  "secenekler": [
+   "Münih",
+   "Zürih",
+   "Salzburg",
+   "Viyana"
+  ],
+  "dogru": 2,
+  "aciklama": "Von Trapp ailesinin hikâyesi Avusturya'nın Salzburg şehrinde geçer.",
+  "konu": "Klasik Hollywood"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Godzilla ilk kez hangi ülkenin yapımı bir filmde ortaya çıkmıştır?",
+  "secenekler": [
+   "Japonya",
+   "ABD",
+   "Çin",
+   "Güney Kore"
+  ],
+  "dogru": 0,
+  "aciklama": "Godzilla, Toho şirketinin 1954 yapımı Japon filminde doğmuştur.",
+  "konu": "Korku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Bip Bip' (Road Runner) çizgi filminde onu yakalamaya çalışan hayvan hangisidir?",
+  "secenekler": [
+   "Çakal",
+   "Tilki",
+   "Kedi",
+   "Kurt"
+  ],
+  "dogru": 0,
+  "aciklama": "Wile E. Coyote, ACME ürünleriyle Bip Bip'i yakalamaya çalışır ama hep başarısız olur.",
+  "konu": "Çizgi filmler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Muhteşem Yüzyıl' dizisinde Kanuni Sultan Süleyman'ı kim canlandırmıştır?",
+  "secenekler": [
+   "Engin Altan Düzyatan",
+   "Kenan İmirzalıoğlu",
+   "Halit Ergenç",
+   "Burak Özçivit"
+  ],
+  "dogru": 2,
+  "aciklama": "Halit Ergenç, dizide Kanuni rolünü üstlenmiştir.",
+  "konu": "Türk dizileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Şirinler'in yaratıcısı Peyo hangi ülkedendir?",
+  "secenekler": [
+   "İsviçre",
+   "Belçika",
+   "Hollanda",
+   "Fransa"
+  ],
+  "dogru": 1,
+  "aciklama": "Şirinler, Belçikalı çizer Peyo tarafından 1958'de yaratılmıştır.",
+  "konu": "Çizgi filmler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Columbo' dizisinin dedektifi nasıl bir kıyafetle özdeşleşmiştir?",
+  "secenekler": [
+   "Melon şapka ve pelerin",
+   "Siyah deri ceket",
+   "Beyaz takım elbise",
+   "Buruşuk bir trençkot"
+  ],
+  "dogru": 3,
+  "aciklama": "Peter Falk'ın Columbo'su eski trençkotu ve 'bir şey daha' sorusuyla ünlüdür.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "BAFTA ödülleri hangi ülkenin sinema ve televizyon ödülleridir?",
+  "secenekler": [
+   "ABD",
+   "Kanada",
+   "Birleşik Krallık",
+   "Avustralya"
+  ],
+  "dogru": 2,
+  "aciklama": "BAFTA, İngiliz Film ve Televizyon Sanatları Akademisi'nin ödülüdür.",
+  "konu": "Ödüller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Game of Thrones'ta Daenerys Targaryen'in kaç ejderhası vardır?",
+  "secenekler": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "dogru": 0,
+  "aciklama": "Daenerys'in Drogon, Rhaegal ve Viserion adlı üç ejderhası vardır.",
+  "konu": "Game of Thrones"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Çağan Irmak'ın 'Dedemin İnsanları' filmi hangi tarihsel olayın izlerini taşıyan bir aileyi anlatır?",
+  "secenekler": [
+   "Kurtuluş Savaşı",
+   "Nüfus mübadelesi",
+   "Kore Savaşı",
+   "1999 depremi"
+  ],
+  "dogru": 1,
+  "aciklama": "Film, mübadeleyle Girit'ten gelen bir dedenin hikâyesini anlatır.",
+  "konu": "Türk sineması"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yeşilçam'da 'Kral' lakabıyla anılan jön kimdir?",
+  "secenekler": [
+   "Ediz Hun",
+   "Cüneyt Arkın",
+   "Kartal Tibet",
+   "Ayhan Işık"
+  ],
+  "dogru": 3,
+  "aciklama": "Ayhan Işık, popülerliği nedeniyle 'Yeşilçam'ın Kralı' olarak anılmıştır.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Game of Thrones'ta Tyrion Lannister'ı kim canlandırmıştır?",
+  "secenekler": [
+   "Nikolaj Coster-Waldau",
+   "Iain Glen",
+   "Peter Dinklage",
+   "Kit Harington"
+  ],
+  "dogru": 2,
+  "aciklama": "Peter Dinklage, Tyrion rolüyle dört Emmy kazanmıştır.",
+  "konu": "Game of Thrones"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkan Şoray, Hülya Koçyiğit, Filiz Akın ve Fatma Girik dörtlüsüne Yeşilçam'da ne ad verilir?",
+  "secenekler": [
+   "Dört Kadın",
+   "Dört Mevsim",
+   "Yeşilçam Melekleri",
+   "Dört Yapraklı Yonca"
+  ],
+  "dogru": 3,
+  "aciklama": "Dönemin en popüler dört kadın yıldızı 'Dört Yapraklı Yonca' olarak anılmıştır.",
+  "konu": "Yeşilçam"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Christopher Nolan'ın Batman üçlemesinde Batman'i kim oynamıştır?",
+  "secenekler": [
+   "Christian Bale",
+   "Ben Affleck",
+   "Robert Pattinson",
+   "George Clooney"
+  ],
+  "dogru": 0,
+  "aciklama": "Christian Bale, 2005-2012 arası 'Kara Şövalye' üçlemesinde Batman'dir.",
+  "konu": "Nolan"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'The Last of Us'ta insanlığı yok eden salgına neden olan organizma nedir?",
+  "secenekler": [
+   "Bir bakteri",
+   "Cordyceps mantarı",
+   "Uzaylı parazit",
+   "Bir virüs"
+  ],
+  "dogru": 1,
+  "aciklama": "Salgın, insanları enfekte eden Cordyceps mantarından kaynaklanır.",
+  "konu": "Yabancı diziler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Ona reddedemeyeceği bir teklif yapacağım' repliği hangi filmdedir?",
+  "secenekler": [
+   "Sıkı Dostlar",
+   "Yaralı Yüz",
+   "Baba",
+   "Sıcak Saatler"
+  ],
+  "dogru": 2,
+  "aciklama": "Vito Corleone'nin bu sözü sinema tarihinin en ünlü repliklerindendir.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Rocky' serisinin devamı niteliğindeki ve Apollo'nun oğlunu anlatan seri hangisidir?",
+  "secenekler": [
+   "Warrior",
+   "The Fighter",
+   "Southpaw",
+   "Creed"
+  ],
+  "dogru": 3,
+  "aciklama": "Creed serisinde Rocky, Adonis Creed'in antrenörlüğünü yapar.",
+  "konu": "Film serileri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hitchcock'un 'North by Northwest' (Kuzeybatı) filminin doruk sahnesi hangi anıtta geçer?",
+  "secenekler": [
+   "Rushmore Dağı",
+   "Lincoln Anıtı",
+   "Özgürlük Heykeli",
+   "Golden Gate Köprüsü"
+  ],
+  "dogru": 0,
+  "aciklama": "Final kovalamacası, başkan yüzlerinin oyulduğu Rushmore Dağı'nda geçer.",
+  "konu": "Hitchcock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İstanbul Film Festivali'nin ana ödülünün adı nedir?",
+  "secenekler": [
+   "Altın Koza",
+   "Altın Lale",
+   "Altın Portakal",
+   "Altın Kelebek"
+  ],
+  "dogru": 1,
+  "aciklama": "İstanbul Film Festivali'nde uluslararası yarışmanın büyük ödülü Altın Lale'dir.",
+  "konu": "Festivaller"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "David Fincher'ın 'Yedi' (Se7en) filminde katil cinayetlerini neye göre işler?",
+  "secenekler": [
+   "Gökkuşağının renklerine",
+   "Yedi ölümcül günaha",
+   "Yedi harikaya",
+   "Haftanın günlerine"
+  ],
+  "dogru": 1,
+  "aciklama": "Katil John Doe, her cinayeti bir ölümcül günahı temsil edecek şekilde planlar.",
+  "konu": "Gerilim"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'You're gonna need a bigger boat' (Daha büyük bir tekneye ihtiyacın olacak) repliği hangi filmdedir?",
+  "secenekler": [
+   "Jaws",
+   "Mükemmel Fırtına",
+   "Titanik",
+   "Moby Dick"
+  ],
+  "dogru": 0,
+  "aciklama": "Şef Brody köpekbalığını ilk kez yakından görünce bu sözü söyler.",
+  "konu": "Replikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Elm Sokağı Kâbusu' serisinde rüyalarda öldüren karakter kimdir?",
+  "secenekler": [
+   "Chucky",
+   "Michael Myers",
+   "Jigsaw",
+   "Freddy Krueger"
+  ],
+  "dogru": 3,
+  "aciklama": "Freddy Krueger, Wes Craven'ın yarattığı yanık yüzlü kötü karakterdir.",
+  "konu": "Korku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Thor'un çekicinin adı nedir?",
+  "secenekler": [
+   "Excalibur",
+   "Gungnir",
+   "Mjölnir",
+   "Stormbreaker"
+  ],
+  "dogru": 2,
+  "aciklama": "Mjölnir, İskandinav mitolojisinden gelen Thor'un çekicidir.",
+  "konu": "Süper kahramanlar"
+ }
+]
