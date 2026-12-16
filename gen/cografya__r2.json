@@ -1,0 +1,652 @@
+[
+  {
+    "difficulty": "kolay",
+    "soru": "Türkiye kaç coğrafi bölgeye ayrılır?",
+    "secenekler": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "dogru": 0,
+    "aciklama": "Türkiye yedi coğrafi bölgeye ayrılır.",
+    "konu": "Türkiye coğrafyası"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Üç tarafı suyla çevrili kara parçasına ne denir?",
+    "secenekler": [
+      "ada",
+      "yarımada",
+      "kıta",
+      "burun"
+    ],
+    "dogru": 1,
+    "aciklama": "Üç tarafı suyla çevrili kara parçasına yarımada denir.",
+    "konu": "Yer şekilleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Etrafı tamamen suyla çevrili kara parçasına ne denir?",
+    "secenekler": [
+      "yarımada",
+      "kıta",
+      "ada",
+      "körfez"
+    ],
+    "dogru": 2,
+    "aciklama": "Her yanı suyla çevrili kara parçasına ada denir.",
+    "konu": "Yer şekilleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İki denizi birbirine bağlayan dar su yoluna ne denir?",
+    "secenekler": [
+      "körfez",
+      "delta",
+      "kıstak",
+      "boğaz"
+    ],
+    "dogru": 3,
+    "aciklama": "İki denizi bağlayan dar su yoluna boğaz denir.",
+    "konu": "Yer şekilleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Denizin karaya doğru girinti yaptığı yere ne denir?",
+    "secenekler": [
+      "körfez",
+      "burun",
+      "ada",
+      "boğaz"
+    ],
+    "dogru": 0,
+    "aciklama": "Denizin karaya sokulduğu girintiye körfez denir.",
+    "konu": "Yer şekilleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Volkandan yeryüzüne çıkan erimiş kayaya ne ad verilir?",
+    "secenekler": [
+      "buz",
+      "lav",
+      "kum",
+      "çakıl"
+    ],
+    "dogru": 1,
+    "aciklama": "Yüzeye ulaşan erimiş kayaya lav denir.",
+    "konu": "Jeoloji"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Depremin şiddetini ölçmekte kullanılan ölçeklerden biri hangisidir?",
+    "secenekler": [
+      "Celsius",
+      "Beaufort",
+      "Richter",
+      "Mohs"
+    ],
+    "dogru": 2,
+    "aciklama": "Deprem büyüklüğü için Richter ölçeği kullanılır.",
+    "konu": "Doğa olayları"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Rüzgârın hızını ölçen alete ne denir?",
+    "secenekler": [
+      "barometre",
+      "termometre",
+      "higrometre",
+      "anemometre"
+    ],
+    "dogru": 3,
+    "aciklama": "Rüzgâr hızı anemometre ile ölçülür.",
+    "konu": "Ölçüm araçları"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Hava basıncını ölçen alet hangisidir?",
+    "secenekler": [
+      "barometre",
+      "anemometre",
+      "termometre",
+      "pluviyometre"
+    ],
+    "dogru": 0,
+    "aciklama": "Hava basıncı barometre ile ölçülür.",
+    "konu": "Ölçüm araçları"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Dünya kendi ekseni etrafındaki dönüşünü yaklaşık kaç saatte tamamlar?",
+    "secenekler": [
+      "12",
+      "24",
+      "48",
+      "6"
+    ],
+    "dogru": 1,
+    "aciklama": "Dünya kendi ekseni etrafındaki turunu yaklaşık 24 saatte tamamlar.",
+    "konu": "Dünya hareketleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Dünya Güneş etrafındaki dönüşünü yaklaşık ne kadar sürede tamamlar?",
+    "secenekler": [
+      "1 ay",
+      "1 hafta",
+      "1 yıl",
+      "1 gün"
+    ],
+    "dogru": 2,
+    "aciklama": "Dünya Güneş çevresindeki turunu yaklaşık bir yılda tamamlar.",
+    "konu": "Dünya hareketleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Çöllerin en belirgin iklim özelliği nedir?",
+    "secenekler": [
+      "bol yağış",
+      "sürekli kar",
+      "yüksek nem",
+      "az yağış"
+    ],
+    "dogru": 3,
+    "aciklama": "Çöller çok az yağış alan kurak bölgelerdir.",
+    "konu": "İklim"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türkiye'nin batısında hangi deniz yer alır?",
+    "secenekler": [
+      "Ege Denizi",
+      "Karadeniz",
+      "Akdeniz",
+      "Marmara Denizi"
+    ],
+    "dogru": 0,
+    "aciklama": "Türkiye'nin batı kıyısında Ege Denizi bulunur.",
+    "konu": "Türkiye coğrafyası"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Türkiye'nin güneyinde hangi deniz yer alır?",
+    "secenekler": [
+      "Karadeniz",
+      "Akdeniz",
+      "Ege Denizi",
+      "Marmara Denizi"
+    ],
+    "dogru": 1,
+    "aciklama": "Türkiye'nin güney kıyısında Akdeniz bulunur.",
+    "konu": "Türkiye coğrafyası"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Akarsuyun taşıdığı toprakları denize dökülürken biriktirmesiyle oluşan ovaya ne denir?",
+    "secenekler": [
+      "plato",
+      "vadi",
+      "delta",
+      "kıstak"
+    ],
+    "dogru": 2,
+    "aciklama": "Akarsu ağzında biriken topraklarla oluşan ovaya delta denir.",
+    "konu": "Yer şekilleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "İki kara parçasını birbirine bağlayan dar kara şeridine ne denir?",
+    "secenekler": [
+      "boğaz",
+      "körfez",
+      "burun",
+      "kıstak"
+    ],
+    "dogru": 3,
+    "aciklama": "İki karayı bağlayan dar kara şeridine kıstak (berzah) denir.",
+    "konu": "Yer şekilleri"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yaygın kabule göre dünyada kaç kıta vardır?",
+    "secenekler": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "dogru": 0,
+    "aciklama": "Yaygın kabule göre dünyada yedi kıta vardır.",
+    "konu": "Kıtalar"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Dünya yüzeyinin yaklaşık ne kadarı sularla kaplıdır?",
+    "secenekler": [
+      "yarısı",
+      "dörtte üçü",
+      "dörtte biri",
+      "tamamı"
+    ],
+    "dogru": 1,
+    "aciklama": "Dünya yüzeyinin yaklaşık dörtte üçü sularla kaplıdır.",
+    "konu": "Sular"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Ekvator, Dünya'yı hangi iki yarım küreye ayırır?",
+    "secenekler": [
+      "Doğu ve Batı",
+      "İç ve Dış",
+      "Kuzey ve Güney",
+      "Alt ve Üst"
+    ],
+    "dogru": 2,
+    "aciklama": "Ekvator Dünya'yı Kuzey ve Güney yarım kürelere ayırır.",
+    "konu": "Matematik coğrafya"
+  },
+  {
+    "difficulty": "kolay",
+    "soru": "Yağmur ormanları en çok hangi iklimde görülür?",
+    "secenekler": [
+      "kutup iklimi",
+      "çöl iklimi",
+      "karasal iklim",
+      "ekvatoral iklim"
+    ],
+    "dogru": 3,
+    "aciklama": "Sıcak ve yağışlı ekvatoral iklimde yağmur ormanları görülür.",
+    "konu": "İklim"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Türkiye'nin nüfusça en kalabalık şehri hangisidir?",
+    "secenekler": [
+      "İstanbul",
+      "İzmir",
+      "Bursa",
+      "Adana"
+    ],
+    "dogru": 0,
+    "aciklama": "İstanbul Türkiye'nin en kalabalık şehridir.",
+    "konu": "Türkiye coğrafyası"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Ege Denizi'ndeki adaların büyük çoğunluğu hangi ülkeye aittir?",
+    "secenekler": [
+      "İtalya",
+      "Yunanistan",
+      "Malta",
+      "Kıbrıs"
+    ],
+    "dogru": 1,
+    "aciklama": "Ege'deki adaların çoğu Yunanistan'a aittir.",
+    "konu": "Siyasi coğrafya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Tuz Gölü hangi bölgemizde yer alır?",
+    "secenekler": [
+      "Doğu Anadolu",
+      "Ege",
+      "İç Anadolu",
+      "Akdeniz"
+    ],
+    "dogru": 2,
+    "aciklama": "Tuz Gölü İç Anadolu Bölgesi'ndedir.",
+    "konu": "Türkiye coğrafyası"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Van Gölü hangi bölgemizde yer alır?",
+    "secenekler": [
+      "İç Anadolu",
+      "Karadeniz",
+      "Marmara",
+      "Doğu Anadolu"
+    ],
+    "dogru": 3,
+    "aciklama": "Türkiye'nin en büyük gölü olan Van Gölü Doğu Anadolu'dadır.",
+    "konu": "Türkiye coğrafyası"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Bembeyaz travertenleriyle ünlü Pamukkale hangi ilimizdedir?",
+    "secenekler": [
+      "Denizli",
+      "Antalya",
+      "Muğla",
+      "Aydın"
+    ],
+    "dogru": 0,
+    "aciklama": "Pamukkale travertenleri Denizli'dedir.",
+    "konu": "Türkiye coğrafyası"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Peri bacalarıyla ünlü Kapadokya ağırlıklı olarak hangi ilimizdedir?",
+    "secenekler": [
+      "Kayseri",
+      "Nevşehir",
+      "Konya",
+      "Niğde"
+    ],
+    "dogru": 1,
+    "aciklama": "Kapadokya'nın peri bacaları ağırlıklı olarak Nevşehir'dedir.",
+    "konu": "Türkiye coğrafyası"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Nil Nehri sonunda hangi denize dökülür?",
+    "secenekler": [
+      "Kızıldeniz",
+      "Hint Okyanusu",
+      "Akdeniz",
+      "Atlas Okyanusu"
+    ],
+    "dogru": 2,
+    "aciklama": "Nil Nehri Akdeniz'e dökülür.",
+    "konu": "Nehirler"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Amazon Nehri hangi okyanusa dökülür?",
+    "secenekler": [
+      "Pasifik Okyanusu",
+      "Hint Okyanusu",
+      "Arktik Okyanusu",
+      "Atlas Okyanusu"
+    ],
+    "dogru": 3,
+    "aciklama": "Amazon Nehri Atlas Okyanusu'na dökülür.",
+    "konu": "Nehirler"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünyanın en kalabalık iki ülkesi Çin ve Hindistan hangi kıtadadır?",
+    "secenekler": [
+      "Asya",
+      "Afrika",
+      "Avrupa",
+      "Okyanusya"
+    ],
+    "dogru": 0,
+    "aciklama": "Çin ve Hindistan Asya kıtasında yer alır.",
+    "konu": "Nüfus"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Sahra Çölü hangi kıtadadır?",
+    "secenekler": [
+      "Asya",
+      "Afrika",
+      "Avustralya",
+      "Güney Amerika"
+    ],
+    "dogru": 1,
+    "aciklama": "Dünyanın en büyük sıcak çölü Sahra, Afrika'dadır.",
+    "konu": "Çöller"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Avustralya hem bir ülke hem de bir ne olarak kabul edilir?",
+    "secenekler": [
+      "yarımada",
+      "takımada",
+      "kıta",
+      "okyanus"
+    ],
+    "dogru": 2,
+    "aciklama": "Avustralya aynı zamanda bir kıtadır.",
+    "konu": "Kıtalar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünyanın en büyük adası Grönland siyasi olarak hangi ülkeye bağlıdır?",
+    "secenekler": [
+      "Norveç",
+      "İzlanda",
+      "Kanada",
+      "Danimarka"
+    ],
+    "dogru": 3,
+    "aciklama": "Grönland Danimarka'ya bağlı özerk bir bölgedir.",
+    "konu": "Siyasi coğrafya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünyanın en büyük mercan resifi Büyük Set Resifi hangi ülkenin kıyısındadır?",
+    "secenekler": [
+      "Avustralya",
+      "Endonezya",
+      "Filipinler",
+      "ABD"
+    ],
+    "dogru": 0,
+    "aciklama": "Büyük Set Resifi Avustralya kıyılarındadır.",
+    "konu": "Doğal oluşumlar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Dünyanın en soğuk kıtası hangisidir?",
+    "secenekler": [
+      "Asya",
+      "Antarktika",
+      "Avrupa",
+      "Kuzey Amerika"
+    ],
+    "dogru": 1,
+    "aciklama": "Antarktika dünyanın en soğuk kıtasıdır.",
+    "konu": "Kıtalar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Niagara Şelalesi hangi iki ülke arasındadır?",
+    "secenekler": [
+      "ABD ve Meksika",
+      "Brezilya ve Arjantin",
+      "ABD ve Kanada",
+      "Kanada ve İngiltere"
+    ],
+    "dogru": 2,
+    "aciklama": "Niagara Şelalesi ABD ile Kanada sınırındadır.",
+    "konu": "Şelaleler"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Fiyort denilen derin buzul koyları en çok hangi ülkeyle anılır?",
+    "secenekler": [
+      "İspanya",
+      "İtalya",
+      "Yunanistan",
+      "Norveç"
+    ],
+    "dogru": 3,
+    "aciklama": "Fiyortlarıyla en çok Norveç tanınır.",
+    "konu": "Yer şekilleri"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "'Dünyanın çatısı' olarak anılan yüksek Tibet Platosu hangi kıtadadır?",
+    "secenekler": [
+      "Asya",
+      "Güney Amerika",
+      "Afrika",
+      "Avrupa"
+    ],
+    "dogru": 0,
+    "aciklama": "Tibet Platosu Asya'da yer alır.",
+    "konu": "Platolar"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Pasifik Okyanusu çevresindeki depremli ve volkanik kuşağa ne denir?",
+    "secenekler": [
+      "Büyük Set",
+      "Ateş Çemberi",
+      "Yeşil Kuşak",
+      "Buz Çemberi"
+    ],
+    "dogru": 1,
+    "aciklama": "Pasifik çevresindeki kuşağa Ateş Çemberi denir.",
+    "konu": "Jeoloji"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Ekvator'un geçtiği ve adını ekvatordan alan Güney Amerika ülkesi hangisidir?",
+    "secenekler": [
+      "Kolombiya",
+      "Peru",
+      "Ekvador",
+      "Brezilya"
+    ],
+    "dogru": 2,
+    "aciklama": "Adını ekvatordan alan ülke Ekvador'dur.",
+    "konu": "Matematik coğrafya"
+  },
+  {
+    "difficulty": "orta",
+    "soru": "Çin ile birlikte en çok sayıda ülkeyle komşu olan diğer ülke hangisidir?",
+    "secenekler": [
+      "Hindistan",
+      "Brezilya",
+      "Almanya",
+      "Rusya"
+    ],
+    "dogru": 3,
+    "aciklama": "Rusya ve Çin, en çok komşuya sahip ülkelerdir.",
+    "konu": "Siyasi coğrafya"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Dünyanın en büyük tatlı su göllerinden Büyük Göller hangi iki ülke arasındadır?",
+    "secenekler": [
+      "ABD ve Kanada",
+      "Rusya ve Çin",
+      "Brezilya ve Arjantin",
+      "Almanya ve Fransa"
+    ],
+    "dogru": 0,
+    "aciklama": "Büyük Göller ABD ile Kanada arasında yer alır.",
+    "konu": "Göller"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Dünyanın en derin gölü Baykal hangi ülkededir?",
+    "secenekler": [
+      "Moğolistan",
+      "Rusya",
+      "Kazakistan",
+      "Çin"
+    ],
+    "dogru": 1,
+    "aciklama": "Baykal Gölü Rusya'dadır.",
+    "konu": "Göller"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Dünyanın en kurak çöllerinden Atacama ağırlıklı olarak hangi ülkededir?",
+    "secenekler": [
+      "Peru",
+      "Arjantin",
+      "Şili",
+      "Bolivya"
+    ],
+    "dogru": 2,
+    "aciklama": "Atacama Çölü büyük ölçüde Şili'dedir.",
+    "konu": "Çöller"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Ölü Deniz (Lut Gölü) hangi iki ülke arasındadır?",
+    "secenekler": [
+      "Mısır ve Suudi Arabistan",
+      "Suriye ve Irak",
+      "Lübnan ve Kıbrıs",
+      "İsrail ve Ürdün"
+    ],
+    "dogru": 3,
+    "aciklama": "Ölü Deniz, İsrail ile Ürdün arasında yer alır.",
+    "konu": "Göller"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Takımada ülkesi Endonezya hangi iki okyanus arasında yer alır?",
+    "secenekler": [
+      "Hint ve Pasifik",
+      "Atlas ve Hint",
+      "Pasifik ve Arktik",
+      "Atlas ve Pasifik"
+    ],
+    "dogru": 0,
+    "aciklama": "Endonezya Hint ve Pasifik okyanusları arasındadır.",
+    "konu": "Okyanuslar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Kızıldeniz hangi iki kıtayı birbirinden ayırır?",
+    "secenekler": [
+      "Avrupa ve Asya",
+      "Afrika ve Asya",
+      "Afrika ve Avrupa",
+      "Asya ve Okyanusya"
+    ],
+    "dogru": 1,
+    "aciklama": "Kızıldeniz, Afrika ile Asya'yı ayırır.",
+    "konu": "Denizler"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "And Dağları boyunca uzanan, dünyanın en uzun ülkesi sayılan hangisidir?",
+    "secenekler": [
+      "Peru",
+      "Arjantin",
+      "Şili",
+      "Kolombiya"
+    ],
+    "dogru": 2,
+    "aciklama": "Kuzey-güney doğrultusunda çok uzun olan ülke Şili'dir.",
+    "konu": "Dağlar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Dünyanın ikinci en yüksek dağı K2 hangi sıradağlarda yer alır?",
+    "secenekler": [
+      "Himalaya",
+      "Alpler",
+      "And Dağları",
+      "Karakorum"
+    ],
+    "dogru": 3,
+    "aciklama": "K2, Karakorum sıradağlarındadır.",
+    "konu": "Dağlar"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Türkiye'nin en az yağış alan, en kurak bölgesi genellikle hangisidir?",
+    "secenekler": [
+      "İç Anadolu",
+      "Karadeniz",
+      "Marmara",
+      "Ege"
+    ],
+    "dogru": 0,
+    "aciklama": "Tuz Gölü çevresiyle İç Anadolu en az yağış alan bölgedir.",
+    "konu": "Türkiye coğrafyası"
+  },
+  {
+    "difficulty": "zor",
+    "soru": "Karadeniz Bölgesi en çok hangi iklim özelliğiyle bilinir?",
+    "secenekler": [
+      "kuraklık",
+      "her mevsim yağışlı olması",
+      "sürekli kar",
+      "sıcak ve kuru olması"
+    ],
+    "dogru": 1,
+    "aciklama": "Karadeniz Bölgesi her mevsim yağış alır.",
+    "konu": "İklim"
+  }
+]

@@ -1,0 +1,652 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi bir vurmalı (perküsyon) çalgıdır?",
+  "secenekler": [
+   "Keman",
+   "Zil (ziller)",
+   "Flüt",
+   "Arp"
+  ],
+  "dogru": 1,
+  "aciklama": "Ziller, birbirine vurularak çalınan perküsyon çalgısıdır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Rolling in the Deep' ve 'Hello' şarkılarıyla ünlü İngiliz sanatçı kimdir?",
+  "secenekler": [
+   "Rihanna",
+   "Dua Lipa",
+   "Katy Perry",
+   "Adele"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu şarkılar İngiliz sanatçı Adele'e aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Müzikte bir sesin ince mi kalın mı olduğunu belirten özelliğe ne denir?",
+  "secenekler": [
+   "Perde (ses yüksekliği)",
+   "Tempo",
+   "Ritim",
+   "Tını"
+  ],
+  "dogru": 0,
+  "aciklama": "Sesin ince ya da kalın olmasına perde denir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Despacito' şarkısı ağırlıklı olarak hangi dilde söylenir?",
+  "secenekler": [
+   "İtalyanca",
+   "Portekizce",
+   "İspanyolca",
+   "Fransızca"
+  ],
+  "dogru": 2,
+  "aciklama": "Despacito, İspanyolca sözleriyle dünya çapında ünlendi.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Aşağıdakilerden hangisi tuşlu bir çalgıdır?",
+  "secenekler": [
+   "Trompet",
+   "Keman",
+   "Davul",
+   "Org"
+  ],
+  "dogru": 3,
+  "aciklama": "Org, tuşlara basılarak çalınan bir çalgıdır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Sertab Erener 2003 Eurovision birinciliğini hangi şarkıyla kazandı?",
+  "secenekler": [
+   "Dum Tek Tek",
+   "Shake It Up Şekerim",
+   "Everyway That I Can",
+   "Love Me Back"
+  ],
+  "dogru": 2,
+  "aciklama": "Sertab Erener, 'Everyway That I Can' ile birinci oldu.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Trompet hangi çalgı ailesine aittir?",
+  "secenekler": [
+   "Yaylı",
+   "Üflemeli (bakır nefesli)",
+   "Telli",
+   "Vurmalı"
+  ],
+  "dogru": 1,
+  "aciklama": "Trompet, nefesle çalınan bakır üflemeli bir çalgıdır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Shape of You' şarkısının sahibi İngiliz şarkıcı kimdir?",
+  "secenekler": [
+   "Sam Smith",
+   "Ed Sheeran",
+   "Harry Styles",
+   "Shawn Mendes"
+  ],
+  "dogru": 1,
+  "aciklama": "Shape of You, Ed Sheeran'ın şarkısıdır.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Gülpembe' ve 'Dağlar Dağlar' şarkılarıyla sevilen sanatçı kimdir?",
+  "secenekler": [
+   "Cem Karaca",
+   "Erkin Koray",
+   "Barış Manço",
+   "Edip Akbayram"
+  ],
+  "dogru": 2,
+  "aciklama": "Bu şarkılar Barış Manço'ya aittir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir eserin ne kadar hızlı ya da yavaş çalınacağını belirten kavram nedir?",
+  "secenekler": [
+   "Armoni",
+   "Tempo",
+   "Melodi",
+   "Akor"
+  ],
+  "dogru": 1,
+  "aciklama": "Eserin hız derecesine tempo denir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Waka Waka' şarkısıyla 2010 Dünya Kupası'na damga vuran sanatçı kimdir?",
+  "secenekler": [
+   "Beyoncé",
+   "Shakira",
+   "Jennifer Lopez",
+   "Rihanna"
+  ],
+  "dogru": 1,
+  "aciklama": "2010 Dünya Kupası şarkısını Shakira seslendirdi.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Akordeon sesi nasıl üretir?",
+  "secenekler": [
+   "Yay çekilerek",
+   "Körük ile hava basılarak",
+   "Tellere vurularak",
+   "Deriye vurularak"
+  ],
+  "dogru": 1,
+  "aciklama": "Akordeon, körükle hava basılıp tuşlara basılarak çalınır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tarkan ve Kenan Doğulu Türkiye'de hangi müzik türünün sanatçılarıdır?",
+  "secenekler": [
+   "Opera",
+   "Caz",
+   "Pop",
+   "Klasik müzik"
+  ],
+  "dogru": 2,
+  "aciklama": "Her ikisi de Türk pop müziğinin sevilen isimleridir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Gitarda tellerin bastırılarak çalındığı uzun bölüme ne denir?",
+  "secenekler": [
+   "Köprü",
+   "Gövde",
+   "Sap",
+   "Burgu"
+  ],
+  "dogru": 2,
+  "aciklama": "Tellerin bastırıldığı uzun bölüme sap denir.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Smooth' gibi parçalarıyla ünlü, Latin rock gitar efsanesi kimdir?",
+  "secenekler": [
+   "Carlos Santana",
+   "Eric Clapton",
+   "Jimi Hendrix",
+   "B.B. King"
+  ],
+  "dogru": 0,
+  "aciklama": "Latin rock'ın ustası gitarist Carlos Santana'dır.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir şarkıyı tek başına baştan sona söyleyen kişiye ne denir?",
+  "secenekler": [
+   "Koro",
+   "Orkestra",
+   "Solist",
+   "Grup"
+  ],
+  "dogru": 2,
+  "aciklama": "Tek başına söyleyen kişiye solist denir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Kanun' hangi müzik geleneğinin kucakta çalınan telli çalgısıdır?",
+  "secenekler": [
+   "Flamenko",
+   "Caz",
+   "Türk müziği",
+   "Blues"
+  ],
+  "dogru": 2,
+  "aciklama": "Kanun, Türk müziğinin telli çalgılarındandır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Roar' ve 'Firework' şarkılarının sahibi Amerikalı pop yıldızı kimdir?",
+  "secenekler": [
+   "Lady Gaga",
+   "Taylor Swift",
+   "Ariana Grande",
+   "Katy Perry"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu şarkılar Katy Perry'ye aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Halk müziğinde zurna genellikle hangi çalgıyla birlikte çalınır?",
+  "secenekler": [
+   "Davul",
+   "Keman",
+   "Piyano",
+   "Gitar"
+  ],
+  "dogru": 0,
+  "aciklama": "Halk müziğinde zurna sıkça davul ile birlikte çalınır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Birden fazla notanın aynı anda uyumlu çalınmasıyla oluşan yapıya ne denir?",
+  "secenekler": [
+   "Nota",
+   "Es",
+   "Akor",
+   "Ölçü"
+  ],
+  "dogru": 2,
+  "aciklama": "Birlikte çalınan uyumlu notalar akoru oluşturur.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Purple Rain' albümü ve şarkısıyla ünlü Amerikalı sanatçı kimdir?",
+  "secenekler": [
+   "Prince",
+   "David Bowie",
+   "Stevie Wonder",
+   "Lenny Kravitz"
+  ],
+  "dogru": 0,
+  "aciklama": "Purple Rain, Prince'in ikonik eseridir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Karadeniz yöresine özgü, yay ile çalınan küçük yaylı çalgı hangisidir?",
+  "secenekler": [
+   "Kemençe",
+   "Bağlama",
+   "Kanun",
+   "Ud"
+  ],
+  "dogru": 0,
+  "aciklama": "Karadeniz kemençesi, yay ile çalınan yöresel bir çalgıdır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yesterday' ve 'Hey Jude' şarkıları hangi gruba aittir?",
+  "secenekler": [
+   "The Rolling Stones",
+   "The Beatles",
+   "The Beach Boys",
+   "The Kinks"
+  ],
+  "dogru": 1,
+  "aciklama": "Her iki şarkı da The Beatles'a aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Armut biçimli gövdeli, perdesiz ve mızrapla çalınan Türk müziği çalgısı hangisidir?",
+  "secenekler": [
+   "Ney",
+   "Ud",
+   "Kudüm",
+   "Kanun"
+  ],
+  "dogru": 1,
+  "aciklama": "Ud, armut gövdeli, perdesiz telli bir çalgıdır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Thunderstruck' ve 'Highway to Hell' şarkıları hangi gruba aittir?",
+  "secenekler": [
+   "Guns N' Roses",
+   "AC/DC",
+   "Aerosmith",
+   "Kiss"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu sert rock klasikleri AC/DC'ye aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Üsküdar'a Gider İken (Kâtibim)' ne tür bir eserdir?",
+  "secenekler": [
+   "Anonim türkü/şarkı",
+   "Senfoni",
+   "Opera aryası",
+   "Konçerto"
+  ],
+  "dogru": 0,
+  "aciklama": "Kâtibim, dünyaca bilinen anonim bir İstanbul türküsüdür.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Caz efsanesi Louis Armstrong hangi çalgıyı çalmasıyla ünlüdür?",
+  "secenekler": [
+   "Trompet",
+   "Piyano",
+   "Saksofon",
+   "Kontrbas"
+  ],
+  "dogru": 0,
+  "aciklama": "Louis Armstrong, trompetiyle caz tarihine geçmiştir.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Bad Guy' şarkısı ve genç yaştaki Grammy'leriyle ünlenen sanatçı kimdir?",
+  "secenekler": [
+   "Olivia Rodrigo",
+   "Lorde",
+   "Halsey",
+   "Billie Eilish"
+  ],
+  "dogru": 3,
+  "aciklama": "Bad Guy, Billie Eilish'in çıkış şarkılarındandır.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Senfoni orkestrasında en kalabalık yaylı çalgı grubu hangisidir?",
+  "secenekler": [
+   "Keman",
+   "Çello",
+   "Kontrbas",
+   "Viyola"
+  ],
+  "dogru": 0,
+  "aciklama": "Orkestrada en kalabalık grup kemanlardır.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'November Rain' ve 'Sweet Child o' Mine' şarkıları hangi gruba aittir?",
+  "secenekler": [
+   "Bon Jovi",
+   "Aerosmith",
+   "Def Leppard",
+   "Guns N' Roses"
+  ],
+  "dogru": 3,
+  "aciklama": "Bu şarkılar Guns N' Roses'a aittir.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk Sanat Müziği'nin güçlü seslerinden, 'Devlet Sanatçısı' unvanlı sanatçı kimdir?",
+  "secenekler": [
+   "Ajda Pekkan",
+   "Bülent Ersoy",
+   "Nükhet Duru",
+   "Nilüfer"
+  ],
+  "dogru": 1,
+  "aciklama": "Bülent Ersoy, TSM'nin önemli seslerindendir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vivaldi'nin dört konçertodan oluşan ünlü eseri hangisidir?",
+  "secenekler": [
+   "Dört Mevsim",
+   "Ay Işığı Sonatı",
+   "Küçük Gece Müziği",
+   "Hayvanlar Karnavalı"
+  ],
+  "dogru": 0,
+  "aciklama": "Vivaldi'nin 'Dört Mevsim'i çok ünlü bir eserdir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Reggae müziğinin dünya çapında simgesi olan Jamaikalı sanatçı kimdir?",
+  "secenekler": [
+   "Jimmy Cliff",
+   "Peter Tosh",
+   "Shaggy",
+   "Bob Marley"
+  ],
+  "dogru": 3,
+  "aciklama": "Reggae'nin simge ismi Bob Marley'dir.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Operanın başında orkestranın çaldığı giriş bölümüne ne denir?",
+  "secenekler": [
+   "Arya",
+   "Final",
+   "Resitatif",
+   "Uvertür"
+  ],
+  "dogru": 3,
+  "aciklama": "Operanın orkestral giriş bölümüne uvertür denir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türk Halk Müziği'nde kısa, ölçülü ve oynak ezgili parçalara ne denir?",
+  "secenekler": [
+   "Uzun hava",
+   "Gazel",
+   "Taksim",
+   "Kırık hava"
+  ],
+  "dogru": 3,
+  "aciklama": "Ölçülü, ritmik türkülere kırık hava denir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Enter Sandman' şarkısı hangi gruba aittir?",
+  "secenekler": [
+   "Megadeth",
+   "Pantera",
+   "Anthrax",
+   "Metallica"
+  ],
+  "dogru": 3,
+  "aciklama": "Enter Sandman, Metallica'nın en ünlü şarkılarındandır.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Saksofonu icat eden ve adını bu çalgıya veren kişi kimdir?",
+  "secenekler": [
+   "Theobald Boehm",
+   "Antonio Stradivari",
+   "Adolphe Sax",
+   "Bartolomeo Cristofori"
+  ],
+  "dogru": 2,
+  "aciklama": "Saksofonu Belçikalı Adolphe Sax icat etmiştir.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'The Rolling Stones' grubunun solisti kimdir?",
+  "secenekler": [
+   "Keith Richards",
+   "Roger Daltrey",
+   "Mick Jagger",
+   "Robert Plant"
+  ],
+  "dogru": 2,
+  "aciklama": "The Rolling Stones'un solisti Mick Jagger'dır.",
+  "konu": "Pop/Rock"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Flamenko müziği ve dansı hangi ülkeyle özdeşleşmiştir?",
+  "secenekler": [
+   "İspanya",
+   "Portekiz",
+   "İtalya",
+   "Meksika"
+  ],
+  "dogru": 0,
+  "aciklama": "Flamenko, İspanya'nın Endülüs bölgesiyle özdeşleşir.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Piyanonun atası sayılan, tellerine çengel takılarak ses üreten tuşlu çalgı hangisidir?",
+  "secenekler": [
+   "Org",
+   "Klavsen",
+   "Akordeon",
+   "Çelesta"
+  ],
+  "dogru": 1,
+  "aciklama": "Barok dönemde yaygın olan klavsen, piyanonun atasıdır.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Antonio Stradivari hangi çalgıların yapımındaki ustalığıyla ünlüdür?",
+  "secenekler": [
+   "Piyano",
+   "Gitar",
+   "Keman (yaylı çalgılar)",
+   "Flüt"
+  ],
+  "dogru": 2,
+  "aciklama": "Stradivari, efsanevi kemanlarıyla tanınır.",
+  "konu": "Enstrümanlar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk müziğinde bir eserin bittiği esas sese ne denir?",
+  "secenekler": [
+   "Güçlü",
+   "Yeden",
+   "Asma karar",
+   "Karar (durak)"
+  ],
+  "dogru": 3,
+  "aciklama": "Makamın bittiği esas sese karar (durak) denir.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bebop cazının öncülerinden, alto saksofoncu kimdir?",
+  "secenekler": [
+   "Miles Davis",
+   "Charlie Parker",
+   "Duke Ellington",
+   "Thelonious Monk"
+  ],
+  "dogru": 1,
+  "aciklama": "Bebop'un öncü alto saksofoncusu Charlie Parker'dır.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Richard Wagner'in dört operadan oluşan dev eser dizisi hangisidir?",
+  "secenekler": [
+   "Carmen",
+   "Aida",
+   "Sihirli Flüt",
+   "Nibelungen'in Yüzüğü (Ring)"
+  ],
+  "dogru": 3,
+  "aciklama": "Wagner'in 'Der Ring des Nibelungen' dörtlemesi anıtsaldır.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Aşağıdakilerden hangisi 'Türk Beşleri' bestecilerinden biridir?",
+  "secenekler": [
+   "Fazıl Say",
+   "İlhan Usmanbaş",
+   "Ahmed Adnan Saygun",
+   "Muammer Sun"
+  ],
+  "dogru": 2,
+  "aciklama": "Ahmed Adnan Saygun, Türk Beşleri'nin üyelerindendir.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'A Love Supreme' albümüyle ünlü, tenor saksofon efsanesi caz müzisyeni kimdir?",
+  "secenekler": [
+   "John Coltrane",
+   "Charlie Parker",
+   "Sonny Rollins",
+   "Stan Getz"
+  ],
+  "dogru": 0,
+  "aciklama": "A Love Supreme, John Coltrane'in başyapıtıdır.",
+  "konu": "Müzik türleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Seslerin dikey (aynı anda) uyumunu inceleyen müzik dalına ne denir?",
+  "secenekler": [
+   "Armoni",
+   "Solfej",
+   "Prozodi",
+   "Enstrümantasyon"
+  ],
+  "dogru": 0,
+  "aciklama": "Seslerin dikey uyumunu inceleyen dala armoni denir.",
+  "konu": "Müzik terimleri"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Igor Stravinsky'nin 1913 prömiyerinde skandal yaratan bale müziği hangisidir?",
+  "secenekler": [
+   "Kuğu Gölü",
+   "Fındıkkıran",
+   "Bolero",
+   "Bahar Ayini (Le Sacre du Printemps)"
+  ],
+  "dogru": 3,
+  "aciklama": "Stravinsky'nin 'Bahar Ayini' prömiyerinde büyük tepki topladı.",
+  "konu": "Klasik müzik"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk müziğinde 'taksim' ne anlama gelir?",
+  "secenekler": [
+   "Ritim kalıbı",
+   "Bir makamda yapılan çalgısal doğaçlama",
+   "Dört dörtlük ölçü",
+   "Koro bölümü"
+  ],
+  "dogru": 1,
+  "aciklama": "Taksim, bir makamda yapılan serbest çalgısal doğaçlamadır.",
+  "konu": "Türk müziği"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Clair de Lune' eseri ve empresyonist tarzıyla ünlü Fransız besteci kimdir?",
+  "secenekler": [
+   "Claude Debussy",
+   "Maurice Ravel",
+   "Gabriel Fauré",
+   "Erik Satie"
+  ],
+  "dogru": 0,
+  "aciklama": "Clair de Lune, Claude Debussy'nin ünlü eseridir.",
+  "konu": "Klasik müzik"
+ }
+]

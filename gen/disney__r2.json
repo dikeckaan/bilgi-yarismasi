@@ -1,0 +1,652 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "'Kayıp Balık Dory' filmi hangi filmin devamıdır?",
+  "secenekler": [
+   "Nemo'yu Ararken",
+   "Arabalar",
+   "Oyuncak Hikâyesi",
+   "Yukarı Bak"
+  ],
+  "dogru": 0,
+  "aciklama": "Kayıp Balık Dory, Nemo'yu Ararken'in devamıdır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aladdin'deki sihirli halının rengi ağırlıklı olarak nedir?",
+  "secenekler": [
+   "Kırmızı",
+   "Mavi",
+   "Yeşil",
+   "Sarı"
+  ],
+  "dogru": 0,
+  "aciklama": "Aladdin'in sihirli halısı kırmızı tonlarındadır.",
+  "konu": "Aladdin"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Saçörgüsü' (Tangled) kahramanı Rapunzel hangi özelliğiyle ünlüdür?",
+  "secenekler": [
+   "Çok uzun büyülü saçları",
+   "Uçabilmesi",
+   "Görünmez olması",
+   "Hayvanlarla konuşması"
+  ],
+  "dogru": 0,
+  "aciklama": "Rapunzel'in büyülü, çok uzun saçları vardır.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Oyuncak Hikâyesi'nde Buzz Lightyear'ın ünlü sözü hangisidir?",
+  "secenekler": [
+   "Hakuna Matata!",
+   "Sonsuzluğa ve ötesine!",
+   "Ben buradayım!",
+   "Uçmaya hazırım!"
+  ],
+  "dogru": 1,
+  "aciklama": "Buzz'ın sloganı 'Sonsuzluğa ve ötesine!'dir.",
+  "konu": "Oyuncak Hikâyesi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Donald Duck' (Vak Vak Amca) ne tür bir hayvandır?",
+  "secenekler": [
+   "Kaz",
+   "Tavuk",
+   "Ördek",
+   "Pelikan"
+  ],
+  "dogru": 2,
+  "aciklama": "Donald Duck sinirli bir ördektir.",
+  "konu": "Karakterler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Karlar Ülkesi'nde Anna'nın yardımına koşan, buz satan genç kimdir?",
+  "secenekler": [
+   "Kristoff",
+   "Hans",
+   "Olaf",
+   "Sven"
+  ],
+  "dogru": 0,
+  "aciklama": "Anna, ren geyiği sahibi Kristoff ile yol alır.",
+  "konu": "Karlar Ülkesi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Goofy' adlı Disney karakteri ne tür bir hayvandır?",
+  "secenekler": [
+   "Kedi",
+   "Fare",
+   "At",
+   "Köpek"
+  ],
+  "dogru": 3,
+  "aciklama": "Goofy, insansı davranan sevimli bir köpektir.",
+  "konu": "Karakterler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Disney'in 'Herkül' filminde Herkül hangi baş tanrının oğludur?",
+  "secenekler": [
+   "Poseidon",
+   "Hades",
+   "Apollo",
+   "Zeus"
+  ],
+  "dogru": 3,
+  "aciklama": "Filmde Herkül, baş tanrı Zeus'un oğludur.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Oyuncak Hikâyesi'ndeki zıplayan yaylı köpek oyuncağın adı nedir?",
+  "secenekler": [
+   "Rex",
+   "Hamm",
+   "Slinky (Yaylı Köpek)",
+   "Bullseye"
+  ],
+  "dogru": 2,
+  "aciklama": "Yaylı köpek oyuncağının adı Slinky'dir.",
+  "konu": "Oyuncak Hikâyesi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Moana' filminde Moana'ya eşlik eden güçlü yarı tanrı kimdir?",
+  "secenekler": [
+   "Herkül",
+   "Tarzan",
+   "Maui",
+   "Kristoff"
+  ],
+  "dogru": 2,
+  "aciklama": "Moana'ya yarı tanrı Maui eşlik eder.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Zootropolis' (Zootopia) filminin kahraman tavşan polisinin adı nedir?",
+  "secenekler": [
+   "Judy Hopps",
+   "Nick",
+   "Flash",
+   "Bellwether"
+  ],
+  "dogru": 0,
+  "aciklama": "Baş karakter, tavşan polis Judy Hopps'tur.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Oyuncak Hikâyesi'ndeki pembe domuz kumbara oyuncağın adı nedir?",
+  "secenekler": [
+   "Rex",
+   "Slinky",
+   "Lotso",
+   "Hamm"
+  ],
+  "dogru": 3,
+  "aciklama": "Domuz kumbara oyuncağının adı Hamm'dir.",
+  "konu": "Oyuncak Hikâyesi"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Küçük Deniz Kızı'nda Ariel'in sadık balık arkadaşının adı nedir?",
+  "secenekler": [
+   "Sebastian",
+   "Flounder",
+   "Scuttle",
+   "Nemo"
+  ],
+  "dogru": 1,
+  "aciklama": "Ariel'in balık dostu Flounder'dır.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aslan Kral'da Simba'ya dostluk eden yaban domuzu ve mirket ikilisi kimlerdir?",
+  "secenekler": [
+   "Zazu ve Rafiki",
+   "Pumba ve Timon",
+   "Nala ve Sarabi",
+   "Scar ve Shenzi"
+  ],
+  "dogru": 1,
+  "aciklama": "Simba'nın dostları Pumba ve Timon'dur.",
+  "konu": "Aslan Kral"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Dumbo' hangi ortamda büyümüştür?",
+  "secenekler": [
+   "Bir ormanda",
+   "Bir çiftlikte",
+   "Bir hayvanat bahçesinde",
+   "Bir sirkte"
+  ],
+  "dogru": 3,
+  "aciklama": "Dumbo, bir sirkte doğup büyüyen fil yavrusudur.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Lilo & Stitch' filminde Stitch aslında nedir?",
+  "secenekler": [
+   "Bir köpek",
+   "Bir robot",
+   "Bir oyuncak",
+   "Kaçak bir uzaylı deney"
+  ],
+  "dogru": 3,
+  "aciklama": "Stitch, kaçak bir uzaylı genetik deneyidir.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Külkedisi'ne (Sindirella) baloya gitmesi için yardım eden büyülü karakter kimdir?",
+  "secenekler": [
+   "Kötü kraliçe",
+   "Deniz cadısı",
+   "Sihirbaz",
+   "İyilik perisi"
+  ],
+  "dogru": 3,
+  "aciklama": "Sindirella'ya iyilik perisi yardım eder.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Aristokediler' (Aristocats) filmi hangi hayvanları konu alır?",
+  "secenekler": [
+   "Kediler",
+   "Köpekler",
+   "Kuşlar",
+   "Fareler"
+  ],
+  "dogru": 0,
+  "aciklama": "Film, soylu bir kedi ailesini anlatır.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Encanto' (Sihirli Aile) filmi hangi ülkede geçer?",
+  "secenekler": [
+   "Kolombiya",
+   "Meksika",
+   "Brezilya",
+   "Peru"
+  ],
+  "dogru": 0,
+  "aciklama": "Encanto, büyülü bir Kolombiya köyünde geçer.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Karlar Ülkesi'nde Elsa ve Anna hangi krallığın prensesleridir?",
+  "secenekler": [
+   "Corona",
+   "Arendelle",
+   "Agrabah",
+   "Atlantis"
+  ],
+  "dogru": 1,
+  "aciklama": "İki kardeş, Arendelle krallığının prensesleridir.",
+  "konu": "Karlar Ülkesi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Oyuncak Hikâyesi 3'te kreşte başı çeken çilek kokulu kötü ayı oyuncak kimdir?",
+  "secenekler": [
+   "Lotso",
+   "Ken",
+   "Prospector",
+   "Sid"
+  ],
+  "dogru": 0,
+  "aciklama": "Kötü ayı oyuncak Lotso'dur.",
+  "konu": "Oyuncak Hikâyesi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aladdin' filminde Jasmine'in evcil kaplanının adı nedir?",
+  "secenekler": [
+   "Abu",
+   "Rajah",
+   "Iago",
+   "Rafiki"
+  ],
+  "dogru": 1,
+  "aciklama": "Jasmine'in evcil kaplanının adı Rajah'tır.",
+  "konu": "Aladdin"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'6 Süper Kahraman' (Big Hero 6) filmindeki şişkin sağlık robotunun adı nedir?",
+  "secenekler": [
+   "Wall-E",
+   "Baymax",
+   "Eve",
+   "Chappie"
+  ],
+  "dogru": 1,
+  "aciklama": "Sevimli sağlık robotunun adı Baymax'tır.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Güzel ve Çirkin'de lanet bozulunca Çirkin kime dönüşür?",
+  "secenekler": [
+   "Bir kurbağaya",
+   "Yakışıklı bir prense",
+   "Bir kuşa",
+   "Bir ejderhaya"
+  ],
+  "dogru": 1,
+  "aciklama": "Lanet bozulunca Çirkin, bir prense dönüşür.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Yukarı Bak' (Up) filminde yaşlı Carl'a yolculuğunda eşlik eden izci çocuk kimdir?",
+  "secenekler": [
+   "Andy",
+   "Russell",
+   "Kevin",
+   "Dug"
+  ],
+  "dogru": 1,
+  "aciklama": "Carl'a izci Russell eşlik eder.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aslan Kral'da Simba'nın çocukluk arkadaşı ve sonradan eşi olan dişi aslan kimdir?",
+  "secenekler": [
+   "Sarabi",
+   "Nala",
+   "Shenzi",
+   "Kiara"
+  ],
+  "dogru": 1,
+  "aciklama": "Simba'nın eşi Nala'dır.",
+  "konu": "Aslan Kral"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ratatouille' filmi ağırlıklı olarak hangi şehirde geçer?",
+  "secenekler": [
+   "Paris",
+   "Roma",
+   "New York",
+   "Londra"
+  ],
+  "dogru": 0,
+  "aciklama": "Film, Paris'teki bir restoranda geçer.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Maleficent' filminde kötü peri rolünü hangi oyuncu canlandırmıştır?",
+  "secenekler": [
+   "Charlize Theron",
+   "Cate Blanchett",
+   "Angelina Jolie",
+   "Meryl Streep"
+  ],
+  "dogru": 2,
+  "aciklama": "Maleficent'i Angelina Jolie canlandırmıştır.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Saçörgüsü' (Tangled) filminde Rapunzel'in bukalemun arkadaşının adı nedir?",
+  "secenekler": [
+   "Pascal",
+   "Maximus",
+   "Flynn",
+   "Sven"
+  ],
+  "dogru": 0,
+  "aciklama": "Rapunzel'in bukalemun dostunun adı Pascal'dır.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Luca' (2021) adlı Pixar filmi hangi ülkede geçer?",
+  "secenekler": [
+   "İspanya",
+   "Yunanistan",
+   "İtalya",
+   "Fransa"
+  ],
+  "dogru": 2,
+  "aciklama": "Luca, İtalya'nın Riviera kıyısında geçer.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Mulan' filminde Mulan'a eşlik eden komik küçük ejderhanın adı nedir?",
+  "secenekler": [
+   "Sisu",
+   "Elliot",
+   "Smaug",
+   "Mushu"
+  ],
+  "dogru": 3,
+  "aciklama": "Mulan'ın ejderha dostunun adı Mushu'dur.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Canavarlar Şirketi'nde Sulley'in en yakın dostu olan tek gözlü yeşil canavar kimdir?",
+  "secenekler": [
+   "Randall",
+   "Boo",
+   "Mike Wazowski",
+   "Celia"
+  ],
+  "dogru": 2,
+  "aciklama": "Sulley'in dostu tek gözlü Mike Wazowski'dir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Karlar Ülkesi 2'de kardeşler hangi büyülü yere doğru yolculuk yapar?",
+  "secenekler": [
+   "Yüzen Adalar",
+   "Ejderha Dağı",
+   "Büyülü Orman",
+   "Buz Sarayı"
+  ],
+  "dogru": 2,
+  "aciklama": "Film, kardeşlerin Büyülü Orman'a yolculuğunu anlatır.",
+  "konu": "Karlar Ülkesi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Ruh' (Soul) adlı Pixar filminin kahramanı hangi mesleği yapmak ister?",
+  "secenekler": [
+   "Ressam",
+   "Caz piyanisti",
+   "Dansçı",
+   "Yazar"
+  ],
+  "dogru": 1,
+  "aciklama": "Joe, hayalindeki caz piyanisti kariyerinin peşindedir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'101 Dalmaçyalı'daki kürk düşkünü kötü karakter kimdir?",
+  "secenekler": [
+   "Ursula",
+   "Maleficent",
+   "Yzma",
+   "Cruella de Vil"
+  ],
+  "dogru": 3,
+  "aciklama": "Köpeklerin peşindeki kötü karakter Cruella de Vil'dir.",
+  "konu": "Klasikler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Pocahontas' filmi hangi kıtada geçer?",
+  "secenekler": [
+   "Afrika",
+   "Kuzey Amerika",
+   "Asya",
+   "Avrupa"
+  ],
+  "dogru": 1,
+  "aciklama": "Pocahontas, Kuzey Amerika yerli halkını konu alır.",
+  "konu": "Prensesler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Böcek Yaşamı' (A Bug's Life) filmi ağırlıklı olarak hangi böcekleri konu alır?",
+  "secenekler": [
+   "Arılar",
+   "Kelebekler",
+   "Karıncalar",
+   "Hamamböcekleri"
+  ],
+  "dogru": 2,
+  "aciklama": "Film, bir karınca kolonisini ve çekirgeleri anlatır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aladdin'in orijinal animasyon filminde Cin'i (Genie) seslendiren ünlü komedyen kimdir?",
+  "secenekler": [
+   "Robin Williams",
+   "Eddie Murphy",
+   "Jim Carrey",
+   "Mike Myers"
+  ],
+  "dogru": 0,
+  "aciklama": "Orijinal Cin'i Robin Williams seslendirmiştir.",
+  "konu": "Aladdin"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Cesur' (Brave) filminin okçu İskoç prensesi kimdir?",
+  "secenekler": [
+   "Elsa",
+   "Rapunzel",
+   "Jasmine",
+   "Merida"
+  ],
+  "dogru": 3,
+  "aciklama": "Brave'in kahramanı okçu prenses Merida'dır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "'Aslan Kral'ın 2019 versiyonu hangi teknikle yapılmıştır?",
+  "secenekler": [
+   "Stop-motion",
+   "Elle çizim",
+   "Fotogerçekçi bilgisayar animasyonu",
+   "Canlı tiyatro"
+  ],
+  "dogru": 2,
+  "aciklama": "2019 Aslan Kral, fotogerçekçi CGI ile yapılmıştır.",
+  "konu": "Aslan Kral"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Walt Disney ile birlikte şirketi kuran ağabeyi kimdir?",
+  "secenekler": [
+   "Ub Iwerks",
+   "Elias Disney",
+   "Roy O. Disney",
+   "Herbert Disney"
+  ],
+  "dogru": 2,
+  "aciklama": "Şirketi Walt ile ağabeyi Roy O. Disney kurdu.",
+  "konu": "Disney tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Mickey Mouse'un çizimlerini Walt Disney ile geliştiren baş animatör kimdir?",
+  "secenekler": [
+   "Ub Iwerks",
+   "Chuck Jones",
+   "Friz Freleng",
+   "Tex Avery"
+  ],
+  "dogru": 0,
+  "aciklama": "Mickey'nin çizimlerinde Ub Iwerks başrol oynadı.",
+  "konu": "Disney tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "İlk 'Oyuncak Hikâyesi'ni yöneten Pixar ismi kimdir?",
+  "secenekler": [
+   "Pete Docter",
+   "John Lasseter",
+   "Andrew Stanton",
+   "Brad Bird"
+  ],
+  "dogru": 1,
+  "aciklama": "Toy Story'yi John Lasseter yönetmiştir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Fantasia' (1940) hangi teknik yenilikte öncü oldu?",
+  "secenekler": [
+   "Renkli film",
+   "3 boyutlu film",
+   "Bilgisayar animasyonu",
+   "Stereo (çok kanallı) ses"
+  ],
+  "dogru": 3,
+  "aciklama": "Fantasia, Fantasound adlı stereo ses sistemiyle öncü oldu.",
+  "konu": "Disney tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Disney ve Pixar'ın ilk tamamen bilgisayarda üretilmiş uzun metrajlı animasyonu hangisidir?",
+  "secenekler": [
+   "Oyuncak Hikâyesi (1995)",
+   "Aslan Kral",
+   "Tarzan",
+   "Dinozor"
+  ],
+  "dogru": 0,
+  "aciklama": "Toy Story, ilk tam bilgisayar animasyonu uzun filmdir.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Aslan Kral'ın konusu hangi Shakespeare oyunuyla sıkça karşılaştırılır?",
+  "secenekler": [
+   "Macbeth",
+   "Othello",
+   "Hamlet",
+   "Romeo ve Juliet"
+  ],
+  "dogru": 2,
+  "aciklama": "Aslan Kral, sıkça Hamlet'e benzetilir.",
+  "konu": "Aslan Kral"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Walt Disney'in açtığı ilk tema parkı hangisidir?",
+  "secenekler": [
+   "Disney World, Florida",
+   "Disneyland Paris",
+   "Disneyland, Kaliforniya (1955)",
+   "Tokyo Disneyland"
+  ],
+  "dogru": 2,
+  "aciklama": "İlk park, 1955'te Kaliforniya'daki Disneyland'dir.",
+  "konu": "Disney tarihi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Pinokyo' filminin Oscar kazanan çok sevilen şarkısı hangisidir?",
+  "secenekler": [
+   "Hi-Ho",
+   "Baby Mine",
+   "Bibbidi-Bobbidi-Boo",
+   "When You Wish Upon a Star"
+  ],
+  "dogru": 3,
+  "aciklama": "Film, 'When You Wish Upon a Star' ile Oscar kazandı.",
+  "konu": "Şarkılar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Yukarı Bak' ve 'Ters Yüz' filmlerinin yönetmeni olan Pixar ismi kimdir?",
+  "secenekler": [
+   "Andrew Stanton",
+   "Pete Docter",
+   "Lee Unkrich",
+   "Brad Bird"
+  ],
+  "dogru": 1,
+  "aciklama": "Her iki film de Pete Docter imzalıdır.",
+  "konu": "Pixar"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Disney'in sahip olduğu, 'Star Wars'ı üreten yapım şirketi hangisidir?",
+  "secenekler": [
+   "Pixar",
+   "Marvel Studios",
+   "20th Century",
+   "Lucasfilm"
+  ],
+  "dogru": 3,
+  "aciklama": "Star Wars'ı üreten Lucasfilm 2012'de Disney'e katıldı.",
+  "konu": "Disney tarihi"
+ }
+]

@@ -1,0 +1,717 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Ceza davasında suç işlediği iddia edilen ve hakkında dava açılan kişiye ne denir?",
+  "secenekler": [
+   "Sanık",
+   "Tanık",
+   "Mağdur",
+   "Bilirkişi"
+  ],
+  "dogru": 0,
+  "aciklama": "Sanık, hakkında kamu davası açılmış kişidir.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir davada kendisine karşı dava açılan tarafa ne denir?",
+  "secenekler": [
+   "Davacı",
+   "Tanık",
+   "Davalı",
+   "Vekil"
+  ],
+  "dogru": 2,
+  "aciklama": "Davalı, aleyhine dava açılan taraftır.",
+  "konu": "Yargılama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir davayı açan, talepte bulunan tarafa ne denir?",
+  "secenekler": [
+   "Davalı",
+   "Sanık",
+   "Davacı",
+   "Bilirkişi"
+  ],
+  "dogru": 2,
+  "aciklama": "Davacı, mahkemeye başvurup dava açan taraftır.",
+  "konu": "Yargılama"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Suçtan zarar gören, hakkı ihlal edilen kişiye ne denir?",
+  "secenekler": [
+   "Mağdur",
+   "Fail",
+   "Tanık",
+   "Vekil"
+  ],
+  "dogru": 0,
+  "aciklama": "Mağdur, suçtan doğrudan zarar gören kişidir.",
+  "konu": "Temel kavramlar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'de bir kişi kaç yaşında oy kullanma (seçme) hakkını kazanır?",
+  "secenekler": [
+   "16",
+   "20",
+   "21",
+   "18"
+  ],
+  "dogru": 3,
+  "aciklama": "Seçme hakkı 18 yaşını dolduranlara tanınır.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Din ve devlet işlerinin birbirinden ayrı tutulması ilkesine ne denir?",
+  "secenekler": [
+   "Sosyal devlet",
+   "Üniter devlet",
+   "Federalizm",
+   "Laiklik"
+  ],
+  "dogru": 3,
+  "aciklama": "Laiklik, din ve devlet işlerinin ayrılığı ilkesidir.",
+  "konu": "Anayasa ilkeleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kişinin evine rızası dışında girilememesini güvence altına alan hak hangisidir?",
+  "secenekler": [
+   "Mülkiyet hakkı",
+   "Konut dokunulmazlığı",
+   "Seyahat özgürlüğü",
+   "Dilekçe hakkı"
+  ],
+  "dogru": 1,
+  "aciklama": "Konut dokunulmazlığı, kişinin evinin korunmasını sağlar.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kişinin inancını ve ibadetini seçme özgürlüğü hangi temel haktır?",
+  "secenekler": [
+   "Mülkiyet hakkı",
+   "Grev hakkı",
+   "Din ve vicdan özgürlüğü",
+   "Miras hakkı"
+  ],
+  "dogru": 2,
+  "aciklama": "Din ve vicdan özgürlüğü, inanç konusundaki temel haktır.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yargı yetkisini kullanan, bağımsız olması gereken organlar nelerdir?",
+  "secenekler": [
+   "Belediyeler",
+   "Valilikler",
+   "Mahkemeler",
+   "Bakanlıklar"
+  ],
+  "dogru": 2,
+  "aciklama": "Yargı yetkisi bağımsız mahkemelerce kullanılır.",
+  "konu": "Kuvvetler ayrılığı"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Vatandaşların kamu kurumlarına yazılı istek ve şikayet iletme hakkına ne denir?",
+  "secenekler": [
+   "Grev hakkı",
+   "Dilekçe hakkı",
+   "Seçme hakkı",
+   "Miras hakkı"
+  ],
+  "dogru": 1,
+  "aciklama": "Dilekçe hakkı, kamuya yazılı başvuru yapma hakkıdır.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir kişinin malı üzerinde kullanma, yararlanma ve tasarruf etme hakkına ne denir?",
+  "secenekler": [
+   "Mülkiyet hakkı",
+   "Kira hakkı",
+   "Rehin",
+   "Vekalet"
+  ],
+  "dogru": 0,
+  "aciklama": "Mülkiyet hakkı, mal üzerindeki en geniş yetkiyi verir.",
+  "konu": "Eşya hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Türkiye'nin yönetim biçimi (devlet şekli) nedir?",
+  "secenekler": [
+   "Monarşi",
+   "Federasyon",
+   "Krallık",
+   "Cumhuriyet"
+  ],
+  "dogru": 3,
+  "aciklama": "Türkiye bir cumhuriyettir.",
+  "konu": "Anayasa ilkeleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Duruşmada düzeni sağlayan, taraf ve tanıkları içeri çağıran görevliye ne denir?",
+  "secenekler": [
+   "Zabıt katibi",
+   "Bilirkişi",
+   "Mübaşir",
+   "İcra memuru"
+  ],
+  "dogru": 2,
+  "aciklama": "Mübaşir, duruşma düzeniyle ilgilenen mahkeme görevlisidir.",
+  "konu": "Yargılama görevlileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Mahkemede söylenenleri yazıya geçiren, tutanağı tutan görevli kimdir?",
+  "secenekler": [
+   "Mübaşir",
+   "Noter",
+   "Zabıt katibi",
+   "Avukat"
+  ],
+  "dogru": 2,
+  "aciklama": "Zabıt katibi, duruşma tutanağını tutan görevlidir.",
+  "konu": "Yargılama görevlileri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Anne-babanın reşit olmayan çocuğu üzerindeki hak ve sorumluluğuna ne denir?",
+  "secenekler": [
+   "Vesayet",
+   "Kayyımlık",
+   "Velayet",
+   "Vekalet"
+  ],
+  "dogru": 2,
+  "aciklama": "Velayet, ana-babanın küçük çocuk üzerindeki yetkisidir.",
+  "konu": "Aile hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Boşanma sonrası çocuğun veya eşin geçimi için ödenen paraya ne denir?",
+  "secenekler": [
+   "Nafaka",
+   "Tazminat",
+   "Harç",
+   "Teminat"
+  ],
+  "dogru": 0,
+  "aciklama": "Nafaka, geçim için ödenen düzenli paradır.",
+  "konu": "Aile hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bir malı bedel karşılığında kullanmak üzere yapılan sözleşme hangisidir?",
+  "secenekler": [
+   "Kira sözleşmesi",
+   "Satış sözleşmesi",
+   "Bağış",
+   "Vekalet"
+  ],
+  "dogru": 0,
+  "aciklama": "Kira sözleşmesinde bir mal bedel karşılığı kullanıma bırakılır.",
+  "konu": "Borçlar hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Haksız bir fiil sonucu uğranılan zararın para ile giderilmesine ne denir?",
+  "secenekler": [
+   "Ceza",
+   "Tazminat",
+   "Harç",
+   "Teminat"
+  ],
+  "dogru": 1,
+  "aciklama": "Tazminat, zararın para ile karşılanmasıdır.",
+  "konu": "Borçlar hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Devletin tek merkezden yönetildiği, bölünmez bütünlüğü esas alan yapıya ne denir?",
+  "secenekler": [
+   "Federal devlet",
+   "Konfederasyon",
+   "Site devleti",
+   "Üniter devlet"
+  ],
+  "dogru": 3,
+  "aciklama": "Üniter devlet tek merkezden yönetilir.",
+  "konu": "Anayasa ilkeleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Anayasamıza göre egemenlik kime aittir?",
+  "secenekler": [
+   "Cumhurbaşkanına",
+   "Yargıya",
+   "Bir aileye",
+   "Millete"
+  ],
+  "dogru": 3,
+  "aciklama": "Egemenlik kayıtsız şartsız millete aittir.",
+  "konu": "Anayasa ilkeleri"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Suç sayılmayan, genelde idari para cezasıyla karşılanan hafif hukuka aykırılıklara ne denir?",
+  "secenekler": [
+   "Cinayet",
+   "Tazminat",
+   "Haciz",
+   "Kabahat"
+  ],
+  "dogru": 3,
+  "aciklama": "Kabahatler, idari yaptırımla karşılanan hafif ihlallerdir.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Herkesin mahkemede hakkını arayabilmesi, dava açabilmesi hangi temel haktır?",
+  "secenekler": [
+   "Grev hakkı",
+   "Mülkiyet hakkı",
+   "Hak arama özgürlüğü",
+   "Miras hakkı"
+  ],
+  "dogru": 2,
+  "aciklama": "Hak arama özgürlüğü, mahkemeye başvurabilme hakkıdır.",
+  "konu": "Temel haklar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "İlk derece mahkemesi kararının yeniden incelenmesi için gidilen ikinci derece yola ne denir?",
+  "secenekler": [
+   "İstinaf",
+   "Temyiz",
+   "İtiraz",
+   "Islah"
+  ],
+  "dogru": 0,
+  "aciklama": "İstinaf, kararın bölge adliye mahkemesinde yeniden incelenmesidir.",
+  "konu": "Yargılama"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Adli yargıda istinaf başvurularını inceleyen mahkeme hangisidir?",
+  "secenekler": [
+   "Danıştay",
+   "Sayıştay",
+   "Uyuşmazlık Mahkemesi",
+   "Bölge Adliye Mahkemesi"
+  ],
+  "dogru": 3,
+  "aciklama": "İstinaf başvurularına Bölge Adliye Mahkemeleri bakar.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Tüketici ile satıcı arasındaki uyuşmazlıklara hangi mahkeme bakar?",
+  "secenekler": [
+   "İş Mahkemesi",
+   "Ağır Ceza Mahkemesi",
+   "Vergi Mahkemesi",
+   "Tüketici Mahkemesi"
+  ],
+  "dogru": 3,
+  "aciklama": "Tüketici uyuşmazlıklarına Tüketici Mahkemeleri bakar.",
+  "konu": "Mahkeme türleri"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Latince 'ignorantia legis non excusat' sözü neyi anlatır?",
+  "secenekler": [
+   "Şüpheden sanık yararlanır",
+   "Kanunu bilmemek mazeret sayılmaz",
+   "Sözleşmelere uyulmalıdır",
+   "Kanunsuz ceza olmaz"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu ilke, kanunu bilmemenin sorumluluktan kurtarmadığını belirtir.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hukukta 'bona fide' terimi hangi kavramı ifade eder?",
+  "secenekler": [
+   "Kötü niyet",
+   "Kesin hüküm",
+   "Zorunluluk hali",
+   "İyi niyet"
+  ],
+  "dogru": 3,
+  "aciklama": "Bona fide, iyi niyet anlamına gelir.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Latince 'ne bis in idem' ilkesi neyi ifade eder?",
+  "secenekler": [
+   "Kimse aynı suçtan iki kez yargılanamaz",
+   "Karşı taraf da dinlenmeli",
+   "Kanun serttir ama kanundur",
+   "Suç kişiseldir"
+  ],
+  "dogru": 0,
+  "aciklama": "Bu ilke, aynı fiilden iki kez yargılama yapılamayacağını belirtir.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kendisine yönelik haksız saldırıyı önlemek için zorunlu ölçüde güç kullanmaya ne denir?",
+  "secenekler": [
+   "Zamanaşımı",
+   "Meşru savunma",
+   "Teşebbüs",
+   "Tahrik"
+  ],
+  "dogru": 1,
+  "aciklama": "Meşru savunma, haksız saldırıya karşı yapılan savunmadır.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir suçun icrasına başlanıp elde olmayan nedenlerle tamamlanamamasına ne denir?",
+  "secenekler": [
+   "İştirak",
+   "Teşebbüs",
+   "Tekerrür",
+   "Af"
+  ],
+  "dogru": 1,
+  "aciklama": "Teşebbüs, suçun tamamlanamadan kalmasıdır.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir suçun birden fazla kişi tarafından birlikte işlenmesine ne denir?",
+  "secenekler": [
+   "İştirak",
+   "Tekerrür",
+   "Teşebbüs",
+   "Zamanaşımı"
+  ],
+  "dogru": 0,
+  "aciklama": "İştirak, suça birden çok kişinin katılmasıdır.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Failin sonucu bilerek ve isteyerek hareket etmesine ceza hukukunda ne denir?",
+  "secenekler": [
+   "Taksir",
+   "Kast",
+   "Tahrik",
+   "Kusursuzluk"
+  ],
+  "dogru": 1,
+  "aciklama": "Kast, suçu bilerek ve isteyerek işleme iradesidir.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dikkatsizlik veya tedbirsizlik sonucu istenmeden zarara yol açmaya ne denir?",
+  "secenekler": [
+   "Kast",
+   "Teşebbüs",
+   "Taksir",
+   "Meşru savunma"
+  ],
+  "dogru": 2,
+  "aciklama": "Taksir, özensizlik sonucu oluşan kusurdur.",
+  "konu": "Ceza hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir kişinin başkasının borcunu ödeyeceğine dair alacaklıya güvence vermesine ne denir?",
+  "secenekler": [
+   "Rehin",
+   "Kefalet",
+   "Takas",
+   "Vekalet"
+  ],
+  "dogru": 1,
+  "aciklama": "Kefalet, başkasının borcuna kişisel güvence vermektir.",
+  "konu": "Borçlar hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir taşınmazın (örneğin evin) bir borca teminat gösterilmesine ne denir?",
+  "secenekler": [
+   "İpotek",
+   "Haciz",
+   "Kira",
+   "Zilyetlik"
+  ],
+  "dogru": 0,
+  "aciklama": "İpotek, taşınmaz üzerinde kurulan rehin hakkıdır.",
+  "konu": "Eşya hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dernek ve şirket gibi hukukça kişilik tanınan topluluklara ne denir?",
+  "secenekler": [
+   "Gerçek kişi",
+   "Vasi",
+   "Kayyım",
+   "Tüzel kişi"
+  ],
+  "dogru": 3,
+  "aciklama": "Tüzel kişiler, hukukça kişilik tanınan topluluklardır.",
+  "konu": "Kişiler hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hak ve borçlara sahip olabilme, doğumla kazanılan yeteneğe ne denir?",
+  "secenekler": [
+   "Fiil ehliyeti",
+   "Vekalet",
+   "Vesayet",
+   "Hak ehliyeti"
+  ],
+  "dogru": 3,
+  "aciklama": "Hak ehliyeti, haklara sahip olabilme yeteneğidir.",
+  "konu": "Kişiler hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kişinin kendi işlemleriyle hak kazanıp borç altına girebilme yeteneğine ne denir?",
+  "secenekler": [
+   "Hak ehliyeti",
+   "Fiil ehliyeti",
+   "Hısımlık",
+   "Zilyetlik"
+  ],
+  "dogru": 1,
+  "aciklama": "Fiil ehliyeti, kişinin işlemleriyle hukuki sonuç doğurma yeteneğidir.",
+  "konu": "Kişiler hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Vergi uyuşmazlıklarına bakan mahkemeler hangi yargı koluna bağlıdır?",
+  "secenekler": [
+   "Adli yargı",
+   "İdari yargı",
+   "Askeri yargı",
+   "Anayasa yargısı"
+  ],
+  "dogru": 1,
+  "aciklama": "Vergi mahkemeleri idari yargı kolunda yer alır.",
+  "konu": "Yargı örgütü"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Reşit olmayan veya kısıtlı kişilerin haklarını korumak için atanan yasal temsilciye ne denir?",
+  "secenekler": [
+   "Vekil",
+   "Vasi",
+   "Kefil",
+   "Bilirkişi"
+  ],
+  "dogru": 1,
+  "aciklama": "Vasi, vesayet altındaki kişinin yasal temsilcisidir.",
+  "konu": "Aile hukuku"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
+  "secenekler": [
+   "450",
+   "550",
+   "600",
+   "650"
+  ],
+  "dogru": 2,
+  "aciklama": "TBMM 600 milletvekilinden oluşur.",
+  "konu": "Anayasa"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Savcının soruşturma sonunda dava açmak için hazırladığı, suçlamayı içeren belgeye ne denir?",
+  "secenekler": [
+   "İddianame",
+   "Vasiyetname",
+   "İhtarname",
+   "Tutanak"
+  ],
+  "dogru": 0,
+  "aciklama": "İddianame, savcının kamu davasını açtığı belgedir.",
+  "konu": "Ceza yargılaması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Bir kişinin hakkındaki suçlamadan mahkemece aklanmasına ne denir?",
+  "secenekler": [
+   "Beraat",
+   "Mahkumiyet",
+   "Tahliye",
+   "Temyiz"
+  ],
+  "dogru": 0,
+  "aciklama": "Beraat, sanığın suçsuz bulunarak aklanmasıdır.",
+  "konu": "Ceza yargılaması"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hukukta gerçek kişilik ne zaman başlar?",
+  "secenekler": [
+   "Nişanlanmayla",
+   "18 yaşında",
+   "Sağ ve tam doğumla",
+   "Evlenmeyle"
+  ],
+  "dogru": 2,
+  "aciklama": "Kişilik, çocuğun sağ ve tam doğmasıyla başlar.",
+  "konu": "Kişiler hukuku"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Latince 'dura lex sed lex' sözü neyi ifade eder?",
+  "secenekler": [
+   "Kanunu bilmemek mazeret değil",
+   "Kanun serttir ama kanundur",
+   "İyi niyet korunur",
+   "Karşı taraf da dinlenmeli"
+  ],
+  "dogru": 1,
+  "aciklama": "Bu söz, kanun sert de olsa uyulması gerektiğini belirtir.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Latince 'audiatur et altera pars' ilkesi neyi anlatır?",
+  "secenekler": [
+   "Karşı taraf da dinlenmelidir",
+   "Şüpheden sanık yararlanır",
+   "Kanun geriye yürümez",
+   "Söz senettir"
+  ],
+  "dogru": 0,
+  "aciklama": "Bu ilke, her iki tarafın da dinlenmesi gerektiğini belirtir.",
+  "konu": "Latince deyimler"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hakim ve savcıların atama, terfi gibi özlük işlerine bakan kurul hangisidir?",
+  "secenekler": [
+   "Yüksek Seçim Kurulu",
+   "Hakimler ve Savcılar Kurulu (HSK)",
+   "Sayıştay",
+   "Danıştay"
+  ],
+  "dogru": 1,
+  "aciklama": "HSK, hakim ve savcıların özlük işlerini yürütür.",
+  "konu": "Yargı örgütü"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Seçimlerin yönetim ve denetimiyle görevli, seçim uyuşmazlıklarını kesin karara bağlayan kurul hangisidir?",
+  "secenekler": [
+   "Anayasa Mahkemesi",
+   "Hakimler ve Savcılar Kurulu",
+   "Yüksek Seçim Kurulu (YSK)",
+   "TBMM Başkanlığı"
+  ],
+  "dogru": 2,
+  "aciklama": "YSK, seçimleri yönetir ve seçim uyuşmazlıklarını çözer.",
+  "konu": "Anayasa"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Sözleşme ve sebepsiz zenginleşmenin yanında borcun üçüncü temel kaynağı hangisidir?",
+  "secenekler": [
+   "Miras",
+   "Vekalet",
+   "Haksız fiil",
+   "Tazminat"
+  ],
+  "dogru": 2,
+  "aciklama": "Borç; sözleşme, haksız fiil ve sebepsiz zenginleşmeden doğar.",
+  "konu": "Borçlar hukuku"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Türk Medeni Kanunu'nda eşler arası yasal mal rejimi hangisidir?",
+  "secenekler": [
+   "Mal ayrılığı",
+   "Edinilmiş mallara katılma",
+   "Mal ortaklığı",
+   "Paylaşmalı mal ayrılığı"
+  ],
+  "dogru": 1,
+  "aciklama": "Yasal mal rejimi, edinilmiş mallara katılma rejimidir.",
+  "konu": "Aile hukuku"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Avrupa İnsan Hakları Sözleşmesi'ne dayalı hak ihlali başvurularını inceleyen uluslararası mahkeme hangisidir?",
+  "secenekler": [
+   "Uluslararası Adalet Divanı",
+   "Anayasa Mahkemesi",
+   "Avrupa Parlamentosu",
+   "Avrupa İnsan Hakları Mahkemesi (AİHM)"
+  ],
+  "dogru": 3,
+  "aciklama": "AİHM, sözleşmeye taraf ülkelerdeki hak ihlallerini inceler.",
+  "konu": "Uluslararası hukuk"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Kesinleşmiş kararın icrasında borçlunun malını satıp alacaklıya ödeme yapan devlet dairesi hangisidir?",
+  "secenekler": [
+   "İcra Dairesi",
+   "Noter",
+   "Tapu Müdürlüğü",
+   "Nüfus Müdürlüğü"
+  ],
+  "dogru": 0,
+  "aciklama": "İcra Dairesi, mahkeme kararlarının zorla yerine getirilmesini sağlar.",
+  "konu": "İcra ve iflas"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Bir malı fiilen elinde bulundurma, üzerinde egemenlik kurma durumuna hukukta ne denir?",
+  "secenekler": [
+   "İpotek",
+   "Mülkiyet",
+   "İntifa",
+   "Zilyetlik"
+  ],
+  "dogru": 3,
+  "aciklama": "Zilyetlik, bir şeyi fiilen elde bulundurmadır.",
+  "konu": "Eşya hukuku"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Ceza yargılamasında savcının suç şüphesini araştırdığı, dava açılmadan önceki evreye ne denir?",
+  "secenekler": [
+   "Kovuşturma",
+   "İnfaz",
+   "Soruşturma",
+   "Temyiz"
+  ],
+  "dogru": 2,
+  "aciklama": "Soruşturma, iddianame öncesi araştırma evresidir.",
+  "konu": "Ceza yargılaması"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Hukukun yazılı olmayan kaynaklarından, toplumda uyulması zorunlu görülen yerleşik kurallara ne denir?",
+  "secenekler": [
+   "Örf ve adet hukuku",
+   "İçtihat",
+   "Doktrin",
+   "Yönetmelik"
+  ],
+  "dogru": 0,
+  "aciklama": "Örf ve adet hukuku, yazısız ama bağlayıcı yerleşik kurallardır.",
+  "konu": "Hukukun kaynakları"
+ }
+]

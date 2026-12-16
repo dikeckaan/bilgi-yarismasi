@@ -112,6 +112,11 @@ def _connect() -> sqlite3.Connection:
     if "pin_hash" not in cols:
         conn.execute("ALTER TABLE users ADD COLUMN pin_hash TEXT")
         conn.commit()
+    # göç: zarta sorularına botların kullanacağı hazır sahte şıklar (JSON liste)
+    zcols = {r[1] for r in conn.execute("PRAGMA table_info(zarta_q)").fetchall()}
+    if "fakes" not in zcols:
+        conn.execute("ALTER TABLE zarta_q ADD COLUMN fakes TEXT")
+        conn.commit()
     return conn
 
 

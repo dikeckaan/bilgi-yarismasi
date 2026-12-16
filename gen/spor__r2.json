@@ -1,0 +1,652 @@
+[
+ {
+  "difficulty": "kolay",
+  "soru": "Potanın yerden yüksekliği basketbolda yaklaşık kaç metredir?",
+  "secenekler": [
+   "3,05 m",
+   "1 m",
+   "5 m",
+   "2 m"
+  ],
+  "dogru": 0,
+  "aciklama": "Basketbol potası zeminden yaklaşık 3,05 metre yüksektedir.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tenis hangi aletle oynanır?",
+  "secenekler": [
+   "Sopa",
+   "Raket",
+   "Eldiven",
+   "İsteka"
+  ],
+  "dogru": 1,
+  "aciklama": "Tenis, raketle oynanan bir spordur.",
+  "konu": "Tenis"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Yüzme yarışları genellikle nerede yapılır?",
+  "secenekler": [
+   "Pistte",
+   "Kortta",
+   "Havuzda",
+   "Ringde"
+  ],
+  "dogru": 2,
+  "aciklama": "Yüzme yarışları yüzme havuzlarında yapılır.",
+  "konu": "Yüzme"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Kayak hangi mevsim sporudur?",
+  "secenekler": [
+   "Yaz",
+   "İlkbahar",
+   "Sonbahar",
+   "Kış"
+  ],
+  "dogru": 3,
+  "aciklama": "Kayak, kar üzerinde yapılan bir kış sporudur.",
+  "konu": "Kış sporları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Futbolda penaltı hangi noktadan kullanılır?",
+  "secenekler": [
+   "Ceza noktasından",
+   "Orta yuvarlaktan",
+   "Korner bayrağından",
+   "Taç çizgisinden"
+  ],
+  "dogru": 0,
+  "aciklama": "Penaltı, ceza sahası içindeki penaltı noktasından kullanılır.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Bisiklet sürerken baş güvenliği için ne takılır?",
+  "secenekler": [
+   "Eldiven",
+   "Kask",
+   "Gözlük",
+   "Dizlik"
+  ],
+  "dogru": 1,
+  "aciklama": "Bisiklette baş güvenliği için kask takılır.",
+  "konu": "Bisiklet"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Atletizm koşuları hangi zeminde yapılır?",
+  "secenekler": [
+   "Kortta",
+   "Ringde",
+   "Pistte",
+   "Havuzda"
+  ],
+  "dogru": 2,
+  "aciklama": "Atletizm koşuları oval bir pistte yapılır.",
+  "konu": "Atletizm"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Boks maçları nerede yapılır?",
+  "secenekler": [
+   "Havuzda",
+   "Kortta",
+   "Pistte",
+   "Ringde"
+  ],
+  "dogru": 3,
+  "aciklama": "Boks, halatlarla çevrili bir ringde yapılır.",
+  "konu": "Boks"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Futbolda top yan çizgiyi tamamen geçerse oyun nasıl devam eder?",
+  "secenekler": [
+   "Taç atışıyla",
+   "Kornerle",
+   "Penaltıyla",
+   "Golle"
+  ],
+  "dogru": 0,
+  "aciklama": "Top yan çizgiyi geçince taç atışı kullanılır.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "'Smaç' terimi hangi sporda kullanılır?",
+  "secenekler": [
+   "Satranç",
+   "Voleybol",
+   "Golf",
+   "Okçuluk"
+  ],
+  "dogru": 1,
+  "aciklama": "Voleybolda topu sert vuruşla indirmeye smaç denir.",
+  "konu": "Voleybol kavramları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Okçulukta hedefe ne ile atış yapılır?",
+  "secenekler": [
+   "Top",
+   "Raket",
+   "Ok ve yay",
+   "İsteka"
+  ],
+  "dogru": 2,
+  "aciklama": "Okçulukta yay yardımıyla ok atılır.",
+  "konu": "Okçuluk"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir top sporu değildir?",
+  "secenekler": [
+   "Futbol",
+   "Basketbol",
+   "Voleybol",
+   "Yüzme"
+  ],
+  "dogru": 3,
+  "aciklama": "Yüzmede top kullanılmaz.",
+  "konu": "Genel spor"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Buz pateni hangi zemin üzerinde yapılır?",
+  "secenekler": [
+   "Buz",
+   "Çim",
+   "Kum",
+   "Su"
+  ],
+  "dogru": 0,
+  "aciklama": "Buz pateni, buz üzerinde kayarak yapılır.",
+  "konu": "Kış sporları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Futbol sahasının tam ortasındaki daireye ne denir?",
+  "secenekler": [
+   "Ceza sahası",
+   "Orta yuvarlak",
+   "Kale alanı",
+   "Korner yayı"
+  ],
+  "dogru": 1,
+  "aciklama": "Maç, orta yuvarlaktan başlama vuruşuyla başlar.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Tenis maçları hangi adı taşıyan sahada oynanır?",
+  "secenekler": [
+   "Ring",
+   "Pist",
+   "Kort",
+   "Pota"
+  ],
+  "dogru": 2,
+  "aciklama": "Tenis maçları kort adı verilen sahada oynanır.",
+  "konu": "Tenis"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Topu file üzerinden ellerle oynanan spor hangisidir?",
+  "secenekler": [
+   "Futbol",
+   "Hokey",
+   "Ragbi",
+   "Voleybol"
+  ],
+  "dogru": 3,
+  "aciklama": "Voleybolda top file üzerinden ellerle oynanır.",
+  "konu": "Voleybol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Jimnastik sporcuları hangi yeteneği sergiler?",
+  "secenekler": [
+   "Esneklik ve denge",
+   "Ağırlık kaldırma",
+   "Uzun koşu",
+   "Nişan alma"
+  ],
+  "dogru": 0,
+  "aciklama": "Jimnastik esneklik, denge ve beceri gerektirir.",
+  "konu": "Jimnastik"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi bir raket sporudur?",
+  "secenekler": [
+   "Güreş",
+   "Badminton",
+   "Yüzme",
+   "Halter"
+  ],
+  "dogru": 1,
+  "aciklama": "Badminton, raketle tüylü top (mekik) kullanılan bir spordur.",
+  "konu": "Raket sporları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Futbolda bir gol atılınca takımın skoru nasıl değişir?",
+  "secenekler": [
+   "Değişmez",
+   "Bir sayı azalır",
+   "Bir sayı artar",
+   "İki sayı artar"
+  ],
+  "dogru": 2,
+  "aciklama": "Her gol takımın skorunu bir artırır.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "kolay",
+  "soru": "Hangisi su üzerinde yapılan bir spordur?",
+  "secenekler": [
+   "Halter",
+   "Eskrim",
+   "Satranç",
+   "Kürek"
+  ],
+  "dogru": 3,
+  "aciklama": "Kürek, tekneyle su üzerinde yapılan bir spordur.",
+  "konu": "Su sporları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Badmintonda file üzerinden geçirilen tüylü nesneye ne denir?",
+  "secenekler": [
+   "Mekik",
+   "Pak",
+   "Disk",
+   "Mermi"
+  ],
+  "dogru": 0,
+  "aciklama": "Badmintonda file üzerinden mekik (shuttlecock) geçirilir.",
+  "konu": "Raket sporları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Voleybolda kolları birleştirip alttan yapılan karşılamaya ne denir?",
+  "secenekler": [
+   "Smaç",
+   "Manşet",
+   "Servis",
+   "Blok"
+  ],
+  "dogru": 1,
+  "aciklama": "Manşet, kolları birleştirip topu alttan karşılama tekniğidir.",
+  "konu": "Voleybol kavramları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Futbolda serbest vuruşta savunma topa en az kaç metre uzakta durur?",
+  "secenekler": [
+   "5 m",
+   "15 m",
+   "9,15 m",
+   "2 m"
+  ],
+  "dogru": 2,
+  "aciklama": "Serbest vuruşlarda savunma 9,15 metre geride durur.",
+  "konu": "Futbol kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Teniste 40-40 eşitliğine ne ad verilir?",
+  "secenekler": [
+   "Ace",
+   "Love",
+   "Set",
+   "Deuce"
+  ],
+  "dogru": 3,
+  "aciklama": "Teniste 40-40 skoruna deuce denir.",
+  "konu": "Tenis kavramları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Golfte bir deliği par'ın bir vuruş altında bitirmeye ne denir?",
+  "secenekler": [
+   "Birdie",
+   "Bogey",
+   "Par",
+   "Double"
+  ],
+  "dogru": 0,
+  "aciklama": "Par'ın bir altında bitirmeye birdie denir.",
+  "konu": "Golf"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Buz hokeyinde bir takım sahada kaleci dahil kaç oyuncu bulundurur?",
+  "secenekler": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "dogru": 1,
+  "aciklama": "Buz hokeyinde kaleci dahil altı oyuncu sahada olur.",
+  "konu": "Buz hokeyi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Ragbide sayı (try) yapmak için top rakip alanda ne yapılır?",
+  "secenekler": [
+   "Potaya atılır",
+   "Fileyi aşırılır",
+   "Yere değdirilir",
+   "Deliğe sokulur"
+  ],
+  "dogru": 2,
+  "aciklama": "Ragbide try için top rakip alanda yere değdirilir.",
+  "konu": "Ragbi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Atletizm bayrak yarışında koşucular birbirine ne devreder?",
+  "secenekler": [
+   "Top",
+   "Bayrak bezi",
+   "Mekik",
+   "Baton (çubuk)"
+  ],
+  "dogru": 3,
+  "aciklama": "Bayrak yarışında koşucular birbirlerine baton verir.",
+  "konu": "Atletizm"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Yüzmede dört stilin arka arkaya yüzüldüğü yarışa ne denir?",
+  "secenekler": [
+   "Karışık (medley)",
+   "Serbest",
+   "Triatlon",
+   "Maraton"
+  ],
+  "dogru": 0,
+  "aciklama": "Karışık yarışta kelebek, sırt, kurbağa ve serbest sırayla yüzülür.",
+  "konu": "Yüzme"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Teniste bir seti kazanmak için en az kaç oyun almak gerekir?",
+  "secenekler": [
+   "3",
+   "6",
+   "5",
+   "9"
+  ],
+  "dogru": 1,
+  "aciklama": "Bir seti kazanmak için en az iki fark ile 6 oyun gerekir.",
+  "konu": "Tenis kuralları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Satrançta oyunun temel amacı nedir?",
+  "secenekler": [
+   "Tüm piyonları almak",
+   "Vezir çıkarmak",
+   "Rakip şahı mat etmek",
+   "Rok yapmak"
+  ],
+  "dogru": 2,
+  "aciklama": "Satrançta amaç rakibin şahını mat konumuna getirmektir.",
+  "konu": "Satranç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Satrançta 'rok' hamlesi hangi iki taşı birlikte oynatır?",
+  "secenekler": [
+   "Vezir ve fil",
+   "İki at",
+   "Vezir ve kale",
+   "Şah ve kale"
+  ],
+  "dogru": 3,
+  "aciklama": "Rok, şah ile kalenin birlikte yer değiştirdiği özel hamledir.",
+  "konu": "Satranç"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Masa tenisi topu hangi malzemeden yapılır?",
+  "secenekler": [
+   "Hafif plastik",
+   "Deri",
+   "Kauçuk",
+   "Metal"
+  ],
+  "dogru": 0,
+  "aciklama": "Masa tenisi topu hafif, içi boş plastik bir toptur.",
+  "konu": "Masa tenisi"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Hentbolda bir takım sahada kaleci dahil kaç oyuncu bulundurur?",
+  "secenekler": [
+   "5",
+   "7",
+   "6",
+   "11"
+  ],
+  "dogru": 1,
+  "aciklama": "Hentbolda kaleci dahil yedi oyuncu sahada olur.",
+  "konu": "Hentbol"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Cirit atma hangi atletizm kategorisine girer?",
+  "secenekler": [
+   "Koşu",
+   "Atlama",
+   "Atma branşları",
+   "Engelli koşu"
+  ],
+  "dogru": 2,
+  "aciklama": "Cirit; gülle ve disk gibi atma branşlarındandır.",
+  "konu": "Atletizm"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Olimpiyatlarda ikinci olan sporcuya hangi madalya verilir?",
+  "secenekler": [
+   "Altın",
+   "Bronz",
+   "Platin",
+   "Gümüş"
+  ],
+  "dogru": 3,
+  "aciklama": "İkincilik ödülü gümüş madalyadır.",
+  "konu": "Olimpiyatlar"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Basketbolda rakibin şutunu havada engellemeye ne denir?",
+  "secenekler": [
+   "Blok",
+   "Asist",
+   "Ribaund",
+   "Faul"
+  ],
+  "dogru": 0,
+  "aciklama": "Topu havada engelleyerek durdurmaya blok denir.",
+  "konu": "Basketbol kavramları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Futbolda bir oyuncunun yanlışlıkla kendi kalesine attığı gole ne denir?",
+  "secenekler": [
+   "Hat-trick",
+   "Kendi kalesine gol",
+   "Asist",
+   "Penaltı"
+  ],
+  "dogru": 1,
+  "aciklama": "Oyuncunun kendi kalesine attığı gole 'kendi kalesine gol' denir.",
+  "konu": "Futbol kavramları"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Dağcıların en büyük hedefi olan, dünyanın en yüksek dağı hangisidir?",
+  "secenekler": [
+   "Uludağ",
+   "Erciyes",
+   "Everest",
+   "Kaçkar"
+  ],
+  "dogru": 2,
+  "aciklama": "Everest, dünyanın en yüksek dağı olarak dağcıların hedefidir.",
+  "konu": "Dağcılık"
+ },
+ {
+  "difficulty": "orta",
+  "soru": "Kano sporu nerede yapılır?",
+  "secenekler": [
+   "Karda",
+   "Çimde",
+   "Kumda",
+   "Suda"
+  ],
+  "dogru": 3,
+  "aciklama": "Kano, su üzerinde yapılan bir spordur.",
+  "konu": "Su sporları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Golfte par'ın iki vuruş altında bitirmeye ne denir?",
+  "secenekler": [
+   "Eagle",
+   "Birdie",
+   "Bogey",
+   "Par"
+  ],
+  "dogru": 0,
+  "aciklama": "Par'ın iki altında bitirmeye eagle denir.",
+  "konu": "Golf"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Uluslararası kurala göre basketbolda hücum takımı şutu kaç saniye içinde atmalıdır?",
+  "secenekler": [
+   "30 saniye",
+   "24 saniye",
+   "45 saniye",
+   "12 saniye"
+  ],
+  "dogru": 1,
+  "aciklama": "FIBA kurallarına göre hücum süresi 24 saniyedir.",
+  "konu": "Basketbol kuralları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Satrançta at taşı nasıl hareket eder?",
+  "secenekler": [
+   "Düz çizgide",
+   "Çapraz",
+   "'L' biçiminde",
+   "Her yöne tek kare"
+  ],
+  "dogru": 2,
+  "aciklama": "At, iki-bir oranında 'L' biçiminde hareket eder ve taşların üzerinden atlayabilir.",
+  "konu": "Satranç"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "'Maraton' adı hangi antik olaydan gelir?",
+  "secenekler": [
+   "Roma arena yarışları",
+   "Mısır piramidi töreni",
+   "Olympia at yarışı",
+   "Marathon'dan Atina'ya koşan ulak efsanesi"
+  ],
+  "dogru": 3,
+  "aciklama": "Maraton adı, Marathon ovasından Atina'ya koşan ulak efsanesinden gelir.",
+  "konu": "Atletizm"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Eskrimde elektronik puanlama neyi algılar?",
+  "secenekler": [
+   "Silah ucunun rakibe değmesini",
+   "Ayak hareketini",
+   "Nefesi",
+   "Göz temasını"
+  ],
+  "dogru": 0,
+  "aciklama": "Eskrimde silah ucunun rakibe değmesi elektronik olarak sayılır.",
+  "konu": "Eskrim"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Erkeklerde dekatlon yapılırken kadınlarda yedi branşlı karşılığı hangisidir?",
+  "secenekler": [
+   "Triatlon",
+   "Heptatlon",
+   "Biatlon",
+   "Pentatlon"
+  ],
+  "dogru": 1,
+  "aciklama": "Erkeklerde on branşlı dekatlon, kadınlarda yedi branşlı heptatlon yapılır.",
+  "konu": "Atletizm"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Tenis Grand Slam turnuvalarından toprak (kil) kortta oynananı hangisidir?",
+  "secenekler": [
+   "Wimbledon",
+   "Avustralya Açık",
+   "Fransa Açık (Roland Garros)",
+   "ABD Açık"
+  ],
+  "dogru": 2,
+  "aciklama": "Roland Garros, kil kortta oynanan Grand Slam turnuvasıdır.",
+  "konu": "Tenis"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Formula 1'de araçların bakım ve lastik değişimi yaptığı alana ne denir?",
+  "secenekler": [
+   "Paddock",
+   "Grid",
+   "Şikan",
+   "Pit"
+  ],
+  "dogru": 3,
+  "aciklama": "Bakım ve lastik değişimi için araçlar pit alanına girer.",
+  "konu": "Motor sporları"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Buz hokeyi maçı kaç periyottan oluşur?",
+  "secenekler": [
+   "Üç",
+   "İki",
+   "Dört",
+   "Beş"
+  ],
+  "dogru": 0,
+  "aciklama": "Buz hokeyi maçı üç periyottan oluşur.",
+  "konu": "Buz hokeyi"
+ },
+ {
+  "difficulty": "zor",
+  "soru": "Judo ve karate gibi sporlarda en üst ustalık seviyesi hangi kuşak rengiyle simgelenir?",
+  "secenekler": [
+   "Beyaz",
+   "Siyah",
+   "Sarı",
+   "Yeşil"
+  ],
+  "dogru": 1,
+  "aciklama": "İleri seviye ustalık genellikle siyah kuşakla simgelenir.",
+  "konu": "Dövüş sporları"
+ }
+]
