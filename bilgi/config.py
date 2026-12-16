@@ -30,6 +30,9 @@ DEV_SHOW_OTP = os.getenv("DEV_SHOW_OTP", "0") == "1"
 
 PUBLIC_URL = os.getenv("PUBLIC_URL", "https://bilgi.kaandikec.com").rstrip("/")
 
+# Giriş yöntemi: "username" (kullanıcı adı + isteğe bağlı PIN) ya da "email" (OTP).
+AUTH_MODE = os.getenv("AUTH_MODE", "username").strip().lower()
+
 # --- Erişim (herkes girebilir; isteğe bağlı kısıtlama) ---
 # Virgülle ayrılmış e-posta allowlist; boşsa herkese açık.
 ALLOW_EMAILS = {e.strip().lower() for e in os.getenv("ALLOW_EMAILS", "").split(",") if e.strip()}

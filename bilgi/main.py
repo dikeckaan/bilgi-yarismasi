@@ -4,8 +4,9 @@ import json
 import logging
 from typing import Optional
 
+import hashlib
 from fastapi import FastAPI, Request, WebSocket, WebSocketDisconnect, Depends, HTTPException
-from fastapi.responses import JSONResponse, FileResponse
+from fastapi.responses import JSONResponse, FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -17,6 +18,21 @@ logging.basicConfig(level=logging.INFO,
 log = logging.getLogger("bilgi")
 
 app = FastAPI(title="EVREN Bilgi Yarışması")
+
+
+def _asset_version() -> str:
+    h = hashlib.sha1()
+    for name in ("index.html", "app.js", "styles.css"):
+        p = config.STATIC_DIR / name
+        try:
+            st = p.stat()
+            h.update(f"{name}:{st.st_mtime_ns}:{st.st_size}".encode())
+        except OSError:
+            pass
+    return h.hexdigest()[:10]
+
+
+ASSET_V = _asset_version()
 
 
 # ----------------- yaşam döngüsü -----------------
@@ -61,6 +77,11 @@ class VerifyIn(BaseModel):
     code: str
 
 
+class UsernameIn(BaseModel):
+    username: str
+    pin: Optional[str] = ""
+
+
 class StartIn(BaseModel):
     mode: str = "solo"
     category: Optional[str] = None
@@ -90,6 +111,22 @@ class RoomIn(BaseModel):
 
 
 # ----------------- kimlik uçları -----------------
+@app.get("/api/config")
+async def app_config():
+    return {"auth_mode": config.AUTH_MODE}
+
+
+@app.post("/api/auth/username")
+async def auth_username(body: UsernameIn):
+    res = await auth.login_username(body.username, body.pin or "")
+    if not res.get("ok"):
+        return JSONResponse(res, status_code=400)
+    resp = JSONResponse(res)
+    resp.set_cookie("bilgi_token", res["token"], max_age=config.SESSION_TTL,
+                    httponly=True, samesite="lax", secure=config.PUBLIC_URL.startswith("https"))
+    return resp
+
+
 @app.post("/api/auth/request")
 async def auth_request(body: EmailIn):
     return JSONResponse(await auth.request_otp(body.email))
@@ -282,7 +319,9 @@ async def room_ws(ws: WebSocket, code: str):
 # ----------------- statik arayüz -----------------
 @app.get("/")
 async def index():
-    return FileResponse(config.STATIC_DIR / "index.html")
+    html = (config.STATIC_DIR / "index.html").read_text(encoding="utf-8")
+    html = html.replace("__V__", ASSET_V)
+    return HTMLResponse(html, headers={"Cache-Control": "no-cache, must-revalidate"})
 
 
 @app.get("/healthz")

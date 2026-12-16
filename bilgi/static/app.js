@@ -47,6 +47,28 @@ async function verifyCode(){
 }
 function logout(){ localStorage.removeItem('bilgi_token'); api('/api/auth/logout'); location.reload(); }
 
+/* kullanıcı adı girişi */
+function setupLoginUI(mode){
+  const uns=$('#login-step-username'), eml=$('#login-step-email');
+  if(mode==='email'){ eml.classList.remove('hidden'); uns.classList.add('hidden'); $('#login-sub').textContent='Kendi e-postanla giriş yap, ekiple yarış.'; $('#login-email').focus(); }
+  else { uns.classList.remove('hidden'); eml.classList.add('hidden'); $('#login-sub').textContent='Bir kullanıcı adı seç, ekiple yarış.'; $('#login-username').focus(); }
+}
+$('#login-pin-toggle').onclick=()=>{ const p=$('#login-pin'); p.classList.toggle('hidden'); if(!p.classList.contains('hidden')){p.focus();$('#login-pin-toggle').textContent='🔓 PIN olmadan gir';} else {p.value='';$('#login-pin-toggle').textContent='🔒 İsmimi PIN ile koru';} };
+async function doUsername(){
+  const username=$('#login-username').value.trim(); const pin=$('#login-pin').value.trim();
+  if(!username) return showLoginErr('Kullanıcı adı gir.');
+  const b=$('#login-username-btn'); b.disabled=true; b.innerHTML='<span class="loading"></span>';
+  try{
+    const d=await api('/api/auth/username',{username,pin});
+    if(d.ok){ localStorage.setItem('bilgi_token',d.token); S.user=d.user; S.meUid=d.user.id; showLoginErr(''); enterApp(); }
+    else { showLoginErr(d.error||'Hata'); if(d.need_pin){ $('#login-pin').classList.remove('hidden'); $('#login-pin').focus(); $('#login-pin-toggle').textContent='🔓 PIN olmadan gir'; } }
+  }catch(e){ showLoginErr('Sunucuya ulaşılamadı.'); }
+  b.disabled=false; b.textContent='Gir →';
+}
+$('#login-username-btn').onclick=doUsername;
+$('#login-username').addEventListener('keyup',e=>{ if(e.key==='Enter') doUsername(); });
+$('#login-pin').addEventListener('keyup',e=>{ if(e.key==='Enter') doUsername(); });
+
 /* ===== başlangıç ===== */
 async function boot(){
   try{
@@ -54,7 +76,10 @@ async function boot(){
     const r=await fetch('/api/me',opt);
     if(r.ok){ const me=await r.json(); if(me && me.nickname!=null){ S.user=me; await enterApp(true); return; } }
   }catch(e){}
+  let mode='username'; try{ const c=await (await fetch('/api/config')).json(); mode=c.auth_mode||'username'; }catch(e){}
+  S.authMode=mode;
   $('#login').classList.remove('hidden');
+  setupLoginUI(mode);
 }
 async function enterApp(haveProfile){
   $('#login').classList.add('hidden'); $('#app').classList.remove('hidden');
