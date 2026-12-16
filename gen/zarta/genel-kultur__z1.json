@@ -1,0 +1,1994 @@
+[
+ {
+  "soru": "'Robot' kelimesi ilk kez hangi dilde ortaya çıktı?",
+  "cevap": "Çekçe",
+  "sahte": [
+   "Lehçe",
+   "Rusça",
+   "Almanca",
+   "Macarca",
+   "Sırpça"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "İngilizce 'salary' (maaş) kelimesi Latincede hangi maddeyi ifade eden kelimeden türemiştir?",
+  "cevap": "Tuz",
+  "sahte": [
+   "Gümüş",
+   "Buğday",
+   "Bakır",
+   "Zeytinyağı",
+   "Bronz"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "İngilizcedeki 'tycoon' (iş dünyası kodamanı) kelimesi hangi dilden gelir?",
+  "cevap": "Japonca",
+  "sahte": [
+   "Çince",
+   "Korece",
+   "Hintçe",
+   "Malayca",
+   "Farsça"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Pijama' kelimesi aslen hangi dilden gelir?",
+  "cevap": "Farsça",
+  "sahte": [
+   "Fransızca",
+   "İspanyolca",
+   "Portekizce",
+   "Arapça",
+   "Japonca"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Şampuan' kelimesi hangi dilden gelir?",
+  "cevap": "Hintçe",
+  "sahte": [
+   "Fransızca",
+   "Farsça",
+   "Arapça",
+   "Portekizce",
+   "İtalyanca"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Alkol' kelimesinin kökü olan Arapça 'kuhl' aslında neyi ifade ederdi?",
+  "cevap": "Göz sürmesi",
+  "sahte": [
+   "Üzüm suyu",
+   "Şifalı su",
+   "Ateş ruhu",
+   "Mayalanmış hurma",
+   "Buhar"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Algoritma' kelimesi hangi bilginin adından türemiştir?",
+  "cevap": "Harezmi",
+  "sahte": [
+   "İbn-i Sina",
+   "Biruni",
+   "Ömer Hayyam",
+   "Farabi",
+   "Cabir bin Hayyan"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Dolar' kelimesi, gümüş sikkelerin basıldığı bir vadinin adından gelir. Bu vadi bugün hangi ülkededir?",
+  "cevap": "Çekya",
+  "sahte": [
+   "Almanya",
+   "Avusturya",
+   "İsviçre",
+   "Hollanda",
+   "Macaristan"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Panik' kelimesi hangi Yunan tanrısının adından türemiştir?",
+  "cevap": "Pan",
+  "sahte": [
+   "Phobos",
+   "Ares",
+   "Hermes",
+   "Dionysos",
+   "Eris"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Ekonomi' kelimesinin Yunanca kökü 'oikos' ne demektir?",
+  "cevap": "Ev",
+  "sahte": [
+   "Para",
+   "Pazar",
+   "Kral",
+   "Tarla",
+   "Ticaret"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Okul' anlamındaki 'school' kelimesinin Yunanca kökü 'skholē' ne demektir?",
+  "cevap": "Boş zaman",
+  "sahte": [
+   "Öğretmen",
+   "Kitap",
+   "Disiplin",
+   "Tapınak",
+   "Sohbet"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Karantina' kelimesi İtalyancada hangi sayıdan türemiştir?",
+  "cevap": "40",
+  "sahte": [
+   "7",
+   "14",
+   "21",
+   "30",
+   "100"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Sabotaj' kelimesi Fransızcada hangi nesnenin adından türemiştir?",
+  "cevap": "Tahta ayakkabı",
+  "sahte": [
+   "Çekiç",
+   "İngiliz anahtarı",
+   "Tekerlek",
+   "Şapka",
+   "Kürek"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Kravat' kelimesi hangi milletin adından türemiştir?",
+  "cevap": "Hırvatlar",
+  "sahte": [
+   "Macarlar",
+   "Sırplar",
+   "Çekler",
+   "Polonyalılar",
+   "Slovaklar"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Bikini' adı nereden gelir?",
+  "cevap": "Bir Pasifik atolü",
+  "sahte": [
+   "Bir Fransız modeli",
+   "Bir Brezilya plajı",
+   "Bir Tahiti dansı",
+   "Bir İtalyan kasabası",
+   "Bir yat markası"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Denim' kumaşı adını hangi Fransız şehrinden alır?",
+  "cevap": "Nîmes",
+  "sahte": [
+   "Lyon",
+   "Marsilya",
+   "Lille",
+   "Toulouse",
+   "Bordeaux"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Jean' kelimesi hangi İtalyan şehrinin adından türemiştir?",
+  "cevap": "Cenova",
+  "sahte": [
+   "Venedik",
+   "Napoli",
+   "Milano",
+   "Torino",
+   "Floransa"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Boykot' kelimesi aslında kimin soyadıdır?",
+  "cevap": "Bir arazi kâhyası",
+  "sahte": [
+   "Bir sendika lideri",
+   "Bir İrlandalı rahip",
+   "Bir gazete sahibi",
+   "Bir fabrika patronu",
+   "Bir vergi memuru"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Silüet' kelimesi adını hangi görevdeki bir Fransızdan alır?",
+  "cevap": "Maliye bakanı",
+  "sahte": [
+   "Saray ressamı",
+   "Tiyatro yönetmeni",
+   "Heykeltıraş",
+   "Saray terzisi",
+   "Kraliyet fotoğrafçısı"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Nikotin' adını hangi mesleği yapan bir Fransızdan alır?",
+  "cevap": "Diplomat",
+  "sahte": [
+   "Doktor",
+   "Botanikçi",
+   "Kimyager",
+   "Tüccar",
+   "Denizci"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Giyotin adını hangi mesleği yapan birinden alır?",
+  "cevap": "Doktor",
+  "sahte": [
+   "Cellat",
+   "Marangoz",
+   "Yargıç",
+   "Mühendis",
+   "Demirci"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "İstenmeyen e-postaya 'spam' denmesi hangi komedi grubunun skecinden gelir?",
+  "cevap": "Monty Python",
+  "sahte": [
+   "The Three Stooges",
+   "Marx Kardeşler",
+   "Saturday Night Live",
+   "Laurel ve Hardy",
+   "Benny Hill Show"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Galaksi' kelimesinin kökü olan Yunanca 'gala' ne demektir?",
+  "cevap": "Süt",
+  "sahte": [
+   "Işık",
+   "Bulut",
+   "Yıldız",
+   "Toz",
+   "Gece"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "İngilizce 'disaster' (felaket) kelimesi kökeninde ne anlama gelir?",
+  "cevap": "Kötü yıldız",
+  "sahte": [
+   "Kırık gemi",
+   "Kara bulut",
+   "Yıkık ev",
+   "Büyük sel",
+   "Kötü haber"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "İngilizce 'candidate' (aday) kelimesi Latincede hangi rengi ifade eden kelimeden gelir?",
+  "cevap": "Beyaz",
+  "sahte": [
+   "Mor",
+   "Kırmızı",
+   "Altın",
+   "Mavi",
+   "Yeşil"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Bugün 'hoş, kibar' anlamına gelen İngilizce 'nice' kelimesi ilk zamanlarda ne demekti?",
+  "cevap": "Cahil",
+  "sahte": [
+   "Tatlı",
+   "Zengin",
+   "Temiz",
+   "Neşeli",
+   "Güzel"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "İngilizce 'clue' (ipucu) kelimesi aslen neyi ifade ederdi?",
+  "cevap": "İp yumağı",
+  "sahte": [
+   "Ayak izi",
+   "Anahtar",
+   "Mühür",
+   "Fener",
+   "Harita"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Smokinin İngilizcedeki adı 'tuxedo' nereden gelir?",
+  "cevap": "Bir New York kasabası",
+  "sahte": [
+   "Bir terzinin soyadı",
+   "Bir Fransız kontu",
+   "Bir İngiliz lordu",
+   "Bir Londra sokağı",
+   "Bir İtalyan operası"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Hırkaya İngilizcede 'cardigan' denmesi kimden gelir?",
+  "cevap": "Bir İngiliz kontu",
+  "sahte": [
+   "Bir İskoç dokumacı",
+   "Bir terzi",
+   "Bir Fransız moda evi",
+   "Bir İrlandalı denizci",
+   "Bir çoban"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Dansçıların giydiği tek parça 'leotard' adını kimden alır?",
+  "cevap": "Bir trapez sanatçısı",
+  "sahte": [
+   "Bir balerin",
+   "Bir jimnastik hocası",
+   "Bir terzi",
+   "Bir opera şarkıcısı",
+   "Bir dansçı kraliçe"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Yağmurluğa İngilizcede 'mackintosh' denmesi hangi mesleği yapan bir mucitten gelir?",
+  "cevap": "Kimyager",
+  "sahte": [
+   "Terzi",
+   "Denizci",
+   "Asker",
+   "Balıkçı",
+   "Şapkacı"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Astronot' kelimesi Yunanca kökenine göre ne anlama gelir?",
+  "cevap": "Yıldız denizcisi",
+  "sahte": [
+   "Gök yolcusu",
+   "Uzay askeri",
+   "Yıldız avcısı",
+   "Gökyüzü kâşifi",
+   "Bulut gezgini"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Sputnik' kelimesi Rusçada ne anlama gelir?",
+  "cevap": "Yol arkadaşı",
+  "sahte": [
+   "Küçük yıldız",
+   "Gezgin",
+   "Öncü",
+   "Kızıl ay",
+   "Kâşif"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Telsizdeki 'Mayday' imdat çağrısı hangi dilden gelir?",
+  "cevap": "Fransızca",
+  "sahte": [
+   "İngilizce",
+   "Almanca",
+   "İspanyolca",
+   "Felemenkçe",
+   "Latince"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Telsizde 'Roger' denmesi ne anlama gelir?",
+  "cevap": "Mesaj alındı",
+  "sahte": [
+   "Tekrar et",
+   "Bekle",
+   "Acil durum",
+   "Hat açık",
+   "Sinyal zayıf"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Notalarda bugünkü 'Do' sesinin eski adı neydi?",
+  "cevap": "Ut",
+  "sahte": [
+   "Ra",
+   "Al",
+   "Ba",
+   "Om",
+   "Un"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Piyano'nun uzun adı 'pianoforte' İtalyancada ne anlama gelir?",
+  "cevap": "Yumuşak-güçlü",
+  "sahte": [
+   "Tuşlu çalgı",
+   "Küçük orkestra",
+   "Çekiçli tel",
+   "Tatlı ses",
+   "Saray çalgısı"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'Emoji' kelimesi hangi dilden gelir?",
+  "cevap": "Japonca",
+  "sahte": [
+   "Korece",
+   "Çince",
+   "İngilizce",
+   "Fransızca",
+   "Esperanto"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "'#' işaretinin İngilizcedeki teknik adı nedir?",
+  "cevap": "Octothorpe",
+  "sahte": [
+   "Hashagon",
+   "Numerus",
+   "Gridmark",
+   "Quadrex",
+   "Crosshatchet"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "İngilizce 'September' (Eylül) adındaki 'sept' aslında hangi sayıyı ifade eder?",
+  "cevap": "7",
+  "sahte": [
+   "9",
+   "6",
+   "8",
+   "10",
+   "4"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "İngilizce 'Thursday' (Perşembe) hangi tanrının adını taşır?",
+  "cevap": "Thor",
+  "sahte": [
+   "Odin",
+   "Loki",
+   "Baldur",
+   "Heimdall",
+   "Freyr"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Esperanto dilinin adı ne anlama gelir?",
+  "cevap": "Umut eden",
+  "sahte": [
+   "Evrensel dil",
+   "Barış dili",
+   "Kardeşlik",
+   "Yeni söz",
+   "Ortak ses"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Esperanto'yu yaratan Zamenhof'un asıl mesleği neydi?",
+  "cevap": "Göz doktoru",
+  "sahte": [
+   "Dilbilimci",
+   "Öğretmen",
+   "Avukat",
+   "Rahip",
+   "Matematikçi"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Türkçede hiçbir kelimenin başında bulunmayan harf hangisidir?",
+  "cevap": "Ğ",
+  "sahte": [
+   "J",
+   "F",
+   "Ö",
+   "Ü",
+   "Ş"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "İngilizcede harf sayısı kendi değerine eşit olan tek sayı hangisidir?",
+  "cevap": "Four",
+  "sahte": [
+   "Three",
+   "Five",
+   "Nine",
+   "Seven",
+   "Six"
+  ],
+  "konu": "Kelime kökeni"
+ },
+ {
+  "soru": "Bluetooth logosu aslında neyden oluşur?",
+  "cevap": "İki runik harf",
+  "sahte": [
+   "Bir şimşek ve dalga",
+   "Bir diş ve yıldız",
+   "İki Yunan harfi",
+   "Bir anten çizimi",
+   "Mors kodunda B"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Google'ın ilk adı neydi?",
+  "cevap": "BackRub",
+  "sahte": [
+   "WebCrawl",
+   "SearchBox",
+   "LinkRank",
+   "PageBot",
+   "Spider"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Nike markası adını kimden alır?",
+  "cevap": "Yunan zafer tanrıçası",
+  "sahte": [
+   "Yunan av tanrıçası",
+   "Bilgelik tanrıçası",
+   "Hız tanrısı",
+   "Rüzgâr tanrısı",
+   "Bir olimpiyat şampiyonu"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Nike logosunu tasarlayan öğrenciye başta kaç dolar ödendi?",
+  "cevap": "35",
+  "sahte": [
+   "50",
+   "100",
+   "250",
+   "500",
+   "15"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "LEGO adı Danca hangi ifadeden gelir?",
+  "cevap": "İyi oyna",
+  "sahte": [
+   "Birlikte kur",
+   "Küçük taş",
+   "Hayal et",
+   "Parça parça",
+   "Çocuk dünyası"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Adidas adı nereden gelir?",
+  "cevap": "Kurucusu Adi Dassler",
+  "sahte": [
+   "All Day I Dream About Sports",
+   "Bir Alman köyü",
+   "Bir Yunan kahramanı",
+   "Atletizm Derneği kısaltması",
+   "Kurucunun kızı"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Puma'nın kurucusu, Adidas'ın kurucusunun neyiydi?",
+  "cevap": "Ağabeyi",
+  "sahte": [
+   "Kuzeni",
+   "Ortağı",
+   "Kayınbiraderi",
+   "Oğlu",
+   "Eniştesi"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Samsung adı Korecede ne anlama gelir?",
+  "cevap": "Üç yıldız",
+  "sahte": [
+   "Yükselen güneş",
+   "Üç dağ",
+   "Büyük ejderha",
+   "Altın nehir",
+   "Doğu ışığı"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Subaru adı Japoncada hangi gök cismini anlatır?",
+  "cevap": "Ülker yıldız kümesi",
+  "sahte": [
+   "Büyükayı",
+   "Orion",
+   "Kutup Yıldızı",
+   "Samanyolu",
+   "Venüs"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Volvo adı Latincede ne anlama gelir?",
+  "cevap": "Yuvarlanırım",
+  "sahte": [
+   "Güvenle giderim",
+   "İleri",
+   "Hızlıyım",
+   "Döner tekerlek",
+   "Kuzey yıldızı"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Audi adı, kurucu Horch'un soyadının Latince çevirisidir. Ne anlama gelir?",
+  "cevap": "Dinle",
+  "sahte": [
+   "Hız",
+   "Yüksel",
+   "Kazan",
+   "Parla",
+   "İleri"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Sony adı Latincede hangi anlama gelen bir kelimeden türetildi?",
+  "cevap": "Ses",
+  "sahte": [
+   "Güneş",
+   "Işık",
+   "Görüntü",
+   "Hız",
+   "Küçük"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Nokia ilk kurulduğunda ne üretiyordu?",
+  "cevap": "Kâğıt",
+  "sahte": [
+   "Kibrit",
+   "Mobilya",
+   "Saat",
+   "Cam şişe",
+   "Kayak"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Nintendo ilk olarak ne üretiyordu?",
+  "cevap": "Oyun kartı",
+  "sahte": [
+   "Oyuncak bebek",
+   "Daktilo",
+   "Bisiklet",
+   "Radyo",
+   "Saat"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Toyota otomobile geçmeden önce ne üretiyordu?",
+  "cevap": "Dokuma tezgâhı",
+  "sahte": [
+   "Bisiklet",
+   "Dikiş makinesi",
+   "Motosiklet",
+   "Pirinç değirmeni",
+   "Saat"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Twitter'ın mavi kuşunun adı neydi?",
+  "cevap": "Larry",
+  "sahte": [
+   "Tweety",
+   "Blue",
+   "Jack",
+   "Birdie",
+   "Chirpy"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Twitter'ın ilk adı neydi?",
+  "cevap": "twttr",
+  "sahte": [
+   "Jitter",
+   "Chirp",
+   "Blabber",
+   "Shout",
+   "Flick"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Instagram ilk geliştirildiğinde hangi adı taşıyordu?",
+  "cevap": "Burbn",
+  "sahte": [
+   "Snapr",
+   "Photon",
+   "Instamatic",
+   "Filtr",
+   "Glimpse"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Wikipedia'nın öncülü olan çevrim içi ansiklopedinin adı neydi?",
+  "cevap": "Nupedia",
+  "sahte": [
+   "Infopedia",
+   "Webpedia",
+   "Openpedia",
+   "Freepedia",
+   "Allpedia"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Firefox tarayıcısının ilk adı neydi?",
+  "cevap": "Phoenix",
+  "sahte": [
+   "Comet",
+   "Nova",
+   "Spark",
+   "Falcon",
+   "Redwolf"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Starbucks adını hangi romandaki bir karakterden alır?",
+  "cevap": "Moby Dick",
+  "sahte": [
+   "Define Adası",
+   "Robinson Crusoe",
+   "İhtiyar Adam ve Deniz",
+   "Denizler Altında 20 Bin Fersah",
+   "Pinokyo"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Apple'ın ilk logosunda hangi ünlü bilim insanı resmedilmişti?",
+  "cevap": "Isaac Newton",
+  "sahte": [
+   "Albert Einstein",
+   "Alan Turing",
+   "Galileo Galilei",
+   "Nikola Tesla",
+   "Charles Darwin"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Apple'ın üçüncü kurucusu Ronald Wayne şirketteki payını kaç dolara sattı?",
+  "cevap": "800",
+  "sahte": [
+   "2.500",
+   "5.000",
+   "300",
+   "1.500",
+   "10.000"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Mercedes markası adını kimden alır?",
+  "cevap": "Bir iş adamının kızı",
+  "sahte": [
+   "Daimler'in eşi",
+   "Benz'in annesi",
+   "Bir İspanyol kraliçe",
+   "Bir yarış pisti",
+   "Bir opera şarkıcısı"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Ferrari'nin şahlanan at logosu aslen kime aitti?",
+  "cevap": "Bir savaş pilotu",
+  "sahte": [
+   "Bir yarış atı sahibi",
+   "Bir İtalyan kontu",
+   "Bir sirk sahibi",
+   "Bir süvari alayı",
+   "Enzo Ferrari'nin babası"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Lamborghini otomobil üretmeden önce ne üretiyordu?",
+  "cevap": "Traktör",
+  "sahte": [
+   "Motosiklet",
+   "Uçak motoru",
+   "Dikiş makinesi",
+   "Tekne",
+   "Kamyon"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "IKEA'nın kurucusu Ingvar Kamprad şirketi kurduğunda kaç yaşındaydı?",
+  "cevap": "17",
+  "sahte": [
+   "21",
+   "25",
+   "19",
+   "15",
+   "30"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Xerox adı Yunanca hangi anlama gelen kelimeden türetildi?",
+  "cevap": "Kuru",
+  "sahte": [
+   "Kopya",
+   "Işık",
+   "Hızlı",
+   "Kâğıt",
+   "İkiz"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Pokémon adı hangi ifadenin kısaltmasıdır?",
+  "cevap": "Cep canavarları",
+  "sahte": [
+   "Güç ejderhaları",
+   "Minik dostlar",
+   "Kutsal yaratıklar",
+   "Savaşan hayvanlar",
+   "Sihirli toplar"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Super Mario'nun ilk adı neydi?",
+  "cevap": "Jumpman",
+  "sahte": [
+   "Plumberman",
+   "Hammerman",
+   "Super Joe",
+   "Climber",
+   "Hopman"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Monopoly'nin atası sayılan oyunun adı neydi?",
+  "cevap": "The Landlord's Game",
+  "sahte": [
+   "Property Race",
+   "Business Tycoon",
+   "Trading Post",
+   "Cash Flow",
+   "Real Estate"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Rubik Küpü'nü icat eden Ernő Rubik'in mesleği neydi?",
+  "cevap": "Mimarlık hocası",
+  "sahte": [
+   "Matematikçi",
+   "Oyuncakçı",
+   "Fizikçi",
+   "Heykeltıraş",
+   "Saatçi"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "'Frisbee' adı nereden gelir?",
+  "cevap": "Bir pasta firması",
+  "sahte": [
+   "Bir üniversite takımı",
+   "Mucidinin köpeği",
+   "Bir uzay filmi",
+   "Bir sirk numarası",
+   "Bir yerli oyunu"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Barbie ve Ken bebeklerine adları kimden verildi?",
+  "cevap": "Mucidin çocukları",
+  "sahte": [
+   "Mucidin anne babası",
+   "İki film yıldızı",
+   "Mucidin komşuları",
+   "Bir dans çifti",
+   "Şirket kurucuları"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Oyuncak ayıya 'teddy bear' denmesi hangi ABD başkanından gelir?",
+  "cevap": "Theodore Roosevelt",
+  "sahte": [
+   "Franklin Roosevelt",
+   "Thomas Jefferson",
+   "Woodrow Wilson",
+   "Abraham Lincoln",
+   "Ulysses Grant"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Oyun hamuru Play-Doh ilk olarak ne amaçla üretildi?",
+  "cevap": "Duvar kâğıdı temizleme",
+  "sahte": [
+   "Diş macunu",
+   "Pencere macunu",
+   "Seramik kalıbı",
+   "Sabun",
+   "Ayakkabı cilası"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "WD-40 adındaki '40' neyi ifade eder?",
+  "cevap": "40. deneme",
+  "sahte": [
+   "40 bileşen",
+   "40 derece",
+   "1940 yılı",
+   "40 ml şişe",
+   "40. çalışan"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Kleenex mendil ilk olarak hangi amaçla geliştirilen bir malzemeydi?",
+  "cevap": "Gaz maskesi filtresi",
+  "sahte": [
+   "Kâğıt havlu",
+   "Ambalaj kâğıdı",
+   "Sigara kâğıdı",
+   "Ayakkabı astarı",
+   "Kahve filtresi"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Hewlett-Packard adındaki isimlerin sırası nasıl belirlendi?",
+  "cevap": "Yazı tura",
+  "sahte": [
+   "Alfabetik sıra",
+   "Yaş sırası",
+   "Bankanın önerisi",
+   "Daha çok yatırım yapan",
+   "Eşlerinin seçimi"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "BMW logosundaki mavi-beyaz desen aslında neyi temsil eder?",
+  "cevap": "Bavyera'nın renkleri",
+  "sahte": [
+   "Dönen bir pervane",
+   "Bir dişli çark",
+   "Bir pusula",
+   "Bir direksiyon",
+   "Münih arması"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Amazon logosundaki ok hangi iki harfi birbirine bağlar?",
+  "cevap": "A ve Z",
+  "sahte": [
+   "A ve N",
+   "M ve Z",
+   "A ve O",
+   "A ve M",
+   "O ve Z"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "FedEx logosunda E ile x arasında hangi gizli şekil vardır?",
+  "cevap": "Ok",
+  "sahte": [
+   "Uçak",
+   "Kalp",
+   "Yıldız",
+   "Anahtar",
+   "Paket"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Mazda adı, kurucusunun soyadının yanında hangi kadim tanrıya da gönderme yapar?",
+  "cevap": "Ahura Mazda",
+  "sahte": [
+   "Amaterasu",
+   "Mitra",
+   "Brahma",
+   "Anahita",
+   "Marduk"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Xbox adı neyin kısaltmasından doğdu?",
+  "cevap": "DirectX Box",
+  "sahte": [
+   "Extreme Box",
+   "Experience Box",
+   "Xeon Box",
+   "Express Box",
+   "Cross Box"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "PlayStation fikri ilk olarak Sony'nin hangi şirketle ortak projesi olarak doğdu?",
+  "cevap": "Nintendo",
+  "sahte": [
+   "Sega",
+   "Atari",
+   "Panasonic",
+   "Microsoft",
+   "Toshiba"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Python programlama dili adını nereden alır?",
+  "cevap": "Bir komedi grubu",
+  "sahte": [
+   "Bir yılan türü",
+   "Bir Yunan efsanesi",
+   "Mucidin kedisi",
+   "Bir bilgisayar oyunu",
+   "Bir matematik terimi"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "ABBA grubunun adı nereden gelir?",
+  "cevap": "Üyelerin baş harfleri",
+  "sahte": [
+   "Bir İsveç adası",
+   "Bir balık konservesi",
+   "Bir İncil kelimesi",
+   "Menajerin köpeği",
+   "Bir plak şirketi"
+  ],
+  "konu": "Marka hikâyesi"
+ },
+ {
+  "soru": "Süper yapıştırıcı ilk kez ne yapılmaya çalışılırken keşfedildi?",
+  "cevap": "Silah nişangâhı",
+  "sahte": [
+   "Uçak camı",
+   "Diş dolgusu",
+   "Gözlük camı",
+   "Su geçirmez boya",
+   "Cerrahi iplik"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Post-it'in yapışkanlı ayraç fikri mucidine nerede kullanmak için geldi?",
+  "cevap": "İlahi kitabında",
+  "sahte": [
+   "Telefon rehberinde",
+   "Ders kitabında",
+   "Yemek kitabında",
+   "Takvimde",
+   "Haritada"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Cırt cırt bant (Velcro) hangi bitkinin tohumlarından esinlenildi?",
+  "cevap": "Dulavratotu",
+  "sahte": [
+   "Böğürtlen",
+   "Devedikeni",
+   "Isırgan",
+   "Ayçiçeği",
+   "Kozalak"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Velcro'nun mucidi hangi ülkeliydi?",
+  "cevap": "İsviçre",
+  "sahte": [
+   "Fransa",
+   "Belçika",
+   "Avusturya",
+   "Almanya",
+   "Hollanda"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Bazı ülkelerde tükenmez kaleme 'biro' denmesi kimden gelir?",
+  "cevap": "Bir Macar gazeteci",
+  "sahte": [
+   "Bir Fransız baron",
+   "Bir İtalyan matbaacı",
+   "Bir Arjantinli öğretmen",
+   "Bir Alman kimyager",
+   "Bir Çek ressam"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Kauçuğa İngilizcede 'rubber' adını veren bilim insanı kimdir?",
+  "cevap": "Joseph Priestley",
+  "sahte": [
+   "Michael Faraday",
+   "Charles Goodyear",
+   "Humphry Davy",
+   "Robert Boyle",
+   "Henry Cavendish"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Dünyanın ilk trafik lambası hangi şehirde kuruldu?",
+  "cevap": "Londra",
+  "sahte": [
+   "Paris",
+   "New York",
+   "Detroit",
+   "Berlin",
+   "Chicago"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Çengelli iğneyi icat eden Walter Hunt patentini kaç dolara sattı?",
+  "cevap": "400",
+  "sahte": [
+   "50",
+   "100",
+   "1.000",
+   "2.500",
+   "15"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Teleskobun ilk patent başvurusu hangi ülkede yapıldı?",
+  "cevap": "Hollanda",
+  "sahte": [
+   "İtalya",
+   "Almanya",
+   "İngiltere",
+   "Danimarka",
+   "Fransa"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Graham Bell telefonda ilk kimi çağırdı?",
+  "cevap": "Asistanı Watson",
+  "sahte": [
+   "Eşi Mabel",
+   "Annesi",
+   "Kayınpederi",
+   "Patent memuru",
+   "Komşusu"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Graham Bell telefonu açarken ne denmesini önermişti?",
+  "cevap": "Ahoy",
+  "sahte": [
+   "Hey",
+   "Dinliyorum",
+   "Buyrun",
+   "Selam",
+   "Kimsiniz"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Mors alfabesini geliştiren Samuel Morse'un asıl mesleği neydi?",
+  "cevap": "Ressam",
+  "sahte": [
+   "Saatçi",
+   "Matematikçi",
+   "Postacı",
+   "Gazeteci",
+   "Öğretmen"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Morse'un 1844'te gönderdiği ünlü ilk telgraf mesajı neydi?",
+  "cevap": "What hath God wrought",
+  "sahte": [
+   "Are you there",
+   "Come here quickly",
+   "Hello world",
+   "God save America",
+   "Can you read me"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "John Logie Baird'in televizyonda aktardığı ilk net görüntü neydi?",
+  "cevap": "Bir vantrilok kuklası",
+  "sahte": [
+   "Bir kedi",
+   "Kendi yüzü",
+   "Bir duvar saati",
+   "Bir çiçek vazosu",
+   "Bir satranç tahtası"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "İlk e-posta hangi yıl gönderildi?",
+  "cevap": "1971",
+  "sahte": [
+   "1965",
+   "1978",
+   "1983",
+   "1969",
+   "1974"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Barkodla okutulan ilk ürün neydi?",
+  "cevap": "Bir paket sakız",
+  "sahte": [
+   "Bir süt kutusu",
+   "Bir diş macunu",
+   "Bir mısır gevreği",
+   "Bir sigara paketi",
+   "Bir çikolata"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Dünyanın ilk web kamerası neyi izlemek için kuruldu?",
+  "cevap": "Bir kahve makinesi",
+  "sahte": [
+   "Bir akvaryum",
+   "Bir lav lambası",
+   "Bir kampüs kapısı",
+   "Bir otopark",
+   "Bir kuş yuvası"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "YouTube'a yüklenen ilk video nerede çekildi?",
+  "cevap": "Hayvanat bahçesi",
+  "sahte": [
+   "Plaj",
+   "Mutfak",
+   "Otopark",
+   "Konser",
+   "Ofis"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "eBay'de satılan ilk ürün neydi?",
+  "cevap": "Bozuk lazer işaretleyici",
+  "sahte": [
+   "Eski bir daktilo",
+   "İmzalı beyzbol topu",
+   "Pez şeker kutusu",
+   "İkinci el kitap",
+   "Kırık bir saat"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Hashtag (#) kullanımı ilk kez hangi yıl önerildi?",
+  "cevap": "2007",
+  "sahte": [
+   "2004",
+   "2009",
+   "2010",
+   "2006",
+   "2011"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Yayıncıya daktiloyla yazılmış kitap taslağı gönderen ilk ünlü yazar kimdir?",
+  "cevap": "Mark Twain",
+  "sahte": [
+   "Charles Dickens",
+   "Jules Verne",
+   "Lev Tolstoy",
+   "Henry James",
+   "Arthur Conan Doyle"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Modern Sudoku ilk kez hangi ülkede bir dergide yayımlandı?",
+  "cevap": "ABD",
+  "sahte": [
+   "Japonya",
+   "Çin",
+   "İngiltere",
+   "İsviçre",
+   "Güney Kore"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Yürüyen merdiven ilk olarak ne olarak kullanıldı?",
+  "cevap": "Lunapark eğlencesi",
+  "sahte": [
+   "Maden asansörü",
+   "Gemi rampası",
+   "Tren peronu",
+   "Saray süsü",
+   "Askerî araç"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Tarihteki ilk otomatik satış makinesi ne satıyordu?",
+  "cevap": "Kutsal su",
+  "sahte": [
+   "Zeytinyağı",
+   "Şarap",
+   "Tütsü",
+   "Tuz",
+   "Bilet jetonu"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Braille alfabesi hangi askerî sistemden esinlendi?",
+  "cevap": "Gece yazısı",
+  "sahte": [
+   "Mors alfabesi",
+   "Bayrak semaforu",
+   "Davul kodu",
+   "Sezar şifresi",
+   "Işık sinyali"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Louis Braille alfabesini geliştirdiğinde kaç yaşındaydı?",
+  "cevap": "15",
+  "sahte": [
+   "21",
+   "12",
+   "18",
+   "30",
+   "25"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Josephine Cochrane hangi ev aletini icat etti?",
+  "cevap": "Bulaşık makinesi",
+  "sahte": [
+   "Çamaşır makinesi",
+   "Elektrikli süpürge",
+   "Buzdolabı",
+   "Ütü",
+   "Tost makinesi"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Mary Anderson'ın 1903'te patentini aldığı otomobil buluşu nedir?",
+  "cevap": "Silecek",
+  "sahte": [
+   "Dikiz aynası",
+   "Sinyal lambası",
+   "Korna",
+   "Emniyet kemeri",
+   "Hava yastığı"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Hollywood yıldızı Hedy Lamarr hangi teknolojinin mucitlerindendir?",
+  "cevap": "Frekans atlamalı iletişim",
+  "sahte": [
+   "Renkli televizyon",
+   "Sesli film",
+   "Radar",
+   "Mikrodalga fırın",
+   "Kızılötesi kumanda"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "İlk televizyon kumandasının adı neydi?",
+  "cevap": "Lazy Bones",
+  "sahte": [
+   "Couch Potato",
+   "Easy Chair",
+   "Click Master",
+   "TV Pilot",
+   "Sofa King"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Teflon, aslında hangi ürün üzerinde çalışılırken keşfedildi?",
+  "cevap": "Soğutucu gaz",
+  "sahte": [
+   "Yapıştırıcı",
+   "Uçak yakıtı",
+   "Su geçirmez kumaş",
+   "Böcek ilacı",
+   "Plastik şişe"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Koli bandı (duct tape) ilk olarak neyi kapatmak için geliştirildi?",
+  "cevap": "Cephane kutuları",
+  "sahte": [
+   "Uçak kanatları",
+   "Çadır yırtıkları",
+   "Telefon kabloları",
+   "Tank paletleri",
+   "Paraşütler"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Üç noktalı emniyet kemerini geliştiren Volvo patentiyle ne yaptı?",
+  "cevap": "Herkese ücretsiz açtı",
+  "sahte": [
+   "Mercedes'e sattı",
+   "Gizli tuttu",
+   "Devlete devretti",
+   "Mucide bıraktı",
+   "50 yıl kiraladı"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Diners Club kartı fikri kurucusu cüzdanını nerede unutunca doğdu?",
+  "cevap": "Restoranda",
+  "sahte": [
+   "Takside",
+   "Otelde",
+   "Tiyatroda",
+   "Benzinlikte",
+   "Berberde"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Dünyanın ilk ATM'si hangi şehirde açıldı?",
+  "cevap": "Londra",
+  "sahte": [
+   "New York",
+   "Tokyo",
+   "Chicago",
+   "Zürih",
+   "Paris"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "İlk dönme dolap hangi şehirde kuruldu?",
+  "cevap": "Chicago",
+  "sahte": [
+   "Paris",
+   "Viyana",
+   "Londra",
+   "New York",
+   "Blackpool"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Beygirgücü birimini buhar makinelerini satmak için ortaya atan mucit kimdir?",
+  "cevap": "James Watt",
+  "sahte": [
+   "Thomas Newcomen",
+   "George Stephenson",
+   "Robert Fulton",
+   "Henry Ford",
+   "Karl Benz"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Desibel birimindeki 'bel' kimin onuruna konmuştur?",
+  "cevap": "Alexander Graham Bell",
+  "sahte": [
+   "Thomas Edison",
+   "Heinrich Hertz",
+   "Samuel Morse",
+   "Nikola Tesla",
+   "Guglielmo Marconi"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "Metre ilk tanımlandığında Kuzey Kutbu ile Ekvator arası mesafenin kaçta biriydi?",
+  "cevap": "On milyonda biri",
+  "sahte": [
+   "Milyonda biri",
+   "Yüz milyonda biri",
+   "Yüz binde biri",
+   "Bir milyarda biri",
+   "On binde biri"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "A4 kâğıdının uzun kenarının kısa kenarına oranı nedir?",
+  "cevap": "Karekök 2",
+  "sahte": [
+   "Altın oran",
+   "3'e 2",
+   "4'e 3",
+   "Pi bölü 2",
+   "5'e 3"
+  ],
+  "konu": "İcat kökeni"
+ },
+ {
+  "soru": "'Pijamalı hasta yağız şoföre çabucak güvendi' cümlesinin özelliği nedir?",
+  "cevap": "Bütün harfleri içerir",
+  "sahte": [
+   "Tersten de okunur",
+   "Her kelimesi 6 harfli",
+   "Hiç 'e' harfi yok",
+   "İlk Türkçe telgraf",
+   "Bir şiirin ilk dizesi"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Uzayda çalınan ilk şarkı hangisidir?",
+  "cevap": "Jingle Bells",
+  "sahte": [
+   "Happy Birthday",
+   "Over the Rainbow",
+   "Twinkle Twinkle Little Star",
+   "Space Oddity",
+   "Fly Me to the Moon"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Rulet çarkındaki tüm sayıların toplamı kaçtır?",
+  "cevap": "666",
+  "sahte": [
+   "500",
+   "720",
+   "630",
+   "999",
+   "703"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Ticarette bir 'gros' kaç adettir?",
+  "cevap": "144",
+  "sahte": [
+   "100",
+   "120",
+   "200",
+   "72",
+   "1000"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Satrançta oynanabilecek olası oyun sayısının yaklaşık değeri olan 'Shannon sayısı' kaçtır?",
+  "cevap": "10 üzeri 120",
+  "sahte": [
+   "10 üzeri 50",
+   "10 üzeri 80",
+   "10 üzeri 200",
+   "10 üzeri 100",
+   "10 üzeri 64"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Saat reklamlarında kollar genellikle hangi saati gösterir?",
+  "cevap": "10.10",
+  "sahte": [
+   "12.00",
+   "3.45",
+   "9.15",
+   "2.50",
+   "8.20"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "SOS harfleri aslında neyin kısaltmasıdır?",
+  "cevap": "Hiçbir şeyin",
+  "sahte": [
+   "Save Our Souls",
+   "Save Our Ship",
+   "Send Our Saviour",
+   "Stop Other Signals",
+   "Survivors On Ship"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "NATO fonetik alfabesinde 'Q' harfi için hangi kelime kullanılır?",
+  "cevap": "Quebec",
+  "sahte": [
+   "Queen",
+   "Quiet",
+   "Quito",
+   "Quest",
+   "Quartz"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "En az harfli alfabelerden biri olan Rotokas alfabesi kaç harftir?",
+  "cevap": "12",
+  "sahte": [
+   "8",
+   "15",
+   "10",
+   "18",
+   "6"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Guinness'e göre en çok harfi olan Khmer alfabesi kaç harftir?",
+  "cevap": "74",
+  "sahte": [
+   "48",
+   "102",
+   "64",
+   "56",
+   "90"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Kanarya Adaları'ndaki La Gomera'da UNESCO korumasındaki geleneksel dil nasıl 'konuşulur'?",
+  "cevap": "Islıkla",
+  "sahte": [
+   "El işaretiyle",
+   "Davulla",
+   "Şarkıyla",
+   "Dil şaklatarak",
+   "Fısıltıyla"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Guinness Rekorlar Kitabı fikri hangi tartışmadan doğdu?",
+  "cevap": "En hızlı av kuşu",
+  "sahte": [
+   "En uzun nehir",
+   "En güçlü bira",
+   "En yaşlı insan",
+   "En yüksek dağ",
+   "En büyük balık"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Tour de France'ın lider mayosu neden sarıdır?",
+  "cevap": "Düzenleyen gazete sarıydı",
+  "sahte": [
+   "Ayçiçeği tarlaları için",
+   "Güneşi simgeler",
+   "Sponsor limon şirketiydi",
+   "En görünür renktir",
+   "Fransız kralının rengi"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Henry Ford'un sözüne göre Model T her renkte olabilirdi, yeter ki hangi renk olsun?",
+  "cevap": "Siyah",
+  "sahte": [
+   "Lacivert",
+   "Koyu yeşil",
+   "Gri",
+   "Bordo",
+   "Beyaz"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Alfred Nobel'i ödülleri kurmaya iten yanlış ölüm ilanında ona ne deniyordu?",
+  "cevap": "Ölüm tüccarı",
+  "sahte": [
+   "Patlayıcı kral",
+   "Barış düşmanı",
+   "Ateşin efendisi",
+   "Dinamit baronu",
+   "Kan zengini"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "İkinci Dünya Savaşı sırasında Oscar heykelcikleri neyden yapıldı?",
+  "cevap": "Alçı",
+  "sahte": [
+   "Bronz",
+   "Ahşap",
+   "Seramik",
+   "Kurşun",
+   "Cam"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Grammy ödülü adını hangi nesneden alır?",
+  "cevap": "Gramofon",
+  "sahte": [
+   "Mikrofon",
+   "Plak",
+   "Grand piyano",
+   "Metronom",
+   "Kulaklık"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Emmy ödülünün adı neyden türetilmiştir?",
+  "cevap": "Bir kamera tüpü",
+  "sahte": [
+   "Bir aktrisin adı",
+   "Kurucunun kızı",
+   "Bir televizyon kanalı",
+   "Bir Yunan perisi",
+   "Bir radyo istasyonu"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Yalan makinesinin geliştirilmesine katkı veren psikolog hangi çizgi roman kahramanını yarattı?",
+  "cevap": "Wonder Woman",
+  "sahte": [
+   "Superman",
+   "Batman",
+   "Kaptan Amerika",
+   "Örümcek Adam",
+   "Flash"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Superman'in yaratıcıları karakterin haklarını kaç dolara sattı?",
+  "cevap": "130",
+  "sahte": [
+   "1.000",
+   "500",
+   "50",
+   "250",
+   "10.000"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Şirinler'in yaratıcısı Peyo hangi ülkeliydi?",
+  "cevap": "Belçika",
+  "sahte": [
+   "Fransa",
+   "Hollanda",
+   "İsviçre",
+   "Lüksemburg",
+   "Kanada"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "James Bond adını hangi mesleği yapan gerçek bir kişiden alır?",
+  "cevap": "Kuşbilimci",
+  "sahte": [
+   "Casus",
+   "Dedektif",
+   "Pilot",
+   "Golfçü",
+   "Diplomat"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Mark Twain doğduğunda ve öldüğünde gökyüzünde ne görünüyordu?",
+  "cevap": "Halley Kuyruklu Yıldızı",
+  "sahte": [
+   "Tam güneş tutulması",
+   "Kanlı Ay",
+   "Kuzey ışıkları",
+   "Venüs geçişi",
+   "Bir süpernova"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Özgürlük Heykeli ilk dikildiğinde hangi renkteydi?",
+  "cevap": "Bakır rengi",
+  "sahte": [
+   "Gri",
+   "Beyaz",
+   "Altın sarısı",
+   "Siyah",
+   "Gümüş"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Özgürlük Heykeli'nin iç iskeletini kim tasarladı?",
+  "cevap": "Gustave Eiffel",
+  "sahte": [
+   "Auguste Bartholdi",
+   "Auguste Rodin",
+   "Frank Lloyd Wright",
+   "Le Corbusier",
+   "Georges Haussmann"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Londra'daki 'Big Ben' aslında neyin adıdır?",
+  "cevap": "Çan",
+  "sahte": [
+   "Kule",
+   "Saat kadranı",
+   "Saat ustası",
+   "Yelkovan",
+   "Köprü"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "1901'den beri neredeyse hiç sönmeden yanan ünlü ampul hangi binadadır?",
+  "cevap": "Bir itfaiye istasyonu",
+  "sahte": [
+   "Bir kilise",
+   "Bir kütüphane",
+   "Bir hapishane",
+   "Bir deniz feneri",
+   "Bir otel"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Queensland Üniversitesi'nde 1927'den beri süren deneyde neyin damlaması izleniyor?",
+  "cevap": "Zift",
+  "sahte": [
+   "Bal",
+   "Cam",
+   "Balmumu",
+   "Kauçuk",
+   "Tutkal"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Plüton'a adını öneren kişi kimdir?",
+  "cevap": "11 yaşında bir kız",
+  "sahte": [
+   "Bir astronomun eşi",
+   "Bir Oxford profesörü",
+   "Gözlemevi müdürü",
+   "Bir gazete okuru",
+   "Bir Yunan şair"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Uranüs'ün uydularının çoğu kimin eserlerindeki karakterlerin adını taşır?",
+  "cevap": "Shakespeare",
+  "sahte": [
+   "Homeros",
+   "Dante",
+   "Milton",
+   "Goethe",
+   "Cervantes"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "'Wendy' isminin yaygınlaşmasını sağlayan kitap hangisidir?",
+  "cevap": "Peter Pan",
+  "sahte": [
+   "Alice Harikalar Diyarında",
+   "Küçük Kadınlar",
+   "Oz Büyücüsü",
+   "Mary Poppins",
+   "Pollyanna"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "'Vanessa' ismini ilk kez uyduran yazar kimdir?",
+  "cevap": "Jonathan Swift",
+  "sahte": [
+   "Shakespeare",
+   "Charles Dickens",
+   "Walter Scott",
+   "Lord Byron",
+   "Jane Austen"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "Televizyon dizilerinde kullanılan ilk kahkaha efekti makinesinin adı neydi?",
+  "cevap": "Laff Box",
+  "sahte": [
+   "Giggle Machine",
+   "Joy Box",
+   "Ha-Ha Box",
+   "Chuckle Box",
+   "Grin Board"
+  ],
+  "konu": "Tuhaf ama doğru"
+ },
+ {
+  "soru": "İngilizcede klavyenin yalnızca üst sırasıyla yazılabilen meşhur uzun kelime hangisidir?",
+  "cevap": "Typewriter",
+  "sahte": [
+   "Keyboard",
+   "Printer",
+   "Computer",
+   "Telegraph",
+   "Typesetter"
+  ],
+  "konu": "Tuhaf ama doğru"
+ }
+]

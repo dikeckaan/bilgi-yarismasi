@@ -1,0 +1,938 @@
+[
+ {
+  "soru": "Yerebatan Sarnıcı'ndaki iki sütunun kaidesinde hangi mitolojik figürün başı vardır?",
+  "cevap": "Medusa",
+  "sahte": [
+   "Zeus",
+   "Poseidon",
+   "Athena",
+   "Herakles",
+   "Pan"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Ateşi çalan Prometheus'un her gün bir kartal tarafından yenen organı hangisiydi?",
+  "cevap": "Karaciğer",
+  "sahte": [
+   "Kalp",
+   "Böbrek",
+   "Akciğer",
+   "Dalak",
+   "Mide"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Pandora kutuyu açtığında içinde geriye ne kaldı?",
+  "cevap": "Umut",
+  "sahte": [
+   "Sevgi",
+   "Neşe",
+   "Bilgelik",
+   "Şans",
+   "Barış"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Ünlü 'Pandora'nın kutusu' orijinal mitte aslında neydi?",
+  "cevap": "Küp",
+  "sahte": [
+   "Sandık",
+   "Çanta",
+   "Mücevher kutusu",
+   "Sepet",
+   "Kese"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Thetis bebek Akhilleus'u ölümsüz kılmak için hangi nehre batırdı?",
+  "cevap": "Styks",
+  "sahte": [
+   "Lethe",
+   "Akheron",
+   "Kokytos",
+   "Phlegethon",
+   "Alfeios"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Kerberos'u yeraltından çıkarmak Herakles'in kaçıncı görevidir?",
+  "cevap": "12.",
+  "sahte": [
+   "7.",
+   "10.",
+   "3.",
+   "5.",
+   "9."
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Herakles'in bir günde temizlediği devasa ahırlar hangi krala aitti?",
+  "cevap": "Augeias",
+  "sahte": [
+   "Minos",
+   "Midas",
+   "Priamos",
+   "Pelias",
+   "Aietes"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Kral Midas'a eşek kulakları veren tanrı hangisidir?",
+  "cevap": "Apollon",
+  "sahte": [
+   "Pan",
+   "Dionysos",
+   "Hermes",
+   "Zeus",
+   "Ares"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Kral Midas'a her dokunduğunu altına çevirme gücünü veren tanrı kimdi?",
+  "cevap": "Dionysos",
+  "sahte": [
+   "Apollon",
+   "Hermes",
+   "Zeus",
+   "Hades",
+   "Pan"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Midas altın dokunuştan kurtulmak için hangi nehirde yıkandı?",
+  "cevap": "Paktolos",
+  "sahte": [
+   "Menderes",
+   "Sakarya",
+   "Kızılırmak",
+   "Styks",
+   "Nil"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Kendi yansımasına âşık olan Narkissos hangi çiçeğe dönüştü?",
+  "cevap": "Nergis",
+  "sahte": [
+   "Lale",
+   "Zambak",
+   "Sümbül",
+   "Gül",
+   "Menekşe"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Kronos çocuklarını yutarken Rhea, bebek Zeus yerine ona ne yutturdu?",
+  "cevap": "Kundaklı bir taş",
+  "sahte": [
+   "Bir keçi yavrusu",
+   "Bir kütük",
+   "Bir somun ekmek",
+   "Bir kuzu",
+   "Bir kaplumbağa"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Bebek Zeus'u sütüyle besleyen keçinin adı neydi?",
+  "cevap": "Amaltheia",
+  "sahte": [
+   "Io",
+   "Kalisto",
+   "Leto",
+   "Maia",
+   "Pasiphae"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "İkaros'un kanatlarındaki tüyleri birbirine tutturan madde neydi?",
+  "cevap": "Balmumu",
+  "sahte": [
+   "Reçine",
+   "Hayvan tutkalı",
+   "Bal",
+   "Zift",
+   "Kil"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Odysseus'u 20 yıl sonra tanıyan sadık köpeğinin adı neydi?",
+  "cevap": "Argos",
+  "sahte": [
+   "Lailaps",
+   "Orthros",
+   "Sirius",
+   "Melampus",
+   "Kyon"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Truva Savaşı'na yol açan 'en güzele' yazılı altın elmayı ortaya atan tanrıça kimdi?",
+  "cevap": "Eris",
+  "sahte": [
+   "Nemesis",
+   "Hekate",
+   "Nyx",
+   "Tykhe",
+   "Eos"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Odysseus tek gözlü dev Polyphemos'a adını ne olarak söyledi?",
+  "cevap": "Hiç kimse",
+  "sahte": [
+   "Gölge",
+   "Yolcu",
+   "Herkes",
+   "Deniz",
+   "Kimsesiz"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Penelope talipleri oyalamak için gündüz dokuyup gece söktüğü kefeni kimin için dokuyordu?",
+  "cevap": "Laertes",
+  "sahte": [
+   "Odysseus",
+   "Telemakhos",
+   "Zeus",
+   "Athena",
+   "Antikleia"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Adını, suya ve meyveye hiç ulaşamama cezası alan bir mitoloji kralından alan element hangisidir?",
+  "cevap": "Tantal",
+  "sahte": [
+   "Titanyum",
+   "Prometyum",
+   "Niyobyum",
+   "Selenyum",
+   "Helyum"
+  ],
+  "konu": "Mitolojiden kelimeler"
+ },
+ {
+  "soru": "Uyku tanrısı Hypnos'un ikiz kardeşi kimdir?",
+  "cevap": "Thanatos",
+  "sahte": [
+   "Morpheus",
+   "Nyx",
+   "Erebos",
+   "Oneiros",
+   "Kharon"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Ağrı kesici 'morfin' adını hangi mitolojik figürden alır?",
+  "cevap": "Morpheus",
+  "sahte": [
+   "Hypnos",
+   "Thanatos",
+   "Nyx",
+   "Lethe",
+   "Somnus"
+  ],
+  "konu": "Mitolojiden kelimeler"
+ },
+ {
+  "soru": "Antik Yunan geleneğinde yeraltı kayıkçısı Kharon'a verilecek sikke ölünün neresine konurdu?",
+  "cevap": "Ağzına",
+  "sahte": [
+   "Eline",
+   "Cebine",
+   "Göğsüne",
+   "Ayağına",
+   "Kulağına"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Yeraltında suyundan içenlere geçmişi unutturan nehir hangisidir?",
+  "cevap": "Lethe",
+  "sahte": [
+   "Styks",
+   "Akheron",
+   "Kokytos",
+   "Phlegethon",
+   "Eridanos"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Roma'da kapıların ve başlangıçların iki yüzlü tanrısı kimdir?",
+  "cevap": "Janus",
+  "sahte": [
+   "Vesta",
+   "Saturnus",
+   "Terminus",
+   "Faunus",
+   "Quirinus"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "Roma'da Vesta rahibeleri kaç yıl boyunca bekâr kalmak zorundaydı?",
+  "cevap": "30",
+  "sahte": [
+   "10",
+   "20",
+   "50",
+   "7",
+   "15"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "Efsaneye göre dişi kurdun yanı sıra Romulus ile Remus'u besleyen kuş hangisiydi?",
+  "cevap": "Ağaçkakan",
+  "sahte": [
+   "Kartal",
+   "Karga",
+   "Kumru",
+   "Baykuş",
+   "Serçe"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "'Volkan' kelimesi hangi Roma tanrısının adından gelir?",
+  "cevap": "Vulcanus",
+  "sahte": [
+   "Vesta",
+   "Pluto",
+   "Neptunus",
+   "Mars",
+   "Saturnus"
+  ],
+  "konu": "Mitolojiden kelimeler"
+ },
+ {
+  "soru": "İngilizce 'Tuesday' (salı) adını hangi İskandinav/Germen tanrısından alır?",
+  "cevap": "Tyr",
+  "sahte": [
+   "Thor",
+   "Odin",
+   "Frigg",
+   "Baldr",
+   "Heimdall"
+  ],
+  "konu": "Mitolojiden kelimeler"
+ },
+ {
+  "soru": "Odin'in sekiz bacaklı atının adı nedir?",
+  "cevap": "Sleipnir",
+  "sahte": [
+   "Grani",
+   "Gullfaxi",
+   "Skinfaxi",
+   "Hrimfaxi",
+   "Arvak"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Odin'in sekiz bacaklı atı Sleipnir'i doğuran kimdir?",
+  "cevap": "Loki",
+  "sahte": [
+   "Freya",
+   "Hel",
+   "Frigg",
+   "Angrboda",
+   "Skadi"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Odin'in kuzgunları Hugin ve Munin'in adları ne anlama gelir?",
+  "cevap": "Düşünce ve Hafıza",
+  "sahte": [
+   "Gece ve Gündüz",
+   "Savaş ve Barış",
+   "Ateş ve Buz",
+   "Doğu ve Batı",
+   "Göz ve Kulak"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Savaş tanrısı Tyr elini hangi canavara kaptırdı?",
+  "cevap": "Fenrir",
+  "sahte": [
+   "Jörmungandr",
+   "Nidhogg",
+   "Garm",
+   "Sköll",
+   "Hati"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Dünya ağacı Yggdrasil boyunca koşup laf taşıyan sincabın adı nedir?",
+  "cevap": "Ratatoskr",
+  "sahte": [
+   "Nidhogg",
+   "Heidrun",
+   "Eikthyrnir",
+   "Hræsvelgr",
+   "Vedrfolnir"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Valhalla'da her gece kesilip yenen ve ertesi gün yeniden canlanan domuzun adı nedir?",
+  "cevap": "Sæhrímnir",
+  "sahte": [
+   "Gullinbursti",
+   "Hildisvini",
+   "Heidrun",
+   "Tanngrisnir",
+   "Audhumla"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Thor'un savaş arabasını hangi hayvanlar çeker?",
+  "cevap": "Keçiler",
+  "sahte": [
+   "Kediler",
+   "Kurtlar",
+   "Atlar",
+   "Ayılar",
+   "Domuzlar"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Loki ışık tanrısı Baldr'ı hangi bitkiden yapılmış bir okla öldürttü?",
+  "cevap": "Ökseotu",
+  "sahte": [
+   "Sarmaşık",
+   "Isırgan",
+   "Kenevir",
+   "Gül dikeni",
+   "Ardıç"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "İskandinav mitolojisinde bedeninden dünyanın yaratıldığı ilk dev kimdir?",
+  "cevap": "Ymir",
+  "sahte": [
+   "Surtr",
+   "Búri",
+   "Thrym",
+   "Skadi",
+   "Bergelmir"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Bifröst köprüsünü bekleyen tanrı kimdir?",
+  "cevap": "Heimdall",
+  "sahte": [
+   "Baldr",
+   "Tyr",
+   "Bragi",
+   "Vidar",
+   "Ullr"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Fenrir kurdunu bağlayan, ince ama kırılmaz zincirin adı nedir?",
+  "cevap": "Gleipnir",
+  "sahte": [
+   "Brisingamen",
+   "Draupnir",
+   "Megingjord",
+   "Andvaranaut",
+   "Jarngreipr"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Fenrir'i bağlayan Gleipnir'in malzemelerinden biri hangi hayvanın ayak sesiydi?",
+  "cevap": "Kedi",
+  "sahte": [
+   "Fare",
+   "Tavşan",
+   "Tilki",
+   "Kurt",
+   "Geyik"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Tanrıça Freya'nın cüceler tarafından yapılmış ünlü gerdanlığının adı nedir?",
+  "cevap": "Brisingamen",
+  "sahte": [
+   "Draupnir",
+   "Andvaranaut",
+   "Gleipnir",
+   "Megingjord",
+   "Svalinn"
+  ],
+  "konu": "İskandinav"
+ },
+ {
+  "soru": "Mısır'da ölülerin kalbi teraziye konunca hangi şeyle tartılırdı?",
+  "cevap": "Bir tüy",
+  "sahte": [
+   "Altın bir ağırlık",
+   "Bir taş",
+   "Bir skarabe",
+   "Bir ankh",
+   "Bir buğday tanesi"
+  ],
+  "konu": "Mısır"
+ },
+ {
+  "soru": "Mısır'da günahkâr bulunanların kalbini yiyen yaratık kimdir?",
+  "cevap": "Ammit",
+  "sahte": [
+   "Apep",
+   "Sobek",
+   "Bes",
+   "Taweret",
+   "Serket"
+  ],
+  "konu": "Mısır"
+ },
+ {
+  "soru": "Kalp tartma töreninde sonucu kaydeden ibis başlı Mısır tanrısı kimdir?",
+  "cevap": "Thoth",
+  "sahte": [
+   "Horus",
+   "Ra",
+   "Ptah",
+   "Amon",
+   "Atum"
+  ],
+  "konu": "Mısır"
+ },
+ {
+  "soru": "Mısır'ın savaş ve salgın tanrıçası Sekhmet hangi hayvanın başıyla tasvir edilir?",
+  "cevap": "Dişi aslan",
+  "sahte": [
+   "Kedi",
+   "İnek",
+   "Akbaba",
+   "Kobra",
+   "Çakal"
+  ],
+  "konu": "Mısır"
+ },
+ {
+  "soru": "Güneş tanrısı Ra'nın her gece yeraltında savaştığı dev yılan kimdir?",
+  "cevap": "Apep",
+  "sahte": [
+   "Ammit",
+   "Sobek",
+   "Wadjet",
+   "Meretseger",
+   "Nehebkau"
+  ],
+  "konu": "Mısır"
+ },
+ {
+  "soru": "Mısır'da her akşam güneşi yutup sabah yeniden doğuran gökyüzü tanrıçası kimdir?",
+  "cevap": "Nut",
+  "sahte": [
+   "Geb",
+   "Isis",
+   "Tefnut",
+   "Hathor",
+   "Maat"
+  ],
+  "konu": "Mısır"
+ },
+ {
+  "soru": "Mısır efsanesinde insanları kırıp geçiren Sekhmet'i durdurmak için ona ne içirildi?",
+  "cevap": "Kırmızıya boyanmış bira",
+  "sahte": [
+   "Şarap",
+   "Süt",
+   "Kan",
+   "Bal şerbeti",
+   "Nil suyu"
+  ],
+  "konu": "Mısır"
+ },
+ {
+  "soru": "Mısır'da evleri, çocukları ve doğum yapan kadınları koruyan cüce tanrı kimdir?",
+  "cevap": "Bes",
+  "sahte": [
+   "Ptah",
+   "Khonsu",
+   "Min",
+   "Aker",
+   "Heka"
+  ],
+  "konu": "Mısır"
+ },
+ {
+  "soru": "Ergenekon Destanı'nda Türkler dışarı çıkmak için neyi eritti?",
+  "cevap": "Demirden bir dağı",
+  "sahte": [
+   "Buzdan bir dağı",
+   "Bakır bir kapıyı",
+   "Altın bir duvarı",
+   "Kayalık bir geçidi",
+   "Taştan bir kaleyi"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Eski Türk inancında doğum yapan kadınları ve çocukları koruyan tanrıça kimdir?",
+  "cevap": "Umay",
+  "sahte": [
+   "Asena",
+   "Albastı",
+   "Ötüken",
+   "Mergen",
+   "Yer Su"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Türk mitolojisinde yeraltı dünyasının ve ölülerin hâkimi kimdir?",
+  "cevap": "Erlik Han",
+  "sahte": [
+   "Ülgen",
+   "Kayra Han",
+   "Kızagan",
+   "Mergen",
+   "Yayık Han"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Altay Türklerinde Kızagan neyin tanrısıdır?",
+  "cevap": "Savaş",
+  "sahte": [
+   "Ateş",
+   "Rüzgâr",
+   "Ölüm",
+   "Bereket",
+   "Deniz"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Göktürklerin kutsal yurdu sayılan ormanlık bölgenin adı nedir?",
+  "cevap": "Ötüken",
+  "sahte": [
+   "Ergenekon",
+   "Turan",
+   "Balasagun",
+   "Kaşgar",
+   "Yedisu"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Dede Korkut'un elinden düşürmediği çalgı hangisidir?",
+  "cevap": "Kopuz",
+  "sahte": [
+   "Dombra",
+   "Ney",
+   "Çeng",
+   "Rebab",
+   "Tambur"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Dede Korkut hikâyelerinde tek gözlü dev Tepegöz'ü öldüren kahraman kimdir?",
+  "cevap": "Basat",
+  "sahte": [
+   "Bamsı Beyrek",
+   "Deli Dumrul",
+   "Boğaç Han",
+   "Kanturalı",
+   "Bayındır Han"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Deli Dumrul köprüsünden geçenlerden para alırken kime meydan okudu?",
+  "cevap": "Azrail",
+  "sahte": [
+   "Tepegöz",
+   "Şeytan",
+   "Ejderha",
+   "Dev",
+   "Erlik"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Doğu efsanelerine göre Hüma kuşunun gölgesi birinin üzerine düşerse ne olurdu?",
+  "cevap": "Hükümdar olurdu",
+  "sahte": [
+   "Ölürdü",
+   "Şair olurdu",
+   "Kör olurdu",
+   "Âşık olurdu",
+   "Ölümsüz olurdu"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Herodot'a göre efsanevi Phoenix (Anka) kuşu kaç yılda bir görünür?",
+  "cevap": "500",
+  "sahte": [
+   "100",
+   "1000",
+   "50",
+   "300",
+   "10"
+  ],
+  "konu": "Mısır"
+ },
+ {
+  "soru": "Oğuz Kağan Destanı'na göre Oğuz Kağan'ın kaç oğlu vardı?",
+  "cevap": "6",
+  "sahte": [
+   "4",
+   "12",
+   "3",
+   "7",
+   "9"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Altay yaratılış efsanesinde ilk var olan yaratıcı kimdir?",
+  "cevap": "Kayra Han",
+  "sahte": [
+   "Ülgen",
+   "Erlik",
+   "Kızagan",
+   "Mergen",
+   "Umay"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Altay efsanesinde dünya yaratılırken denizin dibinden ne çıkarıldı?",
+  "cevap": "Toprak",
+  "sahte": [
+   "Taş",
+   "İnci",
+   "Altın",
+   "Yosun",
+   "Kemik"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Hızır ile İlyas'ın buluştuğuna inanılan Hıdırellez hangi gün kutlanır?",
+  "cevap": "6 Mayıs",
+  "sahte": [
+   "21 Mart",
+   "23 Nisan",
+   "1 Mayıs",
+   "15 Mayıs",
+   "24 Haziran"
+  ],
+  "konu": "Türk/Orta Asya"
+ },
+ {
+  "soru": "Zeus'un babası Kronos'tan saklanarak büyütüldüğü ada hangisidir?",
+  "cevap": "Girit",
+  "sahte": [
+   "Rodos",
+   "Delos",
+   "Kıbrıs",
+   "Naxos",
+   "Sakız"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Bebek Hermes doğduğu gün kimin sığırlarını çaldı?",
+  "cevap": "Apollon",
+  "sahte": [
+   "Zeus",
+   "Helios",
+   "Poseidon",
+   "Admetos",
+   "Geryon"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Tahta Truva atını inşa eden Yunan usta kimdi?",
+  "cevap": "Epeios",
+  "sahte": [
+   "Daidalos",
+   "Sinon",
+   "Laokoon",
+   "Kalkhas",
+   "Talos"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Truvalıları tahta at konusunda uyarıp denizden gelen yılanlarca öldürülen rahip kimdir?",
+  "cevap": "Laokoon",
+  "sahte": [
+   "Sinon",
+   "Kalkhas",
+   "Teiresias",
+   "Helenos",
+   "Khryses"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Apollon kehanet yeteneği verdiği Kassandra'yı nasıl lanetledi?",
+  "cevap": "Kimse ona inanmayacaktı",
+  "sahte": [
+   "Kör olacaktı",
+   "Hiç konuşamayacaktı",
+   "Hep yanılacaktı",
+   "Her şeyi unutacaktı",
+   "Asla uyuyamayacaktı"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Kâhin Teiresias efsaneye göre kaç yıl kadın olarak yaşadı?",
+  "cevap": "7",
+  "sahte": [
+   "3",
+   "10",
+   "1",
+   "9",
+   "20"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "'Oidipus' adı Yunanca ne anlama gelir?",
+  "cevap": "Şişmiş ayak",
+  "sahte": [
+   "Kör kral",
+   "Kaderin oğlu",
+   "Kayıp çocuk",
+   "Talihsiz",
+   "Bilge"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Kentaurların en bilgesi olan ve Akhilleus'u yetiştiren kimdir?",
+  "cevap": "Kheiron",
+  "sahte": [
+   "Nessos",
+   "Pholos",
+   "Eurytion",
+   "Silenos",
+   "Kyllaros"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Herakles'in ölümüne yol açan zehirli gömleğe ne sürülmüştü?",
+  "cevap": "Nessos'un kanı",
+  "sahte": [
+   "Medusa'nın kanı",
+   "Kerberos'un salyası",
+   "Ekhidna'nın zehri",
+   "Akrep zehri",
+   "Kirke'nin iksiri"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "'Müze' kelimesi hangi mitolojik figürlerden gelir?",
+  "cevap": "Musalar",
+  "sahte": [
+   "Nimfler",
+   "Hariteler",
+   "Moiralar",
+   "Horalar",
+   "Hesperidler"
+  ],
+  "konu": "Mitolojiden kelimeler"
+ },
+ {
+  "soru": "Odysseus'un oğlu Telemakhos'a 'Mentor' kılığında rehberlik eden tanrıça kimdir?",
+  "cevap": "Athena",
+  "sahte": [
+   "Hera",
+   "Artemis",
+   "Afrodit",
+   "Demeter",
+   "Hestia"
+  ],
+  "konu": "Mitolojiden kelimeler"
+ },
+ {
+  "soru": "Eros'un sevgilisi Psyche'nin adı Yunanca ne demektir?",
+  "cevap": "Ruh",
+  "sahte": [
+   "Işık",
+   "Güzellik",
+   "Aşk",
+   "Rüya",
+   "Yıldız"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Athena, Atina'nın koruyuculuğunu kazanmak için şehre ne hediye etti?",
+  "cevap": "Zeytin ağacı",
+  "sahte": [
+   "Defne",
+   "Asma",
+   "İncir ağacı",
+   "Nar ağacı",
+   "Bal"
+  ],
+  "konu": "Yunan"
+ },
+ {
+  "soru": "Roma'da sınır taşlarını koruyan tanrının adı nedir?",
+  "cevap": "Terminus",
+  "sahte": [
+   "Janus",
+   "Vesta",
+   "Faunus",
+   "Quirinus",
+   "Lares"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "İngilizce 'cereal' (tahıl) kelimesi hangi Roma tanrıçasından gelir?",
+  "cevap": "Ceres",
+  "sahte": [
+   "Flora",
+   "Vesta",
+   "Diana",
+   "Juno",
+   "Pomona"
+  ],
+  "konu": "Mitolojiden kelimeler"
+ }
+]

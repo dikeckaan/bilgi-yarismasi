@@ -1,0 +1,962 @@
+[
+ {
+  "soru": "'Damlaya damlaya ___ olur' atasözünün eksik kelimesi nedir?",
+  "cevap": "göl",
+  "sahte": [
+   "deniz",
+   "ırmak",
+   "sel",
+   "havuz",
+   "derya"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Sakla samanı, gelir ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "zamanı",
+  "sahte": [
+   "harmanı",
+   "baharı",
+   "kışı",
+   "sahibi",
+   "yazı"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Ağaç yaşken ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "eğilir",
+  "sahte": [
+   "büyür",
+   "kesilir",
+   "budanır",
+   "dikilir",
+   "sulanır"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Üzüm üzüme baka baka ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "kararır",
+  "sahte": [
+   "olgunlaşır",
+   "tatlanır",
+   "büyür",
+   "sararır",
+   "kızarır"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Ayağını yorganına göre ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "uzat",
+  "sahte": [
+   "ört",
+   "sar",
+   "çek",
+   "sığdır",
+   "bük"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Komşu komşunun ___ muhtaçtır' atasözünün eksik kelimesi nedir?",
+  "cevap": "külüne",
+  "sahte": [
+   "ekmeğine",
+   "tuzuna",
+   "ateşine",
+   "suyuna",
+   "ununa"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Gülme komşuna, gelir ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "başına",
+  "sahte": [
+   "kapına",
+   "evine",
+   "yoluna",
+   "aklına",
+   "yanına"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Acele işe ___ karışır' atasözünün eksik kelimesi nedir?",
+  "cevap": "şeytan",
+  "sahte": [
+   "hata",
+   "cin",
+   "zarar",
+   "felaket",
+   "kaza"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Sabreden ___ muradına ermiş' atasözünün eksik kelimesi nedir?",
+  "cevap": "derviş",
+  "sahte": [
+   "dede",
+   "hoca",
+   "abdal",
+   "fakir",
+   "şeyh"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Ak akçe ___ gün içindir' atasözünün eksik kelimesi nedir?",
+  "cevap": "kara",
+  "sahte": [
+   "zor",
+   "dar",
+   "kötü",
+   "yoksul",
+   "uzun"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Ateş düştüğü yeri ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "yakar",
+  "sahte": [
+   "kavurur",
+   "eritir",
+   "karartır",
+   "tutuşturur",
+   "ısıtır"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Balık baştan ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "kokar",
+  "sahte": [
+   "avlanır",
+   "çürür",
+   "tutulur",
+   "temizlenir",
+   "pişer"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Bir elin nesi var, iki elin ___ var' atasözünün eksik kelimesi nedir?",
+  "cevap": "sesi",
+  "sahte": [
+   "gücü",
+   "işi",
+   "yükü",
+   "hakkı",
+   "emeği"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Davulun sesi ___ hoş gelir' atasözünün eksik kelimesi nedir?",
+  "cevap": "uzaktan",
+  "sahte": [
+   "düğünde",
+   "bayramda",
+   "akşamdan",
+   "dışarıdan",
+   "yüksekten"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Görünen köy ___ istemez' atasözünün eksik kelimesi nedir?",
+  "cevap": "kılavuz",
+  "sahte": [
+   "harita",
+   "yol",
+   "at",
+   "fener",
+   "işaret"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Ne ekersen onu ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "biçersin",
+  "sahte": [
+   "toplarsın",
+   "yersin",
+   "alırsın",
+   "bulursun",
+   "satarsın"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Su testisi su yolunda ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "kırılır",
+  "sahte": [
+   "dolar",
+   "eskir",
+   "çatlar",
+   "devrilir",
+   "boşalır"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Tatlı dil ___ deliğinden çıkarır' atasözünün eksik kelimesi nedir?",
+  "cevap": "yılanı",
+  "sahte": [
+   "tilkiyi",
+   "kurdu",
+   "fareyi",
+   "akrebi",
+   "ayıyı"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Keskin sirke ___ zarar' atasözünün eksik kelimesi nedir?",
+  "cevap": "küpüne",
+  "sahte": [
+   "şişesine",
+   "kabına",
+   "testisine",
+   "fıçısına",
+   "sahibine"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Körle yatan ___ kalkar' atasözünün eksik kelimesi nedir?",
+  "cevap": "şaşı",
+  "sahte": [
+   "kör",
+   "topal",
+   "sağır",
+   "kambur",
+   "çolak"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Sütten ağzı yanan ___ üfleyerek yer' atasözünün eksik kelimesi nedir?",
+  "cevap": "yoğurdu",
+  "sahte": [
+   "ayranı",
+   "çorbayı",
+   "peyniri",
+   "kaymağı",
+   "muhallebiyi"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Aç ayı ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "oynamaz",
+  "sahte": [
+   "uyumaz",
+   "beklemez",
+   "dinlemez",
+   "gülmez",
+   "susmaz"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Aç tavuk kendini ___ ambarında sanır' atasözünün eksik kelimesi nedir?",
+  "cevap": "darı",
+  "sahte": [
+   "buğday",
+   "arpa",
+   "mısır",
+   "pirinç",
+   "un"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Ağlamayan çocuğa ___ vermezler' atasözünün eksik kelimesi nedir?",
+  "cevap": "meme",
+  "sahte": [
+   "ekmek",
+   "oyuncak",
+   "şeker",
+   "su",
+   "mama"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Az veren candan, çok veren ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "maldan",
+  "sahte": [
+   "kesesinden",
+   "cepten",
+   "gönülden",
+   "gösterişten",
+   "servetten"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Bakarsan bağ, bakmazsan ___ olur' atasözünün eksik kelimesi nedir?",
+  "cevap": "dağ",
+  "sahte": [
+   "bayır",
+   "çöl",
+   "taş",
+   "çalı",
+   "viran"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Denize düşen ___ sarılır' atasözünün eksik kelimesi nedir?",
+  "cevap": "yılana",
+  "sahte": [
+   "tahtaya",
+   "dala",
+   "ipe",
+   "sala",
+   "kayığa"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Dikensiz ___ olmaz' atasözünün eksik kelimesi nedir?",
+  "cevap": "gül",
+  "sahte": [
+   "bahçe",
+   "bağ",
+   "çiçek",
+   "ağaç",
+   "orman"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Her yiğidin bir ___ yiyişi vardır' atasözünün eksik kelimesi nedir?",
+  "cevap": "yoğurt",
+  "sahte": [
+   "ekmek",
+   "pilav",
+   "çorba",
+   "helva",
+   "peynir"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'İt ürür, ___ yürür' atasözünün eksik kelimesi nedir?",
+  "cevap": "kervan",
+  "sahte": [
+   "deve",
+   "kafile",
+   "atlı",
+   "çoban",
+   "yolcu"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Kaz gelecek yerden ___ esirgenmez' atasözünün eksik kelimesi nedir?",
+  "cevap": "tavuk",
+  "sahte": [
+   "horoz",
+   "ördek",
+   "yem",
+   "buğday",
+   "civciv"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Kedi uzanamadığı ciğere ___ der' atasözünün eksik kelimesi nedir?",
+  "cevap": "pis",
+  "sahte": [
+   "kokmuş",
+   "bayat",
+   "acı",
+   "çürük",
+   "kötü"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Mum dibine ___ vermez' atasözünün eksik kelimesi nedir?",
+  "cevap": "ışık",
+  "sahte": [
+   "ateş",
+   "alev",
+   "sıcaklık",
+   "gölge",
+   "yağ"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Nerde birlik, orada ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "dirlik",
+  "sahte": [
+   "güç",
+   "zafer",
+   "huzur",
+   "bereket",
+   "düzen"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Öfkeyle kalkan ___ ile oturur' atasözünün eksik kelimesi nedir?",
+  "cevap": "zarar",
+  "sahte": [
+   "keder",
+   "utanç",
+   "yalnızlık",
+   "kayıp",
+   "hüzün"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Rüzgâr eken ___ biçer' atasözünün eksik kelimesi nedir?",
+  "cevap": "fırtına",
+  "sahte": [
+   "kasırga",
+   "yağmur",
+   "dolu",
+   "sel",
+   "boran"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Söz gümüşse sükût ___' atasözünün eksik kelimesi nedir?",
+  "cevap": "altındır",
+  "sahte": [
+   "elmastır",
+   "incidir",
+   "zümrüttür",
+   "pırlantadır",
+   "yakuttur"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Taşıma su ile ___ dönmez' atasözünün eksik kelimesi nedir?",
+  "cevap": "değirmen",
+  "sahte": [
+   "çark",
+   "dolap",
+   "bostan",
+   "tarla",
+   "ambar"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Yalancının mumu ___ kadar yanar' atasözünün eksik kelimesi nedir?",
+  "cevap": "yatsıya",
+  "sahte": [
+   "sabaha",
+   "akşama",
+   "öğleye",
+   "ikindiye",
+   "gece yarısına"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Kol kırılır, ___ içinde' atasözünün eksik kelimesi nedir?",
+  "cevap": "yen",
+  "sahte": [
+   "kaftan",
+   "gömlek",
+   "sargı",
+   "cep",
+   "kese"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Sona kalan ___ kalır' atasözünün eksik kelimesi nedir?",
+  "cevap": "dona",
+  "sahte": [
+   "yaya",
+   "aç",
+   "açıkta",
+   "yalnız",
+   "geride"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Gülü seven ___ katlanır' atasözünün eksik kelimesi nedir?",
+  "cevap": "dikenine",
+  "sahte": [
+   "kokusuna",
+   "bahçesine",
+   "gölgesine",
+   "emeğine",
+   "suyuna"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Ateş olmayan yerden ___ çıkmaz' atasözünün eksik kelimesi nedir?",
+  "cevap": "duman",
+  "sahte": [
+   "kıvılcım",
+   "alev",
+   "kül",
+   "ışık",
+   "is"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Lafla ___ gemisi yürümez' atasözünün eksik kelimesi nedir?",
+  "cevap": "peynir",
+  "sahte": [
+   "zeytin",
+   "buğday",
+   "un",
+   "tuz",
+   "kömür"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Bal tutan ___ yalar' atasözünün eksik kelimesi nedir?",
+  "cevap": "parmağını",
+  "sahte": [
+   "elini",
+   "kaşığını",
+   "ağzını",
+   "dudağını",
+   "kavanozunu"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'İki karpuz bir ___ tutulmaz' atasözünün eksik kelimesi nedir?",
+  "cevap": "koltukta",
+  "sahte": [
+   "elde",
+   "kucakta",
+   "sepette",
+   "avuçta",
+   "çuvalda"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Gönül ne kahve ister ne ___, gönül sohbet ister kahve bahane' atasözünün eksik kelimesi nedir?",
+  "cevap": "kahvehane",
+  "sahte": [
+   "çay",
+   "şerbet",
+   "şeker",
+   "lokum",
+   "meyhane"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Bir fincan kahvenin ___ yıl hatırı vardır' atasözünün eksik kelimesi nedir?",
+  "cevap": "kırk",
+  "sahte": [
+   "yüz",
+   "otuz",
+   "bin",
+   "elli",
+   "yedi"
+  ],
+  "konu": "Atasözleri"
+ },
+ {
+  "soru": "'Ağzı kulaklarına varmak' deyimi ne anlama gelir?",
+  "cevap": "Çok sevinmek",
+  "sahte": [
+   "Çok şaşırmak",
+   "Çok yorulmak",
+   "Çok konuşmak",
+   "Çok acıkmak",
+   "Çok korkmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Pire için yorgan yakmak' deyimi ne anlama gelir?",
+  "cevap": "Küçük şey için büyük zarara girmek",
+  "sahte": [
+   "Ufak işe aşırı emek harcamak",
+   "Bir sorunu kökten çözmek",
+   "Cimrilik edip kaybetmek",
+   "Suçu başkasına yıkmak",
+   "Gereksiz yere korkmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Kulak misafiri olmak' deyimi ne anlama gelir?",
+  "cevap": "İstemeden konuşmaya tanık olmak",
+  "sahte": [
+   "Davetsiz gelmek",
+   "Dikkatsizce dinlemek",
+   "Kısa süre konuk olmak",
+   "Sır tutmak",
+   "Söz dinlememek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Göz boyamak' deyimi ne anlama gelir?",
+  "cevap": "Aldatıcı görüntüyle kandırmak",
+  "sahte": [
+   "Kıskanmak",
+   "Çok beğenmek",
+   "Uyuklamak",
+   "Övünmek",
+   "Dikkatle bakmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Dili tutulmak' deyimi ne anlama gelir?",
+  "cevap": "Şaşkınlıktan konuşamamak",
+  "sahte": [
+   "Yalan söylemek",
+   "Kekelemek",
+   "Sır vermemek",
+   "Çok konuşmak",
+   "Acı yemek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Ağzı süt kokmak' deyimi ne anlama gelir?",
+  "cevap": "Toy ve deneyimsiz olmak",
+  "sahte": [
+   "Yalan söylememek",
+   "Kötü konuşmak",
+   "Çok aç olmak",
+   "Tatlı dilli olmak",
+   "Hasta olmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Burnundan solumak' deyimi ne anlama gelir?",
+  "cevap": "Çok öfkeli olmak",
+  "sahte": [
+   "Çok yorgun olmak",
+   "Hasta olmak",
+   "Kibirlenmek",
+   "Çok mutlu olmak",
+   "Korkmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Nalıncı keseri gibi kendine yontmak' deyimi ne anlama gelir?",
+  "cevap": "Hep kendi çıkarını gözetmek",
+  "sahte": [
+   "Çok çalışkan olmak",
+   "İşini titizlikle yapmak",
+   "Kendini eleştirmek",
+   "Eski usulde çalışmak",
+   "Az ile yetinmek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Ayvayı yemek' deyimi ne anlama gelir?",
+  "cevap": "Kötü duruma düşmek",
+  "sahte": [
+   "Çok yemek yemek",
+   "Fırsatı kaçırmak",
+   "Büyük kazanç sağlamak",
+   "Geç kalmak",
+   "Hastalanmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Çam devirmek' deyimi ne anlama gelir?",
+  "cevap": "Farkında olmadan pot kırmak",
+  "sahte": [
+   "Çok çalışmak",
+   "Büyük başarı kazanmak",
+   "Çok güçlü olmak",
+   "İnatlaşmak",
+   "Ortalığı dağıtmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Kırk dereden su getirmek' deyimi ne anlama gelir?",
+  "cevap": "Türlü bahaneler uydurmak",
+  "sahte": [
+   "Çok çalışmak",
+   "Uzun yolculuk etmek",
+   "Herkese yardım etmek",
+   "Bereket getirmek",
+   "Çok misafir ağırlamak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Etekleri tutuşmak' deyimi ne anlama gelir?",
+  "cevap": "Çok telaşlanmak",
+  "sahte": [
+   "Çok sevinmek",
+   "Utanmak",
+   "Öfkelenmek",
+   "Âşık olmak",
+   "Yorulmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Abayı yakmak' deyimi ne anlama gelir?",
+  "cevap": "Âşık olmak",
+  "sahte": [
+   "İflas etmek",
+   "Kızmak",
+   "Pişman olmak",
+   "Hastalanmak",
+   "Kavga etmek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Leyleği havada görmek' deyimi ne anlama gelir?",
+  "cevap": "Sürekli yolculuk etmek",
+  "sahte": [
+   "Çok şanslı olmak",
+   "Hayal kurmak",
+   "Erken kalkmak",
+   "Baharı müjdelemek",
+   "Uzağı görmek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'İpe un sermek' deyimi ne anlama gelir?",
+  "cevap": "Bahaneyle işi savsaklamak",
+  "sahte": [
+   "Boşuna emek harcamak",
+   "Çok cömert olmak",
+   "Hazırlık yapmak",
+   "Tuzak kurmak",
+   "Ekmek yapmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Kabak tadı vermek' deyimi ne anlama gelir?",
+  "cevap": "Usandıracak kadar tekrarlanmak",
+  "sahte": [
+   "Lezzetsiz olmak",
+   "Ucuza gelmek",
+   "Hoşa gitmek",
+   "Hastalık getirmek",
+   "Bereketli olmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Hem nalına hem mıhına vurmak' deyimi ne anlama gelir?",
+  "cevap": "İki tarafı da idare etmek",
+  "sahte": [
+   "Çok sert davranmak",
+   "İşini iyi bilmek",
+   "Durmadan çalışmak",
+   "Herkese kızmak",
+   "Acele etmek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Ağzından baklayı çıkarmak' deyimi ne anlama gelir?",
+  "cevap": "Saklananı söyleyivermek",
+  "sahte": [
+   "Kusmak",
+   "Yemeği beğenmemek",
+   "Susmak",
+   "Yalan söylemek",
+   "Söz vermek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'İğneyle kuyu kazmak' deyimi ne anlama gelir?",
+  "cevap": "Zor işi sabırla yavaş yapmak",
+  "sahte": [
+   "Boşuna uğraşmak",
+   "Gizlice iş çevirmek",
+   "Çok cimri olmak",
+   "Tuzak kurmak",
+   "Çok titiz olmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Dut yemiş bülbüle dönmek' deyimi ne anlama gelir?",
+  "cevap": "Sesi kesilip susmak",
+  "sahte": [
+   "Çok neşelenmek",
+   "Şarkı söylemek",
+   "Tok olmak",
+   "Uykusu gelmek",
+   "Kendini övmek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Çorbada tuzu bulunmak' deyimi ne anlama gelir?",
+  "cevap": "Bir işe küçük katkı yapmak",
+  "sahte": [
+   "Her işe karışmak",
+   "İşi bozmak",
+   "Az yemek",
+   "Cimrilik etmek",
+   "Lafı uzatmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Şapa oturmak' deyimi ne anlama gelir?",
+  "cevap": "Çaresiz kalmak",
+  "sahte": [
+   "Rahata ermek",
+   "Yorulup dinlenmek",
+   "Ödül almak",
+   "Hastalanmak",
+   "Utanmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Çantada keklik' deyimi ne anlama gelir?",
+  "cevap": "Kesin elde sayılan şey",
+  "sahte": [
+   "Gizli saklanan şey",
+   "Çok değerli şey",
+   "Kolay kaybedilen şey",
+   "Avcının hilesi",
+   "Beklenmedik hediye"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Bal dök yala' deyimi ne anlama gelir?",
+  "cevap": "Tertemiz olmak",
+  "sahte": [
+   "Çok tatlı olmak",
+   "Çok bereketli olmak",
+   "İsraf etmek",
+   "Dalkavukluk etmek",
+   "Çok zengin olmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Etliye sütlüye karışmamak' deyimi ne anlama gelir?",
+  "cevap": "Hiçbir işe karışmamak",
+  "sahte": [
+   "Perhiz yapmak",
+   "Seçici olmak",
+   "Cimri olmak",
+   "Kararsız kalmak",
+   "Çok titiz olmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Göze girmek' deyimi ne anlama gelir?",
+  "cevap": "Birinin beğenisini kazanmak",
+  "sahte": [
+   "Nazara uğramak",
+   "Kıskanılmak",
+   "Rahatsız etmek",
+   "Göz hapsine alınmak",
+   "Kendini göstermek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Taş çatlasa' deyimi ne anlama gelir?",
+  "cevap": "En fazla, en çok",
+  "sahte": [
+   "Çok zor durumda",
+   "Hiçbir zaman",
+   "Çok soğukta",
+   "Büyük kavgada",
+   "Ansızın"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Kulakları çınlamak' deyimi ne anlama gelir?",
+  "cevap": "Birinin kendisini anması",
+  "sahte": [
+   "Kötü haber almak",
+   "Çok gürültüye maruz kalmak",
+   "Sır öğrenmek",
+   "Hastalanmak",
+   "Uyarı almak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Pabucu dama atılmak' deyimi ne anlama gelir?",
+  "cevap": "Değerini yitirip gözden düşmek",
+  "sahte": [
+   "Evden kovulmak",
+   "Kaybolmak",
+   "Yolda kalmak",
+   "Ceza almak",
+   "Ayakkabısı çalınmak"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Kazın ayağı öyle değil' deyimi ne anlama gelir?",
+  "cevap": "İşin aslı sanıldığı gibi değil",
+  "sahte": [
+   "Yanlış yola sapılmış",
+   "Biri haksızlık ediyor",
+   "Acele etmemek gerek",
+   "Düzen bozulmuş",
+   "Kimse dinlemiyor"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Ekmeğine yağ sürmek' deyimi ne anlama gelir?",
+  "cevap": "İstemeden birinin işine yaramak",
+  "sahte": [
+   "Birine rüşvet vermek",
+   "Çok cömert olmak",
+   "Birini kandırmak",
+   "Yemeği güzelleştirmek",
+   "Birine borç vermek"
+  ],
+  "konu": "Deyimler"
+ },
+ {
+  "soru": "'Gemileri yakmak' deyimi ne anlama gelir?",
+  "cevap": "Geri dönüş yolunu kapatmak",
+  "sahte": [
+   "Büyük zarara uğramak",
+   "Savaş açmak",
+   "İflas etmek",
+   "Yolculuğa çıkmak",
+   "Öfkeden kudurmak"
+  ],
+  "konu": "Deyimler"
+ }
+]

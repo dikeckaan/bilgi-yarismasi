@@ -1,0 +1,1574 @@
+[
+ {
+  "soru": "1807'de Napolyon için düzenlenen bir av partisinde imparatora saldırıp onu kaçmak zorunda bırakan hayvan sürüsü hangisiydi?",
+  "cevap": "Tavşan",
+  "sahte": [
+   "Kurt",
+   "Arı",
+   "Yaban domuzu",
+   "Karga",
+   "Fare"
+  ],
+  "konu": "Napolyon"
+ },
+ {
+  "soru": "Avustralya ordusu 1932'de makineli tüfeklerle hangi hayvana karşı 'savaş' açtı ve kaybetti?",
+  "cevap": "Emu",
+  "sahte": [
+   "Kanguru",
+   "Koala",
+   "Dingo",
+   "Papağan",
+   "Karabatak"
+  ],
+  "konu": "Tuhaf savaşlar"
+ },
+ {
+  "soru": "1919'da Boston'da bir tankın patlamasıyla sokakları basıp 21 kişiyi öldüren dalga neydi?",
+  "cevap": "Pekmez (melas)",
+  "sahte": [
+   "Bira",
+   "Süt",
+   "Viski",
+   "Bal",
+   "Petrol"
+  ],
+  "konu": "Tuhaf felaketler"
+ },
+ {
+  "soru": "Tarihin en kısa savaşı (1896) İngiltere ile hangi ülke arasında yaşandı?",
+  "cevap": "Zanzibar",
+  "sahte": [
+   "Tonga",
+   "Brunei",
+   "Malta",
+   "Bahreyn",
+   "Katar"
+  ],
+  "konu": "Tuhaf savaşlar"
+ },
+ {
+  "soru": "Pisa Kulesi'nin inşası yaklaşık ne kadar sürdü?",
+  "cevap": "Yaklaşık 200 yıl",
+  "sahte": [
+   "Yaklaşık 50 yıl",
+   "Yaklaşık 20 yıl",
+   "Yaklaşık 120 yıl",
+   "Yaklaşık 80 yıl",
+   "Yaklaşık 350 yıl"
+  ],
+  "konu": "Yapılar"
+ },
+ {
+  "soru": "Kleopatra'nın hanedanı aslen hangi halktandı?",
+  "cevap": "Makedon Yunanları",
+  "sahte": [
+   "Mısırlılar",
+   "Romalılar",
+   "Persler",
+   "Fenikeliler",
+   "Nubyalılar"
+  ],
+  "konu": "Antik Mısır"
+ },
+ {
+  "soru": "Osmanlı sarayında padişahın yemeklerini zehre karşı önceden tadan görevliye ne denirdi?",
+  "cevap": "Çaşnigir",
+  "sahte": [
+   "Kilerci",
+   "Rikabdar",
+   "Silahdar",
+   "Çuhadar",
+   "Kapıcıbaşı"
+  ],
+  "konu": "Osmanlı sarayı"
+ },
+ {
+  "soru": "ABD başkanı Abraham Lincoln hangi sporun Onur Listesi'nde yer alır?",
+  "cevap": "Güreş",
+  "sahte": [
+   "Boks",
+   "Beyzbol",
+   "Atletizm",
+   "Eskrim",
+   "Binicilik"
+  ],
+  "konu": "ABD"
+ },
+ {
+  "soru": "1904 Olimpiyat maratonunda önce birinci ilan edilen Fred Lorz, yolun bir kısmını neyle gitmişti?",
+  "cevap": "Otomobil",
+  "sahte": [
+   "At arabası",
+   "Bisiklet",
+   "Tramvay",
+   "Tren",
+   "Kayık"
+  ],
+  "konu": "Spor tarihi"
+ },
+ {
+  "soru": "Roma imparatoru Caligula'nın konsül yapmayı düşündüğü söylenen atının adı neydi?",
+  "cevap": "Incitatus",
+  "sahte": [
+   "Celer",
+   "Aurelius",
+   "Maximus",
+   "Fulmen",
+   "Marengo"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "Mona Lisa 1911'de çalındığında polisin sorguladığı ünlü ressam kimdi?",
+  "cevap": "Pablo Picasso",
+  "sahte": [
+   "Henri Matisse",
+   "Claude Monet",
+   "Edvard Munch",
+   "Marc Chagall",
+   "Gustav Klimt"
+  ],
+  "konu": "Sanat tarihi"
+ },
+ {
+  "soru": "Kahvehaneleri kapatıp kahve ve tütünü yasaklayan sert Osmanlı padişahı kimdi?",
+  "cevap": "IV. Murad",
+  "sahte": [
+   "III. Selim",
+   "Kanuni Süleyman",
+   "Yavuz Selim",
+   "II. Mahmud",
+   "I. Ahmed"
+  ],
+  "konu": "Osmanlı gündelik hayatı"
+ },
+ {
+  "soru": "İbrahim Müteferrika matbaasında basılan ilk kitap ne türden bir eserdi?",
+  "cevap": "Sözlük",
+  "sahte": [
+   "Tarih kitabı",
+   "Divan",
+   "Harita atlası",
+   "Takvim",
+   "Gramer kitabı"
+  ],
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "soru": "Evliya Çelebi'ye göre Hezarfen Ahmed Çelebi Galata Kulesi'nden uçarak hangi semte indi?",
+  "cevap": "Üsküdar",
+  "sahte": [
+   "Kadıköy",
+   "Beşiktaş",
+   "Eminönü",
+   "Beykoz",
+   "Kuzguncuk"
+  ],
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "soru": "Evliya Çelebi'ye göre Lagari Hasan Çelebi'nin roketle uçuşu hangi kutlama sırasında yapıldı?",
+  "cevap": "Kaya Sultan'ın doğumu",
+  "sahte": [
+   "Bağdat'ın fethi",
+   "Padişahın cülusu",
+   "Bir şehzade düğünü",
+   "Revan'ın fethi",
+   "Sünnet düğünü"
+  ],
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "soru": "Giza piramitlerinde çalışan işçilere ücretin bir parçası olarak her gün ne verilirdi?",
+  "cevap": "Bira",
+  "sahte": [
+   "Tuz",
+   "Zeytin",
+   "Bal",
+   "Şarap",
+   "Hurma"
+  ],
+  "konu": "Antik Mısır"
+ },
+ {
+  "soru": "Mısırlılar mumyalama sırasında beyni hangi yoldan çıkarırdı?",
+  "cevap": "Burundan",
+  "sahte": [
+   "Kulaktan",
+   "Ağızdan",
+   "Göz çukurundan",
+   "Enseden",
+   "Şakaktan"
+  ],
+  "konu": "Antik Mısır"
+ },
+ {
+  "soru": "Mısırlı mumyacıların ölünün bedeninde özellikle bıraktığı organ hangisiydi?",
+  "cevap": "Kalp",
+  "sahte": [
+   "Beyin",
+   "Karaciğer",
+   "Akciğer",
+   "Bağırsak",
+   "Mide"
+  ],
+  "konu": "Antik Mısır"
+ },
+ {
+  "soru": "Japonya'da Oda Nobunaga'nın hizmetinde samuray olan Afrikalı adamın adı neydi?",
+  "cevap": "Yasuke",
+  "sahte": [
+   "Hiro",
+   "Kenji",
+   "Musashi",
+   "Takeshi",
+   "Nobu"
+  ],
+  "konu": "Japonya"
+ },
+ {
+  "soru": "İnkalar kayıt tutmak için yazı yerine ne kullanırdı?",
+  "cevap": "Düğümlü ipler",
+  "sahte": [
+   "Boyalı taşlar",
+   "Ağaç kabukları",
+   "Kil tabletler",
+   "Boncuk dizileri",
+   "Tüy demetleri"
+  ],
+  "konu": "Amerika uygarlıkları"
+ },
+ {
+  "soru": "ABD Alaska'yı Rusya'dan hangi yıl satın aldı?",
+  "cevap": "1867",
+  "sahte": [
+   "1803",
+   "1848",
+   "1898",
+   "1912",
+   "1876"
+  ],
+  "konu": "ABD"
+ },
+ {
+  "soru": "Londra'daki 'Big Ben' adı aslında neyin adıdır?",
+  "cevap": "Çanın",
+  "sahte": [
+   "Saatin",
+   "Kulenin",
+   "Mimarın",
+   "Bir kraliçenin",
+   "Köprünün"
+  ],
+  "konu": "Yapılar"
+ },
+ {
+  "soru": "Britanya 1752'de Gregoryen takvime geçerken takvimden kaç gün atladı?",
+  "cevap": "11",
+  "sahte": [
+   "10",
+   "12",
+   "13",
+   "7",
+   "14"
+  ],
+  "konu": "Takvimler"
+ },
+ {
+  "soru": "Rusya'daki 'Ekim Devrimi' yeni takvime göre hangi ayda gerçekleşti?",
+  "cevap": "Kasım",
+  "sahte": [
+   "Aralık",
+   "Eylül",
+   "Ocak",
+   "Şubat",
+   "Ağustos"
+  ],
+  "konu": "Takvimler"
+ },
+ {
+  "soru": "Osmanlı'nın ilk resmî Türkçe gazetesinin adı neydi?",
+  "cevap": "Takvim-i Vekayi",
+  "sahte": [
+   "Ceride-i Osmaniye",
+   "Havadis-i Devlet",
+   "Rûznâme-i Devlet",
+   "Ahbar-ı Şark",
+   "Vakanüvis-i Âli"
+  ],
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "soru": "1875'te açılan İstanbul Tünel'den daha eski tek yeraltı raylı hattı hangi şehirdedir?",
+  "cevap": "Londra",
+  "sahte": [
+   "Paris",
+   "Budapeşte",
+   "New York",
+   "Viyana",
+   "Berlin"
+  ],
+  "konu": "Osmanlı modernleşmesi"
+ },
+ {
+  "soru": "Kanuni Sultan Süleyman şiirlerinde hangi mahlası kullanırdı?",
+  "cevap": "Muhibbî",
+  "sahte": [
+   "Adlî",
+   "Avnî",
+   "Bahtî",
+   "Fânî",
+   "Şâhî"
+  ],
+  "konu": "Osmanlı padişahları"
+ },
+ {
+  "soru": "Yavuz Sultan Selim divanını çoğunlukla hangi dilde yazdı?",
+  "cevap": "Farsça",
+  "sahte": [
+   "Arapça",
+   "Çağatayca",
+   "Rumca",
+   "Ermenice",
+   "Urduca"
+  ],
+  "konu": "Osmanlı padişahları"
+ },
+ {
+  "soru": "En kısa süre tahtta kalan Osmanlı padişahı V. Murad kaç gün hüküm sürdü?",
+  "cevap": "93 gün",
+  "sahte": [
+   "12 gün",
+   "40 gün",
+   "7 gün",
+   "180 gün",
+   "61 gün"
+  ],
+  "konu": "Osmanlı padişahları"
+ },
+ {
+  "soru": "Son Osmanlı padişahı Vahdettin sürgünde hangi şehirde öldü?",
+  "cevap": "San Remo",
+  "sahte": [
+   "Nice",
+   "Kahire",
+   "Paris",
+   "Beyrut",
+   "Lozan"
+  ],
+  "konu": "Osmanlı padişahları"
+ },
+ {
+  "soru": "Son halife Abdülmecid Efendi hangi sanatla tanınırdı?",
+  "cevap": "Resim",
+  "sahte": [
+   "Heykel",
+   "Ebru",
+   "Mimarlık",
+   "Seramik",
+   "Cam üfleme"
+  ],
+  "konu": "Osmanlı hanedanı"
+ },
+ {
+  "soru": "II. Abdülhamid'in en sevdiği el işi hobisi neydi?",
+  "cevap": "Marangozluk",
+  "sahte": [
+   "Saatçilik",
+   "Kuyumculuk",
+   "Ciltçilik",
+   "Demircilik",
+   "Okçuluk"
+  ],
+  "konu": "Osmanlı padişahları"
+ },
+ {
+  "soru": "II. Abdülhamid'in hayranı olduğu ve çevirttiği polisiye kahraman kimdi?",
+  "cevap": "Sherlock Holmes",
+  "sahte": [
+   "Hercule Poirot",
+   "Maigret",
+   "Arsène Lupin",
+   "Auguste Dupin",
+   "Miss Marple"
+  ],
+  "konu": "Osmanlı padişahları"
+ },
+ {
+  "soru": "Florence Nightingale Kırım Savaşı'nda İstanbul'un hangi semtindeki hastanede çalıştı?",
+  "cevap": "Üsküdar",
+  "sahte": [
+   "Beşiktaş",
+   "Fatih",
+   "Galata",
+   "Eyüp",
+   "Bakırköy"
+  ],
+  "konu": "Osmanlı modernleşmesi"
+ },
+ {
+  "soru": "Mozart'ın ünlü 'Rondo alla Turca'sı kaçıncı piyano sonatının son bölümüdür?",
+  "cevap": "11.",
+  "sahte": [
+   "8.",
+   "14.",
+   "16.",
+   "5.",
+   "21."
+  ],
+  "konu": "Kültür tarihi"
+ },
+ {
+  "soru": "Beethoven'ın 'Türk Marşı' hangi eserinin bir parçasıdır?",
+  "cevap": "Atina Harabeleri",
+  "sahte": [
+   "Fidelio",
+   "Egmont",
+   "Prometheus'un Yaratıkları",
+   "Coriolan",
+   "Mısır Kraliçesi"
+  ],
+  "konu": "Kültür tarihi"
+ },
+ {
+  "soru": "Korsanlar Jül Sezar'ı kaçırıp 20 talent fidye isteyince Sezar kaç talent istemelerini söyledi?",
+  "cevap": "50",
+  "sahte": [
+   "100",
+   "30",
+   "40",
+   "200",
+   "75"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "Jül Sezar suikastinde kaç bıçak darbesi aldı?",
+  "cevap": "23",
+  "sahte": [
+   "12",
+   "17",
+   "33",
+   "9",
+   "41"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "En eski Roma takviminde yılda kaç ay vardı?",
+  "cevap": "10",
+  "sahte": [
+   "12",
+   "8",
+   "13",
+   "9",
+   "11"
+  ],
+  "konu": "Takvimler"
+ },
+ {
+  "soru": "Eylül ayının Latince adı 'September' aslında hangi sayı anlamına gelir?",
+  "cevap": "Yedi",
+  "sahte": [
+   "Dokuz",
+   "Sekiz",
+   "On",
+   "Altı",
+   "Beş"
+  ],
+  "konu": "Takvimler"
+ },
+ {
+  "soru": "Kolezyum'un açılış oyunları kaç gün sürdü?",
+  "cevap": "100 gün",
+  "sahte": [
+   "7 gün",
+   "30 gün",
+   "40 gün",
+   "365 gün",
+   "12 gün"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "Spartalı erkek çocuklar askerî eğitime kaç yaşında başlardı?",
+  "cevap": "7",
+  "sahte": [
+   "5",
+   "10",
+   "12",
+   "14",
+   "3"
+  ],
+  "konu": "Antik Yunan"
+ },
+ {
+  "soru": "İlk modern olimpiyat maratonunu kazanan Spyridon Louis'in mesleği neydi?",
+  "cevap": "Sucu",
+  "sahte": [
+   "Çoban",
+   "Postacı",
+   "Balıkçı",
+   "Fırıncı",
+   "Kunduracı"
+  ],
+  "konu": "Spor tarihi"
+ },
+ {
+  "soru": "Antik Olimpiyat şampiyonlarına ödül olarak ne verilirdi?",
+  "cevap": "Zeytin dalı tacı",
+  "sahte": [
+   "Defne tacı",
+   "Altın madalya",
+   "Meşe tacı",
+   "Çam tacı",
+   "Gümüş kupa"
+  ],
+  "konu": "Antik Yunan"
+ },
+ {
+  "soru": "'Mozole' kelimesi adını hangi Karia kralının Halikarnas'taki anıt mezarından alır?",
+  "cevap": "Mausolos",
+  "sahte": [
+   "Midas",
+   "Kroisos",
+   "Attalos",
+   "Antiokhos",
+   "Pyrrhos"
+  ],
+  "konu": "Anadolu uygarlıkları"
+ },
+ {
+  "soru": "Sadece ünlü olmak için Efes'teki Artemis Tapınağı'nı yakan adam kimdi?",
+  "cevap": "Herostratos",
+  "sahte": [
+   "Diogenes",
+   "Empedokles",
+   "Alkibiades",
+   "Kleon",
+   "Demetrios"
+  ],
+  "konu": "Anadolu uygarlıkları"
+ },
+ {
+  "soru": "Zenginliğiyle ünlü Lidya kralı Kroisos'un başkenti neresiydi?",
+  "cevap": "Sardes",
+  "sahte": [
+   "Gordion",
+   "Efes",
+   "Milet",
+   "Bergama",
+   "Truva"
+  ],
+  "konu": "Anadolu uygarlıkları"
+ },
+ {
+  "soru": "Bilinen en eski yazılı barış antlaşması Kadeş'i Hititlerle hangi firavun imzaladı?",
+  "cevap": "II. Ramses",
+  "sahte": [
+   "Tutankamon",
+   "Akhenaton",
+   "III. Thutmose",
+   "I. Seti",
+   "Keops"
+  ],
+  "konu": "Anadolu uygarlıkları"
+ },
+ {
+  "soru": "Neolitik Çatalhöyük'te insanlar evlerine nereden girerdi?",
+  "cevap": "Çatıdan",
+  "sahte": [
+   "Yeraltı tünelinden",
+   "Pencereden",
+   "Yan kapıdan",
+   "Bodrumdan",
+   "Avludan"
+  ],
+  "konu": "Anadolu uygarlıkları"
+ },
+ {
+  "soru": "1453'te Osmanlı askerlerinin şehre girdiği söylenen, açık unutulmuş küçük surkapısının adı neydi?",
+  "cevap": "Kerkoporta",
+  "sahte": [
+   "Altınkapı",
+   "Topkapı",
+   "Silivrikapı",
+   "Edirnekapı",
+   "Belgradkapı"
+  ],
+  "konu": "İstanbul'un fethi"
+ },
+ {
+  "soru": "Fatih Sultan Mehmed'in dev toplarını döken Macar asıllı usta kimdi?",
+  "cevap": "Urban",
+  "sahte": [
+   "Hayreddin",
+   "Ali Kuşçu",
+   "Cafer",
+   "Lukas",
+   "Matyas"
+  ],
+  "konu": "İstanbul'un fethi"
+ },
+ {
+  "soru": "Mimar Sinan'ın 'çıraklık eserim' dediği cami hangisidir?",
+  "cevap": "Şehzade Camii",
+  "sahte": [
+   "Süleymaniye Camii",
+   "Selimiye Camii",
+   "Mihrimah Sultan Camii",
+   "Rüstem Paşa Camii",
+   "Sokullu Camii"
+  ],
+  "konu": "Osmanlı mimarisi"
+ },
+ {
+  "soru": "Piri Reis haritası 1929'da nerede bulundu?",
+  "cevap": "Topkapı Sarayı",
+  "sahte": [
+   "Venedik",
+   "Kahire",
+   "Süleymaniye Kütüphanesi",
+   "Vatikan",
+   "Lizbon"
+  ],
+  "konu": "Osmanlı denizciliği"
+ },
+ {
+  "soru": "ABD'yi bağımsız bir ülke olarak ilk tanıyan devletlerden biri sayılan Kuzey Afrika ülkesi hangisidir?",
+  "cevap": "Fas",
+  "sahte": [
+   "Tunus",
+   "Cezayir",
+   "Mısır",
+   "Libya",
+   "Moritanya"
+  ],
+  "konu": "ABD"
+ },
+ {
+  "soru": "ABD Anayasası yürürlüğe girdiğinde ülkenin ilk başkenti hangi şehirdi?",
+  "cevap": "New York",
+  "sahte": [
+   "Boston",
+   "Richmond",
+   "Charleston",
+   "Washington",
+   "Hartford"
+  ],
+  "konu": "ABD"
+ },
+ {
+  "soru": "Titanik'ten yaklaşık bir yıl önce hizmete giren ikiz kardeş geminin adı neydi?",
+  "cevap": "Olympic",
+  "sahte": [
+   "Lusitania",
+   "Mauretania",
+   "Carpathia",
+   "Oceanic",
+   "Majestic"
+  ],
+  "konu": "Titanik"
+ },
+ {
+  "soru": "Titanik'in kurtulanlarını denizden toplayan gemi hangisiydi?",
+  "cevap": "Carpathia",
+  "sahte": [
+   "Californian",
+   "Olympic",
+   "Lusitania",
+   "Baltic",
+   "Mauretania"
+  ],
+  "konu": "Titanik"
+ },
+ {
+  "soru": "Wright kardeşlerin 1903'teki ilk motorlu uçuşu kaç saniye sürdü?",
+  "cevap": "12 saniye",
+  "sahte": [
+   "3 saniye",
+   "30 saniye",
+   "45 saniye",
+   "7 saniye",
+   "20 saniye"
+  ],
+  "konu": "İlkler"
+ },
+ {
+  "soru": "Wright kardeşler uçak yapmadan önce hangi işle geçimini sağlıyordu?",
+  "cevap": "Bisiklet tamiri",
+  "sahte": [
+   "Saatçilik",
+   "Marangozluk",
+   "Demircilik",
+   "Telgrafçılık",
+   "Fotoğrafçılık"
+  ],
+  "konu": "İlkler"
+ },
+ {
+  "soru": "Apollo 11 ekibinde Ay'a hiç ayak basmayan üçüncü astronot kimdi?",
+  "cevap": "Michael Collins",
+  "sahte": [
+   "John Glenn",
+   "Jim Lovell",
+   "Alan Shepard",
+   "Gus Grissom",
+   "Pete Conrad"
+  ],
+  "konu": "Uzay tarihi"
+ },
+ {
+  "soru": "Soğuk Savaş'taki Washington-Moskova 'kırmızı hattı' aslında hangi cihazdı?",
+  "cevap": "Teleks",
+  "sahte": [
+   "Telsiz",
+   "Mors telgrafı",
+   "Uydu telefonu",
+   "Radar",
+   "Ankesörlü telefon"
+  ],
+  "konu": "Soğuk Savaş"
+ },
+ {
+  "soru": "1961'de uzaya gönderilip sağ dönen ilk şempanzenin adı neydi?",
+  "cevap": "Ham",
+  "sahte": [
+   "Bobo",
+   "Max",
+   "Kong",
+   "Gus",
+   "Charlie"
+  ],
+  "konu": "Uzay tarihi"
+ },
+ {
+  "soru": "Kara Veba'nın Avrupa'ya yayıldığı düşünülen Kırım limanı hangisidir?",
+  "cevap": "Kefe",
+  "sahte": [
+   "Sivastopol",
+   "Yalta",
+   "Akmescit",
+   "Odessa",
+   "Batum"
+  ],
+  "konu": "Orta Çağ"
+ },
+ {
+  "soru": "Veba doktorlarının gagalı maskesinin ucuna ne doldurulurdu?",
+  "cevap": "Kokulu otlar",
+  "sahte": [
+   "Tuz",
+   "Kum",
+   "Şeker",
+   "Tüy",
+   "Kül"
+  ],
+  "konu": "Orta Çağ"
+ },
+ {
+  "soru": "Moğol İmparatorluğu'nun ünlü atlı posta sistemine ne ad verilirdi?",
+  "cevap": "Yam",
+  "sahte": [
+   "Tuman",
+   "Kurultay",
+   "Yasa",
+   "Noyan",
+   "Keşik"
+  ],
+  "konu": "Moğollar"
+ },
+ {
+  "soru": "1941'de Timur'un mezarı açıldıktan yalnızca iki gün sonra ne başladı?",
+  "cevap": "Almanya'nın SSCB'yi işgali",
+  "sahte": [
+   "Stalingrad Savaşı",
+   "Kış Savaşı",
+   "Pearl Harbor baskını",
+   "Leningrad Kuşatması",
+   "Kursk Savaşı"
+  ],
+  "konu": "Tuhaf rastlantılar"
+ },
+ {
+  "soru": "Leonardo da Vinci not defterlerini çoğunlukla nasıl yazardı?",
+  "cevap": "Ayna yazısıyla",
+  "sahte": [
+   "Şifreli harflerle",
+   "Latince",
+   "Görünmez mürekkeple",
+   "Yunan harfleriyle",
+   "Sadece sayılarla"
+  ],
+  "konu": "Rönesans"
+ },
+ {
+  "soru": "Albert Einstein'a 1952'de hangi ülkenin cumhurbaşkanlığı teklif edildi?",
+  "cevap": "İsrail",
+  "sahte": [
+   "Almanya",
+   "İsviçre",
+   "Avusturya",
+   "Polonya",
+   "Kanada"
+  ],
+  "konu": "20. yüzyıl"
+ },
+ {
+  "soru": "Trafalgar'da ölen Amiral Nelson'ın cesedi bozulmasın diye İngiltere'ye hangi içkinin içinde taşındı?",
+  "cevap": "Brendi",
+  "sahte": [
+   "Rom",
+   "Viski",
+   "Cin",
+   "Şarap",
+   "Votka"
+  ],
+  "konu": "Avrupa"
+ },
+ {
+  "soru": "1914 Noel Ateşkesi'nde İngiliz ve Alman askerleri cephe hattında hangi oyunu oynadı?",
+  "cevap": "Futbol",
+  "sahte": [
+   "Kriket",
+   "Rugby",
+   "Satranç",
+   "Beyzbol",
+   "Bowling"
+  ],
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "soru": "1914'te Marne Muharebesi'ne Fransız askerlerinin bir kısmı Paris'ten neyle taşındı?",
+  "cevap": "Taksilerle",
+  "sahte": [
+   "Tramvaylarla",
+   "At arabalarıyla",
+   "Bisikletlerle",
+   "Kayıklarla",
+   "Cenaze arabalarıyla"
+  ],
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "soru": "'Tank' adı, gizlilik için bu araçların ilk başta ne diye tanıtılmasından gelir?",
+  "cevap": "Su deposu",
+  "sahte": [
+   "Çelik kutu",
+   "Kaplumbağa",
+   "Zırhlı fıçı",
+   "Traktör",
+   "Buhar kazanı"
+  ],
+  "konu": "I. Dünya Savaşı"
+ },
+ {
+  "soru": "Savaşın bittiğine inanmayıp ormanda saklanan Japon asker Hiroo Onoda hangi yıl teslim oldu?",
+  "cevap": "1974",
+  "sahte": [
+   "1946",
+   "1952",
+   "1961",
+   "1983",
+   "1968"
+  ],
+  "konu": "II. Dünya Savaşı"
+ },
+ {
+  "soru": "Hiroşima'ya bombayı atan Enola Gay uçağı adını kimden aldı?",
+  "cevap": "Pilotun annesinden",
+  "sahte": [
+   "Pilotun kızından",
+   "Pilotun eşinden",
+   "Bir aktristen",
+   "Bir hemşireden",
+   "Bir şarkıcıdan"
+  ],
+  "konu": "II. Dünya Savaşı"
+ },
+ {
+  "soru": "Türk kadınları ilk kez hangi yıl belediye seçimlerinde oy kullanma hakkı kazandı?",
+  "cevap": "1930",
+  "sahte": [
+   "1923",
+   "1926",
+   "1934",
+   "1946",
+   "1928"
+  ],
+  "konu": "Cumhuriyet tarihi"
+ },
+ {
+  "soru": "Dünyanın ilk kadın başbakanı hangi ülkede göreve geldi?",
+  "cevap": "Sri Lanka",
+  "sahte": [
+   "Hindistan",
+   "İsrail",
+   "Pakistan",
+   "Britanya",
+   "Arjantin"
+  ],
+  "konu": "İlkler"
+ },
+ {
+  "soru": "Kolomb'un ilk seferinde karaya oturup kaybedilen gemisi hangisiydi?",
+  "cevap": "Santa María",
+  "sahte": [
+   "Niña",
+   "Pinta",
+   "San Gabriel",
+   "Victoria",
+   "Trinidad"
+  ],
+  "konu": "Keşifler"
+ },
+ {
+  "soru": "Macellan'ın filosundan dünyayı dolaşıp İspanya'ya dönebilen tek gemi hangisiydi?",
+  "cevap": "Victoria",
+  "sahte": [
+   "Trinidad",
+   "Concepción",
+   "Santiago",
+   "San Antonio",
+   "Santa María"
+  ],
+  "konu": "Keşifler"
+ },
+ {
+  "soru": "Hong Kong'un 'Yeni Topraklar' bölgesi İngiltere'ye kaç yıllığına kiralanmıştı?",
+  "cevap": "99 yıl",
+  "sahte": [
+   "50 yıl",
+   "100 yıl",
+   "75 yıl",
+   "150 yıl",
+   "60 yıl"
+  ],
+  "konu": "Asya"
+ },
+ {
+  "soru": "Efsaneye göre Hollandalılar Manhattan Adası'nı yerlilerden kaç gulden değerinde mala satın aldı?",
+  "cevap": "60 gulden",
+  "sahte": [
+   "600 gulden",
+   "6 gulden",
+   "1.000 gulden",
+   "200 gulden",
+   "25 gulden"
+  ],
+  "konu": "Amerika"
+ },
+ {
+  "soru": "Tac Mahal'i yaptıran Şah Cihan son yıllarını oğlu tarafından nerede hapsedilerek geçirdi?",
+  "cevap": "Agra Kalesi",
+  "sahte": [
+   "Delhi Kızıl Kale",
+   "Lahor Kalesi",
+   "Fatehpur Sikri",
+   "Amber Kalesi",
+   "Gwalior Kalesi"
+  ],
+  "konu": "Asya"
+ },
+ {
+  "soru": "Gandhi'nin ünlü Tuz Yürüyüşü kaç gün sürdü?",
+  "cevap": "24 gün",
+  "sahte": [
+   "7 gün",
+   "40 gün",
+   "12 gün",
+   "60 gün",
+   "3 gün"
+  ],
+  "konu": "Asya"
+ },
+ {
+  "soru": "1696'dan itibaren İngiltere'de evlerin neyine göre vergi alındı?",
+  "cevap": "Pencere sayısına",
+  "sahte": [
+   "Kapı sayısına",
+   "Baca sayısına",
+   "Oda sayısına",
+   "Kat sayısına",
+   "Merdiven sayısına"
+  ],
+  "konu": "Avrupa"
+ },
+ {
+  "soru": "İngiltere tarihinin en kısa süre tahtta kalan kraliçesi Lady Jane Grey kaç gün hüküm sürdü?",
+  "cevap": "9 gün",
+  "sahte": [
+   "30 gün",
+   "3 gün",
+   "60 gün",
+   "19 gün",
+   "45 gün"
+  ],
+  "konu": "Avrupa"
+ },
+ {
+  "soru": "1789'da Bastille baskın edildiğinde içeride kaç mahkûm vardı?",
+  "cevap": "7",
+  "sahte": [
+   "300",
+   "52",
+   "1",
+   "120",
+   "23"
+  ],
+  "konu": "Fransız Devrimi"
+ },
+ {
+  "soru": "Coca-Cola'yı icat eden John Pemberton'ın mesleği neydi?",
+  "cevap": "Eczacı",
+  "sahte": [
+   "Aşçı",
+   "Doktor",
+   "Bakkal",
+   "Barmen",
+   "Fırıncı"
+  ],
+  "konu": "Yiyecek tarihi"
+ },
+ {
+  "soru": "Vatikan'ın İsviçreli Muhafızları hangi yıl kuruldu?",
+  "cevap": "1506",
+  "sahte": [
+   "1453",
+   "1650",
+   "1870",
+   "1929",
+   "1582"
+  ],
+  "konu": "Avrupa"
+ },
+ {
+  "soru": "Yeniçeri Ocağı'nın 1826'da kaldırılmasına ne ad verilir?",
+  "cevap": "Vaka-i Hayriye",
+  "sahte": [
+   "Vaka-i Hamidiye",
+   "Kabakçı Vakası",
+   "Patrona Vakası",
+   "Edirne Vakası",
+   "31 Mart Vakası"
+  ],
+  "konu": "Osmanlı askeri"
+ },
+ {
+  "soru": "Yeniçeriler isyan ettiklerini hangi eşyayı devirerek gösterirdi?",
+  "cevap": "Kazan",
+  "sahte": [
+   "Sancak",
+   "Davul",
+   "Kalkan",
+   "Çadır",
+   "Sofra"
+  ],
+  "konu": "Osmanlı askeri"
+ },
+ {
+  "soru": "Osmanlı padişahları tahta çıkınca kılıç kuşanma törenini hangi semtte yapardı?",
+  "cevap": "Eyüp",
+  "sahte": [
+   "Fatih",
+   "Üsküdar",
+   "Beşiktaş",
+   "Sultanahmet",
+   "Edirnekapı"
+  ],
+  "konu": "Osmanlı sarayı"
+ },
+ {
+  "soru": "Evliya Çelebi'nin Seyahatname'si kaç ciltten oluşur?",
+  "cevap": "10",
+  "sahte": [
+   "7",
+   "12",
+   "5",
+   "15",
+   "3"
+  ],
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "soru": "Kâtip Çelebi'nin ünlü coğrafya eserinin adı nedir?",
+  "cevap": "Cihannüma",
+  "sahte": [
+   "Kitab-ı Bahriye",
+   "Seyahatname",
+   "Mir'atü'l-Memalik",
+   "Muhit",
+   "Hümayunname"
+  ],
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "soru": "Osmanlı donanmasının ilk denizaltısının adı neydi?",
+  "cevap": "Abdülhamid",
+  "sahte": [
+   "Mahmudiye",
+   "Ertuğrul",
+   "Hamidiye",
+   "Osmaniye",
+   "Mesudiye"
+  ],
+  "konu": "Osmanlı denizciliği"
+ },
+ {
+  "soru": "Sultanahmet'teki Dikilitaş'ı Mısır'da diktiren firavun kimdi?",
+  "cevap": "III. Thutmose",
+  "sahte": [
+   "II. Ramses",
+   "Keops",
+   "Tutankamon",
+   "Akhenaton",
+   "Hatşepsut"
+  ],
+  "konu": "İstanbul"
+ },
+ {
+  "soru": "Fatih Sultan Mehmed'in ünlü portresini yapan Venedikli ressam kimdir?",
+  "cevap": "Gentile Bellini",
+  "sahte": [
+   "Leonardo da Vinci",
+   "Botticelli",
+   "Tiziano",
+   "Mantegna",
+   "Giotto"
+  ],
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "soru": "Leonardo da Vinci II. Bayezid'e İstanbul için ne inşa etmeyi önerdi?",
+  "cevap": "Haliç'e köprü",
+  "sahte": [
+   "Saat kulesi",
+   "Su kemeri",
+   "Deniz feneri",
+   "Kale surları",
+   "Yel değirmeni"
+  ],
+  "konu": "Osmanlı kültürü"
+ },
+ {
+  "soru": "Hürrem Sultan'ın doğduğu topraklar bugün hangi ülkededir?",
+  "cevap": "Ukrayna",
+  "sahte": [
+   "Sırbistan",
+   "Gürcistan",
+   "Macaristan",
+   "İtalya",
+   "Moldova"
+  ],
+  "konu": "Osmanlı hanedanı"
+ },
+ {
+  "soru": "Osmanlı'da fesi resmî kıyafet yapan padişah kimdir?",
+  "cevap": "II. Mahmud",
+  "sahte": [
+   "III. Selim",
+   "Abdülmecid",
+   "Abdülaziz",
+   "II. Abdülhamid",
+   "IV. Murad"
+  ],
+  "konu": "Osmanlı modernleşmesi"
+ },
+ {
+  "soru": "Savaş dışı bir amaçla Avrupa'ya seyahat eden ilk Osmanlı padişahı kimdir?",
+  "cevap": "Abdülaziz",
+  "sahte": [
+   "Abdülmecid",
+   "II. Mahmud",
+   "II. Abdülhamid",
+   "V. Murad",
+   "III. Selim"
+  ],
+  "konu": "Osmanlı padişahları"
+ },
+ {
+  "soru": "1961'de üretilen ilk yerli Türk otomobili Devrim kaç günde yapıldı?",
+  "cevap": "129 gün",
+  "sahte": [
+   "365 gün",
+   "90 gün",
+   "45 gün",
+   "200 gün",
+   "30 gün"
+  ],
+  "konu": "Cumhuriyet tarihi"
+ },
+ {
+  "soru": "Japonca 'kamikaze' kelimesinin anlamı nedir?",
+  "cevap": "İlahi rüzgâr",
+  "sahte": [
+   "Ölüm kanadı",
+   "Ateş kuşu",
+   "Kızıl güneş",
+   "Son uçuş",
+   "Gök kılıcı"
+  ],
+  "konu": "Asya"
+ },
+ {
+  "soru": "Herodot'a göre Mısırlılar evdeki kedi ölünce yas tutmak için neyini tıraş ederdi?",
+  "cevap": "Kaşlarını",
+  "sahte": [
+   "Sakallarını",
+   "Bıyıklarını",
+   "Kollarını",
+   "Bacaklarını",
+   "Kirpiklerini"
+  ],
+  "konu": "Antik Mısır"
+ },
+ {
+  "soru": "Kadın firavun Hatşepsut resmî törenlerde ne takardı?",
+  "cevap": "Takma sakal",
+  "sahte": [
+   "Altın maske",
+   "Aslan postu",
+   "Boynuzlu taç",
+   "Deri zırh",
+   "Kartal tüyü"
+  ],
+  "konu": "Antik Mısır"
+ },
+ {
+  "soru": "Tutankamon'un mezarından da çıkan, Mısırlıların en sevdiği masa oyunu hangisiydi?",
+  "cevap": "Senet",
+  "sahte": [
+   "Satranç",
+   "Tavla",
+   "Dama",
+   "Go",
+   "Mangala"
+  ],
+  "konu": "Antik Mısır"
+ },
+ {
+  "soru": "Antik çağın değerli 'imparatorluk moru' boyası hangi canlıdan elde edilirdi?",
+  "cevap": "Deniz salyangozu",
+  "sahte": [
+   "Böcek",
+   "Mürekkep balığı",
+   "Mercan",
+   "Ahtapot",
+   "Denizanası"
+  ],
+  "konu": "Antik dünya"
+ },
+ {
+  "soru": "Tarihin bilinen en eski müşteri şikâyeti (MÖ 1750) hangi ürünün kalitesizliği içindi?",
+  "cevap": "Bakır",
+  "sahte": [
+   "Hurma",
+   "Şarap",
+   "Kumaş",
+   "Tahıl",
+   "Zeytinyağı"
+  ],
+  "konu": "Antik dünya"
+ },
+ {
+  "soru": "Antik Yunanlar Karadeniz'e ne ad verirdi?",
+  "cevap": "Pontos Euxeinos",
+  "sahte": [
+   "Mare Nostrum",
+   "Thalassa Melaina",
+   "Propontis",
+   "Aigaion",
+   "Okeanos"
+  ],
+  "konu": "Antik dünya"
+ },
+ {
+  "soru": "Efsaneye göre Byzantion'u kuran Megaralı kişi kimdi?",
+  "cevap": "Byzas",
+  "sahte": [
+   "Megakles",
+   "Kleomenes",
+   "Kadmos",
+   "Lykurgos",
+   "Drakon"
+  ],
+  "konu": "İstanbul"
+ },
+ {
+  "soru": "Hannibal Alpler'i aştığı sefere yaklaşık kaç fille çıktı?",
+  "cevap": "37",
+  "sahte": [
+   "12",
+   "80",
+   "150",
+   "7",
+   "300"
+  ],
+  "konu": "Antik dünya"
+ },
+ {
+  "soru": "Antik Kartaca şehrinin kalıntıları bugün hangi ülkededir?",
+  "cevap": "Tunus",
+  "sahte": [
+   "Libya",
+   "Cezayir",
+   "Fas",
+   "Mısır",
+   "Malta"
+  ],
+  "konu": "Antik dünya"
+ },
+ {
+  "soru": "Tahttan kendi isteğiyle çekilen Roma imparatoru Diocletianus emeklilikte ne yetiştirmekle övünürdü?",
+  "cevap": "Lahana",
+  "sahte": [
+   "Üzüm",
+   "Gül",
+   "Zeytin",
+   "Arı",
+   "At"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "Roma imparatoru Vespasianus hangi şeye vergi koymasıyla ünlüdür?",
+  "cevap": "İdrar",
+  "sahte": [
+   "Sakal",
+   "Pencere",
+   "Tuz",
+   "Şarap",
+   "Kedi"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "İmparator Neron'un düşüp bitiremediği hâlde kazanan ilan edildiği olimpiyat yarışı hangisiydi?",
+  "cevap": "Araba yarışı",
+  "sahte": [
+   "Maraton",
+   "Güreş",
+   "Pankration",
+   "Disk atma",
+   "Okçuluk"
+  ],
+  "konu": "Roma"
+ },
+ {
+  "soru": "Çin Seddi'nin Ming dönemi harcında yapıştırıcı olarak hangi yiyecek kullanıldı?",
+  "cevap": "Yapışkan pirinç",
+  "sahte": [
+   "Bal",
+   "Fasulye ezmesi",
+   "Darı",
+   "Mısır nişastası",
+   "Süt"
+  ],
+  "konu": "Çin"
+ },
+ {
+  "soru": "Çin'deki Terracotta Ordusu'nu 1974'te kimler buldu?",
+  "cevap": "Kuyu kazan çiftçiler",
+  "sahte": [
+   "Arkeologlar",
+   "Yol işçileri",
+   "Askerler",
+   "Çocuklar",
+   "Madenciler"
+  ],
+  "konu": "Çin"
+ },
+ {
+  "soru": "Terracotta Ordusu hangi Çin imparatorunun mezarını korur?",
+  "cevap": "Qin Shi Huang",
+  "sahte": [
+   "Kubilay Han",
+   "Han Wudi",
+   "Yongle",
+   "Kangxi",
+   "Puyi"
+  ],
+  "konu": "Çin"
+ },
+ {
+  "soru": "Ölümsüzlük peşindeki Çin imparatoru Qin Shi Huang'ın iksir diye içtiği ve ölümüne yol açtığı düşünülen madde neydi?",
+  "cevap": "Cıva",
+  "sahte": [
+   "Altın tozu",
+   "Yeşim tozu",
+   "Kurşun",
+   "Gümüş",
+   "Ejder kanı"
+  ],
+  "konu": "Çin"
+ },
+ {
+  "soru": "Çin'in son imparatoru Puyi tahta çıktığında kaç yaşındaydı?",
+  "cevap": "2",
+  "sahte": [
+   "6",
+   "12",
+   "9",
+   "15",
+   "4"
+  ],
+  "konu": "Çin"
+ },
+ {
+  "soru": "Çin'in son imparatoru Puyi hayatının son yıllarında hangi işte çalıştı?",
+  "cevap": "Bahçıvanlık",
+  "sahte": [
+   "Kütüphanecilik",
+   "Öğretmenlik",
+   "Saatçilik",
+   "Ressamlık",
+   "Aşçılık"
+  ],
+  "konu": "Çin"
+ },
+ {
+  "soru": "Fransızlar hindiye 'dinde' derken hangi ülkeye atıf yapar?",
+  "cevap": "Hindistan",
+  "sahte": [
+   "Çin",
+   "Mısır",
+   "Peru",
+   "Türkiye",
+   "Fas"
+  ],
+  "konu": "Kelime tarihi"
+ },
+ {
+  "soru": "'Mocha' kahvesi adını hangi ülkedeki eski bir limandan alır?",
+  "cevap": "Yemen",
+  "sahte": [
+   "Etiyopya",
+   "Brezilya",
+   "Kolombiya",
+   "Mısır",
+   "Umman"
+  ],
+  "konu": "Yiyecek tarihi"
+ },
+ {
+  "soru": "Winston Churchill Nobel Ödülü'nü hangi dalda kazandı?",
+  "cevap": "Edebiyat",
+  "sahte": [
+   "Barış",
+   "Fizik",
+   "Tıp",
+   "Kimya",
+   "Ekonomi"
+  ],
+  "konu": "20. yüzyıl"
+ },
+ {
+  "soru": "Süveyş Kanalı'nın yapımına öncülük eden Fransız diplomat kimdir?",
+  "cevap": "Ferdinand de Lesseps",
+  "sahte": [
+   "Gustave Eiffel",
+   "Haussmann",
+   "Bartholdi",
+   "III. Napolyon",
+   "Champollion"
+  ],
+  "konu": "19. yüzyıl"
+ },
+ {
+  "soru": "Ürdün'deki kaya şehri Petra'yı hangi halk oydu?",
+  "cevap": "Nebatiler",
+  "sahte": [
+   "Romalılar",
+   "Fenikeliler",
+   "Asurlular",
+   "Hititler",
+   "Persler"
+  ],
+  "konu": "Antik dünya"
+ },
+ {
+  "soru": "Buz adamı Ötzi'nin vücudunda kaç dövme tespit edildi?",
+  "cevap": "61",
+  "sahte": [
+   "12",
+   "7",
+   "33",
+   "100",
+   "24"
+  ],
+  "konu": "Arkeoloji"
+ },
+ {
+  "soru": "1453 kuşatmasında Bizanslılar Haliç'in girişini neyle kapattı?",
+  "cevap": "Zincir",
+  "sahte": [
+   "Ağ",
+   "Duvar",
+   "Batık gemiler",
+   "Kazıklar",
+   "Halat"
+  ],
+  "konu": "İstanbul'un fethi"
+ },
+ {
+  "soru": "Fatih'in gemileri karadan Haliç'e yürütülürken kızakların üzerine ne sürüldü?",
+  "cevap": "Yağ",
+  "sahte": [
+   "Sabun",
+   "Bal",
+   "Su",
+   "Kum",
+   "Zift"
+  ],
+  "konu": "İstanbul'un fethi"
+ },
+ {
+  "soru": "Yavuz Sultan Selim hilafeti Abbasi halifesinden hangi şehirde devraldı?",
+  "cevap": "Kahire",
+  "sahte": [
+   "Şam",
+   "Bağdat",
+   "Mekke",
+   "Medine",
+   "Halep"
+  ],
+  "konu": "Osmanlı padişahları"
+ },
+ {
+  "soru": "Sokullu Mehmed Paşa hangi iki nehri bir kanalla birleştirmeyi planladı?",
+  "cevap": "Don ve Volga",
+  "sahte": [
+   "Dinyeper ve Don",
+   "Tuna ve Dinyeper",
+   "Volga ve Ural",
+   "Kuban ve Terek",
+   "Dinyester ve Tuna"
+  ],
+  "konu": "Osmanlı padişahları"
+ },
+ {
+  "soru": "Kanuni'nin sadrazamı İbrahim Paşa'ya önce 'Makbul' denirdi; idamından sonra ne denmeye başlandı?",
+  "cevap": "Maktul",
+  "sahte": [
+   "Mağlup",
+   "Merhum",
+   "Mahzun",
+   "Mazlum",
+   "Meçhul"
+  ],
+  "konu": "Osmanlı sarayı"
+ },
+ {
+  "soru": "Nasreddin Hoca'nın türbesi hangi ilçededir?",
+  "cevap": "Akşehir",
+  "sahte": [
+   "Kırşehir",
+   "Beypazarı",
+   "Kastamonu",
+   "Kütahya",
+   "Tokat"
+  ],
+  "konu": "Anadolu"
+ }
+]

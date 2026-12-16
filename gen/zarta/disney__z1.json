@@ -1,0 +1,722 @@
+[
+ {
+  "soru": "Walt Disney'in Mickey Mouse için ilk düşündüğü isim neydi?",
+  "cevap": "Mortimer",
+  "sahte": [
+   "Marvin",
+   "Milton",
+   "Morris",
+   "Maxwell",
+   "Melvin"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Mickey Mouse'un senkronize sesle gösterime giren ilk filmi hangisidir?",
+  "cevap": "Steamboat Willie",
+  "sahte": [
+   "The Barn Dance",
+   "The Karnival Kid",
+   "Mickey's Follies",
+   "The Skeleton Dance",
+   "Mickey's Choo-Choo"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Mickey Mouse'u yıllarca seslendiren ilk kişi kimdir?",
+  "cevap": "Walt Disney",
+  "sahte": [
+   "Ub Iwerks",
+   "Roy Disney",
+   "Clarence Nash",
+   "Pinto Colvig",
+   "Mel Blanc"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Pamuk Prenses ve Yedi Cüceler hangi yıl vizyona girdi?",
+  "cevap": "1937",
+  "sahte": [
+   "1928",
+   "1940",
+   "1942",
+   "1934",
+   "1950"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Oyuncak Hikâyesi'nde oyuncaklara işkence eden kötü komşu çocuğun adı nedir?",
+  "cevap": "Sid",
+  "sahte": [
+   "Tod",
+   "Max",
+   "Ned",
+   "Rick",
+   "Hank"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Buzz Lightyear adını hangi astronottan alır?",
+  "cevap": "Buzz Aldrin",
+  "sahte": [
+   "Neil Armstrong",
+   "John Glenn",
+   "Alan Shepard",
+   "Yuri Gagarin",
+   "Michael Collins"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Pixar'ın zıplayan masa lambası maskotunun adı nedir?",
+  "cevap": "Luxo Jr.",
+  "sahte": [
+   "Lumi",
+   "Pixo",
+   "Lampy",
+   "Bulby",
+   "Flicker"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Pixar logosunda zıplayan lamba hangi harfin yerine geçer?",
+  "cevap": "I",
+  "sahte": [
+   "P",
+   "X",
+   "A",
+   "R",
+   "E"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Pixar filmlerinde sık sık gizlenen 'A113' kodu aslında nedir?",
+  "cevap": "bir sınıf numarası",
+  "sahte": [
+   "bir posta kodu",
+   "Walt'ın plaka numarası",
+   "bir otoyol çıkışı",
+   "bir uçuş numarası",
+   "bir ofis kapı numarası"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Neredeyse tüm Pixar filmlerinde bir yerde gizlice görünen kamyonet hangi restorana aittir?",
+  "cevap": "Pizza Planet",
+  "sahte": [
+   "Burger Galaxy",
+   "Taco Rocket",
+   "Space Diner",
+   "Dino Burger",
+   "Moon Pie Café"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Canavarlar Şirketi'ndeki küçük kız Boo'nun gerçek adı nedir?",
+  "cevap": "Mary",
+  "sahte": [
+   "Molly",
+   "Lucy",
+   "Annie",
+   "Emma",
+   "Sally"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Kayıp Balık Nemo'da Nemo'nun annesinin adı nedir?",
+  "cevap": "Coral",
+  "sahte": [
+   "Shelly",
+   "Marina",
+   "Reefa",
+   "Sandy",
+   "Perla"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Kayıp Balık Nemo'da balıkları korkutan dişçinin yeğeni kimdir?",
+  "cevap": "Darla",
+  "sahte": [
+   "Debbie",
+   "Daisy",
+   "Molly",
+   "Penny",
+   "Dolly"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Kayıp Balık Nemo'daki 'P. Sherman, 42 Wallaby Way' adresi hangi şehirdedir?",
+  "cevap": "Sidney",
+  "sahte": [
+   "Melbourne",
+   "Brisbane",
+   "Perth",
+   "Adelaide",
+   "Auckland"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Ratatouille'deki şef Gusteau'nun ünlü sloganı nedir?",
+  "cevap": "Herkes yemek yapabilir",
+  "sahte": [
+   "Lezzet sabır ister",
+   "Mutfak bir sanattır",
+   "Yemek sevgidir",
+   "Önce tat, sonra bak",
+   "Tuz her şeydir"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Yukarı Bak filmindeki konuşan köpeğin adı nedir?",
+  "cevap": "Dug",
+  "sahte": [
+   "Rex",
+   "Max",
+   "Buddy",
+   "Sparky",
+   "Bolt"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Şimşek McQueen'in 95 numarası neye göndermedir?",
+  "cevap": "Oyuncak Hikâyesi'nin yılı",
+  "sahte": [
+   "Walt'ın doğum yılı",
+   "Pixar'ın adresi",
+   "bir otoyol numarası",
+   "Lasseter'in yaşı",
+   "bir yarış pisti"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "İnanılmaz Aile'deki moda tasarımcısı Edna Mode'u kim seslendirdi?",
+  "cevap": "Brad Bird",
+  "sahte": [
+   "John Lasseter",
+   "Pete Docter",
+   "Andrew Stanton",
+   "Lee Unkrich",
+   "Joe Ranft"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Edna Mode süper kahraman kostümlerinde neyi kesinlikle istemez?",
+  "cevap": "pelerin",
+  "sahte": [
+   "maske",
+   "çizme",
+   "kemer",
+   "eldiven",
+   "kask"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Aslan Kral'daki 'Simba' adı Svahili dilinde ne anlama gelir?",
+  "cevap": "aslan",
+  "sahte": [
+   "kral",
+   "cesur",
+   "güneş",
+   "oğul",
+   "prens"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Aslan Kral'daki bilge maymun Rafiki'nin adı Svahilice ne demektir?",
+  "cevap": "arkadaş",
+  "sahte": [
+   "bilge",
+   "büyücü",
+   "yaşlı",
+   "şaman",
+   "öğretmen"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Aslan Kral'ın hikâyesi büyük ölçüde hangi Shakespeare oyunundan esinlenmiştir?",
+  "cevap": "Hamlet",
+  "sahte": [
+   "Kral Lear",
+   "Macbeth",
+   "Othello",
+   "Romeo ve Juliet",
+   "Julius Caesar"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Uyuyan Güzel'deki prensesin asıl adı nedir?",
+  "cevap": "Aurora",
+  "sahte": [
+   "Rosalind",
+   "Elora",
+   "Seraphina",
+   "Lilian",
+   "Celeste"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Güzel ve Çirkin (1991), hangi Oscar kategorisinde aday gösterilen ilk animasyon filmidir?",
+  "cevap": "En İyi Film",
+  "sahte": [
+   "En İyi Yönetmen",
+   "En İyi Senaryo",
+   "En İyi Kurgu",
+   "En İyi Görüntü Yönetimi",
+   "En İyi Kostüm"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Alaaddin'in sadık maymununun adı nedir?",
+  "cevap": "Abu",
+  "sahte": [
+   "Momo",
+   "Bobo",
+   "Raju",
+   "Zuzu",
+   "Kiki"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Karmakarışık filmindeki Rapunzel'in bukalemununun adı nedir?",
+  "cevap": "Pascal",
+  "sahte": [
+   "René",
+   "Jacques",
+   "Gaston",
+   "Félix",
+   "Marcel"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Karlar Ülkesi hangi Andersen masalından esinlenmiştir?",
+  "cevap": "Karlar Kraliçesi",
+  "sahte": [
+   "Kibritçi Kız",
+   "Çirkin Ördek Yavrusu",
+   "Prenses ve Bezelye",
+   "Kurşun Asker",
+   "Yaban Kuğuları"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Karlar Ülkesi'ndeki Kristoff'un ren geyiğinin adı nedir?",
+  "cevap": "Sven",
+  "sahte": [
+   "Bjorn",
+   "Nils",
+   "Lars",
+   "Erik",
+   "Rudolf"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Dumbo uçabilmek için başta neye güvenir?",
+  "cevap": "bir tüye",
+  "sahte": [
+   "bir şemsiyeye",
+   "bir şapkaya",
+   "bir zile",
+   "bir kurdeleye",
+   "bir yıldıza"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Pinokyo'nun vicdanı rolündeki karakter hangi hayvandır?",
+  "cevap": "cırcır böceği",
+  "sahte": [
+   "ateş böceği",
+   "uğur böceği",
+   "kelebek",
+   "arı",
+   "örümcek"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "İlk Disneyland hangi yıl açıldı?",
+  "cevap": "1955",
+  "sahte": [
+   "1949",
+   "1962",
+   "1971",
+   "1958",
+   "1965"
+  ],
+  "konu": "parklar"
+ },
+ {
+  "soru": "İlk Disneyland hangi şehirde açıldı?",
+  "cevap": "Anaheim",
+  "sahte": [
+   "Orlando",
+   "Los Angeles",
+   "San Diego",
+   "Las Vegas",
+   "Burbank"
+  ],
+  "konu": "parklar"
+ },
+ {
+  "soru": "ABD dışında açılan ilk Disney parkı hangi şehirdedir?",
+  "cevap": "Tokyo",
+  "sahte": [
+   "Paris",
+   "Hong Kong",
+   "Şanghay",
+   "Londra",
+   "Toronto"
+  ],
+  "konu": "parklar"
+ },
+ {
+  "soru": "Bugünkü Disneyland Paris açıldığında hangi adı taşıyordu?",
+  "cevap": "Euro Disney",
+  "sahte": [
+   "Disney France",
+   "EuroLand",
+   "Disney Europa",
+   "Magic Kingdom Paris",
+   "Disneyville"
+  ],
+  "konu": "parklar"
+ },
+ {
+  "soru": "Disney şatolarına ilham verdiği bilinen Almanya'daki ünlü şato hangisidir?",
+  "cevap": "Neuschwanstein",
+  "sahte": [
+   "Hohenzollern",
+   "Heidelberg",
+   "Lichtenstein",
+   "Eltz",
+   "Hohenschwangau"
+  ],
+  "konu": "parklar"
+ },
+ {
+  "soru": "Disney'in Mickey'den önce yaratıp haklarını kaybettiği tavşan karakterin adı nedir?",
+  "cevap": "Şanslı Tavşan Oswald",
+  "sahte": [
+   "Zıpzıp Tavşan Hoppy",
+   "Neşeli Tavşan Benny",
+   "Uzun Kulak Rodger",
+   "Tavşan Peter",
+   "Hızlı Tavşan Bucky"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Disney, 2006'da Oswald karakterinin haklarını geri almak için neyi takas etti?",
+  "cevap": "bir spor spikerini",
+  "sahte": [
+   "bir beyzbol takımını",
+   "bir film stüdyosunu",
+   "Donald'ın haklarını",
+   "bir tema parkını",
+   "bir TV kanalını"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Donald Duck'ın göbek adı nedir?",
+  "cevap": "Fauntleroy",
+  "sahte": [
+   "Francis",
+   "Frederick",
+   "Fitzgerald",
+   "Ferdinand",
+   "Franklin"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Goofy ilk ortaya çıktığında hangi adı taşıyordu?",
+  "cevap": "Dippy Dawg",
+  "sahte": [
+   "Dizzy Dog",
+   "Silly Sam",
+   "Happy Hound",
+   "Dopey Dog",
+   "Loopy Lou"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Minnie Mouse'un tam adı nedir?",
+  "cevap": "Minerva",
+  "sahte": [
+   "Miranda",
+   "Millicent",
+   "Minette",
+   "Mildred",
+   "Melinda"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Fantasia'da Mickey Mouse hangi rolü üstlenir?",
+  "cevap": "büyücü çırağı",
+  "sahte": [
+   "orkestra şefi",
+   "kral",
+   "korsan",
+   "denizci",
+   "kemancı"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Pixar'ı 1986'da George Lucas'tan satın alan kişi kimdir?",
+  "cevap": "Steve Jobs",
+  "sahte": [
+   "Bill Gates",
+   "Michael Eisner",
+   "Steven Spielberg",
+   "Jeffrey Katzenberg",
+   "Roy E. Disney"
+  ],
+  "konu": "perde arkası"
+ },
+ {
+  "soru": "Lilo & Stitch'teki Stitch'in deney numarası kaçtır?",
+  "cevap": "626",
+  "sahte": [
+   "616",
+   "101",
+   "313",
+   "404",
+   "999"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Moana'daki aptal tavuğun adı nedir?",
+  "cevap": "Heihei",
+  "sahte": [
+   "Kiki",
+   "Tutu",
+   "Lolo",
+   "Momo",
+   "Koko"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Encanto'daki büyülü ailenin soyadı nedir?",
+  "cevap": "Madrigal",
+  "sahte": [
+   "Morales",
+   "Mendoza",
+   "Castillo",
+   "Romero",
+   "Herrera"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Coco'daki köpek Dante hangi cinstendir?",
+  "cevap": "Meksika tüysüz köpeği",
+  "sahte": [
+   "Chihuahua",
+   "Pug",
+   "Jack Russell",
+   "Dalmaçyalı",
+   "Kaniş"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Pixar'ın Coco filmi hangi Meksika geleneği etrafında geçer?",
+  "cevap": "Ölüler Günü",
+  "sahte": [
+   "Cadılar Bayramı",
+   "Noel",
+   "Bağımsızlık Günü",
+   "Hasat Bayramı",
+   "Paskalya"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Ters Yüz filminde Riley'nin zihninde kaç ana duygu karakteri vardır?",
+  "cevap": "5",
+  "sahte": [
+   "3",
+   "4",
+   "6",
+   "7",
+   "8"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Disney'in tam renkli (Technicolor) çekilen ilk çizgi filmi hangisidir?",
+  "cevap": "Flowers and Trees",
+  "sahte": [
+   "Steamboat Willie",
+   "Three Little Pigs",
+   "The Skeleton Dance",
+   "The Old Mill",
+   "Plane Crazy"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Pamuk Prenses için Walt Disney'e verilen özel Oscar'ın yanında ne vardı?",
+  "cevap": "yedi minik heykelcik",
+  "sahte": [
+   "altın bir elma",
+   "dev bir heykelcik",
+   "cam bir heykelcik",
+   "yedi altın yıldız",
+   "altın bir ayna"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Tarzan'ı büyüten goril annenin adı nedir?",
+  "cevap": "Kala",
+  "sahte": [
+   "Zara",
+   "Mala",
+   "Koba",
+   "Tala",
+   "Nana"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Disney'in Robin Hood (1973) filminde Robin Hood hangi hayvandır?",
+  "cevap": "tilki",
+  "sahte": [
+   "kurt",
+   "rakun",
+   "kedi",
+   "sincap",
+   "tavşan"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Disney şirketi hangi yıl kuruldu?",
+  "cevap": "1923",
+  "sahte": [
+   "1928",
+   "1919",
+   "1937",
+   "1931",
+   "1925"
+  ],
+  "konu": "ilkler"
+ },
+ {
+  "soru": "Tokyo'daki Disney parklarının sahibi olan şirket hangisidir?",
+  "cevap": "Oriental Land Company",
+  "sahte": [
+   "Sony",
+   "Toyota",
+   "Nintendo",
+   "Mitsubishi",
+   "Toho"
+  ],
+  "konu": "parklar"
+ },
+ {
+  "soru": "Disneyland'in içindeki gizli, üyelere özel kulübün adı nedir?",
+  "cevap": "Club 33",
+  "sahte": [
+   "Club 55",
+   "Club 7",
+   "Club 101",
+   "Club 13",
+   "Club 77"
+  ],
+  "konu": "parklar"
+ },
+ {
+  "soru": "Disneyland'de geceleri fare avlasınlar diye serbestçe dolaşan hayvanlar hangileridir?",
+  "cevap": "kediler",
+  "sahte": [
+   "baykuşlar",
+   "gelincikler",
+   "köpekler",
+   "yılanlar",
+   "şahinler"
+  ],
+  "konu": "parklar"
+ },
+ {
+  "soru": "Oyuncak Hikâyesi'ndeki kovboy Woody'nin soyadı nedir?",
+  "cevap": "Pride",
+  "sahte": [
+   "Ranger",
+   "Carson",
+   "Hart",
+   "Jones",
+   "Walker"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Oyuncak Hikâyesi'ndeki kumbara domuzun adı nedir?",
+  "cevap": "Hamm",
+  "sahte": [
+   "Oinky",
+   "Penny",
+   "Piggy",
+   "Bacon",
+   "Truffle"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Oyuncak Hikâyesi 3'teki çilek kokulu kötü ayının adı nedir?",
+  "cevap": "Lotso",
+  "sahte": [
+   "Fluffy",
+   "Teddy",
+   "Bubbles",
+   "Cuddles",
+   "Snuggles"
+  ],
+  "konu": "karakterler"
+ },
+ {
+  "soru": "Gerçek bir tarihi kişiye dayanan Disney prensesi hangisidir?",
+  "cevap": "Pocahontas",
+  "sahte": [
+   "Jasmine",
+   "Merida",
+   "Tiana",
+   "Moana",
+   "Aurora"
+  ],
+  "konu": "karakterler"
+ }
+]
