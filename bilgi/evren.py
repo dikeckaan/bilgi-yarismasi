@@ -15,12 +15,13 @@ log = logging.getLogger("bilgi.evren")
 _client: Optional[httpx.AsyncClient] = None
 # EVREN hesabının eşzamanlı istek sınırı (8, hesap genelinde paylaşımlı);
 # altında kal + kullanıcıya pay bırak.
-_sem = asyncio.Semaphore(int(os.getenv("EVREN_CONCURRENCY", "3")))
+_sem = asyncio.Semaphore(int(os.getenv("EVREN_CONCURRENCY", "1")))
 
 
-async def _post(path: str, payload: dict, attempts: int = 4) -> httpx.Response:
-    """Eşzamanlılık sınırına takılırsa (429/503) geri çekilip tekrar dener."""
-    delay = 2.0
+async def _post(path: str, payload: dict, attempts: int = 3) -> httpx.Response:
+    """429/503'te kısa geri çekilme + tekrar. Yoğunlukta uzun beklemeyip hızlı
+    pes eder (çağıran bir sonraki turda yeniden dener)."""
+    delay = 1.5
     last: Optional[httpx.Response] = None
     for i in range(attempts):
         async with _sem:
@@ -28,8 +29,9 @@ async def _post(path: str, payload: dict, attempts: int = 4) -> httpx.Response:
         if r.status_code not in (429, 503):
             return r
         last = r
-        await asyncio.sleep(delay)
-        delay = min(delay * 1.6, 10.0)
+        if i < attempts - 1:
+            await asyncio.sleep(delay)
+            delay = min(delay * 1.6, 5.0)
     return last  # type: ignore
 
 
@@ -39,7 +41,9 @@ def client() -> httpx.AsyncClient:
         _client = httpx.AsyncClient(
             base_url=config.EVREN_BASE_URL,
             headers={"Authorization": f"Bearer {config.EVREN_TOKEN}"},
-            timeout=httpx.Timeout(120.0, connect=15.0),
+            # kısa okuma zaman aşımı: yoğun/asılı model isteği hızlı ölsün,
+            # eşzamanlılık yuvasını bırakıp yedek modele düşülebilsin
+            timeout=httpx.Timeout(float(os.getenv("EVREN_READ_TIMEOUT", "50")), connect=10.0),
         )
     return _client
 
