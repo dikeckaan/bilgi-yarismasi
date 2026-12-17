@@ -32,7 +32,7 @@ app.add_middleware(
 
 def _asset_version() -> str:
     h = hashlib.sha1()
-    for name in ("index.html", "app.js", "styles.css", "cup.svg"):
+    for name in ("index.html", "app.js", "audio.js", "styles.css", "cup.svg"):
         p = config.STATIC_DIR / name
         try:
             st = p.stat()

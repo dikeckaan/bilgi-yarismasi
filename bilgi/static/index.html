@@ -204,6 +204,13 @@
       <div class="spacer"></div>
       <button class="desktop-nav" data-nav="home" onclick="go('home')">Oyna</button>
       <button class="desktop-nav" data-nav="leaderboard" onclick="go('leaderboard')">Sıralama</button>
+      <button id="sound-toggle" aria-label="Oyun sesleri" aria-pressed="true">
+        <svg aria-hidden="true" width="23" height="23" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9h4l5-4v14l-5-4H3z"/>
+          <path class="sound-on" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>
+          <path class="sound-off" d="m16 9 6 6m0-6-6 6"/>
+        </svg>
+      </button>
       <div class="pill" id="pts-pill" title="Toplam puanın"><span class="em">🏆</span><span id="pts-val">0</span></div>
       <button class="avatar-btn" id="me-btn" title="Profilim">🙂</button>
     </div>
@@ -219,6 +226,7 @@
 <div id="toast" role="status"></div>
 <canvas id="confetti" class="hidden"></canvas>
 
+<script src="/audio.js?v=__V__"></script>
 <script src="/app.js?v=__V__"></script>
 </body>
 </html>

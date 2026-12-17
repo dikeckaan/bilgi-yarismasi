@@ -483,3 +483,15 @@ body.playing #toast{bottom:calc(20px + env(safe-area-inset-bottom))}
 .pod .ps{font-weight:850;font-size:14px}
 .z-mine{background:var(--tx);color:white}
 body.playing #view{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+
+#sound-toggle{display:grid;place-items:center;flex:0 0 44px;height:44px;padding:0;
+  color:var(--tx);border:1px solid var(--line-2);border-radius:13px;background:white;cursor:pointer}
+#sound-toggle[aria-pressed=true] .sound-off,#sound-toggle[aria-pressed=false] .sound-on{display:none}
+#sound-toggle[aria-pressed=false]{color:var(--mute);background:var(--inset)}
+.sound-setting{display:flex;align-items:center;gap:16px;margin-top:16px;font-size:14px;font-weight:700}
+#sound-volume{flex:1;min-width:0;accent-color:var(--gold);height:44px;cursor:pointer}
+@media(max-width:480px){
+  .topbar .inner{gap:6px;padding-inline:max(10px,env(safe-area-inset-left)) max(10px,env(safe-area-inset-right))}
+  #pts-pill{padding:7px;gap:4px;font-size:13px}
+}
+@media(max-width:360px){#pts-pill .em{display:none}.topbar .wordmark{font-size:17px}}
