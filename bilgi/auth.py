@@ -9,6 +9,7 @@ import logging
 import os
 import random
 import re
+import secrets
 import smtplib
 import ssl
 import time
@@ -31,8 +32,10 @@ def _b64d(s: str) -> bytes:
     return base64.urlsafe_b64decode(s + "=" * (-len(s) % 4))
 
 
-def make_token(user_id: int, email: str) -> str:
+def make_token(user_id: int, email: str, guest: bool = False) -> str:
     payload = {"uid": user_id, "email": email, "exp": int(time.time()) + config.SESSION_TTL}
+    if guest:  # PIN'siz hesaba yalnız adıyla girildi: sahipliği kanıtlanmadı, PIN koyamaz
+        payload["guest"] = 1
     body = _b64e(json.dumps(payload, separators=(",", ":")).encode())
     sig = hmac.new(config.SECRET.encode(), body.encode(), hashlib.sha256).digest()
     return f"{body}.{_b64e(sig)}"
@@ -52,6 +55,42 @@ def verify_token(token: str) -> Optional[dict]:
         return None
 
 
+# ---------------- deneme sınırı (bellekte; tek süreç) ----------------
+class Limiter:
+    """Pencere içinde anahtar başına en çok `limit` olay."""
+    def __init__(self, limit: int, window: int) -> None:
+        self.limit, self.window = limit, window
+        self.hits: dict[str, list[float]] = {}
+
+    def _recent(self, key: str) -> list[float]:
+        edge = time.monotonic() - self.window
+        recent = [t for t in self.hits.get(key, ()) if t > edge]
+        if recent:
+            self.hits[key] = recent
+        else:
+            self.hits.pop(key, None)
+        return recent
+
+    def blocked(self, key: str) -> bool:
+        return len(self._recent(key)) >= self.limit
+
+    def add(self, key: str) -> None:
+        if len(self.hits) > 5000:
+            for old in list(self.hits):
+                self._recent(old)
+        self.hits.setdefault(key, []).append(time.monotonic())
+
+    def clear(self, key: str) -> None:
+        self.hits.pop(key, None)
+
+
+pin_fail_client = Limiter(5, 900)     # aynı hesap + aynı adres
+pin_fail_account = Limiter(40, 3600)  # aynı hesap, bütün adresler
+login_client = Limiter(80, 600)       # aynı adresten bütün girişler (ortak ofis adresi için geniş)
+otp_client = Limiter(5, 900)
+TOO_MANY = "Çok fazla deneme. Biraz sonra tekrar deneyin."
+
+
 # ---------------- OTP ----------------
 def _hash_code(email: str, code: str) -> str:
     return hashlib.sha256(f"{email}:{code}:{config.SECRET}".encode()).hexdigest()
@@ -66,7 +105,7 @@ def email_allowed(email: str) -> bool:
     return not config.ALLOW_EMAILS and not config.ALLOW_DOMAINS
 
 
-async def request_otp(email: str) -> dict:
+async def request_otp(email: str, client: str = "") -> dict:
     email = email.strip().lower()
     if not EMAIL_RE.match(email):
         return {"ok": False, "error": "Geçersiz e-posta adresi."}
@@ -77,14 +116,17 @@ async def request_otp(email: str) -> dict:
     if row and db.now() - row["sent_at"] < 45:
         return {"ok": False, "error": "Lütfen biraz bekleyip tekrar deneyin."}
 
-    code = f"{random.randint(0, 999999):06d}"
+    if otp_client.blocked(client):
+        return {"ok": False, "error": TOO_MANY}
+    otp_client.add(client)
+    code = f"{secrets.randbelow(1_000_000):06d}"
     await db.execute(
         "INSERT INTO otps(email,code_hash,expires_at,attempts,sent_at) VALUES(?,?,?,0,?) "
         "ON CONFLICT(email) DO UPDATE SET code_hash=excluded.code_hash,"
         "expires_at=excluded.expires_at,attempts=0,sent_at=excluded.sent_at",
         (email, _hash_code(email, code), db.now() + 600, db.now()),
     )
-    sent = _send_email(email, code)
+    sent = await asyncio.to_thread(_send_email, email, code)
     resp = {"ok": True}
     if not sent and config.DEV_SHOW_OTP:
         log.warning("DEV OTP for %s = %s", email, code)
@@ -134,29 +176,67 @@ async def _pin_matches(pin: str, stored: str) -> bool:
 _login_locks = [asyncio.Lock() for _ in range(128)]
 
 
-async def login_username(username: str, pin: str = "") -> dict:
+def login_ident(username: str) -> str:
+    """Hesap anahtarı. "İ".lower() görünmez bir birleşik nokta bırakır; atılmazsa İrem ≠ irem olur."""
+    name = re.sub(r"\s+", " ", (username or "").strip())
+    return "user:" + name.lower().replace("\u0307", "")
+
+
+async def login_username(username: str, pin: str = "", client: str = "") -> dict:
     username = re.sub(r"\s+", " ", (username or "").strip())
-    async with _login_locks[hash(username.lower()) % len(_login_locks)]:
-        return await _login_username(username, pin)
+    if login_client.blocked(client):
+        return {"ok": False, "error": TOO_MANY}
+    login_client.add(client)
+    async with _login_locks[hash(login_ident(username)) % len(_login_locks)]:
+        return await _login_username(username, pin, client)
 
 
-async def _login_username(username: str, pin: str) -> dict:
+async def set_pin(session: dict, pin: str) -> dict:
+    """Oturumu açık kullanıcı PIN koyar. Var olan PIN buradan değiştirilemez."""
+    if not re.fullmatch(r"[0-9]{4,8}", pin or ""):
+        return {"ok": False, "error": "PIN 4-8 rakam olmalı."}
+    if session.get("guest"):
+        return {"ok": False, "error": "PIN yalnız hesabın ilk açıldığı cihazdan konabilir."}
+    row = await db.query_one("SELECT pin_hash FROM users WHERE id=?", (session["uid"],))
+    if not row:
+        return {"ok": False, "error": "Hesap bulunamadı."}
+    if row["pin_hash"]:
+        return {"ok": False, "error": "Bu hesabın zaten PIN'i var."}
+    await db.execute("UPDATE users SET pin_hash=? WHERE id=? AND pin_hash IS NULL",
+                     (await _hash_pin(pin), session["uid"]))
+    return {"ok": True}
+
+
+async def _login_username(username: str, pin: str, client: str) -> dict:
     """Kullanıcı adıyla giriş. İsteğe bağlı PIN ile isim korunur."""
     pin = (pin or "").strip()
     if not USERNAME_RE.match(username):
         return {"ok": False, "error": "Kullanıcı adı 2-24 karakter olmalı (harf, rakam, boşluk)."}
     if pin and not re.fullmatch(r"[0-9]{4,8}", pin):
         return {"ok": False, "error": "PIN 4-8 rakam olmalı."}
-    ident = "user:" + username.lower()
+    ident = login_ident(username)
+    guest = False
     row = await db.query_one("SELECT * FROM users WHERE email=?", (ident,))
 
     if row:
         if row["pin_hash"]:
             if not pin:
                 return {"ok": False, "need_pin": True, "error": "Bu isim PIN ile korumalı. PIN gir."}
+            key = f"{ident}|{client}"
+            if pin_fail_client.blocked(key) or pin_fail_account.blocked(ident):
+                return {"ok": False, "need_pin": True, "error": TOO_MANY}
             if not await _pin_matches(pin, row["pin_hash"]):
+                pin_fail_client.add(key)
+                pin_fail_account.add(ident)
                 return {"ok": False, "need_pin": True, "error": "PIN hatalı."}
-        if pin and not (row["pin_hash"] or "").startswith("v2:"):
+            pin_fail_client.clear(key)
+        elif pin:
+            # Adı bilen herkes PIN koyup hesabı sahiplenemesin.
+            return {"ok": False, "error": "Bu isim PIN'siz açılmış. PIN'siz gir; PIN'i hesabın "
+                                          "ilk açıldığı cihazda profilden koyabilirsin."}
+        else:
+            guest = True
+        if pin and not row["pin_hash"].startswith("v2:"):
             await db.execute("UPDATE users SET pin_hash=? WHERE id=?", (await _hash_pin(pin), row["id"]))
         await db.execute("UPDATE users SET last_login=? WHERE id=?", (db.now(), row["id"]))
         user = dict(row)
@@ -171,7 +251,7 @@ async def _login_username(username: str, pin: str) -> dict:
         row = await db.query_one("SELECT * FROM users WHERE id=?", (uid,))
         user = dict(row)
 
-    token = make_token(user["id"], user["email"])
+    token = make_token(user["id"], user["email"], guest)
     return {"ok": True, "token": token, "user": {
         "id": user["id"], "email": user["email"], "nickname": user["nickname"],
         "avatar": user["avatar"]}}

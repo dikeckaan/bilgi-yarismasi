@@ -19,7 +19,18 @@ logging.basicConfig(level=logging.INFO,
                     format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("bilgi")
 
-app = FastAPI(title="EVREN Bilgi Yarışması")
+app = FastAPI(title="EVREN Bilgi Yarışması", docs_url=None, redoc_url=None, openapi_url=None)
+
+
+@app.middleware("http")
+async def _security_headers(request: Request, call_next):
+    resp = await call_next(request)
+    resp.headers.setdefault("X-Content-Type-Options", "nosniff")
+    resp.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    resp.headers.setdefault("Content-Security-Policy", "frame-ancestors 'none'; base-uri 'self'; object-src 'none'")
+    if config.PUBLIC_URL.startswith("https"):
+        resp.headers.setdefault("Strict-Transport-Security", "max-age=15552000")
+    return resp
 
 
 app.add_middleware(
@@ -49,15 +60,18 @@ ASSET_V = _asset_version()
 @app.on_event("startup")
 async def _startup():
     await db.init()
+    await pool.migrate_hashes()
     ok = await evren.health()
     log.info("EVREN router erişilebilir: %s (%s)", ok, config.EVREN_BASE_URL)
     await pool.start_worker()
-    import asyncio
-    asyncio.create_task(pool.seed_initial())
+    app.state.tasks = [asyncio.create_task(pool.seed_initial()),
+                       asyncio.create_task(manager.cleanup_loop())]
 
 
 @app.on_event("shutdown")
 async def _shutdown():
+    for task in app.state.tasks:
+        task.cancel()
     await evren.close()
 
 
@@ -67,6 +81,16 @@ def _token_from(request: Request) -> Optional[str]:
     if auth_h.startswith("Bearer "):
         return auth_h[7:]
     return request.cookies.get("bilgi_token")
+
+
+def _client(request: Request) -> str:
+    # Uygulamaya yalnız Cloudflare tünelinden ulaşılır; başlığı Cloudflare yazar.
+    return request.headers.get("CF-Connecting-IP") or (request.client.host if request.client else "")
+
+
+def _need_email_mode() -> None:
+    if config.AUTH_MODE != "email":
+        raise HTTPException(403, "E-posta ile giriş kapalı.")
 
 
 async def current_user(request: Request) -> dict:
@@ -90,6 +114,10 @@ class VerifyIn(BaseModel):
 class UsernameIn(BaseModel):
     username: str
     pin: Optional[str] = ""
+
+
+class PinIn(BaseModel):
+    pin: str
 
 
 class StartIn(BaseModel):
@@ -134,10 +162,10 @@ async def app_config():
 
 
 @app.post("/api/auth/username")
-async def auth_username(body: UsernameIn):
+async def auth_username(body: UsernameIn, request: Request):
     if config.AUTH_MODE == "email":
         raise HTTPException(403, "E-posta ile giriş gerekli.")
-    res = await auth.login_username(body.username, body.pin or "")
+    res = await auth.login_username(body.username, body.pin or "", _client(request))
     if not res.get("ok"):
         return JSONResponse(res, status_code=400)
     resp = JSONResponse(res)
@@ -147,12 +175,14 @@ async def auth_username(body: UsernameIn):
 
 
 @app.post("/api/auth/request")
-async def auth_request(body: EmailIn):
-    return JSONResponse(await auth.request_otp(body.email))
+async def auth_request(body: EmailIn, request: Request):
+    _need_email_mode()
+    return JSONResponse(await auth.request_otp(body.email, _client(request)))
 
 
 @app.post("/api/auth/verify")
 async def auth_verify(body: VerifyIn):
+    _need_email_mode()
     res = await auth.verify_otp(body.email, body.code)
     if not res.get("ok"):
         return JSONResponse(res, status_code=400)
@@ -171,7 +201,22 @@ async def auth_logout():
 
 @app.get("/api/me")
 async def me(user: dict = Depends(current_user)):
-    return await game.profile(user["uid"])
+    return await _own_profile(user)
+
+
+async def _own_profile(user: dict) -> dict:
+    data = await game.profile(user["uid"])
+    if not data:
+        raise HTTPException(401, "Giriş gerekli")
+    data["can_set_pin"] = (config.AUTH_MODE != "email" and not data["has_pin"]
+                           and not user.get("guest"))
+    return data
+
+
+@app.post("/api/me/pin")
+async def me_pin(body: PinIn, user: dict = Depends(current_user)):
+    res = await auth.set_pin(user, body.pin)
+    return JSONResponse(res, status_code=200 if res["ok"] else 400)
 
 
 @app.post("/api/me")
@@ -182,7 +227,7 @@ async def me_update(body: ProfileIn, user: dict = Depends(current_user)):
             await db.execute("UPDATE users SET nickname=? WHERE id=?", (nn, user["uid"]))
     if body.avatar:
         await db.execute("UPDATE users SET avatar=? WHERE id=?", (body.avatar.strip()[:4], user["uid"]))
-    return await game.profile(user["uid"])
+    return await _own_profile(user)
 
 
 # ----------------- meta -----------------
@@ -263,12 +308,12 @@ async def daily_start(user: dict = Depends(current_user)):
 
 async def _start_or_resume_daily(user):
     done = await db.query_one(
-        "SELECT 1 FROM daily_results WHERE day=date('now') AND user_id=?", (user["uid"],))
+        "SELECT 1 FROM daily_results WHERE day=date('now','+3 hours') AND user_id=?", (user["uid"],))
     if done:
         return JSONResponse({"ok": False, "error": "Bugünkü soruları zaten çözdün."}, status_code=409)
     pending = await db.query_one(
         "SELECT * FROM games WHERE user_id=? AND mode='gunluk' AND finished=0 "
-        "AND date(created_at,'unixepoch')=date('now') ORDER BY created_at DESC LIMIT 1",
+        "AND date(created_at,'unixepoch','+3 hours')=date('now','+3 hours') ORDER BY created_at DESC LIMIT 1",
         (user["uid"],))
     if pending:
         result = await game.issue_next(user["uid"], pending["id"], pending["idx"])
@@ -293,7 +338,7 @@ async def _start_or_resume_daily(user):
 async def daily_lb():
     rows = await db.query(
         "SELECT u.nickname, u.avatar, r.score, r.correct FROM daily_results r "
-        "JOIN users u ON u.id=r.user_id WHERE r.day=date('now') ORDER BY r.score DESC LIMIT 20")
+        "JOIN users u ON u.id=r.user_id WHERE r.day=date('now','+3 hours') ORDER BY r.score DESC LIMIT 20")
     return {"results": [dict(r) for r in rows]}
 
 
@@ -307,7 +352,12 @@ async def lb(scope: Literal["all", "week"] = "all", category: str = "karisik"):
 
 @app.get("/api/profile/{uid}")
 async def profile(uid: int, _: dict = Depends(current_user)):
-    return await game.profile(uid)
+    data = await game.profile(uid)
+    if not data:
+        raise HTTPException(404, "Oyuncu bulunamadı.")
+    for private in ("email", "has_pin"):  # giriş adı ve korumasızlık bilgisi yalnız sahibine
+        data.pop(private)
+    return data
 
 
 # ----------------- canlı oda -----------------
@@ -326,31 +376,6 @@ async def room_info(code: str, _: dict = Depends(current_user)):
     if not room:
         raise HTTPException(status_code=404, detail="Oda yok")
     return manager.lobby_state(room)
-
-
-async def _zarta_joker(ws: WebSocket, room, uid: int) -> None:
-    """Oyuncuya ikna edici bir sahte (blöf) cevap önerir."""
-    if room.mode != "zarta" or room.z_phase != "write" or not room.z_question:
-        return
-    q = room.z_question
-    fake = ""
-    try:
-        res, _ = await asyncio.wait_for(evren.chat_json(
-            config.FALLBACK_MODEL,
-            "Bir blöf bilgi yarışmasındasın. Verilen soruya GERÇEKMİŞ gibi görünen ama "
-            "muhtemelen yanlış, KISA (1-4 kelime) inandırıcı bir cevap uydur. Sadece JSON.",
-            f"Soru: {q.get('question','')}\nİnandırıcı sahte bir cevap ver (gerçeği yazma).",
-            {"type": "object", "properties": {"cevap": {"type": "string"}}, "required": ["cevap"]},
-            temperature=1.0, max_tokens=80, schema_mode="json_object"), timeout=25)
-        fake = str(res.get("cevap", "")).strip()[:60]
-    except Exception:  # noqa
-        fake = ""
-    out = ({"type": "z_joker", "text": fake} if fake
-           else {"type": "z_joker", "error": "Joker şu an meşgul — kendi blöfünü yaz!"})
-    try:
-        await ws.send_text(json.dumps(out, ensure_ascii=False))
-    except Exception:  # noqa
-        pass
 
 
 @app.websocket("/ws/room/{code}")
@@ -378,6 +403,9 @@ async def room_ws(ws: WebSocket, code: str):
         return
     uid = payload["uid"]
     urow = await db.query_one("SELECT nickname, avatar FROM users WHERE id=?", (uid,))
+    if not urow:
+        await ws.close(code=4001)
+        return
     from .rooms import Player
     if uid in room.players:
         room.players[uid].ws = ws
@@ -408,8 +436,6 @@ async def room_ws(ws: WebSocket, code: str):
                 await manager.submit_fake(room, uid, str(msg.get("text", "")))
             elif t == "z_vote":
                 await manager.submit_vote(room, uid, int(msg.get("oid", -1)))
-            elif t == "z_joker":
-                await _zarta_joker(ws, room, uid)
             elif t == "ping":
                 await ws.send_text(json.dumps({"type": "pong"}))
     except WebSocketDisconnect:
@@ -425,6 +451,7 @@ async def room_ws(ws: WebSocket, code: str):
         except Exception:
             pass
         manager.cleanup()
+        manager.watch_host(room)
 
 
 # ----------------- statik arayüz -----------------

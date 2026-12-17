@@ -498,6 +498,10 @@ async function renderProfile(){
     </div>
     ${me.badges&&me.badges.length?`<div class="sec-h"><h3>Rozetler</h3></div><div class="badges">${me.badges.map(b=>`<div class="badge-chip">${b.icon} ${esc(b.name)}</div>`).join('')}</div>`:''}
     ${cats.length?`<div class="sec-h"><h3>Kategori isabetin</h3></div><div id="catbars"></div>`:''}
+    ${me.can_set_pin?`<div class="sec-h"><h3>Hesabını koru</h3></div>
+      <p class="muted">PIN koymazsan adını bilen herkes hesabına girebilir.</p>
+      <div class="row" style="gap:10px"><input class="field" id="pf-pin" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password" placeholder="4–8 rakam" style="flex:1">
+      <button class="btn sm" id="pf-pin-save">PIN koy</button></div>`:''}
     ${installBlock()}
     <button class="btn ghost block" id="logout-btn" style="margin-top:22px;color:var(--no)">Çıkış yap</button>`;
   v.appendChild(c);
@@ -513,6 +517,15 @@ async function renderProfile(){
   const ep=$('#pf-emoji'); let sel=me.avatar;
   emojis.forEach(e=>{ const b=el('button',e===sel?'sel':'',e); b.onclick=()=>{sel=e;$('#pf-av').textContent=e;ep.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x.textContent===e));}; ep.appendChild(b); });
   $('#pf-save').onclick=async()=>{ await api('/api/me',{nickname:$('#pf-nick').value,avatar:sel}); await refreshMe(); toast('Kaydedildi ✓'); };
+  const pinBtn=$('#pf-pin-save');
+  if(pinBtn) pinBtn.onclick=async()=>{
+    const pin=$('#pf-pin').value.trim();
+    if(!/^\d{4,8}$/.test(pin)) return toast('PIN 4–8 rakamdan oluşmalı.');
+    pinBtn.disabled=true;
+    try{ const d=await api('/api/me/pin',{pin}); if(d.ok){ toast('PIN kondu ✓'); go('profile'); return; } toast(d.error||'PIN konamadı.'); }
+    catch(e){ toast('Sunucuya ulaşılamadı.'); }
+    pinBtn.disabled=false;
+  };
   $('#logout-btn').onclick=logout;
   const ib=$('#install-btn'); if(ib) ib.onclick=doInstall;
 }

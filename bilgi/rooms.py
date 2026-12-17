@@ -91,6 +91,7 @@ class Room:
     task: Optional[asyncio.Task] = None
     standings: list[dict] = field(default_factory=list)
     empty_since: float = 0.0  # herkesin düştüğü an (grace süresi için)
+    host_task: Optional[asyncio.Task] = None
     # zarta durumu
     z_phase: str = ""            # write | vote | result
     z_screen: dict = field(default_factory=dict)
@@ -123,6 +124,7 @@ class RoomManager:
                 return code
 
     def create(self, host_uid: int, category, difficulty, count, mode="klasik") -> Room:
+        self.cleanup()
         code = self._new_code()
         room = Room(code=code, host_uid=host_uid, category=category,
                     difficulty=difficulty, count=config.pick_count(count), mode=mode)
@@ -276,7 +278,7 @@ class RoomManager:
 
     async def broadcast(self, room: Room, msg: dict) -> None:
         dead = []
-        for p in room.players.values():
+        for p in list(room.players.values()):
             if p.ws is None:
                 continue
             try:
@@ -332,7 +334,9 @@ class RoomManager:
     async def _prepare_questions(self, room: Room) -> list[int]:
         cats = ([room.category] if room.category and room.category != "karisik"
                 else config.SAFE_CATEGORY_KEYS)
+        # 18+ sorular tek zorlukta tutulur; tek kişilik oyundaki gibi süzgeç uygulama
         diffs = ([room.difficulty] if room.difficulty in config.DIFFICULTIES
+                 and room.category not in config.NSFW_CATEGORIES
                  else config.DIFFICULTIES)
         pc = ",".join("?" * len(cats))
         pd = ",".join("?" * len(diffs))
@@ -459,6 +463,15 @@ class RoomManager:
             pass
         except Exception as e:  # noqa
             log.exception("oda akış hatası: %s", e)
+            await self._abort(room)
+
+    async def _abort(self, room: Room) -> None:
+        """Akış hata verirse oda 'playing' durumunda asılı kalmasın."""
+        room.state = "lobby"
+        room.z_phase = ""
+        await self.broadcast(room, {"type": "error",
+                                    "message": "Oyun beklenmedik biçimde durdu, yeniden başlatabilirsiniz."})
+        await self.broadcast(room, self.lobby_state(room))
 
     async def submit(self, room: Room, uid: int, choice: int) -> None:
         if room.mode != "klasik" or room.state != "playing" or room.idx < 0:
@@ -554,8 +567,13 @@ class RoomManager:
                         options.append({"id": oid, "text": f}); owners[oid] = [p.uid]
                 real_oid = len(options)
                 options.append({"id": real_oid, "text": q["answer"]})
-                room.z_real_oid = real_oid; room.z_owners = owners
+                # Kimlikler karıştırılmış sıradan gelir: eklenme sırası gerçek cevabı ele verirdi.
                 random.shuffle(options)
+                new_id = {o["id"]: n for n, o in enumerate(options)}
+                options = [{"id": n, "text": o["text"]} for n, o in enumerate(options)]
+                owners = {new_id[oid]: uids for oid, uids in owners.items()}
+                real_oid = new_id[real_oid]
+                room.z_real_oid = real_oid; room.z_owners = owners
                 room.z_options = options
                 for uid in matched:
                     pp = room.players.get(uid)
@@ -624,12 +642,13 @@ class RoomManager:
             pass
         except Exception as e:  # noqa
             log.exception("zarta akış hatası: %s", e)
+            await self._abort(room)
 
     async def _zarta_send_vote(self, room: Room) -> None:
         base = {"type": "z_vote", "index": room.idx, "total": room.z_total,
                 "seconds": config.ZARTA_VOTE_SECONDS,
                 "options": [{"id": o["id"], "text": o["text"]} for o in room.z_options]}
-        for p in room.players.values():
+        for p in list(room.players.values()):
             if p.ws is None:
                 continue
             own = -1
@@ -759,6 +778,32 @@ class RoomManager:
         except Exception as e:  # noqa
             log.debug("resume hata: %s", e)
 
+    HOST_GRACE = 20
+
+    def watch_host(self, room: Room) -> None:
+        """Kurucu ayrıldıysa kısa bir süre bekle, dönmezse odayı bağlı bir oyuncuya devret."""
+        host = room.players.get(room.host_uid)
+        if host is None or host.connected:
+            return
+        task = asyncio.create_task(self._hand_over(room, room.host_uid))
+        room.host_task = task  # referans tutulmazsa görev çöpe gidebilir
+
+    async def _hand_over(self, room: Room, uid: int) -> None:
+        await asyncio.sleep(self.HOST_GRACE)
+        host = room.players.get(uid)
+        if room.host_uid != uid or (host and host.connected):
+            return
+        heir = next((p for p in room.players.values() if p.connected and not p.is_bot), None)
+        if heir:
+            room.host_uid = heir.uid
+            if room.state != "playing":
+                await self.broadcast(room, self.lobby_state(room))
+
+    async def cleanup_loop(self) -> None:
+        while True:
+            await asyncio.sleep(60)
+            self.cleanup()
+
     def cleanup(self) -> None:
         # Yeniden bağlanmaya izin vermek için oda boşalınca hemen silinmez;
         # herkes GRACE saniye boyunca bağlı değilse silinir.
@@ -766,7 +811,7 @@ class RoomManager:
         GRACE = 180
         for code in list(self.rooms):
             r = self.rooms[code]
-            alive = any(p.connected for p in r.players.values())
+            alive = any(p.connected and not p.is_bot for p in r.players.values())
             if alive:
                 r.empty_since = 0.0
                 continue

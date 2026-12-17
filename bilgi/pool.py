@@ -86,8 +86,32 @@ def _norm(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+# Anlamı değiştiren işaretler. Tire yalnız sayılar arasında işlem sayılır ("e-posta" değil).
+_SIGNS = re.compile(r"[+*/×÷=<>^√%]|(?<=[\d)])\s*[-−–]\s*(?=[\d(])")
+
+
 def _hash(text: str) -> str:
-    return hashlib.sha1(_norm(text).encode()).hexdigest()
+    """Tekrar anahtarı. "8 + 2" ile "8 - 2" harf ve rakamda aynıdır; işaretler ayırır."""
+    signs = "".join("-" if s.strip() in "-−–" else s for s in _SIGNS.findall(text))
+    key = _norm(text) + (f"|{signs}" if signs else "")
+    return hashlib.sha1(key.encode()).hexdigest()
+
+
+async def migrate_hashes() -> None:
+    """Bir kez: işaretli soruların anahtarını yeni kurala geçir, çakışma yüzünden
+    alınmamış sorular için gen/ dosyalarını yeniden tarat."""
+    row = await db.query_one("PRAGMA user_version")
+    if row[0] >= 1:
+        return
+    for table in ("questions", "zarta_q"):
+        rows = await db.query(f"SELECT id, question FROM {table}")
+        changed = [(_hash(r["question"]), r["id"]) for r in rows if _SIGNS.search(r["question"])]
+        if changed:
+            await db.execute_many(f"UPDATE OR IGNORE {table} SET norm_hash=? WHERE id=?", changed)
+            log.info("%s: %d soru anahtarı yenilendi", table, len(changed))
+    if await db.query_one("SELECT 1 FROM sqlite_master WHERE name='ingested_files'"):
+        await db.execute("DELETE FROM ingested_files")
+    await db.execute("PRAGMA user_version=1")
 
 
 def _pack(vec: list[float]) -> bytes:

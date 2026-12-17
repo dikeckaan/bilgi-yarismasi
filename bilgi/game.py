@@ -269,7 +269,7 @@ async def _answer(user_id: int, game_id: str, question_id: int, choice: int,
         if g["mode"] == "gunluk":
             await db.execute(
                 "INSERT OR IGNORE INTO daily_results(day,user_id,score,correct,created_at) "
-                "VALUES(date(?, 'unixepoch'),?,?,?,?)",
+                "VALUES(date(?, 'unixepoch','+3 hours'),?,?,?,?)",
                 (g["created_at"], user_id, new_score, new_correct, db.now()),
             )
         result["summary"] = {
@@ -281,7 +281,7 @@ async def _answer(user_id: int, game_id: str, question_id: int, choice: int,
 
 # ---------------- günün sorusu ----------------
 async def daily_set() -> list[int]:
-    day = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    day = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date().isoformat()  # Türkiye günü
     row = await db.query_one("SELECT question_ids FROM daily WHERE day=?", (day,))
     if row:
         return json.loads(row["question_ids"])
@@ -329,6 +329,8 @@ async def leaderboard(scope: str = "all", limit: int = 20, category: str = "kari
 
 async def profile(user_id: int) -> dict:
     u = await db.query_one("SELECT * FROM users WHERE id=?", (user_id,))
+    if not u:
+        return {}
     agg = await db.query_one(
         "SELECT COUNT(*) games, COALESCE(SUM(score),0) pts, COALESCE(SUM(correct),0) corr, "
         "COALESCE(SUM(json_array_length(question_ids)),0) tot, COALESCE(MAX(best_streak),0) bs "
@@ -341,9 +343,9 @@ async def profile(user_id: int) -> dict:
     )
     # sıralama
     rank_row = await db.query_one(
-        "SELECT COUNT(*)+1 r FROM (SELECT user_id, SUM(score) s FROM games WHERE finished=1 "
+        "SELECT COUNT(*)+1 r FROM (SELECT user_id, SUM(score) s FROM games WHERE finished=1 AND mode IN ('solo','adaptif') "
         "GROUP BY user_id HAVING s > (SELECT COALESCE(SUM(score),0) FROM games "
-        "WHERE finished=1 AND user_id=?))", (user_id,),
+        "WHERE finished=1 AND mode IN ('solo','adaptif') AND user_id=?))", (user_id,),
     )
     cats = {}
     for r in bycat:
@@ -355,6 +357,7 @@ async def profile(user_id: int) -> dict:
         }
     return {
         "id": u["id"], "nickname": u["nickname"], "avatar": u["avatar"], "email": u["email"],
+        "has_pin": bool(u["pin_hash"]),
         "games": agg["games"], "points": agg["pts"],
         "accuracy": round(100 * (agg["corr"] or 0) / (agg["tot"] or 1)),
         "best_streak": agg["bs"], "rank": rank_row["r"] if rank_row else None,

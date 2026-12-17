@@ -8,7 +8,7 @@ from unittest.mock import AsyncMock, patch
 from fastapi.testclient import TestClient
 from starlette.websockets import WebSocketDisconnect
 
-from bilgi import config, db, game, reset_pin, wordcodes
+from bilgi import auth, config, db, game, pool, reset_pin, wordcodes
 from bilgi.main import app, manager
 from bilgi.rooms import Player, Room, RoomManager, bot_delay
 
@@ -49,6 +49,8 @@ class GameFlows(unittest.TestCase):
         self.enterContext(patch.object(manager, 'rooms', {}))
         self.addCleanup(lambda: db.conn().close())
         self.client = self.enterContext(TestClient(app, base_url='https://testserver'))
+        for limiter in (auth.pin_fail_client, auth.pin_fail_account, auth.login_client, auth.otp_client):
+            limiter.hits.clear()
         self.host = self.login('Deneme')
 
     def login(self, name):
@@ -225,6 +227,123 @@ class GameFlows(unittest.TestCase):
         self.assertEqual(points('karisik'), [70])
         self.assertEqual(points('tarih'), [])
         self.assertEqual(self.client.get('/api/leaderboard?category=yok').status_code, 400)
+
+    def test_wrong_pins_are_limited_per_client(self):
+        url = '/api/auth/username'
+        self.client.post(url, json={'username': 'Kilitli', 'pin': '4321'}).raise_for_status()
+        def attempt(pin, ip):
+            return self.client.post(url, json={'username': 'Kilitli', 'pin': pin},
+                                    headers={'CF-Connecting-IP': ip}).json()
+        for _ in range(5):
+            self.assertEqual(attempt('0000', '1.1.1.1')['error'], 'PIN hatalı.')
+        self.assertEqual(attempt('4321', '1.1.1.1')['error'], auth.TOO_MANY)
+        self.assertTrue(attempt('4321', '2.2.2.2')['ok'])
+
+    def test_only_the_creating_session_can_claim_a_pinless_name(self):
+        url = '/api/auth/username'
+        self.assertFalse(self.client.post(url, json={'username': 'deneme', 'pin': '1111'}).json()['ok'])
+        visitor = {'Authorization': 'Bearer ' + self.login('Deneme')}
+        owner = {'Authorization': 'Bearer ' + self.host}
+        self.assertFalse(self.client.get('/api/me', headers=visitor).json()['can_set_pin'])
+        self.assertEqual(self.client.post('/api/me/pin', json={'pin': '1111'}, headers=visitor).status_code, 400)
+        self.assertTrue(self.client.get('/api/me', headers=owner).json()['can_set_pin'])
+        self.client.post('/api/me/pin', json={'pin': '2222'}, headers=owner).raise_for_status()
+        self.assertEqual(self.client.post('/api/me/pin', json={'pin': '3333'}, headers=owner).status_code, 400)
+        self.assertTrue(self.client.post(url, json={'username': 'Deneme', 'pin': '2222'}).json()['ok'])
+
+    def test_turkish_capital_i_is_the_same_account(self):
+        ids = {self.client.post('/api/auth/username', json={'username': n}).json()['user']['id']
+               for n in ('İrem', 'irem', 'IREM')}
+        self.assertEqual(len(ids), 1)
+
+    def test_email_codes_are_closed_in_username_mode(self):
+        with patch('bilgi.auth._send_email') as send:
+            self.assertEqual(self.client.post('/api/auth/request', json={'email': 'a@b.co'}).status_code, 403)
+            self.assertEqual(self.client.post('/api/auth/verify', json={'email': 'a@b.co', 'code': '1'}).status_code, 403)
+            send.assert_not_called()
+
+    def test_other_profiles_hide_the_login_name(self):
+        me = self.client.get('/api/me').json()
+        self.assertIn('email', me)
+        other = self.client.get(f"/api/profile/{me['id']}").json()
+        self.assertNotIn('email', other)
+        self.assertNotIn('has_pin', other)
+        self.assertEqual(self.client.get('/api/profile/99999').status_code, 404)
+
+    def test_docs_closed_and_headers_present(self):
+        self.assertEqual(self.client.get('/docs').status_code, 404)
+        self.assertEqual(self.client.get('/healthz').headers['x-content-type-options'], 'nosniff')
+        self.assertEqual(self.client.get('/icons/apple-touch-icon.png').status_code, 200)
+
+
+class Rooms(unittest.IsolatedAsyncioTestCase):
+    async def test_vote_ids_do_not_reveal_the_answer(self):
+        question = {'id': 1, 'category': 'bilim', 'question': 'Soru?', 'answer': 'gerçek', 'fakes': '[]'}
+        seen = set()
+        for _ in range(40):
+            rooms = RoomManager()
+            room = Room('KEDI', 1, None, None, 1, mode='zarta', state='playing')
+            room.players = {i: Player(i, str(i), '🙂', AsyncMock()) for i in (1, 2, 3)}
+            def fill(*_):
+                for p in room.players.values():
+                    p.fake = f'blöf {"abc"[p.uid - 1]}'
+            with patch('bilgi.rooms.asyncio.sleep', new_callable=AsyncMock), \
+                 patch('bilgi.rooms.pool.zarta_pick', new_callable=AsyncMock, return_value=[question]), \
+                 patch('bilgi.rooms.pool.zarta_bump', new_callable=AsyncMock), \
+                 patch.object(config, 'ZARTA_VOTE_SECONDS', 0), \
+                 patch.object(rooms, '_take_pin', return_value=None), \
+                 patch.object(rooms, '_schedule_bot_fakes', side_effect=fill):
+                await rooms._run_zarta(room)
+            self.assertEqual([o['id'] for o in room.z_options], [0, 1, 2, 3])
+            self.assertEqual(room.z_options[room.z_real_oid]['text'], 'gerçek')
+            for oid, uids in room.z_owners.items():
+                self.assertEqual(room.z_options[oid]['text'], room.players[uids[0]].fake)
+            seen.add(room.z_real_oid)
+        self.assertGreater(len(seen), 1)
+
+    async def test_rooms_with_only_bots_are_removed(self):
+        rooms = RoomManager()
+        room = rooms.create(1, None, None, 1)
+        room.players = {1: Player(1, 'A', '🙂', connected=False)}
+        rooms.add_bot(room)
+        rooms.cleanup()
+        room.empty_since -= 1000
+        rooms.cleanup()
+        self.assertNotIn(room.code, rooms.rooms)
+
+    async def test_host_is_handed_over_after_leaving(self):
+        rooms = RoomManager()
+        rooms.HOST_GRACE = 0
+        room = Room('KEDI', 1, None, None, 1)
+        room.players = {1: Player(1, 'A', '🙂', connected=False), -1: Player(-1, 'B', '🤖', is_bot=True),
+                        2: Player(2, 'C', '🙂', AsyncMock())}
+        rooms.watch_host(room)
+        await room.host_task
+        self.assertEqual(room.host_uid, 2)
+
+    async def test_failed_round_returns_to_the_lobby(self):
+        rooms = RoomManager()
+        room = Room('KEDI', 1, None, None, 1, state='playing', qids=[1])
+        room.players = {1: Player(1, 'A', '🙂', AsyncMock())}
+        with patch('bilgi.rooms.asyncio.sleep', new_callable=AsyncMock), \
+             patch('bilgi.rooms.db.query_one', side_effect=RuntimeError), self.assertLogs('bilgi.rooms'):
+            await rooms._run(room)
+        self.assertEqual(room.state, 'lobby')
+
+    async def test_player_joining_during_a_broadcast(self):
+        rooms = RoomManager()
+        room = Room('KEDI', 1, None, None, 1)
+        async def join(_):
+            room.players[2] = Player(2, 'B', '🙂')
+        room.players = {1: Player(1, 'A', '🙂', AsyncMock(send_text=join))}
+        await rooms.broadcast(room, {})
+        self.assertTrue(room.players[1].connected)
+
+
+class Hashes(unittest.TestCase):
+    def test_signs_separate_questions_but_hyphens_do_not(self):
+        self.assertNotEqual(pool._hash('8 + 2 kaçtır?'), pool._hash('8 - 2 kaçtır?'))
+        self.assertEqual(pool._hash('E-posta nedir?'), pool._hash('Eposta nedir'))
 
 
 class Timing(unittest.TestCase):

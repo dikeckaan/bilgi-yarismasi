@@ -21,7 +21,7 @@ async def reset_pin(username: str, pin: str) -> bool:
     uri = config.DB_PATH.resolve().as_uri() + "?mode=rw"
     with closing(sqlite3.connect(uri, uri=True, timeout=10)) as conn, conn:
         change = conn.execute("UPDATE users SET pin_hash=? WHERE email=?",
-                              (digest, "user:" + username.lower()))
+                              (digest, auth.login_ident(username)))
         return change.rowcount == 1
 
 
