@@ -14,11 +14,11 @@ Tarayıcıda çalışır, telefona uygulama gibi kurulur (PWA).
   - **Günün Yarışması:** herkes aynı 10 soruyu çözer, ayrı bir lider tablosu var.
   - **Canlı Oda:** Kahoot tarzı, WebSocket ile oynanır.
     - Oda kodları kolay okunan Türkçe kelimelerden oluşur (KIRPI, SIMIT…).
-    - Herkes soruları aynı anda görür, sıralama canlı güncellenir, sonda podyum çıkar.
+    - Herkes soruları aynı anda görür, oyun sonunda her oyuncu kendi puanını görür.
     - Odaya **bot** eklenebilir.
   - **Zortlama:** blöf modu, aşağıda anlatılıyor.
 - **Puanlama:** doğru cevap + hız bonusu + seri çarpanı + zorluk çarpanı.
-- **Profil, rozetler, lider tabloları:** tüm zamanlar, bu hafta ve günün yarışması için.
+- **Profil, rozetler, lider tabloları:** tek oyunculu oyunlar kategoriye göre tüm zamanlar ve son 7 gün için sıralanır. Karışık oyunlar ve günlük yarışma ayrı listelenir.
 - **Tekrar yok:** aynı soru aynı kişiye ikinci kez gelmez. Şıklar her oyuncuya farklı sırada gösterilir.
 - **Şikâyet/karantina:** oyuncular hatalı soruyu bildirebilir. Belli sayıda şikâyet alan soru oyundan çıkar.
 

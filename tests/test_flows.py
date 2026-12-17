@@ -132,6 +132,38 @@ class GameFlows(unittest.TestCase):
             self.assertFalse(answer(q)['correct'])
 
 
+    def test_category_leaderboards(self):
+        uid = self.client.get('/api/me').json()['id']
+        games = [
+            ('solo', 'bilim', 100, 1, 0),
+            ('adaptif', 'bilim', 40, 1, 9),
+            ('solo', 'bilim', 300, 0, 0),
+            ('solo', 'spor', 70, 1, 0),
+            ('solo', None, 50, 1, 0),
+            ('adaptif', 'karisik', 20, 1, 0),
+            ('gunluk', None, 800, 1, 0),
+            ('klasik', 'bilim', 1200, 1, 0),
+        ]
+        for i, (mode, cat, score, finished, age) in enumerate(games):
+            db.conn().execute(
+                "INSERT INTO games(id,user_id,mode,category,question_ids,score,finished,created_at) "
+                "VALUES(?,?,?,?,'[1]',?,?,?)",
+                (str(i), uid, mode, cat, score, finished, db.now()-age*86400))
+        db.conn().commit()
+
+        def points(category, scope='all'):
+            r = self.client.get('/api/leaderboard', params={'category':category, 'scope':scope})
+            r.raise_for_status()
+            return [row['points'] for row in r.json()['leaderboard']]
+
+        self.assertEqual(points('bilim'), [140])
+        self.assertEqual(points('bilim', 'week'), [100])
+        self.assertEqual(points('spor'), [70])
+        self.assertEqual(points('karisik'), [70])
+        self.assertEqual(points('tarih'), [])
+        self.assertEqual(self.client.get('/api/leaderboard?category=yok').status_code, 400)
+
+
 class Timing(unittest.TestCase):
     def test_speed_bonus_scales_with_question(self):
         with patch.object(config, 'QUESTION_SECONDS', 30):

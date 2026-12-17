@@ -137,7 +137,7 @@ function icon(id){
 }
 const categoryIcons = {'genel-kultur': 'brain', 'atasozu': 'scroll-text', 'cografya': 'earth', 'baskentler': 'building-2', 'tarih': 'landmark', 'bilim': 'microscope', 'teknoloji': 'laptop', 'doga': 'paw-print', 'yemek': 'utensils', 'sinema-dizi': 'clapperboard', 'disney': 'castle', 'muzik': 'music', 'spor': 'trophy', 'sanat-edebiyat': 'palette', 'hukuk': 'scale', 'turkiye': 'flag', 'dunya': 'map', 'mitoloji': 'sparkles', 'matematik': 'calculator', 'argo': 'message-circle'};
 /* ===== HOME ===== */
-async function renderHome(){
+function renderHome(){
   const v=$('#view');
   const hero=el('div','card hero');
   hero.innerHTML=`<h2>Merhaba, ${esc(S.me.nickname)}!</h2>
@@ -176,31 +176,25 @@ async function renderHome(){
   // sağ: lider + stat
   const right=el('div');
   right.innerHTML=`<div class="sec-h"><h3>Lider Tablosu</h3></div>`;
-  const lbc=el('div','card'); lbc.innerHTML='<div class="muted small">yükleniyor…</div>'; right.appendChild(lbc);
+  const lbc=el('div','card'); right.appendChild(lbc);
   const statc=el('div','card'); statc.style.marginTop='12px';
   statc.innerHTML=`<div class="sec-h" style="margin-top:0"><h3>Senin Durumun</h3></div>
     <div class="stat-grid">
       <div class="stat"><div class="v">${S.me.points.toLocaleString('tr-TR')}</div><div class="l">puan</div></div>
-      <div class="stat"><div class="v">#${S.me.rank||'-'}</div><div class="l">sıra</div></div>
+      <div class="stat"><div class="v">#${S.me.rank||'-'}</div><div class="l">genel sıra</div></div>
       <div class="stat"><div class="v">%${S.me.accuracy}</div><div class="l">isabet</div></div>
     </div>`;
   right.appendChild(statc);
   two.appendChild(right); v.appendChild(two);
 
-  const lb=await api('/api/leaderboard?scope=all').catch(()=>null);
-  if(!lb?.leaderboard){ lbc.textContent='Sıralama yüklenemedi.'; return; }
-  lbc.innerHTML='';
-  if(!lb.leaderboard.length) lbc.innerHTML='<div class="muted small">Henüz kimse oynamadı. İlk sen ol!</div>';
-  lb.leaderboard.slice(0,8).forEach(r=>lbc.appendChild(lbRow(r)));
+  bindLeaderboard(lbc, 'all', 8);
 }
 function lbRow(r){
-  const row=el('div','lb-row'+(r.me?' me':''));
+  const row=el('div','lb-row');
   const medal=r.rank<=3?['🥇','🥈','🥉'][r.rank-1]:r.rank;
-  let d='';
-  if(typeof r.delta==='number'&&r.delta!==0) d=`<span class="delta ${r.delta>0?'up':'down'}">${r.delta>0?'▲':'▼'}${Math.abs(r.delta)}</span>`;
   row.innerHTML=`<div class="lb-rank r${r.rank}">${medal}</div>
-    <div class="lb-av">${r.avatar}</div><div class="lb-name">${esc(r.nickname)}${r.me?' <span class="you">sen</span>':''}</div>
-    ${d}<div class="lb-pts">${(r.points||0).toLocaleString('tr-TR')}</div>`;
+    <div class="lb-av">${esc(r.avatar)}</div><div class="lb-name">${esc(r.nickname)}</div>
+    <div class="lb-pts">${(r.points||0).toLocaleString('tr-TR')}</div>`;
   return row;
 }
 
@@ -381,6 +375,7 @@ async function submitAnswer(choice,btn){
 
 /* ===== RESULT ===== */
 function renderResult(){
+  if(S.game?.cfg.mode!=='gunluk') S.boardCategory=S.game?.cfg.category||'karisik';
   const g=S.game, s=g.summary||{score:g.score,correct:0,total:10,best_streak:0};
   const acc=Math.round(100*(s.correct||0)/(s.total||1));
   gameAudio.play(acc>=80 ? 'victory' : 'finish');
@@ -404,32 +399,48 @@ function renderResult(){
 }
 
 /* ===== LEADERBOARD ===== */
-async function renderLeaderboard(which){
+function renderLeaderboard(which){
   const v=$('#view');
   const c=el('div','card'); c.style.maxWidth='640px'; c.style.margin='24px auto';
   c.innerHTML=`<button class="btn ghost sm" onclick="go('home')">Geri</button>
     <h2 style="margin:12px 0 14px">Lider Tablosu</h2>
     <div class="tabs" id="tabs"><button class="tab" data-t="all">Tüm zamanlar</button><button class="tab" data-t="week">Son 7 gün</button><button class="tab" data-t="daily">Günün</button></div>
-    <div id="lb-list" style="margin-top:14px"></div>`;
+    <div id="board"></div>`;
   v.appendChild(c);
-  let request=0;
-  const load=async(t)=>{
+  bindLeaderboard($('#board'),which||'all',20,c.querySelectorAll('.tab'));
+}
+
+function bindLeaderboard(container, initialScope, limit, tabs=[]){
+  const picker=el('select','field board-picker');
+  picker.setAttribute('aria-label','Lider tablosu kategorisi');
+  picker.add(new Option('Karışık','karisik'));
+  for(const category of S.cats) picker.add(new Option(category.name,category.key));
+  picker.value=S.boardCategory||'karisik';
+  const list=el('div','board-list');
+  list.setAttribute('aria-live','polite');
+  container.append(picker,list);
+  let request=0, scope=initialScope;
+  async function load(t){
+    scope=t;
     const current=++request;
-    c.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.t===t));
-    const list=$('#lb-list'); list.innerHTML='<div class="muted small">yükleniyor…</div>';
+    tabs.forEach(x=>x.classList.toggle('active',x.dataset.t===t));
+    const daily=t==='daily';
+    picker.hidden=daily;
+    list.textContent='Yükleniyor…';
     try{
-      const daily=t==='daily';
-      const d=await api(daily?'/api/daily/leaderboard':'/api/leaderboard?scope='+t);
+      const d=await api(daily?'/api/daily/leaderboard':
+        '/api/leaderboard?scope='+t+'&category='+encodeURIComponent(picker.value));
       if(current!==request)return;
       const rows=daily?d.results.map((r,i)=>({...r,rank:i+1,points:r.score})):d.leaderboard;
-      list.replaceChildren(...rows.map(lbRow));
-      if(!rows.length) list.textContent=daily?'Bugün henüz çözen yok.':'Henüz veri yok.';
+      list.replaceChildren(...rows.slice(0,limit).map(lbRow));
+      if(!rows.length) list.textContent=daily?'Bugün henüz çözen yok.':'Bu kategoride henüz sonuç yok.';
     }catch{
-      if(current===request) list.textContent='Sıralama yüklenemedi. Tekrar denemek için sekmeye dokun.';
+      if(current===request) list.textContent='Sıralama yüklenemedi.';
     }
-  };
-  c.querySelectorAll('.tab').forEach(x=>x.onclick=()=>load(x.dataset.t));
-  load(which||'all');
+  }
+  picker.onchange=()=>{S.boardCategory=picker.value; load(scope);};
+  tabs.forEach(x=>x.onclick=()=>load(x.dataset.t));
+  load(scope);
 }
 
 /* ===== PROFILE ===== */
@@ -466,7 +477,7 @@ async function renderProfile(){
     <div class="emoji-pick" id="pf-emoji"></div>
     <div class="stat-grid" style="margin-top:18px">
       <div class="stat"><div class="v">${me.points.toLocaleString('tr-TR')}</div><div class="l">puan</div></div>
-      <div class="stat"><div class="v">#${me.rank||'-'}</div><div class="l">sıra</div></div>
+      <div class="stat"><div class="v">#${me.rank||'-'}</div><div class="l">genel sıra</div></div>
       <div class="stat"><div class="v">${me.games}</div><div class="l">oyun</div></div>
       <div class="stat"><div class="v">%${me.accuracy}</div><div class="l">isabet</div></div>
       <div class="stat"><div class="v">🔥${me.best_streak}</div><div class="l">seri</div></div>
@@ -579,8 +590,7 @@ function handleRoom(m){
   else if(m.type==='z_fake_ok'){ if(!m.resume) gameAudio.play('bluff'); const inp=$('#z-fake'), send=$('#z-send');
     if(inp) inp.disabled=true; if(send){ send.disabled=true; send.textContent='Blöfün alındı ✓'; } toast('Blöfün alındı ✓',1200); }
   else if(m.type==='z_result'){ paintZartaResult(m); }
-  else if(m.type==='z_standings'){ paintZartaStandings(m); }
-  else if(m.type==='end'){ paintPodium(m.podium); }
+  else if(m.type==='end'){ paintRoomEnd(m.score); }
   else if(m.type==='error'){ toast(m.message); }
 }
 function zRingTop(label,idx,total,seconds){
@@ -703,28 +713,6 @@ function paintZartaResult(m){
   if(puff) gameAudio.play('puff');
 }
 
-function visibleStandings(rows, uid){
-  const leaders = rows.slice(0,3);
-  const player = rows.find(row => row.uid === uid);
-  if(player && !leaders.includes(player)) leaders.push(player);
-  return leaders;
-}
-
-function paintZartaStandings(m){
-  stopTimer();
-  window.scrollTo(0,0);
-  const panel = el('section','card z-break');
-  panel.setAttribute('role','status');
-  panel.innerHTML = `<h2>Genel sıralama</h2><div class="z-ranks"></div>
-    <div class="z-label">${m.index+2}. tur başlıyor</div>`;
-  const ranks = $('.z-ranks',panel);
-  for(const player of visibleStandings(m.standings,S.meUid)){
-    ranks.appendChild(lbRow({rank:player.rank, avatar:esc(player.avatar),
-      nickname:player.nickname, points:player.score, me:player.uid===S.meUid}));
-  }
-  $('#room').replaceChildren(panel);
-}
-
 function paintLobby(m){
   const r=$('#room'); const amHost=(m.host===S.meUid);
   r.innerHTML=`<div class="card" style="text-align:center">
@@ -773,13 +761,13 @@ function paintLobby(m){
 function paintRoomQuestion(m){
   const r=$('#room'); const q=m.question;
   const dbl=m.double?`<div class="dbl-banner">🔥 SON SORU — ÇİFT PUAN!</div>`:'';
-  const myScore=(m.standings||[]).find(s=>s.uid===S.meUid);
+  const myScore=m.score;
   r.innerHTML=`${dbl}
     <div class="q-top"><div class="ring" id="ring"><svg width="62" height="62"><circle cx="31" cy="31" r="27" stroke="#273458" stroke-width="6" fill="none"/>
       <circle id="ring-p" cx="31" cy="31" r="27" stroke="url(#g1)" stroke-width="6" fill="none" stroke-linecap="round"/>
       <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffcf4a"/><stop offset="1" stop-color="#ff9d2e"/></linearGradient></defs></svg>
       <div class="num" id="ring-num">${m.seconds}</div></div>
-      <div style="flex:1"><div class="row small muted"><span>Soru ${m.index+1}/${m.total}</span>${myScore?`<span class="spacer"></span><span class="scorefx">${myScore.score.toLocaleString('tr-TR')}</span>`:'<span class="spacer"></span>'}<span id="ans-count" class="muted" style="margin-left:10px"></span></div>
+      <div style="flex:1"><div class="row small muted"><span>Soru ${m.index+1}/${m.total}</span>${myScore!=null?`<span class="spacer"></span><span class="scorefx">${myScore.toLocaleString('tr-TR')}</span>`:'<span class="spacer"></span>'}<span id="ans-count" class="muted" style="margin-left:10px"></span></div>
       <div class="q-cat" style="margin-top:8px">${q.category_icon} ${esc(q.category_name)} · ${q.difficulty}</div></div></div>
     <div class="card q-card"><div class="q-text">${esc(q.question)}</div><div class="opts" id="opts"></div>
       <div class="q-foot hidden" id="rfoot"></div></div>`;
@@ -804,27 +792,24 @@ function paintRoomReveal(m){
     const fast=m.fastest?`<div class="fast-chip">⚡ En hızlı: ${m.fastest.avatar} ${esc(m.fastest.nickname)} <span class="muted">(${m.fastest.secs}sn)</span></div>`:'';
     const got=gained>0?`<div class="gain-chip">+${gained.toLocaleString('tr-TR')}</div>`:(S.room.choice>=0?`<div class="gain-chip zero">+0</div>`:'');
     foot.innerHTML=`<div style="flex:1"><div class="expl" style="margin:0"><b>Doğru: ${String.fromCharCode(65+m.correct_index)}.</b> ${esc(m.explanation||'')}</div>${fast}</div>${got}`; }
-  const r=$('#room'); const sb=el('div','card lb-live'); sb.style.marginTop='12px';
-  sb.innerHTML='<div class="sec-h" style="margin-top:0"><h3>🏁 Sıralama</h3></div>';
-  m.standings.slice(0,8).forEach(s=>sb.appendChild(lbRow({rank:s.rank,avatar:s.avatar,nickname:s.nickname,points:s.score,delta:s.delta,me:s.uid===S.meUid})));
-  r.appendChild(sb);
   if(S.room.choice===m.correct_index) burst();
 }
-function paintPodium(podium){
+function paintRoomEnd(score){
   window.scrollTo(0,0);
-  gameAudio.play(podium[0]?.uid === S.meUid ? 'victory' : 'finish');
-  stopTimer(); S.room.state='ended';
+  gameAudio.play('finish');
+  stopTimer();
+  S.room.state='ended';
   localStorage.removeItem('bilgi_room');
-  const r=$('#room'); const top=podium.slice(0,3); const order=[1,0,2]; // 2nd,1st,3rd
-  r.innerHTML=`<div class="card" style="text-align:center">
-    <div class="emoji" style="font-size:50px">🏆</div><h2>Oyun bitti!</h2>
-    <div class="podium">${order.filter(i=>top[i]).map(i=>{const p=top[i];const cls=['p1','p2','p3'][i];const medal=['🥇','🥈','🥉'][i];
-      return `<div class="pod ${cls}"><div class="medal">${medal}</div><div class="pa">${p.avatar}</div><div class="pn" style="font-weight:700">${esc(p.nickname)}</div><div class="ps">${p.score.toLocaleString('tr-TR')}</div></div>`;}).join('')}</div>
-    <div id="full-lb"></div>
-    <div class="row" style="gap:10px;margin-top:18px"><button class="btn primary block" onclick="go('rooms')">Yeni oda</button><button class="btn block" onclick="go('home')">🏠 Ana sayfa</button></div>
-  </div>`;
-  const fl=$('#full-lb'); podium.forEach(s=>fl.appendChild(lbRow({rank:s.rank,avatar:s.avatar,nickname:s.nickname,points:s.score})));
-  refreshMe(); burst(true);
+  $('#room').innerHTML=`<section class="card z-break" role="status">
+    <h2>Oyun bitti!</h2>
+    <p>Bu oyundaki puanın</p>
+    <strong class="z-answer">${score.toLocaleString('tr-TR')}</strong>
+    <div class="row" style="gap:10px;margin-top:18px">
+      <button class="btn primary block" onclick="go('rooms')">Yeni oda</button>
+      <button class="btn block" onclick="go('home')">Ana sayfa</button>
+    </div>
+  </section>`;
+  burst(true);
 }
 
 /* ===== konfeti ===== */

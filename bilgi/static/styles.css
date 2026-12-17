@@ -200,9 +200,6 @@ body.playing .tabbar{display:none!important}
 .lb-name{font-weight:650;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lb-name .you{font-size:10px;font-weight:800;background:var(--goldgrad);color:#2a1b00;padding:1px 7px;border-radius:999px;margin-left:7px;vertical-align:middle}
 .lb-pts{font-family:var(--disp);font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--gold-2)}
-.delta{font-family:var(--disp);font-size:11px;font-weight:700;padding:2px 6px;border-radius:999px}
-.delta.up{color:var(--ok);background:rgba(23,201,122,.15)}
-.delta.down{color:var(--no);background:rgba(255,77,99,.15)}
 .tabs{display:flex;gap:5px;background:var(--inset);padding:5px;border-radius:12px;border:1px solid var(--line)}
 .tab{border:none;background:none;flex:1;text-align:center;padding:9px;border-radius:9px;cursor:pointer;font-weight:650;font-size:13px;color:var(--dim);transition:.15s}
 .tab.active{background:var(--panel-3);color:#fff}
@@ -278,7 +275,6 @@ body.playing .tabbar{display:none!important}
   background:rgba(72,182,255,.1);border:1px solid rgba(72,182,255,.3);padding:6px 12px;border-radius:999px}
 .gain-chip{font-family:var(--disp);font-weight:700;font-size:22px;color:var(--ok);align-self:center;font-variant-numeric:tabular-nums}
 .gain-chip.zero{color:var(--mute)}
-.lb-live{animation:pop .3s var(--ease)}
 
 /* ---------- sonuç ---------- */
 .result{max-width:560px;margin:46px auto;text-align:center;padding:38px}
@@ -298,12 +294,6 @@ body.playing .tabbar{display:none!important}
 .player .ps.bot{color:var(--cyan)}
 .bot-ctrl{display:flex;align-items:center;justify-content:space-between;gap:10px;
   background:var(--inset);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
-.podium{display:flex;align-items:flex-end;justify-content:center;gap:12px;margin:22px 0}
-.pod{background:rgba(52,44,86,.7);border:1px solid var(--line-2);border-radius:14px 14px 0 0;padding:14px;text-align:center;width:98px;animation:rise .5s var(--ease) both}
-.pod.p1{height:158px;border-color:var(--gold);background:linear-gradient(180deg,rgba(245,200,75,.22),rgba(52,44,86,.7))}
-.pod.p2{height:124px;animation-delay:.08s}.pod.p3{height:100px;animation-delay:.16s}
-.pod .pa{font-size:32px}.pod .medal{font-size:24px}
-.pod .ps{font-family:var(--disp)}
 
 /* ---------- toast ---------- */
 #toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(140px);
@@ -372,10 +362,6 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:90}
 .z-room-log{margin-top:6px;border-top:1px solid var(--line);font-size:14px}
 .z-room-log summary{cursor:pointer;padding:13px 0 4px;color:var(--dim);font-weight:700}
 .z-room-log p{margin:10px 0 0}
-.z-ranks{margin:16px 0;text-align:left}
-.z-ranks .lb-row{gap:8px;padding-inline:6px}
-.z-ranks .lb-name{min-width:0}
-.z-ranks .lb-pts{flex-shrink:0}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-width:560px){
   .q-text{font-size:19px;padding:20px 34px}.opt{font-size:15px;padding:15px 24px}
@@ -487,21 +473,11 @@ h2,h3,.hero h2,.mode .t,.cat .n{font-weight:950}
 .mode:after{content:"";width:15px;height:15px;background:linear-gradient(135deg,transparent 44%,currentColor 45% 55%,transparent 56%);border-top:2px solid;border-right:2px solid}
 .login-card .pad{padding:3px;border:0;background:none}
 .lb-rank.r2,.lb-rank.r3{color:var(--dim)}
-.pod{background:white}
-.pod.p1{background:#ffdc62}
 #toast{color:white}
 #toast:empty{display:none}
 #toast:not(.show){visibility:hidden}
 #toast{bottom:calc(98px + env(safe-area-inset-bottom))}
 body.playing #toast{bottom:calc(20px + env(safe-area-inset-bottom))}
-.podium{gap:8px}
-.pod{min-width:0;flex:0 1 112px;padding:10px 4px;display:flex;flex-direction:column;justify-content:end}
-.pod.p1{height:180px}
-.pod.p2{height:158px}
-.pod.p3{height:140px}
-.pod>*{line-height:1.2;flex-shrink:0}
-.pod .pn{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:14px}
-.pod .ps{font-weight:850;font-size:14px}
 .z-mine{background:var(--tx);color:white}
 body.playing #view{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
@@ -516,3 +492,8 @@ body.playing #view{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   #pts-pill{padding:7px;gap:4px;font-size:13px}
 }
 @media(max-width:360px){#pts-pill .em{display:none}.topbar .wordmark{font-size:17px}}
+
+.board-picker{font-weight:700;min-width:0;text-overflow:ellipsis}
+.tabs + #board .board-picker{margin-top:14px}
+.board-list{margin-top:12px;color:var(--dim);font-size:14px}
+.board-list .lb-row{color:var(--tx)}
