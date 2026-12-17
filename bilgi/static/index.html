@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#041024">
+<meta name="theme-color" content="#100e23">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -15,43 +15,64 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏆</text></svg>">
 <link rel="stylesheet" href="/styles.css?v=__V__">
 </head>
 <body>
 
 <!-- ===== Giriş ===== -->
 <section id="login">
-  <div class="card login-card fade">
-    <div class="mark-lg">🧠</div>
-    <h1>EVREN Bilgi Yarışması</h1>
+  <header class="landing-head"><span class="wordmark"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="#9862ff"/><ellipse cx="20" cy="20" rx="21" ry="6" fill="none" stroke="#ffda55" stroke-width="3" transform="rotate(-32 20 20)"/><path fill="#ba9aff" d="M7 22A13 13 0 0 1 26 9Q10 10 7 22"/></svg>EVREN</span>
+    <button class="help" onclick="document.getElementById('rules').showModal()"><span>?</span> Nasıl oynanır?</button>
+  </header>
+  <main class="landing">
+    <div class="intro">
+      <img src="/cup.svg?v=__V__" alt="" width="480" height="290">
+      <h1>Bilgi <em>Yarışması</em></h1>
+      <p>Tek başına oyna ya da arkadaşlarına meydan oku.</p>
+    </div>
+    <div class="card login-card fade">
+    <svg class="pad" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 7H22Q27 7 29 21Q30 29 21 22H11Q2 29 3 21Q5 7 10 7Z"/><path d="M8 14h6m-3-3v6m9-2h.5m3-3h.5"/></svg>
+    <h2>Hoş geldin!</h2>
     <p id="login-sub">Bir kullanıcı adı seç, ekiple yarış.</p>
     <div id="login-step-username" class="col hidden" style="gap:12px">
-      <input id="login-username" class="field" type="text" autocomplete="nickname" placeholder="kullanıcı adın" maxlength="24">
-      <input id="login-pin" class="field hidden" inputmode="numeric" maxlength="8" placeholder="PIN (isteğe bağlı)" style="letter-spacing:6px;font-weight:700;text-align:center">
+      <label for="login-username">Kullanıcı adı</label>
+      <input id="login-username" class="field" type="text" autocomplete="nickname" placeholder="Kullanıcı adını yaz" maxlength="24">
+      <label class="pin-option"><input type="checkbox" id="login-pin-toggle"> Adımı PIN ile koru</label>
+      <input type="password" aria-label="PIN" autocomplete="current-password" id="login-pin" class="field hidden" inputmode="numeric" maxlength="8" placeholder="4–8 haneli PIN" style="letter-spacing:6px;font-weight:700;text-align:center">
       <button id="login-username-btn" class="btn primary block">Oyuna gir</button>
-      <button id="login-pin-toggle" class="btn ghost sm">🔒 İsmimi PIN ile koru</button>
+
     </div>
     <div id="login-step-email" class="col hidden" style="gap:12px">
-      <input id="login-email" class="field" type="email" inputmode="email" autocomplete="email" placeholder="e-posta adresin">
+      <label for="login-email">E-posta adresi</label><input id="login-email" class="field" type="email" inputmode="email" autocomplete="email" placeholder="e-posta adresin">
       <button id="login-send" class="btn primary block">Giriş kodu gönder</button>
     </div>
     <div id="login-step-code" class="col hidden" style="gap:12px">
       <p class="small muted" style="margin:0">Kodu <b id="login-email-echo"></b> adresine gönderdik.</p>
-      <input id="login-code" class="field code-field" inputmode="numeric" maxlength="6" placeholder="••••••">
+      <input id="login-code" aria-label="Giriş kodu" autocomplete="one-time-code" class="field code-field" inputmode="numeric" maxlength="6" placeholder="••••••">
       <button id="login-verify" class="btn primary block">Giriş yap</button>
       <button id="login-back" class="btn ghost sm">E-postayı değiştir</button>
     </div>
-    <div id="login-err" class="err hidden"></div>
+    <div role="alert" id="login-err" class="err hidden"></div>
   </div>
+  </main>
+  <dialog id="rules" class="card">
+    <h2>Nasıl oynanır?</h2>
+    <p><b>Hızlı oyun</b> için zorluk ve soru sayısını seç. Belirli bir konuda yarışmak için ana sayfadaki bir kategoriye dokun.</p>
+    <p><b>Adaptif</b> modda zorluk cevaplarına göre değişir. Günlük yarışmada herkes aynı soruları çözer.</p>
+    <p><b>Çok oyunculu</b> modda oda kur veya kodla katıl. Klasik modda hızlı ve doğru cevaplarla puan kazan. Zortlama’da blöfünle diğer oyuncuları kandır ve doğru cevabı bul.</p>
+    <form method="dialog"><button class="btn primary block">Anladım</button></form>
+  </dialog>
 </section>
 
 <!-- ===== Uygulama ===== -->
 <div id="app" class="hidden">
   <div class="topbar">
     <div class="wrap inner">
-      <div class="logo" onclick="go('home')"><span class="mark">🧠</span><span>Bilgi<span style="color:var(--muted)">Yarışması</span></span></div>
+      <button class="logo" onclick="go('home')" aria-label="Ana sayfa"><span class="wordmark"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="#9862ff"/><ellipse cx="20" cy="20" rx="21" ry="6" fill="none" stroke="#ffda55" stroke-width="3" transform="rotate(-32 20 20)"/><path fill="#ba9aff" d="M7 22A13 13 0 0 1 26 9Q10 10 7 22"/></svg>EVREN</span></button>
       <div class="spacer"></div>
+      <button class="desktop-nav" data-nav="home" onclick="go('home')">Oyna</button>
+      <button class="desktop-nav" data-nav="leaderboard" onclick="go('leaderboard')">Sıralama</button>
       <div class="pill" id="pts-pill" title="Toplam puanın"><span class="em">🏆</span><span id="pts-val">0</span></div>
       <button class="avatar-btn" id="me-btn" title="Profilim">🙂</button>
     </div>
@@ -64,7 +85,7 @@
   </nav>
 </div>
 
-<div id="toast"></div>
+<div id="toast" role="status"></div>
 <canvas id="confetti" class="hidden"></canvas>
 
 <script src="/app.js?v=__V__"></script>

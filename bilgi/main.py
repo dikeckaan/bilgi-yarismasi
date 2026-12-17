@@ -23,7 +23,7 @@ app = FastAPI(title="EVREN Bilgi Yarışması")
 
 def _asset_version() -> str:
     h = hashlib.sha1()
-    for name in ("index.html", "app.js", "styles.css"):
+    for name in ("index.html", "app.js", "styles.css", "cup.svg"):
         p = config.STATIC_DIR / name
         try:
             st = p.stat()
@@ -241,7 +241,7 @@ async def daily_start(user: dict = Depends(current_user)):
         "VALUES(?,?,?,?,?,?,0,?,?,?)",
         (gid, user["uid"], "gunluk", None, None, db.jdump(ids), _t.time(), _t.time(), "orta"),
     )
-    q = await game._question_public(ids[0])
+    q = await game._question_public(ids[0], seed=f"{gid}|{ids[0]}")
     return {"ok": True, "game_id": gid, "total": len(ids), "index": 0, "question": q}
 
 
@@ -307,13 +307,15 @@ async def _zarta_joker(ws: WebSocket, room, uid: int) -> None:
 
 @app.websocket("/ws/room/{code}")
 async def room_ws(ws: WebSocket, code: str):
-    token = ws.query_params.get("token", "")
+    token = ws.query_params.get("token") or ws.cookies.get("bilgi_token", "")
     payload = auth.verify_token(token)
     if not payload:
+        await ws.accept()
         await ws.close(code=4001)
         return
     room = manager.get(code)
     if not room:
+        await ws.accept()
         await ws.close(code=4004)
         return
     await ws.accept()
@@ -356,7 +358,7 @@ async def room_ws(ws: WebSocket, code: str):
     except Exception as e:  # noqa
         log.debug("ws hata: %s", e)
     finally:
-        if uid in room.players:
+        if uid in room.players and room.players[uid].ws is ws:
             room.players[uid].connected = False
             room.players[uid].ws = None
         try:
