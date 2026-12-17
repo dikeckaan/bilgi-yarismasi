@@ -302,16 +302,22 @@ async def daily_set() -> list[int]:
 
 
 # ---------------- lider tablosu & profil ----------------
-async def leaderboard(scope: str = "all", limit: int = 20) -> list[dict]:
-    where = "WHERE g.finished=1"
+async def leaderboard(scope: str = "all", limit: int = 20, category: str = "karisik") -> list[dict]:
+    where = "WHERE g.finished=1 AND g.mode IN ('solo','adaptif')"
+    params = []
+    if category == "karisik":
+        where += " AND (g.category IS NULL OR g.category IN ('','karisik'))"
+    else:
+        where += " AND g.category=?"
+        params.append(category)
     if scope == "week":
-        since = db.now() - 7 * 86400
-        where += f" AND g.created_at >= {since}"
+        where += " AND g.created_at >= ?"
+        params.append(db.now() - 7 * 86400)
     rows = await db.query(
         f"SELECT u.id, u.nickname, u.avatar, SUM(g.score) pts, COUNT(*) games, "
         f"SUM(g.correct) corr, SUM(json_array_length(g.question_ids)) tot "
         f"FROM games g JOIN users u ON u.id=g.user_id {where} "
-        f"GROUP BY u.id ORDER BY pts DESC LIMIT ?", (limit,),
+        f"GROUP BY u.id ORDER BY pts DESC, u.id LIMIT ?", (*params, limit),
     )
     out = []
     for i, r in enumerate(rows):

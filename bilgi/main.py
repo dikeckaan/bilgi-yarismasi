@@ -299,8 +299,10 @@ async def daily_lb():
 
 # ----------------- lider tablosu / profil -----------------
 @app.get("/api/leaderboard")
-async def lb(scope: str = "all"):
-    return {"leaderboard": await game.leaderboard(scope)}
+async def lb(scope: Literal["all", "week"] = "all", category: str = "karisik"):
+    if category != "karisik" and category not in config.CATEGORY_BY_KEY:
+        raise HTTPException(400, "Geçersiz kategori.")
+    return {"leaderboard": await game.leaderboard(scope, category=category)}
 
 
 @app.get("/api/profile/{uid}")

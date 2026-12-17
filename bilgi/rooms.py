@@ -1,7 +1,7 @@
 """Canlı çok oyunculu odalar (Kahoot tarzı), WebSocket üzerinden.
 
 Ekip arkadaşları bir oda kodu etrafında aynı soruları eşzamanlı yanıtlar,
-her tur sonunda canlı sıralama görünür, sonunda podyum gelir.
+oyun sonunda her oyuncu kendi puanını görür.
 """
 from __future__ import annotations
 import asyncio
@@ -89,10 +89,9 @@ class Room:
     q_started: float = 0.0
     cur_correct: int = 0       # bu soruda GÖSTERİLEN sıradaki doğru indeks (karışık)
     task: Optional[asyncio.Task] = None
-    prev_ranks: dict = field(default_factory=dict)  # uid -> önceki sıra (delta için)
     empty_since: float = 0.0  # herkesin düştüğü an (grace süresi için)
     # zarta durumu
-    z_phase: str = ""            # write | vote | result | standings
+    z_phase: str = ""            # write | vote | result
     z_screen: dict = field(default_factory=dict)
     z_question: dict = field(default_factory=dict)
     z_options: list = field(default_factory=list)   # [{id,text}]
@@ -305,17 +304,15 @@ class RoomManager:
             ],
         }
 
-    def standings(self, room: Room) -> list[dict]:
-        ps = sorted(room.players.values(), key=lambda p: p.score, reverse=True)
-        out = []
-        for i, p in enumerate(ps):
-            rank = i + 1
-            prev = room.prev_ranks.get(p.uid)
-            delta = (prev - rank) if prev is not None else 0  # + = yükseldi
-            out.append({"uid": p.uid, "nickname": p.nickname, "avatar": p.avatar,
-                        "score": p.score, "rank": rank, "delta": delta,
-                        "last_points": p.last_points, "is_bot": p.is_bot})
-        return out
+    async def finish(self, room: Room) -> None:
+        room.state = "ended"
+        for player in list(room.players.values()):
+            if player.ws is None:
+                continue
+            try:
+                await player.ws.send_json({"type": "end", "score": player.score})
+            except Exception:
+                log.debug("Oyun sonu iletilemedi", exc_info=True)
 
     async def _prepare_questions(self, room: Room) -> list[int]:
         cats = ([room.category] if room.category and room.category != "karisik"
@@ -340,7 +337,6 @@ class RoomManager:
         room.idx = -1
         room.z_phase = ""
         room.q_started = 0.0
-        room.prev_ranks = {}
         for p in room.players.values():
             p.score = 0
             p.streak = 0
@@ -410,7 +406,6 @@ class RoomManager:
                     "type": "reveal", "index": i,
                     "correct_index": correct_index,
                     "explanation": q["explanation"],
-                    "standings": self.standings(room),
                     "answers": {str(p.uid): p.last_choice for p in room.players.values()},
                     "gained": {str(p.uid): p.last_points for p in room.players.values()},
                 }
@@ -418,11 +413,8 @@ class RoomManager:
                     reveal["fastest"] = {"uid": fastest.uid, "nickname": fastest.nickname,
                                          "avatar": fastest.avatar, "secs": round(fastest.last_time, 1)}
                 await self.broadcast(room, reveal)
-                # sonraki tur için sıraları kaydet (delta hesaplansın)
-                room.prev_ranks = {s["uid"]: s["rank"] for s in self.standings(room)}
                 await asyncio.sleep(4.5)
-            room.state = "ended"
-            await self.broadcast(room, {"type": "end", "podium": self.standings(room)})
+            await self.finish(room)
         except asyncio.CancelledError:
             pass
         except Exception as e:  # noqa
@@ -577,19 +569,10 @@ class RoomManager:
                                  "avatar": room.players[u].avatar if u in room.players else "❓"}
                                 for u in matched],
                     "gained": {str(k): v for k, v in gained.items()},
-                    "standings": self.standings(room)}
+                }
                 await self.broadcast(room, room.z_screen)
-                standings = room.z_screen["standings"]
-                room.prev_ranks = {s["uid"]: s["rank"] for s in standings}
                 await asyncio.sleep(6)
-                if i + 1 < room.z_total:
-                    room.z_phase = "standings"
-                    room.z_screen = {"type": "z_standings", "index": i,
-                                     "total": room.z_total, "standings": standings}
-                    await self.broadcast(room, room.z_screen)
-                    await asyncio.sleep(3)
-            room.state = "ended"
-            await self.broadcast(room, {"type": "end", "podium": self.standings(room)})
+            await self.finish(room)
         except asyncio.CancelledError:
             pass
         except Exception as e:  # noqa
@@ -670,7 +653,7 @@ class RoomManager:
         try:
             if room.mode == "zarta" and room.state == "playing" and room.z_phase:
                 p = room.players.get(uid)
-                if room.z_phase in ("result", "standings"):
+                if room.z_phase == "result":
                     await ws.send_text(json.dumps(room.z_screen, ensure_ascii=False))
                     return
                 q = room.z_question
@@ -711,7 +694,7 @@ class RoomManager:
                     "type": "question", "index": room.idx, "total": len(room.qids),
                     "seconds": remaining, "resume": True,
                     "double": (room.idx == len(room.qids) - 1 and len(room.qids) > 1),
-                    "standings": self.standings(room),
+                    "score": p.score if p else 0,
                     "question": {
                         "id": q["id"], "question": q["question"],
                         "options": shown,
@@ -724,8 +707,7 @@ class RoomManager:
                     msg["your_choice"] = p.last_choice
                 await ws.send_text(json.dumps(msg, ensure_ascii=False))
             elif room.state == "ended":
-                await ws.send_text(json.dumps({"type": "end", "podium": self.standings(room)},
-                                              ensure_ascii=False))
+                await ws.send_json({"type": "end", "score": room.players[uid].score})
         except Exception as e:  # noqa
             log.debug("resume hata: %s", e)
 
