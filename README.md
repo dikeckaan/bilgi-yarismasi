@@ -124,6 +124,7 @@ docker compose up -d --build
 |---|---|
 | `BILGI_SECRET` | Oturum imzası, uzun ve rastgele olmalı. **Mutlaka ayarla.** Ayarlanmazsa her açılışta rastgele bir anahtar üretilir ve oturumlar düşer. |
 | `AUTH_MODE` | `username` veya `email` |
+| `ROOM_NSFW` | `1` (varsayılan): 18+ kategoriler odalarda seçilebilir; `0`: kapalı |
 | `SMTP_*` | E-posta ile giriş kodu (`AUTH_MODE=email` için) |
 | `EVREN_BASE_URL` / `EVREN_TOKEN` | İsteğe bağlı OpenAI uyumlu LLM router (arka planda soru üretimi) |
 | `POOL_EVREN_WORKER` | `0` olursa arka plan üretimi kapanır, sorular yalnızca `gen/`'den gelir |

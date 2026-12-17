@@ -120,6 +120,8 @@ CATEGORIES = [
 ]
 # 18+ / küfürlü kategori: evren-refuseless ile üretilir, doğrulayıcı atlanır.
 NSFW_CATEGORIES = {"argo"}
+# 18+ kategoriler odalarda seçilebilsin mi? (ROOM_NSFW=0 ile kapatılır)
+ROOM_NSFW = os.getenv("ROOM_NSFW", "1").strip().lower() not in ("0", "false", "no", "off", "")
 REFUSELESS_MODEL = os.getenv("REFUSELESS_MODEL", "evren-refuseless")
 # Premium model yoğunsa (429/zaman aşımı) düşülecek hızlı/çalışan model
 FALLBACK_MODEL = os.getenv("FALLBACK_MODEL", "qwen3.8-flash-next")

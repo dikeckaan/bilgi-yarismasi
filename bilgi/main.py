@@ -193,7 +193,7 @@ async def categories():
     for c in config.CATEGORIES:
         total = sum(cnt.get(c["key"], {}).values())
         out.append({**c, "available": total})
-    return {"categories": out, "difficulties": config.DIFFICULTIES}
+    return {"categories": out, "difficulties": config.DIFFICULTIES, "room_nsfw": config.ROOM_NSFW}
 
 
 @app.get("/api/pool/stats")
@@ -311,7 +311,7 @@ async def profile(uid: int, _: dict = Depends(current_user)):
 # ----------------- canlı oda -----------------
 @app.post("/api/room/create")
 async def room_create(body: RoomIn, user: dict = Depends(current_user)):
-    if body.category in config.NSFW_CATEGORIES:
+    if not config.ROOM_NSFW and body.category in config.NSFW_CATEGORIES:
         return JSONResponse({"ok": False, "error": "Bu kategori odalarda oynanamaz."}, status_code=400)
     mode = body.mode if body.mode in ("klasik", "zarta") else "klasik"
     room = manager.create(user["uid"], body.category, body.difficulty, body.count, mode=mode)

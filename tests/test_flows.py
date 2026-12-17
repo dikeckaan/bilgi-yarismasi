@@ -95,8 +95,14 @@ class GameFlows(unittest.TestCase):
 
     def test_room_categories(self):
         for mode in ['klasik','zarta']:
-            response = self.client.post('/api/room/create', json={'mode':mode, 'category':'argo'})
-            self.assertEqual(response.status_code, 400)
+            with patch.object(config, 'ROOM_NSFW', False):
+                response = self.client.post('/api/room/create', json={'mode':mode, 'category':'argo'})
+                self.assertEqual(response.status_code, 400)
+                self.assertFalse(self.client.get('/api/categories').json()['room_nsfw'])
+            with patch.object(config, 'ROOM_NSFW', True):
+                response = self.client.post('/api/room/create', json={'mode':mode, 'category':'argo'})
+                self.assertEqual(response.status_code, 200)
+                self.assertTrue(response.json()['ok'])
 
     def test_separate_entry_points(self):
         with patch.object(config, 'AUTH_MODE', 'email'):

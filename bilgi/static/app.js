@@ -108,7 +108,7 @@ async function boot(){
 async function enterApp(){
   const cd=await api('/api/categories');
   if(!Array.isArray(cd.categories)) throw new Error('Kategoriler yüklenemedi.');
-  S.cats=cd.categories; S.diffs=cd.difficulties;
+  S.cats=cd.categories; S.diffs=cd.difficulties; S.roomNsfw=cd.room_nsfw!==false;
   await refreshMe();
   $('#login').classList.add('hidden'); $('#app').classList.remove('hidden');
   if(S.joinCode){ const code=S.joinCode; S.joinCode=null; history.replaceState({}, '', location.pathname); go('room',{code}); }
@@ -500,7 +500,7 @@ function renderRooms(){
     <div class="row" style="gap:10px"><input class="field" id="r-code" placeholder="ODA KODU" maxlength="10" autocapitalize="characters" style="text-transform:uppercase;letter-spacing:3px;font-weight:800">
       <button class="btn block" id="r-join" style="flex:0 0 120px">Katıl</button></div>`;
   v.appendChild(c);
-  const sc=$('#r-cat'); sc.innerHTML='<option value="karisik">🎲 Karışık</option>'+S.cats.filter(c=>!c.nsfw).map(c=>`<option value="${c.key}">${c.icon} ${c.name}</option>`).join('');
+  const sc=$('#r-cat'); sc.innerHTML='<option value="karisik">🎲 Karışık</option>'+S.cats.filter(c=>S.roomNsfw||!c.nsfw).map(c=>`<option value="${c.key}">${c.icon} ${c.name}</option>`).join('');
   $('#r-diff').innerHTML='<option value="kolay">Kolay</option><option value="orta">Orta</option><option value="zor">Zor</option><option value="karisik">Karışık</option>';
   let roomMode=S._roomMode||'klasik';
   const applyMode=()=>{ c.querySelectorAll('.z-mode').forEach(b=>b.classList.toggle('active',b.dataset.mode===roomMode));
