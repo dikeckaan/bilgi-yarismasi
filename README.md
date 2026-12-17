@@ -107,16 +107,12 @@ Giriş yöntemi `AUTH_MODE` ile seçilir:
 - `username` (varsayılan): kullanıcı adı + PIN.
 - `email`: e-postaya 6 haneli kod gelir. `DEV_SHOW_OTP=1` iken e-posta gönderilemezse kod log'a yazılır.
 
-## Yayın (Docker)
+## Yayın (Coolify)
 
-```bash
-cp .env.example .env
-docker compose up -d --build
-```
+`master` dalı Coolify'da git kaynaklı bir uygulamadır (Dockerfile). Sunucu her gece 02:00'de (Türkiye) yeni commit varsa kurar; sağlık kontrolü (`/healthz`) tutmazsa önceki sürüme döner. Sunucudaki klasörde kod düzenlenmez.
 
-- Uygulama konteynerde `:8080`'de çalışır, host'ta `127.0.0.1:8088`'e açılır.
-- `./gen` konteynere salt okunur bağlanır; dinamik soru içe alma bu yolla çalışır.
-- **Yeniden başlatma uyarısı:** Canlı odalar bellekte tutulur, yeniden başlatma devam eden oda oyunlarını bitirir. Tek kişilik oyunlar veritabanında olduğu için etkilenmez.
+- Uygulama konteynerde `:8080`'de çalışır, host'a port açmaz; dışarıya Cloudflare tüneliyle çıkar.
+- `/data` (veritabanı) ve `gen/` sunucudaki klasörlerden bağlanır; ortam değişkenleri Coolify'dadır.
 
 ## Önemli ortam değişkenleri
 
@@ -145,7 +141,7 @@ Hesap sahibini doğruladıktan sonra uygulamanın çalıştığı sunucuda,
 girişte kullanılan kullanıcı adıyla çalıştırın:
 
 ```sh
-docker compose exec app python -m bilgi.reset_pin "Kullanıcı Adı"
+docker exec -it "$(docker ps -qf name=wt72pdluixnuzmejrjdxghoa)" python -m bilgi.reset_pin "Kullanıcı Adı"
 ```
 
 Yeni PIN iki kez, ekranda görünmeden sorulur. Komut yeni hesap açmaz, PIN
