@@ -84,12 +84,19 @@ def pick_count(n) -> int:
     return n if n in COUNT_CHOICES else COUNT_DEFAULT
 
 
-QUESTION_SECONDS = int(os.getenv("QUESTION_SECONDS", "60"))
+# Eski kurulumlardaki daha kısa süre sınırını koru.
+QUESTION_SECONDS = max(1, int(os.getenv("QUESTION_SECONDS", "30")))
+QUESTION_LIMITS = {"kolay": 15, "orta": 20, "zor": 30}
+
+
+def question_seconds(difficulty: str) -> int:
+    return min(QUESTION_SECONDS, QUESTION_LIMITS.get(difficulty, QUESTION_LIMITS["orta"]))
+
 
 # --- Zarta (blöf) modu ---
 ZARTA_ROUNDS = int(os.getenv("ZARTA_ROUNDS", "6"))          # eski sabit; artık oda count'u kullanılır
-ZARTA_WRITE_SECONDS = int(os.getenv("ZARTA_WRITE_SECONDS", "40"))   # sahte cevap yazma
-ZARTA_VOTE_SECONDS = int(os.getenv("ZARTA_VOTE_SECONDS", "28"))     # oylama
+ZARTA_WRITE_SECONDS = max(1, int(os.getenv("ZARTA_WRITE_SECONDS", "20")))   # sahte cevap yazma
+ZARTA_VOTE_SECONDS = max(1, int(os.getenv("ZARTA_VOTE_SECONDS", "12")))     # oylama
 ZARTA_PTS_TRUTH = int(os.getenv("ZARTA_PTS_TRUTH", "1000"))         # gerçeği bulmak
 ZARTA_PTS_FOOL = int(os.getenv("ZARTA_PTS_FOOL", "500"))            # kandırmak (kişi başı)
 ZARTA_PTS_MATCH = int(os.getenv("ZARTA_PTS_MATCH", "1000"))         # sahten gerçeğe denk gelirse

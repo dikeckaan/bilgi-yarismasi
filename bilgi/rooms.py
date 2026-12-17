@@ -7,6 +7,7 @@ from __future__ import annotations
 import asyncio
 import json
 import logging
+import math
 import random
 import re
 import secrets
@@ -100,6 +101,12 @@ class Room:
     z_total: int = 0
 
 
+def bot_delay(seconds: int, maximum: float) -> float:
+    # Çok kısa özel sürelerde bile botlar son saniyeyi beklemesin.
+    upper = min(maximum, seconds * 0.65)
+    return random.uniform(upper * 0.35, upper)
+
+
 class RoomManager:
     def __init__(self) -> None:
         self.rooms: dict[str, Room] = {}
@@ -167,7 +174,7 @@ class RoomManager:
         for p in list(room.players.values()):
             if not p.is_bot:
                 continue
-            delay = random.uniform(1.5, max(2.0, seconds - 2))
+            delay = bot_delay(seconds, 5)
             asyncio.create_task(self._bot_answer_later(room, p.uid, idx, correct, difficulty, delay))
 
     async def _bot_answer_later(self, room: Room, uid: int, idx: int,
@@ -193,7 +200,7 @@ class RoomManager:
         for p in list(room.players.values()):
             if not p.is_bot:
                 continue
-            delay = random.uniform(2.0, max(3.0, config.ZARTA_WRITE_SECONDS - 3))
+            delay = bot_delay(config.ZARTA_WRITE_SECONDS, 4)
             asyncio.create_task(self._bot_fake_later(room, p.uid, idx, realn, botpool, delay))
 
     async def _bot_fake_later(self, room: Room, uid: int, idx: int, realn: str,
@@ -235,7 +242,7 @@ class RoomManager:
         for p in list(room.players.values()):
             if not p.is_bot:
                 continue
-            delay = random.uniform(1.5, max(2.5, config.ZARTA_VOTE_SECONDS - 2))
+            delay = bot_delay(config.ZARTA_VOTE_SECONDS, 3)
             asyncio.create_task(self._bot_vote_later(room, p.uid, idx, real_oid, delay))
 
     async def _bot_vote_later(self, room: Room, uid: int, idx: int,
@@ -367,11 +374,12 @@ class RoomManager:
                 # şıkları herkese karışık göster (oda+soru bazında sabit sıra)
                 shown, shown_correct, _ = game.shuffle_for(
                     json.loads(q["options"]), q["correct_index"], f"{room.code}|{q['id']}|{i}")
+                seconds = config.question_seconds(q["difficulty"])
                 room.cur_correct = shown_correct
                 room.q_started = time.time()
                 await self.broadcast(room, {
                     "type": "question", "index": i, "total": len(room.qids),
-                    "seconds": config.QUESTION_SECONDS,
+                    "seconds": seconds,
                     "double": is_last and len(room.qids) > 1,
                     "question": {
                         "id": q["id"], "question": q["question"],
@@ -383,9 +391,9 @@ class RoomManager:
                 })
                 # botlar da cevaplasın
                 self._schedule_bot_answers(room, i, shown_correct,
-                                           q["difficulty"], config.QUESTION_SECONDS)
+                                           q["difficulty"], seconds)
                 # cevapları bekle (süre dolana ya da herkes cevaplayana kadar)
-                deadline = room.q_started + config.QUESTION_SECONDS
+                deadline = room.q_started + seconds
                 while time.time() < deadline:
                     await asyncio.sleep(0.3)
                     active = [p for p in room.players.values() if p.connected]
@@ -430,7 +438,7 @@ class RoomManager:
         q = await db.query_one("SELECT * FROM questions WHERE id=?", (qid,))
         elapsed = time.time() - room.q_started
         if (room.state != "playing" or room.qids[room.idx] != qid or
-                p.answered or elapsed > config.QUESTION_SECONDS):
+                p.answered or elapsed > config.question_seconds(q["difficulty"])):
             return
         is_correct = (choice == room.cur_correct)   # karışık sıradaki doğru
         p.answered = True
@@ -573,7 +581,7 @@ class RoomManager:
                 await self.broadcast(room, room.z_screen)
                 standings = room.z_screen["standings"]
                 room.prev_ranks = {s["uid"]: s["rank"] for s in standings}
-                await asyncio.sleep(4)
+                await asyncio.sleep(6)
                 if i + 1 < room.z_total:
                     room.z_phase = "standings"
                     room.z_screen = {"type": "z_standings", "index": i,
@@ -667,7 +675,7 @@ class RoomManager:
                     return
                 q = room.z_question
                 cat = config.CATEGORY_BY_KEY.get(q.get("category", ""), {})
-                remaining = max(2, int((config.ZARTA_WRITE_SECONDS if room.z_phase == "write"
+                remaining = max(0, math.ceil((config.ZARTA_WRITE_SECONDS if room.z_phase == "write"
                                         else config.ZARTA_VOTE_SECONDS) - (time.time() - room.q_started)))
                 if room.z_phase == "write":
                     msg = {"type": "z_write", "index": room.idx, "total": room.z_total,
@@ -694,7 +702,7 @@ class RoomManager:
                 qid = room.qids[room.idx]
                 q = await db.query_one("SELECT * FROM questions WHERE id=?", (qid,))
                 cat = config.CATEGORY_BY_KEY.get(q["category"], {})
-                remaining = max(2, int(config.QUESTION_SECONDS - (time.time() - room.q_started)))
+                remaining = max(0, math.ceil(config.question_seconds(q["difficulty"]) - (time.time() - room.q_started)))
                 p = room.players.get(uid)
                 shown, _, _ = game.shuffle_for(
                     json.loads(q["options"]), q["correct_index"],

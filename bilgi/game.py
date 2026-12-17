@@ -118,7 +118,7 @@ async def _question_public(qid: int, seed: Optional[str] = None) -> dict:
         "difficulty": r["difficulty"],
         "question": r["question"],
         "options": opts,
-        "seconds": config.QUESTION_SECONDS,
+        "seconds": config.question_seconds(r["difficulty"]),
     }
 
 
@@ -129,7 +129,8 @@ def score_answer(correct: bool, elapsed: float, difficulty: str,
     mult: ekstra çarpan (ör. odada son soru 2x)."""
     if not correct:
         return {"total": 0, "base": 0, "speed": 0, "streak": 0}
-    frac = max(0.0, 1.0 - min(elapsed, config.QUESTION_SECONDS) / config.QUESTION_SECONDS)
+    limit = config.question_seconds(difficulty)
+    frac = max(0.0, 1.0 - elapsed / limit)
     base = 100
     speed = round(200 * frac)                     # 0..200 (erken bilene daha çok)
     streak_bonus = min(max(streak_now - 1, 0), 6) * 30
@@ -156,7 +157,7 @@ async def issue_next(user_id: int, game_id: str, index: int) -> dict:
         if issued is None:
             issued = db.now()
             await db.execute("UPDATE games SET issued_at=? WHERE id=?", (issued, game_id))
-        question["seconds"] = max(0, config.QUESTION_SECONDS - int(db.now() - issued))
+        question["seconds"] = max(0, question["seconds"] - int(db.now() - issued))
         return {"ok": True, "question": question}
 
 
@@ -183,7 +184,7 @@ async def _answer(user_id: int, game_id: str, question_id: int, choice: int,
     # kullanıcı şıkları karışık gördü; aynı seed ile gösterilen doğru indeksi bul
     _, shown_correct, _ = shuffle_for(json.loads(q["options"]), correct_index, f"{game_id}|{question_id}")
     elapsed = max(0, db.now() - g["issued_at"])
-    is_correct = choice == shown_correct and elapsed <= config.QUESTION_SECONDS
+    is_correct = choice == shown_correct and elapsed <= config.question_seconds(q["difficulty"])
     difficulty = q["difficulty"]
     streak = g["streak"] + 1 if is_correct else 0
     sc = score_answer(is_correct, elapsed, difficulty, streak)
