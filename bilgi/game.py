@@ -316,7 +316,7 @@ async def profile(user_id: int) -> dict:
             "accuracy": round(100 * (r["corr"] or 0) / (r["tot"] or 1)),
         }
     return {
-        "nickname": u["nickname"], "avatar": u["avatar"], "email": u["email"],
+        "id": u["id"], "nickname": u["nickname"], "avatar": u["avatar"], "email": u["email"],
         "games": agg["games"], "points": agg["pts"],
         "accuracy": round(100 * (agg["corr"] or 0) / (agg["tot"] or 1)),
         "best_streak": agg["bs"], "rank": rank_row["r"] if rank_row else None,

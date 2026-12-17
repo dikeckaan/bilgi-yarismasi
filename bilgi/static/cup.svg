@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290">
+ <defs>
+  <linearGradient id="gold">
+   <stop stop-color="#ff9a22"/><stop offset=".19" stop-color="#ffcf39"/><stop offset=".32" stop-color="#fff49b"/><stop offset=".48" stop-color="#ffda48"/><stop offset=".8" stop-color="#ffa115"/><stop offset="1" stop-color="#ed5e15"/>
+  </linearGradient>
+  <linearGradient id="rim" x2="0" y2="1">
+   <stop stop-color="#fffac2"/><stop offset=".4" stop-color="#ffde5b"/><stop offset="1" stop-color="#ff9623"/>
+  </linearGradient>
+  <linearGradient id="violet" x2=".3" y2="1">
+   <stop stop-color="#d6c1ff"/><stop offset=".45" stop-color="#9866ff"/><stop offset="1" stop-color="#5424cf"/>
+  </linearGradient>
+  <path id="shine" d="M0-14Q2-2 11 0Q2 2 0 14Q-2 2-11 0Q-2-2 0-14"/>
+  <path id="handle" d="M181 85H137Q129 150 197 157" fill="none"/>
+ </defs>
+ <g fill="none" stroke="#9874ff" transform="rotate(-15 240 155)">
+  <ellipse cx="240" cy="155" rx="207" ry="62" opacity=".38"/>
+  <ellipse cx="240" cy="155" rx="226" ry="77" opacity=".24" stroke-dasharray="4 11"/>
+  <circle cx="48" cy="132" r="5" fill="#ad87ff"/>
+  <circle cx="426" cy="182" r="7" fill="url(#violet)"/>
+ </g>
+ <g transform="rotate(-9 240 153)" stroke-linejoin="round">
+  <g stroke="#ed781b" stroke-width="17"><use href="#handle"/><use href="#handle" transform="translate(480) scale(-1 1)"/></g>
+  <g stroke="url(#rim)" stroke-width="12" transform="translate(0 -3)"><use href="#handle"/><use href="#handle" transform="translate(480) scale(-1 1)"/></g>
+  <path d="M223 179H257Q245 215 280 223V239H200V223Q235 215 223 179" fill="url(#gold)"/>
+  <rect x="217" y="186" width="46" height="12" rx="6" fill="url(#rim)"/>
+  <path d="M162 61H318Q315 188 240 192Q165 188 162 61" fill="url(#gold)"/>
+  <path d="M163 79L318 79L317 90Q233 80 164 91" fill="#cc551b" opacity=".42"/>
+  <path d="M178 97Q181 132 199 152" stroke="#fff8b7" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <rect x="153" y="54" width="174" height="25" rx="12" fill="url(#rim)"/>
+  <path d="M166 60H275" stroke="#fffbd3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M240 96L251 117L274 120L257 137L261 160L240 149L219 160L223 137L206 120L229 117Z" fill="#e87917" stroke="#fff394" stroke-width="4"/>
+  <path d="M240 101V145L222 155L226 136L212 122L231 119" fill="#ffac14"/>
+  <rect x="185" y="223" width="110" height="32" rx="9" fill="url(#violet)"/>
+  <rect x="175" y="248" width="130" height="15" rx="7" fill="#5228bb"/>
+  <rect x="175" y="244" width="130" height="13" rx="6" fill="url(#violet)"/>
+  <rect x="215" y="229" width="50" height="11" rx="3" fill="url(#gold)"/>
+ </g>
+ <g transform="translate(79 95) rotate(-21)">
+  <rect x="-25" y="-25" width="50" height="54" rx="14" fill="#4722b0"/>
+  <rect x="-25" y="-27" width="50" height="50" rx="14" fill="url(#violet)" stroke="#be9eff"/>
+  <path d="M-8-9C-7-22 15-16 7-6L0 0V3M0 11V12" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(380 174) rotate(16)">
+  <rect x="-24" y="-24" width="48" height="52" rx="14" fill="#4820bc"/>
+  <rect x="-24" y="-26" width="48" height="48" rx="14" fill="url(#violet)" stroke="#bc97ff"/>
+  <path d="M3-20L-12 1H-2L-5 16L13-6H3Z" fill="#fff0aa"/>
+ </g>
+ <g fill="#fff4ae"><use href="#shine" x="349" y="40"/><use href="#shine" x="110" y="193"/><use href="#shine" x="172" y="75"/></g>
+ <g fill="#cdb4ff"><use href="#shine" x="148" y="33"/><use href="#shine" x="331" y="239"/></g>
+ <path d="M109 128l-10 7m180-116 6-10m83 92 15-6M145 228l-5 10" stroke="#ffbb39" stroke-width="5" stroke-linecap="round"/>
+</svg>
