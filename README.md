@@ -137,3 +137,17 @@ docker compose up -d --build
 
 - [İnceleme ve test raporu](INCELEME.md)
 - [Android ve iOS kurulumu](mobile/README.md)
+
+
+## Unutulan kullanıcı adı PIN’i (sunucu yöneticisi)
+
+Hesap sahibini doğruladıktan sonra uygulamanın çalıştığı sunucuda,
+girişte kullanılan kullanıcı adıyla çalıştırın:
+
+```sh
+docker compose exec app python -m bilgi.reset_pin "Kullanıcı Adı"
+```
+
+Yeni PIN iki kez, ekranda görünmeden sorulur. Komut yeni hesap açmaz, PIN
+korumasını kaldırmaz, profil ve puanları silmez. Açık oturumları kapatmaz.
+PIN’i komut satırına veya sohbete yazmayın.
