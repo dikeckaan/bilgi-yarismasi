@@ -1,0 +1,15 @@
+[
+ {
+  "difficulty": "orta",
+  "soru": "'Yüz verdik eşşeğe, alnımıza değdi daşşağı' sözü ne demektir?",
+  "secenekler": [
+   "Götü kalkmak",
+   "Eli ayağına dolaşmak",
+   "Burnu sürtülmek",
+   "Ağzı açık kalmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Yüz verilen kişinin şımarıp haddini aşmasını anlatır; yani 'götü kalkmak', kendini bir şey sanmak.",
+  "konu": "argo atasözü"
+ }
+]

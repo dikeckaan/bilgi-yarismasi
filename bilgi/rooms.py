@@ -328,7 +328,31 @@ class RoomManager:
         )
         ids = [r["id"] for r in rows]
         random.shuffle(ids)
+        pinned = self._take_pin(room.category)
+        if pinned is not None:
+            ids = [pinned] + [i for i in ids if i != pinned]
         return ids[: room.count]
+
+    @staticmethod
+    def _take_pin(category) -> Optional[int]:
+        """data/pin_first.json {"kategori": soru_id}: o kategoride açılan ilk odanın
+        ilk sorusu bu olur; kullanılınca kayıt silinir (tek seferlik)."""
+        path = config.DATA_DIR / "pin_first.json"
+        try:
+            pins = json.loads(path.read_text(encoding="utf-8"))
+            qid = pins.pop(category, None)
+            if qid is None:
+                return None
+            if pins:
+                path.write_text(json.dumps(pins), encoding="utf-8")
+            else:
+                path.unlink()
+            return int(qid)
+        except FileNotFoundError:
+            return None
+        except Exception:
+            log.warning("pin_first.json okunamadı", exc_info=True)
+            return None
 
     async def start(self, room: Room) -> None:
         if room.state == "playing":
