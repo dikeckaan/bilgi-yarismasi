@@ -140,10 +140,12 @@ const categoryIcons = {'genel-kultur': 'brain', 'atasozu': 'scroll-text', 'cogra
 function renderHome(){
   const v=$('#view');
   const hero=el('div','card hero');
-  hero.innerHTML=`<h2>Merhaba, ${esc(S.me.nickname)}!</h2>
-    <div class="sub">Bugün nasıl oynamak istersin?</div>
+  hero.innerHTML=`<div class="home-welcome">
+    <img src="/cup.svg" width="500" height="312" alt="">
+    <h2>Merhaba, ${esc(S.me.nickname)}!</h2>
+    <div class="sub">Bugün nasıl oynamak istersin?</div></div>
     <div class="modes">
-      <button class="mode" data-m="solo"><div class="ic">${icon("zap")}</div><div class="t">Hızlı Oyun</div><div class="d">Zorluğu ve soru sayısını seç</div></button>
+      <button class="mode" data-m="solo"><div class="ic">${icon("zap")}</div><div class="t">Hızlı Oyun</div><div class="d">Kategorini ve zorluğu seç</div></button>
       <button class="mode" data-m="adaptif"><div class="ic">${icon("target")}</div><div class="t">Adaptif</div><div class="d">Zorluk sana uyum sağlar</div></button>
       <button class="mode" data-m="gunluk"><div class="ic">${icon("calendar-days")}</div><div class="t">Günlük Yarışma</div><div class="d">Herkes için aynı sorular</div></button>
       <button class="mode" data-m="rooms"><div class="ic">${icon("users-round")}</div><div class="t">Çok Oyunculu</div><div class="d">Oda kur, arkadaşlarını çağır</div></button>
@@ -156,39 +158,8 @@ function renderHome(){
     else if(mode==='gunluk'){ startGame({mode:'gunluk'}); }
     else if(mode==='rooms'){ go('rooms'); }
   });
-
-  const two=el('div','two');
-  // kategoriler
-  const left=el('div');
-  left.innerHTML=`<div class="sec-h"><h3>Kategoriler</h3></div>`;
-  const grid=el('div','grid-cat');
-  S.cats.forEach(c=>{
-    const card=el('button','cat');
-    card.style.setProperty('--cc', c.color||'#3b82f6');
-    const nsfw=c.nsfw?'<span class="nsfw-tag">18+</span>':'';
-    card.innerHTML=`${nsfw}<div class="ic">${icon(categoryIcons[c.key]||"sparkles")}</div>
-      <div class="n">${esc(c.name)}</div><div class="c">${c.available} soru</div>`;
-    card.onclick=()=>{ S.setup={cat:c.key,diff:'kolay',mode:'solo'}; go('setup'); };
-    grid.appendChild(card);
-  });
-  left.appendChild(grid); two.appendChild(left);
-
-  // sağ: lider + stat
-  const right=el('div');
-  right.innerHTML=`<div class="sec-h"><h3>Lider Tablosu</h3></div>`;
-  const lbc=el('div','card'); right.appendChild(lbc);
-  const statc=el('div','card'); statc.style.marginTop='12px';
-  statc.innerHTML=`<div class="sec-h" style="margin-top:0"><h3>Senin Durumun</h3></div>
-    <div class="stat-grid">
-      <div class="stat"><div class="v">${S.me.points.toLocaleString('tr-TR')}</div><div class="l">puan</div></div>
-      <div class="stat"><div class="v">#${S.me.rank||'-'}</div><div class="l">genel sıra</div></div>
-      <div class="stat"><div class="v">%${S.me.accuracy}</div><div class="l">isabet</div></div>
-    </div>`;
-  right.appendChild(statc);
-  two.appendChild(right); v.appendChild(two);
-
-  bindLeaderboard(lbc, 'all', 8);
 }
+
 function lbRow(r){
   const row=el('div','lb-row');
   const medal=r.rank<=3?['🥇','🥈','🥉'][r.rank-1]:r.rank;
@@ -212,11 +183,15 @@ function bindCount(id,onPick){
 
 function renderSetup(){
   const v=$('#view');
-  const cat=S.cats.find(c=>c.key===S.setup.cat);
   const card=el('div','card'); card.style.maxWidth='640px'; card.style.margin='26px auto';
   card.innerHTML=`<button class="btn ghost sm" onclick="go('home')">Geri</button>
-    <h2 style="margin:12px 0 2px">${cat?cat.icon+' '+esc(cat.name):'🎲 Karışık'}</h2>
-    <div class="muted">Zorluk seç ve başla.</div>
+    <h2 style="margin:12px 0">Oyun ayarları</h2>
+    <label class="setup-label" for="s-cat">Kategori</label>
+    <div class="setup-category">
+      <span id="s-icon"></span>
+      <select class="field" id="s-cat"></select>
+    </div>
+    <div class="setup-label">Zorluk</div>
     <div class="diffs" id="diffs">
       <button class="diff" data-d="kolay">🟢 Kolay<small>temel</small></button>
       <button class="diff" data-d="orta">🟡 Orta<small>dengeli</small></button>
@@ -227,7 +202,24 @@ function renderSetup(){
     <button class="btn primary block" id="start-btn" style="margin-top:18px">Başla</button>`;
   v.appendChild(card);
   S.setup.count=S.setup.count||S.lastCount||COUNT_DEF; bindCount('s-count',n=>{S.setup.count=n;S.lastCount=n;});
-  const set=()=>card.querySelectorAll('.diff').forEach(d=>d.classList.toggle('active',d.dataset.d===S.setup.diff));
+  const picker=$('#s-cat');
+  const adaptive=$('[data-d="adaptif"]',card);
+  const adult=S.cats.find(c=>c.nsfw);
+  picker.add(new Option('Karışık',''));
+  for(const category of S.cats){
+    picker.add(new Option(category.name,category.key));
+  }
+  picker.value=S.setup.cat||'';
+  const set=()=>{
+    const category=S.cats.find(c=>c.key===S.setup.cat);
+    $('#s-icon').innerHTML=icon(categoryIcons[S.setup.cat]||'sparkles');
+    adaptive.disabled=Boolean(category?.nsfw);
+    for(const option of picker.options){
+      option.disabled=Boolean(adult && option.value===adult.key && S.setup.diff==='adaptif');
+    }
+    card.querySelectorAll('.diff').forEach(d=>d.classList.toggle('active',d.dataset.d===S.setup.diff));
+  };
+  picker.onchange=()=>{ S.setup.cat=picker.value||null; set(); };
   card.querySelectorAll('.diff').forEach(d=>d.onclick=()=>{S.setup.diff=d.dataset.d;set();});
   set();
   $('#start-btn').onclick=()=>{
