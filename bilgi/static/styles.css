@@ -342,69 +342,19 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:90}
 .z-up{text-transform:uppercase}
 .z-mine{margin-left:auto;font-size:10.5px;font-weight:800;background:rgba(0,0,0,.35);color:#ffd98a;
   padding:3px 9px;border-radius:999px;white-space:nowrap}
-.z-reveal{text-align:center;font-size:17px;margin-top:16px;color:var(--dim)}
-.z-reveal b{color:var(--ok);font-family:var(--disp);font-size:20px}
-.z-matched{text-align:center;margin-top:10px;color:var(--gold-2);font-size:14px}
-.z-opts{margin-top:16px;display:flex;flex-direction:column;gap:10px}
-.z-opt{background:var(--inset);border:1px solid var(--line);border-radius:13px;padding:13px 15px}
-.z-opt.real{border-color:var(--ok);background:rgba(23,201,122,.1)}
-.z-opt-h{display:flex;align-items:center;gap:10px}
-.z-opt-txt{font-weight:700;font-size:16px;flex:1}
-.z-real-badge{font-size:10px;font-weight:800;background:var(--ok);color:#06240f;padding:3px 9px;border-radius:999px}
-.z-writer{color:var(--dim);font-size:12.5px;margin-top:4px}
-.z-voters{margin-top:8px;font-size:20px;display:flex;gap:4px;flex-wrap:wrap;align-items:center}
-
-/* kişisel hüküm kartı */
-.z-verdict{display:flex;align-items:center;gap:14px;margin:16px 0 4px;padding:16px 18px;border-radius:16px;
-  border:1.5px solid var(--line-2);background:var(--inset);animation:pop .3s var(--ease)}
-.z-verdict.win{border-color:var(--ok);background:linear-gradient(100deg,rgba(23,201,122,.2),rgba(23,201,122,.04))}
-.z-verdict.fooled{border-color:var(--no);background:linear-gradient(100deg,rgba(255,77,99,.2),rgba(255,77,99,.04))}
-.z-verdict.bluff{border-color:var(--gold);background:linear-gradient(100deg,rgba(245,200,75,.2),rgba(245,200,75,.04))}
-.z-v-ic{font-size:40px;flex:0 0 auto;line-height:1}
-.z-v-txt{flex:1;min-width:0}
-.z-v-main{font-family:var(--disp);font-weight:700;font-size:20px}
-.z-v-sub{color:var(--dim);font-size:13.5px;margin-top:3px;line-height:1.45}
-.z-v-pts{font-family:var(--disp);font-weight:700;font-size:26px;color:var(--ok);font-variant-numeric:tabular-nums}
-.z-v-pts.z0{color:var(--mute)}
-.z-verdict.fooled .z-v-pts{color:var(--no)}
-
-/* turun blöf ustası */
-.z-champ{display:flex;align-items:center;gap:10px;margin:12px 0;padding:11px 15px;border-radius:13px;flex-wrap:wrap;
-  background:linear-gradient(100deg,rgba(245,200,75,.16),transparent);border:1px solid rgba(245,200,75,.4);font-size:14px}
-.z-champ-ic{font-size:22px}
-.z-champ b{color:var(--gold-2)}
-
-/* iki sütunlu bildi/zartalandı */
-.z-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
-@media(max-width:620px){.z-grid{grid-template-columns:1fr}}
-.z-section{background:var(--inset);border:1px solid var(--line);border-radius:14px;padding:14px}
-.z-section h4{margin:0 0 10px;font-size:14px;font-family:var(--disp);letter-spacing:.2px}
-.z-empty{color:var(--dim);font-size:13.5px}
-.z-faces{display:flex;flex-wrap:wrap;gap:10px}
-.z-face{display:inline-flex;flex-direction:column;align-items:center;gap:3px;max-width:70px}
-.z-face .z-av{font-size:26px;line-height:1}
-.z-face.sm .z-av{font-size:21px}
-.z-face em{font-style:normal;font-size:11px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:68px}
-.z-foolline{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 0;border-top:1px solid var(--line)}
-.z-foolline:first-child{border-top:none}
-.z-foolline .z-face{flex-direction:row;gap:5px;max-width:none}
-.z-foolline .z-face em{max-width:none}
-.z-arrow{color:var(--no);font-size:12px;font-weight:700}
-.z-foolline b{color:var(--gold-2)}
-.z-qt{color:var(--mute);font-size:12px;font-style:italic}
-
-/* katlanır tüm cevaplar */
-.z-details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
-.z-details summary{cursor:pointer;color:var(--dim);font-size:13px;font-weight:650;list-style:none}
-.z-details summary::-webkit-details-marker{display:none}
-.z-details summary::before{content:"▸ ";color:var(--mute)}
-.z-details[open] summary::before{content:"▾ "}
-.z-opt-b{display:flex;align-items:center;gap:10px;margin-top:6px;flex-wrap:wrap}
-.z-by{font-size:12.5px;color:var(--dim)}
-.z-by.ok{color:var(--ok);font-weight:650}
-.z-fooln{margin-left:auto;font-size:12px;font-weight:700;color:var(--no);background:rgba(255,77,99,.12);padding:3px 9px;border-radius:999px}
-.z-mini{margin-left:auto;font-size:17px;letter-spacing:1px}
-
+/* Zortlama tur arası */
+.z-break{max-width:480px;margin:clamp(20px,10vh,90px) auto 0;text-align:center}
+.z-break h2{margin:0;font:950 26px/1.2 var(--disp)}
+.z-break .z-answer{margin:16px 0 24px;font-size:clamp(28px,6vw,42px);color:var(--gold);
+  overflow-wrap:anywhere;text-wrap:balance}
+.z-feedback{border-top:1px solid var(--line);padding:20px 0 4px;font-weight:750;overflow-wrap:anywhere}
+.z-label{font-size:15px;color:var(--dim);font-weight:650}
+.z-points{display:inline-block;background:var(--goldgrad);padding:6px 16px;
+  border-radius:12px;margin:14px auto 4px;font:900 22px var(--disp)}
+.z-ranks{margin:16px 0;text-align:left}
+.z-ranks .lb-row{gap:8px;padding-inline:6px}
+.z-ranks .lb-name{min-width:0}
+.z-ranks .lb-pts{flex-shrink:0}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-width:560px){
   .q-text{font-size:19px;padding:20px 34px}.opt{font-size:15px;padding:15px 24px}
@@ -518,7 +468,7 @@ h2,h3,.hero h2,.mode .t,.cat .n{font-weight:950}
 .lb-rank.r2,.lb-rank.r3{color:var(--dim)}
 .pod{background:white}
 .pod.p1{background:#ffdc62}
-.z-real-badge,#toast{color:white}
+#toast{color:white}
 #toast:empty{display:none}
 #toast:not(.show){visibility:hidden}
 #toast{bottom:calc(98px + env(safe-area-inset-bottom))}

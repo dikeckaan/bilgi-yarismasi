@@ -91,7 +91,8 @@ class Room:
     prev_ranks: dict = field(default_factory=dict)  # uid -> önceki sıra (delta için)
     empty_since: float = 0.0  # herkesin düştüğü an (grace süresi için)
     # zarta durumu
-    z_phase: str = ""            # write | vote | result
+    z_phase: str = ""            # write | vote | result | standings
+    z_screen: dict = field(default_factory=dict)
     z_question: dict = field(default_factory=dict)
     z_options: list = field(default_factory=list)   # [{id,text}]
     z_real_oid: int = -1
@@ -542,7 +543,6 @@ class RoomManager:
                     gained[uid] = gained.get(uid, 0) + config.ZARTA_PTS_MATCH
 
                 # --- 4) SONUÇ ---
-                room.z_phase = "result"
                 nick = lambda u: (room.players[u].nickname if u in room.players else "?")
                 voters: dict = {}
                 for p in room.players.values():
@@ -561,16 +561,25 @@ class RoomManager:
                     "owners": owner_objs(o["id"]),
                     "voters": voters.get(o["id"], []),
                 } for o in options]
-                await self.broadcast(room, {
+                room.z_phase = "result"
+                room.z_screen = {
                     "type": "z_result", "index": i, "total": room.z_total, "real": q["answer"],
                     "real_oid": real_oid, "options": opts_out,
                     "matched": [{"nickname": nick(u), "uid": u,
                                  "avatar": room.players[u].avatar if u in room.players else "❓"}
                                 for u in matched],
                     "gained": {str(k): v for k, v in gained.items()},
-                    "standings": self.standings(room)})
-                room.prev_ranks = {s["uid"]: s["rank"] for s in self.standings(room)}
-                await asyncio.sleep(7)
+                    "standings": self.standings(room)}
+                await self.broadcast(room, room.z_screen)
+                standings = room.z_screen["standings"]
+                room.prev_ranks = {s["uid"]: s["rank"] for s in standings}
+                await asyncio.sleep(4)
+                if i + 1 < room.z_total:
+                    room.z_phase = "standings"
+                    room.z_screen = {"type": "z_standings", "index": i,
+                                     "total": room.z_total, "standings": standings}
+                    await self.broadcast(room, room.z_screen)
+                    await asyncio.sleep(3)
             room.state = "ended"
             await self.broadcast(room, {"type": "end", "podium": self.standings(room)})
         except asyncio.CancelledError:
@@ -653,6 +662,9 @@ class RoomManager:
         try:
             if room.mode == "zarta" and room.state == "playing" and room.z_phase:
                 p = room.players.get(uid)
+                if room.z_phase in ("result", "standings"):
+                    await ws.send_text(json.dumps(room.z_screen, ensure_ascii=False))
+                    return
                 q = room.z_question
                 cat = config.CATEGORY_BY_KEY.get(q.get("category", ""), {})
                 remaining = max(2, int((config.ZARTA_WRITE_SECONDS if room.z_phase == "write"

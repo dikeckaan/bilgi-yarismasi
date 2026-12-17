@@ -32,3 +32,11 @@ test('Room timer does not submit a solo answer on expiry',()=>{
   run('let expired=false; startTimer(5,()=>expired=true); now=10500; tick()');
   assert.equal(run('expired'),true);
 });
+
+test('Zortlama ara sıralamasında ilk üç ve oyuncunun kendi sırası gösterilir',()=>{
+  const run=client('');
+  run('const rows=Array.from({length:12},(_,i)=>({uid:i+1}))');
+  assert.equal(run('visibleStandings(rows,11).map(r=>r.uid).join(",")'),'1,2,3,11');
+  assert.equal(run('visibleStandings(rows,2).length'),3);
+  assert.equal(run('visibleStandings(rows.slice(0,2),1).length'),2);
+});
