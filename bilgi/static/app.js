@@ -291,14 +291,19 @@ function paintQuestion(){
     b.onclick=()=>submitAnswer(i,b);
     opts.appendChild(b);
   });
+  gameAudio.play('question');
   startTimer(q.seconds,()=>submitAnswer(-1,null));
 }
 let _tstart=0,_tsec=20;
-function startTimer(sec,onExpire){
+function startTimer(sec,onExpire,needsAction=()=>true){
+  let lastSecond = Infinity;
   stopTimer(); _tsec=sec; _tstart=Date.now();
   const C=2*Math.PI*27; const p=$('#ring-p'); if(p){p.style.strokeDasharray=C; p.style.strokeDashoffset=0;}
   S.timer=setInterval(()=>{
     const elapsed=(Date.now()-_tstart)/1000, left=Math.max(0,_tsec-elapsed), frac=_tsec ? left/_tsec : 0;
+    const second=Math.ceil(left);
+    if(second!==lastSecond && second>0 && second<=5 && needsAction()) gameAudio.play('tick');
+    lastSecond=second;
     const num=$('#ring-num'); if(num) num.textContent=Math.ceil(left);
     if(p) p.style.strokeDashoffset=C*(1-frac);
     if(left<=5){ const r=$('#ring'); if(r&&!r.classList.contains('timer-flash')) r.classList.add('timer-flash'); }
@@ -328,6 +333,7 @@ async function submitAnswer(choice,btn){
   }
   if(!opts?.isConnected) return;
   if(!d.ok){ toast(d.error||'Oyun sürdürülemedi.'); go('home'); return; }
+  gameAudio.play(choice<0 ? 'timeout' : !d.correct ? 'wrong' : d.streak>=3 ? 'streak' : 'correct');
   // işaretle
   buttons.forEach((b,i)=>{ if(i===d.correct_index)b.classList.add('correct'); else if(i===choice)b.classList.add('wrong'); else b.classList.add('dim'); });
   g.score=d.total_score; g.streak=d.streak; g.index=d.index;
@@ -377,6 +383,7 @@ async function submitAnswer(choice,btn){
 function renderResult(){
   const g=S.game, s=g.summary||{score:g.score,correct:0,total:10,best_streak:0};
   const acc=Math.round(100*(s.correct||0)/(s.total||1));
+  gameAudio.play(acc>=80 ? 'victory' : 'finish');
   const emoji=acc>=80?'🏆':acc>=50?'🎉':'💪';
   const v=$('#view'); const c=el('div','card result');
   c.innerHTML=`<div class="emoji">${emoji}</div>
@@ -455,6 +462,7 @@ async function renderProfile(){
       <div style="flex:1"><input class="field" id="pf-nick" value="${esc(me.nickname)}" style="text-align:left;font-weight:700"></div>
       <button class="btn sm" id="pf-save">Kaydet</button>
     </div>
+    <label class="sound-setting">Oyun sesleri<input id="sound-volume" type="range" min="0" max="100" step="5"></label>
     <div class="emoji-pick" id="pf-emoji"></div>
     <div class="stat-grid" style="margin-top:18px">
       <div class="stat"><div class="v">${me.points.toLocaleString('tr-TR')}</div><div class="l">puan</div></div>
@@ -472,6 +480,7 @@ async function renderProfile(){
   if(cats.length){ const cb=$('#catbars'); cats.forEach(ct=>{ const d=el('div','catbar');
     d.innerHTML=`<div class="lab"><span>${ct.icon} ${esc(ct.name)}</span><span class="muted">%${ct.accuracy} · ${ct.games} oyun</span></div><div class="track"><i style="width:${ct.accuracy}%"></i></div>`; cb.appendChild(d); }); }
   const emojis=[..."🙂😎🦊🐼🦉🐯🦁🐵🐸🐙🦄🐲🤖👾🎩🧙🦸🐺🦅🐬🐧🐨🐷🦖🐳🦋🌟🔥💎🚀"];  // [...] emojileri bütün böler; split('') yarım karakter üretir
+  gameAudio.bindVolume($('#sound-volume'));
   const ep=$('#pf-emoji'); let sel=me.avatar;
   emojis.forEach(e=>{ const b=el('button',e===sel?'sel':'',e); b.onclick=()=>{sel=e;$('#pf-av').textContent=e;ep.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x.textContent===e));}; ep.appendChild(b); });
   $('#pf-save').onclick=async()=>{ await api('/api/me',{nickname:$('#pf-nick').value,avatar:sel}); await refreshMe(); toast('Kaydedildi ✓'); };
@@ -558,16 +567,16 @@ function roomSend(m){ try{S.ws.send(JSON.stringify(m));}catch(e){} }
 function handleRoom(m){
   const r=$('#room'); if(!r) return;
   if(m.type==='lobby'){ S.room.state=m.state; S.room.data=m; if(m.state==='lobby') paintLobby(m); }
-  else if(m.type==='starting'){ r.innerHTML=`<div class="card center" style="height:40vh;flex-direction:column"><div style="font-size:60px">⏱️</div><h2>Başlıyor…</h2></div>`; }
-  else if(m.type==='question'){ paintRoomQuestion(m); }
+  else if(m.type==='starting'){ if(!m.resume) gameAudio.play('start'); r.innerHTML=`<div class="card center" style="height:40vh;flex-direction:column"><div style="font-size:60px">⏱️</div><h2>Başlıyor…</h2></div>`; }
+  else if(m.type==='question'){ if(!m.resume) gameAudio.play('question'); paintRoomQuestion(m); }
   else if(m.type==='answered'){ const b=$('#ans-count'); if(b) b.textContent=`${m.count}/${m.total} cevapladı`; }
   else if(m.type==='reveal'){ paintRoomReveal(m); }
-  else if(m.type==='z_write'){ window.scrollTo(0,0); paintZartaWrite(m); }
-  else if(m.type==='z_vote'){ paintZartaVote(m); }
+  else if(m.type==='z_write'){ if(!m.resume) gameAudio.play('question'); window.scrollTo(0,0); paintZartaWrite(m); }
+  else if(m.type==='z_vote'){ if(!m.resume) gameAudio.play('vote'); paintZartaVote(m); }
   else if(m.type==='z_progress'){ const b=$('#ans-count'); if(b) b.textContent=`${m.count}/${m.total}`; }
-  else if(m.type==='z_reject'){ const inp=$('#z-fake'), send=$('#z-send');
+  else if(m.type==='z_reject'){ if(!m.resume) gameAudio.play('wrong'); const inp=$('#z-fake'), send=$('#z-send');
     if(inp){ inp.disabled=false; inp.focus(); } if(send){ send.disabled=false; send.textContent='Blöfü gönder'; } toast(m.reason||'Bu cevap kabul edilmedi'); }
-  else if(m.type==='z_fake_ok'){ const inp=$('#z-fake'), send=$('#z-send');
+  else if(m.type==='z_fake_ok'){ if(!m.resume) gameAudio.play('bluff'); const inp=$('#z-fake'), send=$('#z-send');
     if(inp) inp.disabled=true; if(send){ send.disabled=true; send.textContent='Blöfün alındı ✓'; } toast('Blöfün alındı ✓',1200); }
   else if(m.type==='z_result'){ paintZartaResult(m); }
   else if(m.type==='z_standings'){ paintZartaStandings(m); }
@@ -600,7 +609,7 @@ function paintZartaWrite(m){
     inp.value=v; inp.disabled=true; send.disabled=true; send.textContent='Gönderiliyor…'; roomSend({type:'z_fake',text:v}); };
   send.onclick=submit;
   inp.addEventListener('keydown',e=>{ if(e.key==='Enter') submit(); });
-  startTimer(m.seconds);
+  startTimer(m.seconds,null,()=>!inp.disabled);
   if(m.resume && m.your_fake){ inp.value=UP(m.your_fake); inp.disabled=true; send.disabled=true; send.textContent='Blöfün alındı ✓'; }
   if(m.resume) toast('Oyuna geri döndün!',1600); else setTimeout(()=>inp.focus(),120);
 }
@@ -624,7 +633,7 @@ function paintZartaVote(m){
     else b.onclick=()=>{ if(S.room.voted)return; S.room.voted=true; [...opts.children].forEach(x=>x.disabled=true);
       b.classList.add('chosen'); roomSend({type:'z_vote',oid:o.id}); toast('Oyun alındı ✓',1200); };
     opts.appendChild(b); });
-  startTimer(m.seconds);
+  startTimer(m.seconds,null,()=>!S.room.voted);
   if(m.resume && typeof m.your_vote==='number' && m.your_vote>=0){ S.room.voted=true;
     [...opts.children].forEach((x,i)=>{ x.disabled=true; if(m.options[i].id===m.your_vote)x.classList.add('chosen'); }); }
   if(m.resume) toast('Oylama sürüyor!',1600);
@@ -644,6 +653,7 @@ function paintZartaResult(m){
     ? esc(vote.owners[0].nickname) + ' seni zortladı!'
     : 'Bir blöfe kandın!';
   const fooled = bluff?.voters.length || 0;
+  gameAudio.play(matched || vote?.is_real ? 'correct' : fooled ? 'bluff' : vote ? 'fooled' : 'timeout');
 
   $('#room').innerHTML = `<section class="card z-break" role="status">
     <div class="z-label">Tur ${m.index+1}/${m.total} · Doğru cevap</div>
@@ -738,7 +748,7 @@ function paintRoomQuestion(m){
   q.options.forEach((o,i)=>{ const b=el('button','opt'); b.innerHTML=`<span class="key">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span>`;
     b.onclick=()=>{ if(S.room.answered)return; S.room.answered=true; S.room.choice=i; [...opts.children].forEach(x=>x.disabled=true); b.classList.add('chosen'); roomSend({type:'answer',choice:i}); toast('Cevabın alındı ✓',1200); };
     opts.appendChild(b); });
-  startTimer(m.seconds);
+  startTimer(m.seconds,null,()=>!S.room.answered);
   // yeniden bağlanıldıysa ve zaten cevaplamışsa kilitle
   if(m.resume && typeof m.your_choice==='number' && m.your_choice>=0){
     S.room.answered=true; S.room.choice=m.your_choice;
@@ -747,6 +757,7 @@ function paintRoomQuestion(m){
   if(m.resume) toast('Oyuna geri döndün!',1800);
 }
 function paintRoomReveal(m){
+  gameAudio.play(S.room.choice < 0 ? 'timeout' : S.room.choice === m.correct_index ? 'correct' : 'wrong');
   stopTimer();
   const opts=$('#opts'); if(opts){ [...opts.children].forEach((b,i)=>{ b.disabled=true; b.classList.remove('chosen'); if(i===m.correct_index)b.classList.add('correct'); else if(i===S.room.choice)b.classList.add('wrong'); else b.classList.add('dim'); }); }
   const gained=(m.gained&&m.gained[String(S.meUid)])||0;
@@ -761,6 +772,7 @@ function paintRoomReveal(m){
   if(S.room.choice===m.correct_index) burst();
 }
 function paintPodium(podium){
+  gameAudio.play(podium[0]?.uid === S.meUid ? 'victory' : 'finish');
   stopTimer(); S.room.state='ended';
   localStorage.removeItem('bilgi_room');
   const r=$('#room'); const top=podium.slice(0,3); const order=[1,0,2]; // 2nd,1st,3rd
