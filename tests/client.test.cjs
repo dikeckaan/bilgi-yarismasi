@@ -34,7 +34,7 @@ test('Room timer does not submit a solo answer on expiry',()=>{
   assert.equal(run('expired'),true);
 });
 
-test('Oda sonunda yalnız kişisel skor gösterilir',()=>{
+test('Eski sunucu sıralama göndermediğinde kişisel skor gösterilir',()=>{
   const run=client('');
   run('window.scrollTo=()=>{}; localStorage.removeItem=()=>{}; burst=()=>{}; S.room={}; handleRoom({type:"end",score:1250})');
   const html=run("$('#room').innerHTML");
@@ -72,4 +72,26 @@ test('Zortlama shows both directions of a bluff and escapes player names',()=>{
   const skip=run('zartaRecap(result,1)');
   assert.match(skip.html,/Oy vermedin.*Blöfüne kimse kanmadı/s);
   assert.equal(skip.puff,false);
+});
+
+test('Oda bitişi kişisel puanla birlikte sıralamayı gösterir',()=>{
+  const run=client('');
+  run(`window.scrollTo=()=>{}; localStorage.removeItem=()=>{}; burst=()=>{};
+    S.room={}; S.meUid=1; const rendered=[];
+    lbRow=(entry)=>({entry, setAttribute(){}, querySelector(){return {append(){}}}});
+    $('#room').appendChild=(row)=>rendered.push(row.entry.nickname);
+    handleRoom({type:'end',score:10,standings:[
+      {uid:2,nickname:'Konuk',rank:1,points:40},{uid:1,nickname:'Deneme',rank:2,points:10}
+    ]})`);
+  assert.match(run("$('#room').innerHTML"),/Oda sıralaması/);
+  assert.equal(run('rendered.join(",")'),'Konuk,Deneme');
+});
+
+test('Dokunsal geri bildirim web ve native yollarını kullanır, ayara uyar',()=>{
+  const run=client('');
+  run(`const pulses=[]; navigator.vibrate=p=>pulses.push(p);
+    gameHaptic('select'); gameHaptic('success');
+    window.Capacitor={Plugins:{Haptics:{notification:o=>pulses.push(o.type)}}};
+    gameHaptic('error'); localStorage.getItem=()=> 'off'; gameHaptic('select');`);
+  assert.equal(run('JSON.stringify(pulses)'), '[12,[18,35,28],"ERROR"]');
 });
