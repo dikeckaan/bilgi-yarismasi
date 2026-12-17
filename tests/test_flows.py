@@ -1,4 +1,5 @@
 """Run with python -m unittest discover -s tests."""
+import asyncio
 import tempfile
 import unittest
 from pathlib import Path
@@ -7,7 +8,7 @@ from unittest.mock import AsyncMock, patch
 from fastapi.testclient import TestClient
 from starlette.websockets import WebSocketDisconnect
 
-from bilgi import config, db, game, wordcodes
+from bilgi import config, db, game, reset_pin, wordcodes
 from bilgi.main import app, manager
 from bilgi.rooms import RoomManager, bot_delay
 
@@ -85,6 +86,22 @@ class GameFlows(unittest.TestCase):
         with patch.object(config, 'SECRET', 'new-test-only'):
             self.client.post(url, json=payload).raise_for_status()
             self.assertFalse(self.client.post(url, json={**payload, 'pin':'1234'}).json()['ok'])
+
+    def test_operator_pin_recovery_preserves_existing_account(self):
+        url = '/api/auth/username'
+        def login(name, pin):
+            return self.client.post(url, json={'username': name, 'pin': pin}).json()
+        before = login('Test Oyuncu', '0157')
+        self.assertTrue(before['ok'])
+        self.assertFalse(asyncio.run(reset_pin.reset_pin('Olmayan', '2468')))
+        with self.assertRaises(ValueError):
+            asyncio.run(reset_pin.reset_pin('Test Oyuncu', ''))
+        self.assertTrue(login('Test Oyuncu', '0157')['ok'])
+        self.assertTrue(asyncio.run(reset_pin.reset_pin('test  oyuncu', '2468')))
+        self.assertFalse(login('Test Oyuncu', '0157')['ok'])
+        after = login('Test Oyuncu', '2468')
+        self.assertTrue(after['ok'])
+        self.assertEqual(after['user'], before['user'])
 
     def test_mobile_origins(self):
         for origin in ['capacitor://localhost', 'https://localhost']:
