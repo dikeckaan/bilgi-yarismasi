@@ -131,3 +131,8 @@ docker compose up -d --build
 | `QUESTION_SECONDS` | Klasik soru süresi (sn) |
 | `ZARTA_WRITE_SECONDS` / `ZARTA_VOTE_SECONDS` | Zortlama yazma ve seçme süreleri (sn) |
 | `ZARTA_PTS_TRUTH` / `ZARTA_PTS_FOOL` / `ZARTA_PTS_MATCH` | Zortlama puanları |
+
+## Geliştirme belgeleri
+
+- [İnceleme ve test raporu](INCELEME.md)
+- [Android ve iOS kurulumu](mobile/README.md)

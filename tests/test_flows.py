@@ -39,6 +39,7 @@ class GameFlows(unittest.TestCase):
         with patch('secrets.token_urlsafe', return_value='daily-test'):
             data = self.client.post('/api/daily/start').json()
         gid = data['game_id']
+        self.assertEqual(self.client.post('/api/daily/start').json()['game_id'], gid)
         for _ in range(10):
             q = data['question']
             data = self.client.post('/api/quiz/answer', json={
@@ -76,3 +77,56 @@ class GameFlows(unittest.TestCase):
         rooms = RoomManager()
         rooms.rooms = dict.fromkeys(wordcodes.WORDS)
         self.assertRegex(rooms._new_code(), r'^[A-Z]{4,8}[0-9]{1,2}$')
+
+    def test_pin_survives_session_key_rotation(self):
+        payload = {'username': 'Korumali', 'pin': '0842'}
+        url = '/api/auth/username'
+        self.client.post(url, json=payload).raise_for_status()
+        with patch.object(config, 'SECRET', 'new-test-only'):
+            self.client.post(url, json=payload).raise_for_status()
+            self.assertFalse(self.client.post(url, json={**payload, 'pin':'1234'}).json()['ok'])
+
+    def test_mobile_origins(self):
+        for origin in ['capacitor://localhost', 'https://localhost']:
+            response = self.client.options('/api/me', headers={
+                'Origin': origin, 'Access-Control-Request-Method': 'GET',
+                'Access-Control-Request-Headers': 'authorization'})
+            self.assertEqual(response.headers['access-control-allow-origin'], origin)
+
+    def test_room_categories(self):
+        for mode in ['klasik','zarta']:
+            response = self.client.post('/api/room/create', json={'mode':mode, 'category':'argo'})
+            self.assertEqual(response.status_code, 400)
+
+    def test_separate_entry_points(self):
+        with patch.object(config, 'AUTH_MODE', 'email'):
+            self.assertEqual(self.client.post('/api/auth/username', json={'username':'Test'}).status_code, 403)
+        self.assertEqual(self.client.post('/api/quiz/start', json={'mode':'gunluk'}).status_code, 422)
+
+    def test_next_timer_and_late_answer(self):
+        for i in range(5):
+            db.conn().execute(
+                "INSERT INTO questions(category,difficulty,question,options,correct_index,"
+                "norm_hash,created_at) VALUES(?,?,?,?,?,?,?)",
+                ('bilim','kolay',str(i),db.jdump(['A','B','C','D']),0,str(i),db.now()))
+        db.conn().commit()
+        game = self.client.post('/api/quiz/start', json={'count':5}).json()
+        gid = game['game_id']
+        def answer(q):
+            return self.client.post('/api/quiz/answer', json={
+                'game_id':gid,'question_id':q['id'],'choice':q['options'].index('A'),
+                'defer_next':True}).json()
+        first = answer(game['question'])
+        self.assertTrue(first['correct'])
+        self.assertNotIn('question', first)
+        for _ in range(2):
+            self.client.post('/api/quiz/flag', json={'question_id':game['question']['id']}).raise_for_status()
+        self.assertEqual(db.conn().execute('SELECT SUM(flags) FROM questions').fetchone()[0], 1)
+        self.assertIsNone(db.conn().execute('SELECT issued_at FROM games').fetchone()[0])
+        def next_question():
+            return self.client.post('/api/quiz/next', json={'game_id':gid,'index':1}).json()['question']
+        q = next_question()
+        self.assertEqual(q['seconds'], config.QUESTION_SECONDS)
+        with patch.object(db, 'now', return_value=db.now()+config.QUESTION_SECONDS+1):
+            self.assertEqual(next_question()['seconds'], 0)
+            self.assertFalse(answer(q)['correct'])

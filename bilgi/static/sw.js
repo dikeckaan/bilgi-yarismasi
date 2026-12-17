@@ -1,6 +1,6 @@
 // Bilgi Yarışması service worker: uygulama kabuğunu önbelleğe alır.
 // API ve WebSocket asla önbelleğe alınmaz (canlı oyun + oturum verisi).
-const CACHE = 'bilgi-shell-v2';
+const CACHE = 'bilgi-shell-v3';
 const SHELL = ['/', '/icons/icon-192.png', '/icons/icon-512.png', '/manifest.webmanifest'];
 
 self.addEventListener('install', e => {
@@ -16,7 +16,8 @@ self.addEventListener('fetch', e => {
   if (url.pathname.startsWith('/api') || url.pathname.startsWith('/ws') || url.pathname === '/healthz') return;
   // Sayfa: önce ağ (her zaman güncel sürüm), ağ yoksa önbellek
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then(r => { const cp = r.clone(); caches.open(CACHE).then(c => c.put('/', cp)); return r; })
+    if (url.pathname !== '/') return;
+    e.respondWith(fetch(req).then(r => { if (!r.ok) return r; const cp = r.clone(); caches.open(CACHE).then(c => c.put('/', cp)); return r; })
       .catch(() => caches.match('/')));
     return;
   }

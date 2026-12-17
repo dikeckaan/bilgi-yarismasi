@@ -330,6 +330,8 @@ class RoomManager:
             return
         room.state = "playing"
         room.idx = -1
+        room.z_phase = ""
+        room.q_started = 0.0
         room.prev_ranks = {}
         for p in room.players.values():
             p.score = 0
@@ -388,6 +390,7 @@ class RoomManager:
                     active = [p for p in room.players.values() if p.connected]
                     if active and all(p.answered for p in active):
                         break
+                room.q_started = 0.0  # açıklama sırasında cevap alma
                 correct_index = room.cur_correct   # gösterilen karışık sıradaki doğru
                 await db.execute(
                     "UPDATE questions SET times_served=times_served+1 WHERE id=?", (qid,))
@@ -417,7 +420,7 @@ class RoomManager:
             log.exception("oda akış hatası: %s", e)
 
     async def submit(self, room: Room, uid: int, choice: int) -> None:
-        if room.state != "playing" or room.idx < 0:
+        if room.mode != "klasik" or room.state != "playing" or room.idx < 0:
             return
         p = room.players.get(uid)
         if not p or p.answered:
@@ -425,6 +428,9 @@ class RoomManager:
         qid = room.qids[room.idx]
         q = await db.query_one("SELECT * FROM questions WHERE id=?", (qid,))
         elapsed = time.time() - room.q_started
+        if (room.state != "playing" or room.qids[room.idx] != qid or
+                p.answered or elapsed > config.QUESTION_SECONDS):
+            return
         is_correct = (choice == room.cur_correct)   # karışık sıradaki doğru
         p.answered = True
         p.last_choice = choice
@@ -459,6 +465,7 @@ class RoomManager:
                 room.state = "lobby"
                 await self.broadcast(room, {"type": "error",
                     "message": "Zortlama sorusu bulunamadı, birazdan tekrar deneyin."})
+                await self.broadcast(room, self.lobby_state(room))
                 return
             room.z_total = len(picks)
             botpool = [str(x.get("answer", "")) for x in picks]  # botların sahte cevap kaynağı
@@ -555,7 +562,7 @@ class RoomManager:
                     "voters": voters.get(o["id"], []),
                 } for o in options]
                 await self.broadcast(room, {
-                    "type": "z_result", "index": i, "real": q["answer"],
+                    "type": "z_result", "index": i, "total": room.z_total, "real": q["answer"],
                     "real_oid": real_oid, "options": opts_out,
                     "matched": [{"nickname": nick(u), "uid": u,
                                  "avatar": room.players[u].avatar if u in room.players else "❓"}
@@ -589,7 +596,8 @@ class RoomManager:
                 pass
 
     async def submit_fake(self, room: Room, uid: int, text: str) -> None:
-        if room.mode != "zarta" or room.z_phase != "write":
+        if (room.mode != "zarta" or room.z_phase != "write" or
+                time.time() - room.q_started > config.ZARTA_WRITE_SECONDS):
             return
         p = room.players.get(uid)
         if not p:
@@ -625,7 +633,8 @@ class RoomManager:
             "count": sum(1 for pp in act if pp.fake), "total": len(act)})
 
     async def submit_vote(self, room: Room, uid: int, oid: int) -> None:
-        if room.mode != "zarta" or room.z_phase != "vote":
+        if (room.mode != "zarta" or room.z_phase != "vote" or
+                time.time() - room.q_started > config.ZARTA_VOTE_SECONDS):
             return
         p = room.players.get(uid)
         if not p or p.voted >= 0:
@@ -662,6 +671,8 @@ class RoomManager:
                             own = oid; break
                     msg = {"type": "z_vote", "index": room.idx, "total": room.z_total,
                            "seconds": remaining, "resume": True, "own_oid": own,
+                           "question": q.get("question", ""), "category_name": cat.get("name", ""),
+                           "category_icon": cat.get("icon", "❓"),
                            "options": [{"id": o["id"], "text": o["text"]} for o in room.z_options]}
                     if p and p.voted >= 0:
                         msg["your_vote"] = p.voted
