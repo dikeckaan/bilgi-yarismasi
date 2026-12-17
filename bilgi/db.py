@@ -50,6 +50,15 @@ CREATE TABLE IF NOT EXISTS questions (
 CREATE INDEX IF NOT EXISTS idx_q_bucket ON questions(category, difficulty, status);
 CREATE UNIQUE INDEX IF NOT EXISTS idx_q_hash ON questions(norm_hash);
 
+CREATE TABLE IF NOT EXISTS question_reports (
+    user_id INTEGER NOT NULL,
+    question_id INTEGER NOT NULL,
+    PRIMARY KEY (user_id, question_id)
+);
+CREATE TRIGGER IF NOT EXISTS count_question_report AFTER INSERT ON question_reports
+BEGIN
+    UPDATE questions SET flags=flags+1 WHERE id=NEW.question_id;
+END;
 CREATE TABLE IF NOT EXISTS seen (
     user_id INTEGER NOT NULL,
     question_id INTEGER NOT NULL,

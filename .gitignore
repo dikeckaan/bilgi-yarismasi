@@ -5,3 +5,8 @@ __pycache__/
 .venv/
 cloudflared/
 .env.dev.bak
+
+mobile/node_modules/
+mobile/www/
+mobile/android/
+mobile/ios/

@@ -1,0 +1,14 @@
+{
+  "name": "evren-bilgi",
+  "private": true,
+  "scripts": {
+    "prepare:web": "node prepare.mjs",
+    "sync": "npm run prepare:web && cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.7.1",
+    "@capacitor/cli": "8.7.1",
+    "@capacitor/core": "8.7.1",
+    "@capacitor/ios": "8.7.1"
+  }
+}

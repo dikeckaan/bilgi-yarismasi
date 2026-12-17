@@ -1,5 +1,6 @@
 """E-posta OTP girişi + imzalı oturum çerezi."""
 from __future__ import annotations
+import asyncio
 import base64
 import hashlib
 import hmac
@@ -114,17 +115,37 @@ async def verify_otp(email: str, code: str) -> dict:
         "id": user["id"], "email": email, "nickname": user["nickname"], "avatar": user["avatar"]}}
 
 
-def _hash_pin(pin: str) -> str:
-    return hashlib.sha256(f"pin:{pin}:{config.SECRET}".encode()).hexdigest()
+async def _hash_pin(pin: str, salt: str = "") -> str:
+    # PIN oturum imza anahtarının ömründen bağımsızdır.
+    salt = salt or os.urandom(16).hex()
+    digest = await asyncio.to_thread(hashlib.pbkdf2_hmac, "sha256", pin.encode(),
+                                     bytes.fromhex(salt), 600_000)
+    return f"v2:{salt}:{digest.hex()}"
+
+
+async def _pin_matches(pin: str, stored: str) -> bool:
+    if stored.startswith("v2:"):
+        candidate = await _hash_pin(pin, stored.split(":")[1])
+    else:
+        candidate = hashlib.sha256(f"pin:{pin}:{config.SECRET}".encode()).hexdigest()
+    return hmac.compare_digest(stored, candidate)
+
+
+_login_locks = [asyncio.Lock() for _ in range(128)]
 
 
 async def login_username(username: str, pin: str = "") -> dict:
-    """Kullanıcı adıyla giriş. İsteğe bağlı PIN ile isim korunur."""
     username = re.sub(r"\s+", " ", (username or "").strip())
-    pin = re.sub(r"\D", "", pin or "")
+    async with _login_locks[hash(username.lower()) % len(_login_locks)]:
+        return await _login_username(username, pin)
+
+
+async def _login_username(username: str, pin: str) -> dict:
+    """Kullanıcı adıyla giriş. İsteğe bağlı PIN ile isim korunur."""
+    pin = (pin or "").strip()
     if not USERNAME_RE.match(username):
         return {"ok": False, "error": "Kullanıcı adı 2-24 karakter olmalı (harf, rakam, boşluk)."}
-    if pin and not (4 <= len(pin) <= 8):
+    if pin and not re.fullmatch(r"[0-9]{4,8}", pin):
         return {"ok": False, "error": "PIN 4-8 rakam olmalı."}
     ident = "user:" + username.lower()
     row = await db.query_one("SELECT * FROM users WHERE email=?", (ident,))
@@ -133,11 +154,10 @@ async def login_username(username: str, pin: str = "") -> dict:
         if row["pin_hash"]:
             if not pin:
                 return {"ok": False, "need_pin": True, "error": "Bu isim PIN ile korumalı. PIN gir."}
-            if not hmac.compare_digest(row["pin_hash"], _hash_pin(pin)):
+            if not await _pin_matches(pin, row["pin_hash"]):
                 return {"ok": False, "need_pin": True, "error": "PIN hatalı."}
-        elif pin:
-            # korumasız ismi ilk kez PIN'le koru
-            await db.execute("UPDATE users SET pin_hash=? WHERE id=?", (_hash_pin(pin), row["id"]))
+        if pin and not (row["pin_hash"] or "").startswith("v2:"):
+            await db.execute("UPDATE users SET pin_hash=? WHERE id=?", (await _hash_pin(pin), row["id"]))
         await db.execute("UPDATE users SET last_login=? WHERE id=?", (db.now(), row["id"]))
         user = dict(row)
     else:
@@ -146,7 +166,7 @@ async def login_username(username: str, pin: str = "") -> dict:
         uid = await db.execute(
             "INSERT INTO users(email,nickname,avatar,pin_hash,created_at,last_login) "
             "VALUES(?,?,?,?,?,?)",
-            (ident, username, avatar, _hash_pin(pin) if pin else None, db.now(), db.now()),
+            (ident, username, avatar, await _hash_pin(pin) if pin else None, db.now(), db.now()),
         )
         row = await db.query_one("SELECT * FROM users WHERE id=?", (uid,))
         user = dict(row)

@@ -3,7 +3,8 @@ from __future__ import annotations
 import asyncio
 import json
 import logging
-from typing import Optional
+from typing import Optional, Literal
+from fastapi.middleware.cors import CORSMiddleware
 
 import hashlib
 from fastapi import FastAPI, Request, WebSocket, WebSocketDisconnect, Depends, HTTPException
@@ -19,6 +20,14 @@ logging.basicConfig(level=logging.INFO,
 log = logging.getLogger("bilgi")
 
 app = FastAPI(title="EVREN Bilgi Yarışması")
+
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["capacitor://localhost", "https://localhost"],
+    allow_methods=["GET", "POST"],
+    allow_headers=["Authorization", "Content-Type"],
+)
 
 
 def _asset_version() -> str:
@@ -84,7 +93,7 @@ class UsernameIn(BaseModel):
 
 
 class StartIn(BaseModel):
-    mode: str = "solo"
+    mode: Literal["solo", "adaptif"] = "solo"
     category: Optional[str] = None
     difficulty: Optional[str] = None
     count: Optional[int] = None
@@ -94,6 +103,12 @@ class AnswerIn(BaseModel):
     game_id: str
     question_id: int
     choice: int
+    defer_next: bool = False
+
+
+class NextIn(BaseModel):
+    game_id: str
+    index: int
 
 
 class ProfileIn(BaseModel):
@@ -120,6 +135,8 @@ async def app_config():
 
 @app.post("/api/auth/username")
 async def auth_username(body: UsernameIn):
+    if config.AUTH_MODE == "email":
+        raise HTTPException(403, "E-posta ile giriş gerekli.")
     res = await auth.login_username(body.username, body.pin or "")
     if not res.get("ok"):
         return JSONResponse(res, status_code=400)
@@ -207,15 +224,25 @@ async def quiz_start(body: StartIn, user: dict = Depends(current_user)):
 
 @app.post("/api/quiz/answer")
 async def quiz_answer(body: AnswerIn, user: dict = Depends(current_user)):
-    res = await game.answer(user["uid"], body.game_id, body.question_id, body.choice)
+    res = await game.answer(user["uid"], body.game_id, body.question_id, body.choice, body.defer_next)
     if not res.get("ok"):
         return JSONResponse(res, status_code=400)
     return res
 
 
+@app.post("/api/quiz/next")
+async def quiz_next(body: NextIn, user: dict = Depends(current_user)):
+    return await game.issue_next(user["uid"], body.game_id, body.index)
+
+
 @app.post("/api/quiz/flag")
 async def quiz_flag(body: FlagIn, user: dict = Depends(current_user)):
-    await db.execute("UPDATE questions SET flags=flags+1 WHERE id=?", (body.question_id,))
+    seen = await db.query_one("SELECT 1 FROM seen WHERE user_id=? AND question_id=?",
+                              (user["uid"], body.question_id))
+    if not seen:
+        raise HTTPException(400, "Yalnız cevapladığın soruları bildirebilirsin.")
+    await db.execute("INSERT OR IGNORE INTO question_reports(user_id,question_id) VALUES(?,?)",
+                     (user["uid"], body.question_id))
     await db.execute(
         "UPDATE questions SET status='quarantined' WHERE id=? AND flags>=?",
         (body.question_id, config.FLAG_QUARANTINE),
@@ -225,12 +252,29 @@ async def quiz_flag(body: FlagIn, user: dict = Depends(current_user)):
 
 
 # ----------------- günün sorusu -----------------
+_daily_lock = asyncio.Lock()
+
+
 @app.post("/api/daily/start")
 async def daily_start(user: dict = Depends(current_user)):
+    async with _daily_lock:
+        return await _start_or_resume_daily(user)
+
+
+async def _start_or_resume_daily(user):
     done = await db.query_one(
         "SELECT 1 FROM daily_results WHERE day=date('now') AND user_id=?", (user["uid"],))
     if done:
         return JSONResponse({"ok": False, "error": "Bugünkü soruları zaten çözdün."}, status_code=409)
+    pending = await db.query_one(
+        "SELECT * FROM games WHERE user_id=? AND mode='gunluk' AND finished=0 "
+        "AND date(created_at,'unixepoch')=date('now') ORDER BY created_at DESC LIMIT 1",
+        (user["uid"],))
+    if pending:
+        result = await game.issue_next(user["uid"], pending["id"], pending["idx"])
+        return {**result, "game_id": pending["id"], "index": pending["idx"],
+                "total": len(json.loads(pending["question_ids"])), "score": pending["score"],
+                "streak": pending["streak"]}
     ids = await game.daily_set()
     if not ids:
         return JSONResponse({"ok": False, "error": "Havuz hazırlanıyor, birazdan dene."}, status_code=409)
@@ -267,6 +311,8 @@ async def profile(uid: int, _: dict = Depends(current_user)):
 # ----------------- canlı oda -----------------
 @app.post("/api/room/create")
 async def room_create(body: RoomIn, user: dict = Depends(current_user)):
+    if body.category in config.NSFW_CATEGORIES:
+        return JSONResponse({"ok": False, "error": "Bu kategori odalarda oynanamaz."}, status_code=400)
     mode = body.mode if body.mode in ("klasik", "zarta") else "klasik"
     room = manager.create(user["uid"], body.category, body.difficulty, body.count, mode=mode)
     return {"ok": True, "code": room.code, "mode": mode}
@@ -333,6 +379,8 @@ async def room_ws(ws: WebSocket, code: str):
     try:
         while True:
             raw = await ws.receive_text()
+            if room.players[uid].ws is not ws:
+                break
             msg = json.loads(raw)
             t = msg.get("type")
             if t == "start" and uid == room.host_uid:

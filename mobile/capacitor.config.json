@@ -1,0 +1,11 @@
+{
+  "appId": "com.kaandikec.bilgi",
+  "appName": "Bilgi Yarışması",
+  "webDir": "www",
+  "backgroundColor": "#fff8e7",
+  "server": {
+    "hostname": "localhost",
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  }
+}

@@ -1,5 +1,6 @@
 """Oyun mantığı: soru seçimi, puanlama, adaptif zorluk, günün sorusu, lider tablosu."""
 from __future__ import annotations
+import asyncio
 import datetime as dt
 import json
 import logging
@@ -35,7 +36,7 @@ async def pick_questions(user_id: int, category: Optional[str], difficulty: Opti
     )
     ids = [r["id"] for r in rows if r["id"] not in exclude]
 
-    if len(ids) < count:  # görülmemiş yeterli yok → görülmüşleri de kat
+    if len(ids) < count:  # görülmüş sorular yalnızca eksik kalan yerleri doldursun
         rows2 = await db.query(
             f"SELECT q.id FROM questions q "
             f"WHERE q.status='active' AND q.category IN ({placeholders_c}) "
@@ -46,6 +47,8 @@ async def pick_questions(user_id: int, category: Optional[str], difficulty: Opti
         for r in rows2:
             if r["id"] not in ids and r["id"] not in exclude:
                 ids.append(r["id"])
+                if len(ids) == count:
+                    break
     random.shuffle(ids)
     # havuz azsa doldurmayı tetikle
     if category and category != "karisik" and difficulty in config.DIFFICULTIES:
@@ -136,7 +139,35 @@ def score_answer(correct: bool, elapsed: float, difficulty: str,
             "speed": int(round(speed * dm * mult)), "streak": streak_bonus}
 
 
-async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> dict:
+# Odalar gibi tek uygulama sürecinde çalışır. Aynı oyunun iki isteğini sırala.
+_turn_locks = [asyncio.Lock() for _ in range(128)]
+
+
+async def issue_next(user_id: int, game_id: str, index: int) -> dict:
+    async with _turn_locks[hash(game_id) % len(_turn_locks)]:
+        g = await db.query_one(
+            "SELECT * FROM games WHERE id=? AND user_id=? AND idx=? AND finished=0",
+            (game_id, user_id, index))
+        if not g or index < 0:
+            return {"ok": False, "error": "Soru bulunamadı."}
+        qid = json.loads(g["question_ids"])[index]
+        question = await _question_public(qid, seed=f"{game_id}|{qid}")
+        issued = g["issued_at"]
+        if issued is None:
+            issued = db.now()
+            await db.execute("UPDATE games SET issued_at=? WHERE id=?", (issued, game_id))
+        question["seconds"] = max(0, config.QUESTION_SECONDS - int(db.now() - issued))
+        return {"ok": True, "question": question}
+
+
+async def answer(user_id: int, game_id: str, question_id: int, choice: int,
+                 defer_next: bool = False) -> dict:
+    async with _turn_locks[hash(game_id) % len(_turn_locks)]:
+        return await _answer(user_id, game_id, question_id, choice, defer_next)
+
+
+async def _answer(user_id: int, game_id: str, question_id: int, choice: int,
+                  defer_next: bool) -> dict:
     g = await db.query_one("SELECT * FROM games WHERE id=? AND user_id=?", (game_id, user_id))
     if not g:
         return {"ok": False, "error": "Oyun bulunamadı."}
@@ -144,15 +175,15 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
         return {"ok": False, "error": "Oyun bitti."}
     qids = json.loads(g["question_ids"])
     idx = g["idx"]
-    if idx >= len(qids) or qids[idx] != question_id:
+    if g["issued_at"] is None or idx >= len(qids) or qids[idx] != question_id:
         return {"ok": False, "error": "Sıra dışı cevap."}
 
     q = await db.query_one("SELECT * FROM questions WHERE id=?", (question_id,))
     correct_index = q["correct_index"]
     # kullanıcı şıkları karışık gördü; aynı seed ile gösterilen doğru indeksi bul
     _, shown_correct, _ = shuffle_for(json.loads(q["options"]), correct_index, f"{game_id}|{question_id}")
-    is_correct = (choice == shown_correct)
-    elapsed = db.now() - (g["issued_at"] or db.now())
+    elapsed = max(0, db.now() - g["issued_at"])
+    is_correct = choice == shown_correct and elapsed <= config.QUESTION_SECONDS
     difficulty = q["difficulty"]
     streak = g["streak"] + 1 if is_correct else 0
     sc = score_answer(is_correct, elapsed, difficulty, streak)
@@ -203,19 +234,19 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
                 qids.append(nid)
                 await db.execute(
                     "UPDATE games SET question_ids=?, idx=?, issued_at=?, cur_diff=? WHERE id=?",
-                    (db.jdump(qids), next_index, db.now(), nd, game_id),
+                    (db.jdump(qids), next_index, None if defer_next else db.now(), nd, game_id),
                 )
-                next_q = await _question_public(nid, seed=f"{game_id}|{nid}")
+                next_q = None if defer_next else await _question_public(nid, seed=f"{game_id}|{nid}")
     else:
         if next_index >= len(qids):
             finished = True
         else:
             await db.execute(
                 "UPDATE games SET idx=?, issued_at=? WHERE id=?",
-                (next_index, db.now(), game_id),
+                (next_index, None if defer_next else db.now(), game_id),
             )
             nid2 = qids[next_index]
-            next_q = await _question_public(nid2, seed=f"{game_id}|{nid2}")
+            next_q = None if defer_next else await _question_public(nid2, seed=f"{game_id}|{nid2}")
 
     result = {
         "ok": True,
@@ -237,8 +268,8 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
         if g["mode"] == "gunluk":
             await db.execute(
                 "INSERT OR IGNORE INTO daily_results(day,user_id,score,correct,created_at) "
-                "VALUES(date('now'),?,?,?,?)",
-                (user_id, new_score, new_correct, db.now()),
+                "VALUES(date(?, 'unixepoch'),?,?,?,?)",
+                (g["created_at"], user_id, new_score, new_correct, db.now()),
             )
         result["summary"] = {
             "score": new_score, "correct": new_correct,
@@ -249,7 +280,7 @@ async def answer(user_id: int, game_id: str, question_id: int, choice: int) -> d
 
 # ---------------- günün sorusu ----------------
 async def daily_set() -> list[int]:
-    day = dt.date.today().isoformat()
+    day = dt.datetime.now(dt.timezone.utc).date().isoformat()
     row = await db.query_one("SELECT question_ids FROM daily WHERE day=?", (day,))
     if row:
         return json.loads(row["question_ids"])
