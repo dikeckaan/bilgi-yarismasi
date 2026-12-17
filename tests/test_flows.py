@@ -93,6 +93,21 @@ class GameFlows(unittest.TestCase):
                     self.assertEqual(visitor.receive_json()['code'], code)
                     self.assertEqual(len(host.receive_json()['players']), 2)
 
+    def test_ws_auth_message(self):
+        """Jeton URL'de değil, ilk mesajda gelir (erişim kayıtlarına düşmez)."""
+        with patch.object(manager, '_new_code', return_value='TEPSI'):
+            self.client.post('/api/room/create', json={},
+                             headers={'Authorization': 'Bearer ' + self.host}).raise_for_status()
+        self.client.cookies.clear()
+        with self.client.websocket_connect('/ws/room/TEPSI') as ws:
+            ws.send_json({'type': 'auth', 'token': self.host})
+            self.assertEqual(ws.receive_json()['code'], 'TEPSI')
+        with self.assertRaises(WebSocketDisconnect) as error:
+            with self.client.websocket_connect('/ws/room/TEPSI') as ws:
+                ws.send_json({'type': 'auth', 'token': 'bozuk'})
+                ws.receive_json()
+        self.assertEqual(error.exception.code, 4001)
+
     def test_missing_room(self):
         with self.assertRaises(WebSocketDisconnect) as error:
             with self.client.websocket_connect('/ws/room/YOKTUR?token=' + self.host) as ws:

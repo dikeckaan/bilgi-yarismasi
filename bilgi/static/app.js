@@ -572,10 +572,10 @@ function renderRoom(arg){
 }
 function connectRoom(code){
   const socketOrigin=(apiOrigin||location.origin).replace(/^http/,'ws');
-  const ws=new WebSocket(`${socketOrigin}/ws/room/${code}?token=${encodeURIComponent(tok())}`);
+  const ws=new WebSocket(`${socketOrigin}/ws/room/${code}`);
   S.ws=ws; S.room.code=code;
   let ping;
-  ws.onopen=()=>{ ping=setInterval(()=>{ if(ws.readyState===1) ws.send(JSON.stringify({type:'ping'})); },15000); };
+  ws.onopen=()=>{ ws.send(JSON.stringify({type:'auth',token:tok()||''})); ping=setInterval(()=>{ if(ws.readyState===1) ws.send(JSON.stringify({type:'ping'})); },15000); };
   ws.onclose=ev=>{
     clearInterval(ping);
     if(S.ws!==ws) return;

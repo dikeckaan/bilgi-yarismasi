@@ -355,18 +355,27 @@ async def _zarta_joker(ws: WebSocket, room, uid: int) -> None:
 
 @app.websocket("/ws/room/{code}")
 async def room_ws(ws: WebSocket, code: str):
+    await ws.accept()
+    # Jeton URL'de taşınmaz (erişim kayıtlarına düşmesin): çerez ya da bağlantı
+    # açılınca gelen ilk {"type":"auth","token":...} mesajı. ?token= yalnızca
+    # önbellekteki eski istemciler için geriye uyumluluk.
     token = ws.query_params.get("token") or ws.cookies.get("bilgi_token", "")
-    payload = auth.verify_token(token)
+    if not (token and auth.verify_token(token)):
+        token = ""
+        try:
+            first = json.loads(await asyncio.wait_for(ws.receive_text(), timeout=10))
+            if isinstance(first, dict) and first.get("type") == "auth":
+                token = str(first.get("token") or "")
+        except Exception:
+            token = ""
+    payload = auth.verify_token(token) if token else None
     if not payload:
-        await ws.accept()
         await ws.close(code=4001)
         return
     room = manager.get(code)
     if not room:
-        await ws.accept()
         await ws.close(code=4004)
         return
-    await ws.accept()
     uid = payload["uid"]
     urow = await db.query_one("SELECT nickname, avatar FROM users WHERE id=?", (uid,))
     from .rooms import Player
