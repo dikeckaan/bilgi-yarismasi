@@ -335,8 +335,9 @@ class RoomManager:
 
     @staticmethod
     def _take_pin(category) -> Optional[int]:
-        """data/pin_first.json {"kategori": soru_id}: o kategoride açılan ilk odanın
-        ilk sorusu bu olur; kullanılınca kayıt silinir (tek seferlik)."""
+        """data/pin_first.json {"kategori": soru_id} (klasik) veya
+        {"zortlama:kategori": zarta_q id}: o kategoride açılan ilk odanın ilk sorusu
+        bu olur; kullanılınca kayıt silinir (tek seferlik)."""
         path = config.DATA_DIR / "pin_first.json"
         try:
             pins = json.loads(path.read_text(encoding="utf-8"))
@@ -486,6 +487,13 @@ class RoomManager:
             await self.broadcast(room, {"type": "starting", "in": 3})
             await asyncio.sleep(3)
             picks = await pool.zarta_pick(room.count, category=room.category)
+            pinned = self._take_pin(f"zortlama:{room.category}")
+            if pinned is not None and picks:
+                row = await db.query_one(
+                    "SELECT id, category, question, answer, fakes FROM zarta_q WHERE id=?", (pinned,))
+                if row:
+                    picks = [dict(row)] + [x for x in picks if x["id"] != pinned]
+                    picks = picks[: room.count]
             if not picks:
                 room.state = "lobby"
                 await self.broadcast(room, {"type": "error",
