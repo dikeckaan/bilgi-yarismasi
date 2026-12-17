@@ -25,6 +25,25 @@ async function api(path, body, method){
 }
 function toast(msg,ms=2200){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove('show'),ms); }
 
+/* ===== dokunsal geri bildirim ===== */
+const hapticPatterns={select:12,success:[18,35,28],error:[35,35,20]};
+function hapticsAvailable(){
+  return !!(window.Capacitor?.Plugins?.Haptics || typeof navigator.vibrate==='function');
+}
+function gameHaptic(kind){
+  if(localStorage.getItem('bilgi_haptics')==='off' || !hapticPatterns[kind])return;
+  const native=window.Capacitor?.Plugins?.Haptics;
+  if(native){
+    try{
+      const result=kind==='select'?native.impact({style:'LIGHT'}):
+        native.notification({type:kind==='success'?'SUCCESS':'ERROR'});
+      Promise.resolve(result).catch(()=>{});
+      return;
+    }catch{}
+  }
+  navigator.vibrate?.(hapticPatterns[kind]);
+}
+
 /* ===== giriş ===== */
 function showLoginErr(m){ const e=$('#login-err'); e.textContent=m; e.classList.toggle('hidden',!m); }
 $('#login-send').onclick=async()=>{
@@ -301,7 +320,7 @@ async function submitAnswer(choice,btn){
   const g=S.game; if(!g||g.answered) return; g.answered=true; stopTimer();
   const opts=$('#opts'); const buttons=opts?[...opts.children]:[];
   buttons.forEach(b=>b.disabled=true);
-  if(btn) btn.classList.add('chosen');
+  if(btn){ btn.classList.add('chosen'); gameHaptic('select'); }
   let d;
   try{
     d=await api('/api/quiz/answer',{game_id:g.game_id,question_id:g.question.id,choice,defer_next:true});
@@ -320,6 +339,7 @@ async function submitAnswer(choice,btn){
   if(!opts?.isConnected) return;
   if(!d.ok){ toast(d.error||'Oyun sürdürülemedi.'); go('home'); return; }
   gameAudio.play(choice<0 ? 'timeout' : !d.correct ? 'wrong' : d.streak>=3 ? 'streak' : 'correct');
+  if(choice>=0) gameHaptic(d.correct?'success':'error');
   // işaretle
   buttons.forEach((b,i)=>{ if(i===d.correct_index)b.classList.add('correct'); else if(i===choice)b.classList.add('wrong'); else b.classList.add('dim'); });
   g.score=d.total_score; g.streak=d.streak; g.index=d.index;
@@ -466,6 +486,7 @@ async function renderProfile(){
       <button class="btn sm" id="pf-save">Kaydet</button>
     </div>
     <label class="sound-setting">Oyun sesleri<input id="sound-volume" type="range" min="0" max="100" step="5"></label>
+    ${hapticsAvailable()?`<label class="sound-setting">Titreşim<input id="game-haptics" type="checkbox" ${localStorage.getItem('bilgi_haptics')==='off'?'':'checked'}></label>`:''}
     <div class="emoji-pick" id="pf-emoji"></div>
     <div class="stat-grid" style="margin-top:18px">
       <div class="stat"><div class="v">${me.points.toLocaleString('tr-TR')}</div><div class="l">puan</div></div>
@@ -484,6 +505,11 @@ async function renderProfile(){
     d.innerHTML=`<div class="lab"><span>${ct.icon} ${esc(ct.name)}</span><span class="muted">%${ct.accuracy} · ${ct.games} oyun</span></div><div class="track"><i style="width:${ct.accuracy}%"></i></div>`; cb.appendChild(d); }); }
   const emojis=[..."🙂😎🦊🐼🦉🐯🦁🐵🐸🐙🦄🐲🤖👾🎩🧙🦸🐺🦅🐬🐧🐨🐷🦖🐳🦋🌟🔥💎🚀"];  // [...] emojileri bütün böler; split('') yarım karakter üretir
   gameAudio.bindVolume($('#sound-volume'));
+  const haptics=$('#game-haptics');
+  if(haptics) haptics.onchange=()=>{
+    localStorage.setItem('bilgi_haptics',haptics.checked?'on':'off');
+    if(haptics.checked)gameHaptic('select');
+  };
   const ep=$('#pf-emoji'); let sel=me.avatar;
   emojis.forEach(e=>{ const b=el('button',e===sel?'sel':'',e); b.onclick=()=>{sel=e;$('#pf-av').textContent=e;ep.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x.textContent===e));}; ep.appendChild(b); });
   $('#pf-save').onclick=async()=>{ await api('/api/me',{nickname:$('#pf-nick').value,avatar:sel}); await refreshMe(); toast('Kaydedildi ✓'); };
@@ -582,7 +608,7 @@ function handleRoom(m){
   else if(m.type==='z_fake_ok'){ if(!m.resume) gameAudio.play('bluff'); const inp=$('#z-fake'), send=$('#z-send');
     if(inp) inp.disabled=true; if(send){ send.disabled=true; send.textContent='Blöfün alındı ✓'; } toast('Blöfün alındı ✓',1200); }
   else if(m.type==='z_result'){ paintZartaResult(m); }
-  else if(m.type==='end'){ paintRoomEnd(m.score); }
+  else if(m.type==='end'){ paintRoomEnd(m.score,m.standings); }
   else if(m.type==='error'){ toast(m.message); }
 }
 function zRingTop(label,idx,total,seconds){
@@ -633,7 +659,7 @@ function paintZartaVote(m){
     b.innerHTML=`<span class="key">${String.fromCharCode(65+i)}</span><span>${esc((o.text||'').toLocaleUpperCase('tr-TR'))}</span>${own?'<span class="z-mine">senin blöfün</span>':''}`;
     if(own){ b.classList.add('dim'); b.disabled=true; }
     else b.onclick=()=>{ if(S.room.voted)return; S.room.voted=true; [...opts.children].forEach(x=>x.disabled=true);
-      b.classList.add('chosen'); roomSend({type:'z_vote',oid:o.id}); toast('Oyun alındı ✓',1200); };
+      b.classList.add('chosen'); gameHaptic('select'); roomSend({type:'z_vote',oid:o.id}); toast('Oyun alındı ✓',1200); };
     opts.appendChild(b); });
   startTimer(m.seconds,null,()=>!S.room.voted);
   if(m.resume && typeof m.your_vote==='number' && m.your_vote>=0){ S.room.voted=true;
@@ -702,6 +728,7 @@ function paintZartaResult(m){
   const {html, sound, puff} = zartaRecap(m, S.meUid);
   $('#room').innerHTML = html;
   if(sound) gameAudio.play(sound);
+  if(!m.resume && (sound==='correct'||sound==='wrong'))gameHaptic(sound==='correct'?'success':'error');
   if(puff) gameAudio.play('puff');
 }
 
@@ -765,7 +792,7 @@ function paintRoomQuestion(m){
       <div class="q-foot hidden" id="rfoot"></div></div>`;
   const opts=$('#opts'); S.room.answered=false; S.room.choice=-1;
   q.options.forEach((o,i)=>{ const b=el('button','opt'); b.innerHTML=`<span class="key">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span>`;
-    b.onclick=()=>{ if(S.room.answered)return; S.room.answered=true; S.room.choice=i; [...opts.children].forEach(x=>x.disabled=true); b.classList.add('chosen'); roomSend({type:'answer',choice:i}); toast('Cevabın alındı ✓',1200); };
+    b.onclick=()=>{ if(S.room.answered)return; S.room.answered=true; S.room.choice=i; [...opts.children].forEach(x=>x.disabled=true); b.classList.add('chosen'); gameHaptic('select'); roomSend({type:'answer',choice:i}); toast('Cevabın alındı ✓',1200); };
     opts.appendChild(b); });
   startTimer(m.seconds,null,()=>!S.room.answered);
   // yeniden bağlanıldıysa ve zaten cevaplamışsa kilitle
@@ -777,6 +804,7 @@ function paintRoomQuestion(m){
 }
 function paintRoomReveal(m){
   gameAudio.play(S.room.choice < 0 ? 'timeout' : S.room.choice === m.correct_index ? 'correct' : 'wrong');
+  if(S.room.choice>=0)gameHaptic(S.room.choice===m.correct_index?'success':'error');
   stopTimer();
   const opts=$('#opts'); if(opts){ [...opts.children].forEach((b,i)=>{ b.disabled=true; b.classList.remove('chosen'); if(i===m.correct_index)b.classList.add('correct'); else if(i===S.room.choice)b.classList.add('wrong'); else b.classList.add('dim'); }); }
   const gained=(m.gained&&m.gained[String(S.meUid)])||0;
@@ -786,7 +814,7 @@ function paintRoomReveal(m){
     foot.innerHTML=`<div style="flex:1"><div class="expl" style="margin:0"><b>Doğru: ${String.fromCharCode(65+m.correct_index)}.</b> ${esc(m.explanation||'')}</div>${fast}</div>${got}`; }
   if(S.room.choice===m.correct_index) burst();
 }
-function paintRoomEnd(score){
+function paintRoomEnd(score,standings=[]){
   window.scrollTo(0,0);
   gameAudio.play('finish');
   stopTimer();
@@ -796,11 +824,23 @@ function paintRoomEnd(score){
     <h2>Oyun bitti!</h2>
     <p>Bu oyundaki puanın</p>
     <strong class="z-answer">${score.toLocaleString('tr-TR')}</strong>
+    ${standings.length?'<h3 style="margin-top:18px">Oda sıralaması</h3><div id="room-standings" class="board-list"></div>':''}
     <div class="row" style="gap:10px;margin-top:18px">
       <button class="btn primary block" onclick="go('rooms')">Yeni oda</button>
       <button class="btn block" onclick="go('home')">Ana sayfa</button>
     </div>
   </section>`;
+  if(standings.length){
+    const list=$('#room-standings');
+    for(const entry of standings){
+      const row=lbRow(entry);
+      if(entry.uid===S.meUid){
+        row.setAttribute('aria-current','true');
+        row.querySelector('.lb-name').append(' (sen)');
+      }
+      list.appendChild(row);
+    }
+  }
   burst(true);
 }
 

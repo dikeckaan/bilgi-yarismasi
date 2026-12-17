@@ -14,7 +14,7 @@ Tarayıcıda çalışır, telefona uygulama gibi kurulur (PWA).
   - **Günün Yarışması:** herkes aynı 10 soruyu çözer, ayrı bir lider tablosu var.
   - **Canlı Oda:** Kahoot tarzı, WebSocket ile oynanır.
     - Oda kodları kolay okunan Türkçe kelimelerden oluşur (KIRPI, SIMIT…).
-    - Herkes soruları aynı anda görür, oyun sonunda her oyuncu kendi puanını görür.
+    - Herkes soruları aynı anda görür, oyun sonunda herkes odanın sıralamasını görür.
     - Odaya **bot** eklenebilir.
   - **Zortlama:** blöf modu, aşağıda anlatılıyor.
 - **Puanlama:** doğru cevap + hız bonusu + seri çarpanı + zorluk çarpanı.

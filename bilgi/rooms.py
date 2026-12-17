@@ -1,7 +1,7 @@
 """Canlı çok oyunculu odalar (Kahoot tarzı), WebSocket üzerinden.
 
 Ekip arkadaşları bir oda kodu etrafında aynı soruları eşzamanlı yanıtlar,
-oyun sonunda her oyuncu kendi puanını görür.
+oyun sonunda odanın sıralamasını görür.
 """
 from __future__ import annotations
 import asyncio
@@ -89,6 +89,7 @@ class Room:
     q_started: float = 0.0
     cur_correct: int = 0       # bu soruda GÖSTERİLEN sıradaki doğru indeks (karışık)
     task: Optional[asyncio.Task] = None
+    standings: list[dict] = field(default_factory=list)
     empty_since: float = 0.0  # herkesin düştüğü an (grace süresi için)
     # zarta durumu
     z_phase: str = ""            # write | vote | result
@@ -304,13 +305,27 @@ class RoomManager:
             ],
         }
 
+    @staticmethod
+    def final_standings(room: Room) -> list[dict]:
+        rows = []
+        previous = None
+        rank = 0
+        for index, player in enumerate(sorted(room.players.values(), key=lambda p: -p.score), 1):
+            if player.score != previous:
+                rank = index
+                previous = player.score
+            rows.append({"uid": player.uid, "nickname": player.nickname,
+                         "avatar": player.avatar, "points": player.score, "rank": rank})
+        return rows
+
     async def finish(self, room: Room) -> None:
         room.state = "ended"
+        room.standings = self.final_standings(room)
         for player in list(room.players.values()):
             if player.ws is None:
                 continue
             try:
-                await player.ws.send_json({"type": "end", "score": player.score})
+                await player.ws.send_json({"type": "end", "score": player.score, "standings": room.standings})
             except Exception:
                 log.debug("Oyun sonu iletilemedi", exc_info=True)
 
@@ -739,7 +754,8 @@ class RoomManager:
                     msg["your_choice"] = p.last_choice
                 await ws.send_text(json.dumps(msg, ensure_ascii=False))
             elif room.state == "ended":
-                await ws.send_json({"type": "end", "score": room.players[uid].score})
+                await ws.send_json({"type": "end", "score": room.players[uid].score,
+                                    "standings": room.standings})
         except Exception as e:  # noqa
             log.debug("resume hata: %s", e)
 

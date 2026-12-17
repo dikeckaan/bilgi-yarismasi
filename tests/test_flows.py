@@ -9,7 +9,32 @@ from starlette.websockets import WebSocketDisconnect
 
 from bilgi import config, db, game, wordcodes
 from bilgi.main import app, manager
-from bilgi.rooms import RoomManager, bot_delay
+from bilgi.rooms import Player, Room, RoomManager, bot_delay
+
+
+class FinalStandings(unittest.IsolatedAsyncioTestCase):
+    async def test_both_room_modes_send_the_final_order_and_keep_it_on_reconnect(self):
+        for mode in ("klasik", "zarta"):
+            with self.subTest(mode=mode):
+                rooms = RoomManager()
+                room = Room("KEDI", 1, None, None, 1, mode=mode)
+                host, guest = AsyncMock(), AsyncMock()
+                room.players = {1: Player(1, "Deneme", "🙂", host, score=10),
+                                2: Player(2, "Konuk", "😎", guest, score=40),
+                                3: Player(3, "Bot", "🤖", score=40, is_bot=True)}
+                await rooms.finish(room)
+                host_result = host.send_json.await_args.args[0]
+                guest_result = guest.send_json.await_args.args[0]
+                self.assertEqual(host_result["score"], 10)
+                self.assertEqual(guest_result["score"], 40)
+                self.assertEqual(host_result["standings"], guest_result["standings"])
+                self.assertEqual([(x["uid"], x["points"], x["rank"])
+                                  for x in host_result["standings"]],
+                                 [(2, 40, 1), (3, 40, 1), (1, 10, 3)])
+                room.players[4] = Player(4, "Geç gelen", "🐱")
+                resumed = AsyncMock()
+                await rooms.send_resume(resumed, room, 1)
+                resumed.send_json.assert_awaited_once_with(host_result)
 
 
 class GameFlows(unittest.TestCase):
