@@ -7,9 +7,9 @@ from unittest.mock import AsyncMock, patch
 from fastapi.testclient import TestClient
 from starlette.websockets import WebSocketDisconnect
 
-from bilgi import config, db, wordcodes
+from bilgi import config, db, game, wordcodes
 from bilgi.main import app, manager
-from bilgi.rooms import RoomManager
+from bilgi.rooms import RoomManager, bot_delay
 
 
 class GameFlows(unittest.TestCase):
@@ -126,7 +126,25 @@ class GameFlows(unittest.TestCase):
         def next_question():
             return self.client.post('/api/quiz/next', json={'game_id':gid,'index':1}).json()['question']
         q = next_question()
-        self.assertEqual(q['seconds'], config.QUESTION_SECONDS)
-        with patch.object(db, 'now', return_value=db.now()+config.QUESTION_SECONDS+1):
+        self.assertEqual(q['seconds'], config.question_seconds('kolay'))
+        with patch.object(db, 'now', return_value=db.now()+q["seconds"]+1):
             self.assertEqual(next_question()['seconds'], 0)
             self.assertFalse(answer(q)['correct'])
+
+
+class Timing(unittest.TestCase):
+    def test_speed_bonus_scales_with_question(self):
+        with patch.object(config, 'QUESTION_SECONDS', 30):
+            for difficulty, limit in [('kolay', 15), ('orta', 20), ('zor', 30)]:
+                self.assertEqual(config.question_seconds(difficulty), limit)
+                score = game.score_answer(True, limit / 2, difficulty, 1)
+                self.assertEqual(score['speed'], score['base'])
+                self.assertEqual(game.score_answer(True, limit, difficulty, 1)['speed'], 0)
+        with patch.object(config, 'QUESTION_SECONDS', 5):
+            self.assertEqual(config.question_seconds('zor'), 5)
+
+    def test_bot_delay_is_bounded(self):
+        with patch('bilgi.rooms.random.uniform', side_effect=lambda low, high: high):
+            for limit in (3, 4, 5):
+                self.assertEqual(bot_delay(30, limit), limit)
+                self.assertLess(bot_delay(1, limit), 1)

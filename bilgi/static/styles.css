@@ -345,12 +345,33 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:90}
 /* Zortlama tur arası */
 .z-break{max-width:480px;margin:clamp(20px,10vh,90px) auto 0;text-align:center}
 .z-break h2{margin:0;font:950 26px/1.2 var(--disp)}
-.z-break .z-answer{margin:16px 0 24px;font-size:clamp(28px,6vw,42px);color:var(--gold);
-  overflow-wrap:anywhere;text-wrap:balance}
-.z-feedback{border-top:1px solid var(--line);padding:20px 0 4px;font-weight:750;overflow-wrap:anywhere}
 .z-label{font-size:15px;color:var(--dim);font-weight:650}
-.z-points{display:inline-block;background:var(--goldgrad);padding:6px 16px;
-  border-radius:12px;margin:14px auto 4px;font:900 22px var(--disp)}
+.card.z-recap{margin-top:clamp(12px,4vh,36px);overflow-wrap:anywhere;padding:18px}
+.z-score{display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:800}
+.z-score strong{background:var(--goldgrad);border:2px solid var(--tx);padding:4px 12px;border-radius:20px}
+.z-recap .z-verdict{font-size:clamp(25px,7vw,34px);margin:12px 0 8px}
+.z-verdict.hit{color:var(--ok)}
+.z-verdict.miss{color:var(--no)}
+.z-answer{font:900 22px/1.2 var(--disp);text-wrap:balance;margin:2px 0 14px}
+.z-duel{border-top:1px solid var(--line);padding:10px 0}
+.z-duel strong{color:var(--gold);font:900 17px var(--disp)}
+.z-versus{display:grid;grid-template-columns:1fr 26% 1fr;align-items:center;margin:5px 0}
+.z-side{min-width:0;font-size:14px;line-height:1.25}
+.z-side span{display:block;font-size:24px;margin-bottom:3px;letter-spacing:-4px}
+.z-puff{width:100%;overflow:visible}
+.z-cloud{transform-origin:45px 24px;animation:z-gas 1s ease-out both}
+.z-duel+.z-duel .z-cloud{animation-delay:.55s}
+@keyframes z-gas{
+  0%{transform:translateX(-46px) scale(.05);opacity:0}
+  30%{transform:translateX(-17px) scale(.85);opacity:1}
+  64%{transform:translateX(20px) scale(1.15) rotate(8deg)}
+  100%{transform:translateX(0) scale(1)}
+}
+.z-quote,.z-quiet{font-size:14px;color:var(--dim);margin:0;font-weight:600}
+.z-quiet{background:var(--inset);padding:10px;border-radius:10px}
+.z-room-log{margin-top:6px;border-top:1px solid var(--line);font-size:14px}
+.z-room-log summary{cursor:pointer;padding:13px 0 4px;color:var(--dim);font-weight:700}
+.z-room-log p{margin:10px 0 0}
 .z-ranks{margin:16px 0;text-align:left}
 .z-ranks .lb-row{gap:8px;padding-inline:6px}
 .z-ranks .lb-name{min-width:0}

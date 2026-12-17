@@ -128,8 +128,8 @@ docker compose up -d --build
 | `EVREN_BASE_URL` / `EVREN_TOKEN` | İsteğe bağlı OpenAI uyumlu LLM router (arka planda soru üretimi) |
 | `POOL_EVREN_WORKER` | `0` olursa arka plan üretimi kapanır, sorular yalnızca `gen/`'den gelir |
 | `ALLOW_EMAILS` / `ALLOW_DOMAINS` | Boş bırakılırsa herkes girebilir |
-| `QUESTION_SECONDS` | Klasik soru süresi (sn) |
-| `ZARTA_WRITE_SECONDS` / `ZARTA_VOTE_SECONDS` | Zortlama yazma ve seçme süreleri (sn) |
+| `QUESTION_SECONDS` | Üst sınır (varsayılan 30 sn). Kolay 15, orta 20, zor 30 sn. |
+| `ZARTA_WRITE_SECONDS` / `ZARTA_VOTE_SECONDS` | Zortlama yazma ve seçme süreleri (20 ve 12 sn) |
 | `ZARTA_PTS_TRUTH` / `ZARTA_PTS_FOOL` / `ZARTA_PTS_MATCH` | Zortlama puanları |
 
 ## Geliştirme belgeleri

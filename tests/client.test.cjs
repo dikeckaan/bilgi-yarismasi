@@ -51,3 +51,25 @@ test('Countdown plays once per second in the final five seconds, only while wait
   run('waiting=false; now=3100; tick(); now=6100; tick()');
   assert.equal(run('sounds.length'),2);
 });
+
+test('Zortlama shows both directions of a bluff and escapes player names',()=>{
+  const run=client('');
+  run(`const me={uid:1}, owner={uid:2,nickname:'<Ece>'}, target={uid:3,nickname:'Efe'};
+    const result={index:0,total:5,real:'Ankara',matched:[],gained:{1:500},options:[
+      {is_real:true,owners:[],voters:[]},
+      {text:'İzmir',owners:[owner],voters:[me]},
+      {text:'Bursa',owners:[me],voters:[target]}
+    ]}`);
+  const recap=run('zartaRecap(result,1)');
+  assert.match(recap.html,/Zortlandın!.*&lt;Ece&gt;.*İzmir.*1 kişiyi zortladın!.*Efe.*Bursa/s);
+  assert.equal(recap.puff,true);
+  run('result.options[0].voters=result.options[1].voters;result.options[1].voters=[]');
+  const win=run('zartaRecap(result,1)');
+  assert.match(win.html,/Doğru bildin!.*1 kişiyi zortladın!/s);
+  assert.equal(win.sound,'correct');
+  assert.equal(win.puff,true);
+  run('result.options[0].voters=[]; result.options[2].voters=[]');
+  const skip=run('zartaRecap(result,1)');
+  assert.match(skip.html,/Oy vermedin.*Blöfüne kimse kanmadı/s);
+  assert.equal(skip.puff,false);
+});

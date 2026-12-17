@@ -302,7 +302,7 @@ function startTimer(sec,onExpire,needsAction=()=>true){
   S.timer=setInterval(()=>{
     const elapsed=(Date.now()-_tstart)/1000, left=Math.max(0,_tsec-elapsed), frac=_tsec ? left/_tsec : 0;
     const second=Math.ceil(left);
-    if(second!==lastSecond && second>0 && second<=5 && needsAction()) gameAudio.play('tick');
+    if(second!==lastSecond && second>0 && second<=5 && needsAction()) gameAudio.play('tick',second);
     lastSecond=second;
     const num=$('#ring-num'); if(num) num.textContent=Math.ceil(left);
     if(p) p.style.strokeDashoffset=C*(1-frac);
@@ -638,30 +638,69 @@ function paintZartaVote(m){
     [...opts.children].forEach((x,i)=>{ x.disabled=true; if(m.options[i].id===m.your_vote)x.classList.add('chosen'); }); }
   if(m.resume) toast('Oylama sürüyor!',1600);
 }
+function zartaRecap(m, uid){
+  const me = player => player.uid === uid;
+  const vote = m.options.find(o=>o.voters.some(me));
+  const bluff = m.options.find(o=>o.owners.some(me));
+  const matched = m.matched.some(me);
+  const hits = m.options.filter(o=>!o.is_real && o.voters.length);
+  const points = m.gained[uid] || 0;
+  const names = players => players.map(p=>esc(p.nickname)).join(', ');
+  const verdict = !vote ? 'Oy vermedin' : vote.is_real ? 'Doğru bildin!' : 'Zortlandın!';
+  const outcome = !vote ? 'skip' : vote.is_real ? 'hit' : 'miss';
+  const tricked = bluff?.voters.length || 0;
+
+  function side(players){
+    return `<div class="z-side"><span aria-hidden="true">${players.slice(0,3).map(p=>esc(p.avatar)).join('')}</span>
+      <b>${players.map(p=>me(p)?'Sen':esc(p.nickname)).join(', ')}</b></div>`;
+  }
+  function duel(option, title){
+    return `<div class="z-duel">
+      <strong>${title}</strong>
+      <div class="z-versus">${side(option.owners)}
+        <svg class="z-puff" viewBox="0 0 100 48" aria-hidden="true" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+          <path d="M5 26h86m-10-9 10 9-10 9" fill="none"/>
+          <g class="z-cloud" fill="#c1f660">
+            <path d="M20 23Q18 12 31 13C34 2 54 2 58 12C78 7 81 32 66 33Q61 48 45 39Q30 44 28 34Q13 35 20 23Z"/>
+            <path d="M36 18q4-8 13-5" stroke="white" fill="none" stroke-width="4"/>
+            <circle cx="10" cy="16" r="4"/><circle cx="7" cy="36" r="2"/>
+          </g>
+        </svg>
+        ${side(option.voters)}
+      </div>
+      <div class="z-quote">“${esc(option.text)}”</div>
+    </div>`;
+  }
+  const truth = m.options.find(o=>o.is_real);
+  const otherHits = hits.filter(o=>o!==vote && o!==bluff);
+  const details = [
+    truth?.voters.some(p=>!me(p)) ? `<p><b>Diğer doğru bilenler</b> · ${names(truth.voters.filter(p=>!me(p)))}</p>` : '',
+    ...otherHits.map(o=>`<p><b>${names(o.owners)}</b> → ${names(o.voters)}<br>“${esc(o.text)}”</p>`)
+  ].join('');
+  const sound = vote?.is_real || matched ? 'correct' : !vote && !tricked ? 'timeout' : null;
+  const puff = tricked > 0 || Boolean(vote && !vote.is_real);
+  const html = `<section class="card z-break z-recap">
+    <div class="z-score"><span>Tur ${m.index+1}/${m.total}</span><strong>+${points.toLocaleString('tr-TR')} puan</strong></div>
+    <div role="status">
+      <h2 class="z-verdict ${outcome}">${verdict}</h2>
+      <div class="z-label">Doğru cevap</div>
+      <div class="z-answer">${esc(m.real)}</div>
+      ${vote && !vote.is_real ? duel(vote,'Seni zortlayan') : ''}
+      ${tricked ? duel(bluff,`${tricked} kişiyi zortladın!`) :
+        `<p class="z-quiet">${matched?'Gerçek cevabı sen de yazdın!':bluff?'Blöfüne kimse kanmadı.':'Blöf yazmadın.'}</p>`}
+    </div>
+    ${details ? `<details class="z-room-log"><summary>Odadaki diğer sonuçlar</summary>${details}</details>` : ''}
+  </section>`;
+  return {html, sound, puff};
+}
+
 function paintZartaResult(m){
   stopTimer();
   window.scrollTo(0,0);
-  const me = player => player.uid === S.meUid;
-  const vote = m.options.find(option => option.voters.some(me));
-  const bluff = m.options.find(option => option.owners.some(me));
-  const matched = m.matched.some(me);
-  const points = m.gained[S.meUid] || 0;
-  let verdict = 'Bu tur oy vermedin.';
-  if(matched) verdict = 'Gerçeği sen yazdın!';
-  else if(vote?.is_real) verdict = 'Doğruyu buldun!';
-  else if(vote) verdict = vote.owners.length === 1
-    ? esc(vote.owners[0].nickname) + ' seni zortladı!'
-    : 'Bir blöfe kandın!';
-  const fooled = bluff?.voters.length || 0;
-  gameAudio.play(matched || vote?.is_real ? 'correct' : fooled ? 'bluff' : vote ? 'fooled' : 'timeout');
-
-  $('#room').innerHTML = `<section class="card z-break" role="status">
-    <div class="z-label">Tur ${m.index+1}/${m.total} · Doğru cevap</div>
-    <h2 class="z-answer">${esc(m.real)}</h2>
-    <div class="z-feedback">${verdict}</div>
-    ${fooled ? `<div class="muted">${fooled} kişi blöfüne kandı.</div>` : ''}
-    <strong class="z-points">+${points.toLocaleString('tr-TR')} puan</strong>
-  </section>`;
+  const {html, sound, puff} = zartaRecap(m, S.meUid);
+  $('#room').innerHTML = html;
+  if(sound) gameAudio.play(sound);
+  if(puff) gameAudio.play('puff');
 }
 
 function visibleStandings(rows, uid){
@@ -772,6 +811,7 @@ function paintRoomReveal(m){
   if(S.room.choice===m.correct_index) burst();
 }
 function paintPodium(podium){
+  window.scrollTo(0,0);
   gameAudio.play(podium[0]?.uid === S.meUid ? 'victory' : 'finish');
   stopTimer(); S.room.state='ended';
   localStorage.removeItem('bilgi_room');
