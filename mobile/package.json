@@ -6,10 +6,10 @@
     "sync": "npm run prepare:web && cap sync"
   },
   "dependencies": {
-    "@capacitor/android": "8.7.1",
-    "@capacitor/cli": "8.7.1",
-    "@capacitor/core": "8.7.1",
-    "@capacitor/haptics": "8.0.2",
-    "@capacitor/ios": "8.7.1"
+    "@capacitor/android": "8.7.2",
+    "@capacitor/cli": "8.7.2",
+    "@capacitor/core": "8.7.2",
+    "@capacitor/haptics": "8.0.3",
+    "@capacitor/ios": "8.7.2"
   }
 }
